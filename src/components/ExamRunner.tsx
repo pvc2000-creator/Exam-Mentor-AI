@@ -97,7 +97,7 @@ export function ExamRunner(props: Props) {
             persistQueue();
             setError(b.error ?? "This test has ended.");
             submitted.current = true;
-            router.replace(`/results/${props.attemptId}`);
+            router.replace(`/results/${props.attemptId}/review`);
             return false;
           }
           if (!res.ok && res.status >= 500) throw new Error("server");
@@ -218,7 +218,7 @@ export function ExamRunner(props: Props) {
       } catch {
         /* ignore */
       }
-      router.replace(`/results/${props.attemptId}`);
+      router.replace(`/results/${props.attemptId}/review`);
     },
     [commitTime, enqueue, flush, idx, props.attemptId, qs, router, storageKey],
   );

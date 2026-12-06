@@ -20,6 +20,8 @@ function actionFor(kind: string, topicId: string | null): (StartMockOptions & { 
     case "TIMED_DRILL": return { type: "SPEED_DRILL", label: "Start drill" };
     case "REVISE": return { type: "REVISION", label: "Start revision" };
     case "MIXED_ASSESSMENT": return { type: "MIXED", label: "Start mixed mock" };
+    case "FIX_ERROR_TYPE":
+    case "RETEST_MISTAKES": return { type: "ADAPTIVE_WEAKNESS", label: "Start personalised mock" };
     default: return null;
   }
 }

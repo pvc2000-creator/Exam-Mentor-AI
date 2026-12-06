@@ -20,6 +20,6 @@ export default defineConfig({
     url: `http://localhost:${PORT}`,
     reuseExistingServer: false,
     timeout: 120_000,
-    env: { DATABASE_URL: E2E_DB, AI_PROVIDER: "none", SECURE_COOKIES: "false", NODE_ENV: "production" },
+    env: { DATABASE_URL: E2E_DB, AI_PROVIDER: "none", SECURE_COOKIES: "false", NODE_ENV: "production", REGISTRATION_MODE: "open" },
   },
 });

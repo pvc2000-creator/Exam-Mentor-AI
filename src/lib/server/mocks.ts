@@ -7,7 +7,7 @@ import type { MockType, Prisma } from "@prisma/client";
 import { prisma } from "./db";
 import { HttpError } from "./http";
 import { getActiveConfig } from "./syllabus";
-import { recomputeProfile, loadEvents } from "./profile";
+import { recomputeProfile, loadEvents, taggedMistakes } from "./profile";
 import { allocateMock, type MockTypeT, type TopicProfile } from "../engine/allocation";
 import { selectQuestions, type CandidateQuestion, type Exposure } from "../engine/selection";
 import { DEFAULT_POLICY, type LearningPolicy } from "../engine/policy";
@@ -15,6 +15,7 @@ import { scoreItems, clampTime } from "../engine/scoring";
 import { classifyError, summariseErrorPatterns, type ErrorCategoryT } from "../engine/errors";
 import { quantile, type MasteryStateT } from "../engine/mastery";
 import { hashString } from "../rng";
+import { pickMistakeRetests } from "../engine/student-errors";
 import type { QuestionOption } from "../questions/types";
 import type { ExamConfig } from "../exam-config";
 
@@ -92,6 +93,9 @@ async function exposureFor(userId: string) {
   return { exposure, wrongSkills };
 }
 
+/** Share of a personalised mock reserved for re-testing the student's own tagged mistakes. */
+export const MISTAKE_RETEST_SHARE = 0.25;
+
 export async function createMock(userId: string, input: CreateMockInput, opts: { now?: Date; policy?: LearningPolicy } = {}) {
   const now = opts.now ?? new Date();
   const policy = opts.policy ?? DEFAULT_POLICY;
@@ -130,12 +134,22 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
   const pool: CandidateQuestion[] = poolRows;
   if (pool.length === 0) throw new HttpError(409, "The question bank has no eligible questions for this selection yet.");
 
-  const slots = allocateMock({ type, totalQuestions: count, topics, profiles, policy, now, sections: type === "FULL_LENGTH" ? cfg.sections.map((s) => ({ subjectId: s.subjectId, questions: s.questions })) : undefined });
-  const { selected, shortages } = selectQuestions({
-    slots, pool, exposure, wrongSkills, policy, seed, now,
+  // Personalised mocks start with re-tests of the student's own tagged mistakes (see pickMistakeRetests).
+  const retests = type === "ADAPTIVE_WEAKNESS"
+    ? pickMistakeRetests({ mistakes: await taggedMistakes(userId), pool, seenIds: new Set(exposure.keys()), max: Math.round(count * MISTAKE_RETEST_SHARE), now })
+    : [];
+  const retestIds = new Set(retests.map((r) => r.questionId));
+  const slots = allocateMock({ type, totalQuestions: count - retests.length, topics, profiles, policy, now, sections: type === "FULL_LENGTH" ? cfg.sections.map((s) => ({ subjectId: s.subjectId, questions: s.questions })) : undefined });
+  const picked = selectQuestions({
+    slots, pool: retestIds.size ? pool.filter((q) => !retestIds.has(q.id)) : pool, exposure, wrongSkills, policy, seed, now,
     topicStates: new Map([...profiles.entries()].map(([k, v]) => [k, v.state])),
     diagnostic: type === "DIAGNOSTIC",
   });
+  const shortages = picked.shortages;
+  const selected = [
+    ...retests.map((r) => ({ questionId: r.questionId, topicId: r.topicId, slotCategory: "MISTAKE_RETEST" as const, reason: r.reason, previouslySeen: r.previouslySeen })),
+    ...picked.selected,
+  ];
   if (selected.length === 0) throw new HttpError(409, "Not enough eligible questions to build this mock.");
 
   // Order: full-length mocks follow the paper's section order; others are interleaved by seed.
@@ -165,7 +179,7 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
       allocation: slots as unknown as Prisma.InputJsonValue,
       selectionCriteria: {
         policyVersion: policy.version, examConfigVersion: cfg.version, eligibleStatuses: allowProvisional() ? ["VERIFIED", "PROVISIONAL"] : ["VERIFIED"],
-        requestedCount: count, difficultyDistribution: diffDist, previouslySeen: selected.filter((s) => s.previouslySeen).length,
+        requestedCount: count, mistakeRetests: retests.length, difficultyDistribution: diffDist, previouslySeen: selected.filter((s) => s.previouslySeen).length,
         sectionTotals: type === "FULL_LENGTH" ? cfg.sections.map((s) => ({ subjectId: s.subjectId, questions: s.questions })) : undefined,
       },
       shortages: shortages as unknown as Prisma.InputJsonValue,

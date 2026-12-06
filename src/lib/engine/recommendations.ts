@@ -5,6 +5,7 @@
 import type { MasteryStateT } from "./mastery";
 import type { ErrorCategoryT } from "./errors";
 import { ERROR_LABEL } from "./errors";
+import { STUDENT_ERROR_ADVICE, STUDENT_ERROR_INFO, STUDENT_ERROR_TYPES, type StudentErrorTypeT } from "./student-errors";
 
 export interface RecTopic {
   topicId: string;
@@ -23,7 +24,7 @@ export interface RecTopic {
 }
 
 export interface RecommendationT {
-  kind: "REVIEW_CONCEPT" | "TARGETED_PRACTICE" | "RETRY_SIMILAR" | "TIMED_DRILL" | "REVISE" | "MIXED_ASSESSMENT" | "REASSESS" | "DIAGNOSTIC";
+  kind: "REVIEW_CONCEPT" | "TARGETED_PRACTICE" | "RETRY_SIMILAR" | "TIMED_DRILL" | "REVISE" | "MIXED_ASSESSMENT" | "REASSESS" | "DIAGNOSTIC" | "FIX_ERROR_TYPE" | "RETEST_MISTAKES";
   nodeId: string | null;
   title: string;
   reason: string;
@@ -32,7 +33,7 @@ export interface RecommendationT {
 
 const pct = (x: number | null) => (x === null ? "n/a" : `${Math.round(x * 100)}%`);
 
-export function buildRecommendations(topics: RecTopic[], ctx: { totalAttempts: number; now: Date; incorrectToRetry: number }): RecommendationT[] {
+export function buildRecommendations(topics: RecTopic[], ctx: { totalAttempts: number; now: Date; incorrectToRetry: number; studentErrors?: Partial<Record<StudentErrorTypeT, number>>; taggedMistakesOpen?: number }): RecommendationT[] {
   const recs: RecommendationT[] = [];
   if (ctx.totalAttempts === 0) {
     recs.push({ kind: "DIAGNOSTIC", nodeId: null, title: "Take the diagnostic baseline test", reason: "You have not answered any questions yet. A short baseline across the syllabus lets the mentor find your strengths and gaps.", priority: 100 });
@@ -60,6 +61,17 @@ export function buildRecommendations(topics: RecTopic[], ctx: { totalAttempts: n
       recs.push({ kind: "TARGETED_PRACTICE", nodeId: t.topicId, title: `Confirm your progress on ${t.name}`, reason: `Accuracy is up ${Math.round((t.trend ?? 0) * 100)} points recently; a few harder questions will confirm it.`, priority: 55 });
     }
   }
+  // The student's own error log: the two most frequent error types (at least 2 each) get specific advice.
+  const se = ctx.studentErrors ?? {};
+  const totalTagged = STUDENT_ERROR_TYPES.reduce((s, t) => s + (se[t] ?? 0), 0);
+  STUDENT_ERROR_TYPES.filter((t) => (se[t] ?? 0) >= 2)
+    .sort((a, b) => (se[b] ?? 0) - (se[a] ?? 0))
+    .slice(0, 2)
+    .forEach((t, i) => {
+      recs.push({ kind: "FIX_ERROR_TYPE", nodeId: t, title: `Your most common mistake${i ? " (2nd)" : ""}: ${STUDENT_ERROR_INFO[t].label.toLowerCase()}`, reason: `${se[t]} of your last ${totalTagged} marked mistakes. ${STUDENT_ERROR_ADVICE[t]}`, priority: 88 - i * 6 });
+    });
+  if ((ctx.taggedMistakesOpen ?? 0) > 0)
+    recs.push({ kind: "RETEST_MISTAKES", nodeId: null, title: "Re-test your marked mistakes", reason: `${ctx.taggedMistakesOpen} question(s) you got wrong are waiting. Your next personalised mock re-tests them (a new question on the same skill for concept gaps, the same question after a 2-day gap for slips).`, priority: 80 });
   if (ctx.incorrectToRetry > 0)
     recs.push({ kind: "RETRY_SIMILAR", nodeId: null, title: "Review your recent mistakes", reason: `${ctx.incorrectToRetry} question(s) answered incorrectly have explanations waiting, plus fresh questions on the same skills.`, priority: 65 });
   const untested = topics.filter((t) => t.state === "NOT_STARTED" || t.state === "INSUFFICIENT_DATA").length;

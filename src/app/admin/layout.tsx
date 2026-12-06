@@ -3,7 +3,7 @@ import { requirePageUser } from "@/lib/server/auth";
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   await requirePageUser("ADMIN");
-  const links = [["/admin", "Overview"], ["/admin/questions", "Review queue"], ["/admin/import", "Import"], ["/admin/syllabus", "Syllabus versions"], ["/admin/quality", "Data quality"], ["/admin/papers", "Paper analysis"]];
+  const links = [["/admin", "Overview"], ["/admin/questions", "Review queue"], ["/admin/import", "Import"], ["/admin/syllabus", "Syllabus versions"], ["/admin/quality", "Data quality"], ["/admin/papers", "Paper analysis"], ["/admin/news", "News"], ["/admin/students", "Students"]];
   return (
     <div className="space-y-6">
       <nav aria-label="Admin" className="flex flex-wrap gap-1 rounded-lg bg-slate-900 p-1 text-sm">

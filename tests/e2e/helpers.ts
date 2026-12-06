@@ -21,7 +21,31 @@ export async function register(page: Page, name: string, email: string) {
 export type Decide = (q: { topicId: string; correct: string; position: number }) => { pick: "correct" | "wrong" | "skip"; waitMs?: number };
 
 /** Answers an open attempt through the exam UI, using the database only to know the right option. */
-export async function answerAttempt(page: Page, decide: Decide, opts: { screenshotAt?: number; name?: string } = {}) {
+/**
+ * Walks the post-mock review: every wrong answer must be tagged before "Next" works; the last step
+ * unlocks the result. Picks `errorType` (a button label) for each wrong answer.
+ */
+export async function completeReview(page: Page, errorType = "Concept error", opts: { shotAtWrong?: string } = {}) {
+  await page.waitForURL(/\/results\/[^/]+\/review/, { timeout: 60_000 });
+  let shotTaken = false;
+  for (let guard = 0; guard < 250; guard++) {
+    const mustTag = page.getByText("(required)");
+    const finish = page.getByRole("button", { name: "See my result" });
+    if (await mustTag.isVisible()) {
+      if (opts.shotAtWrong && !shotTaken) { await shot(page, opts.shotAtWrong); shotTaken = true; }
+      await page.getByRole("button", { name: new RegExp(`^${errorType}`) }).click();
+      await expect(mustTag).toBeHidden();
+    }
+    if (await finish.isVisible()) {
+      await finish.click();
+      break;
+    }
+    await page.getByRole("button", { name: "Next question" }).click();
+  }
+  await page.waitForURL(/\/results\/[^/]+$/, { timeout: 60_000 });
+}
+
+export async function answerAttempt(page: Page, decide: Decide, opts: { screenshotAt?: number; name?: string; errorType?: string; reviewShot?: string } = {}) {
   await page.waitForURL(/\/attempt\//);
   const attemptId = page.url().split("/attempt/")[1].split(/[?#]/)[0];
   const mtqs = await db.mockTestQuestion.findMany({ where: { mockTest: { attempt: { id: attemptId } } }, orderBy: { position: "asc" } });
@@ -47,7 +71,7 @@ export async function answerAttempt(page: Page, decide: Decide, opts: { screensh
   await page.getByRole("button", { name: "Finish" }).click();
   await expect(page.getByRole("dialog")).toBeVisible();
   await page.getByRole("button", { name: "Submit now" }).click();
-  await page.waitForURL(/\/results\//, { timeout: 60_000 });
+  await completeReview(page, opts.errorType, { shotAtWrong: opts.reviewShot });
   return { attemptId, plan, correct: plan.filter((p) => p.pick === p.correct).length, unanswered: plan.filter((p) => !p.pick).length };
 }
 

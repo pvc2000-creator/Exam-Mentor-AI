@@ -10,6 +10,8 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   serverExternalPackages: ["pdf-parse", "bcryptjs"],
+  // The landing page reads the exam configuration from disk at request time; ship it with the server bundle.
+  outputFileTracingIncludes: { "/": ["./data/exam-config/**"] },
   experimental: { serverActions: { bodySizeLimit: "6mb" } },
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];

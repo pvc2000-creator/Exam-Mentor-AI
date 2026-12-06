@@ -8,11 +8,19 @@ function FieldError({ msg }: { msg?: string }) {
   return msg ? <p className="mt-1 text-xs text-red-600">{msg}</p> : null;
 }
 
-export function RegisterForm() {
+export function RegisterForm({ needsInvite = false }: { needsInvite?: boolean }) {
   const [state, action, pending] = useActionState<FormState, FormData>(registerAction, undefined);
   return (
     <form action={action} className="space-y-4" noValidate>
       {state?.error && <p role="alert" className="rounded-md bg-red-50 p-3 text-sm text-red-700">{state.error}</p>}
+      {needsInvite && (
+        <div>
+          <label className="label" htmlFor="invite">Invite code</label>
+          <input className="input" id="invite" name="invite" autoComplete="off" required />
+          <p className="mt-1 text-xs text-slate-500">This is a private trial. Your mentor gives you the code.</p>
+          <FieldError msg={state?.fieldErrors?.invite} />
+        </div>
+      )}
       <div>
         <label className="label" htmlFor="name">Full name</label>
         <input className="input" id="name" name="name" autoComplete="name" required />

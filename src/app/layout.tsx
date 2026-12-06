@@ -19,6 +19,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         ["/practice", "Practice"],
         ["/syllabus", "Syllabus"],
         ["/review", "Review"],
+        ["/errors", "Error log"],
+        ["/news", "News"],
         ...(user.role === "ADMIN" ? [["/admin", "Admin"]] : []),
       ]
     : [];

@@ -7,12 +7,19 @@ import { STATE_LABEL, STATE_TONE, STATE_HELP, pct, secs, MOCK_TYPE_LABEL } from 
 import { ERROR_LABEL, type ErrorCategoryT } from "@/lib/engine/errors";
 import { StartMockButton } from "@/components/StartMockButton";
 import type { MasteryStateT } from "@/lib/engine/mastery";
+import { prisma } from "@/lib/server/db";
+import { latestNews } from "@/lib/server/news";
+import { NewsList } from "@/components/NewsList";
 
 export const metadata = { title: "Dashboard · ExamMentor AI" };
 
 export default async function Dashboard({ searchParams }: { searchParams: Promise<{ welcome?: string }> }) {
   const user = await requirePageUser();
   const d = await getDashboard(user.id);
+  const [pendingReview, news] = await Promise.all([
+    prisma.attempt.findFirst({ where: { userId: user.id, status: { not: "IN_PROGRESS" }, reviewCompletedAt: null }, orderBy: { submittedAt: "desc" }, select: { id: true, mockTest: { select: { title: true } } } }),
+    latestNews(3),
+  ]);
   const { welcome } = await searchParams;
   const fresh = d.attempts.length === 0;
   const trend = [...d.attempts].reverse().map((a, i) => ({ label: `#${i + 1}`, score: Math.round(a.pct * 100), accuracy: a.correct !== null && a.incorrect !== null && a.correct + a.incorrect > 0 ? Math.round((a.correct / (a.correct + a.incorrect)) * 100) : null }));
@@ -26,6 +33,19 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
           <div><p className="font-semibold">You have an unfinished test: {d.inProgress.mockTest.title}</p><p className="muted">Your answers are saved. It will be submitted automatically when time runs out.</p></div>
           <Link className="btn-primary" href={`/attempt/${d.inProgress.id}`}>Resume</Link>
         </div>
+      )}
+
+      {pendingReview && (
+        <div className="card flex flex-wrap items-center justify-between gap-3 border-red-200 bg-red-50">
+          <div><p className="font-semibold">Finish reviewing: {pendingReview.mockTest.title}</p><p className="muted">Mark why each wrong answer went wrong to unlock your result.</p></div>
+          <Link className="btn-primary" href={`/results/${pendingReview.id}/review`}>Continue review</Link>
+        </div>
+      )}
+
+      {news.length > 0 && (
+        <Card title="Exam news" action={<Link href="/news" className="text-sm text-brand-700 hover:underline">All updates</Link>}>
+          <NewsList items={news} />
+        </Card>
       )}
 
       {fresh ? (
