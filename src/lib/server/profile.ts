@@ -10,6 +10,7 @@ import { DEFAULT_POLICY, type LearningPolicy } from "../engine/policy";
 import { summariseErrorPatterns, type ErrorCategoryT } from "../engine/errors";
 import { buildRecommendations, type RecTopic } from "../engine/recommendations";
 import type { QuestionOption } from "../questions/types";
+import { countByType, type MistakeRow, type StudentErrorTypeT } from "../engine/student-errors";
 
 type Db = Prisma.TransactionClient | typeof prisma;
 
@@ -131,13 +132,26 @@ export async function incorrectToRetry(userId: string) {
   return Number(rows[0]?.n ?? 0);
 }
 
+/** Questions whose latest answer was wrong and which the student tagged with an error type. */
+export async function taggedMistakes(userId: string): Promise<MistakeRow[]> {
+  const rows = await prisma.$queryRaw<Array<{ questionId: string; skillKey: string; topicId: string; studentErrorType: string | null; isCorrect: boolean | null; at: Date | null }>>`
+    SELECT DISTINCT ON ("questionId") "questionId", "skillKey", "topicId", "studentErrorType"::text AS "studentErrorType", "isCorrect", COALESCE("answeredAt", "createdAt") AS at
+    FROM "Response" WHERE "userId" = ${userId} AND scored = true AND "selectedOption" IS NOT NULL
+    ORDER BY "questionId", "answeredAt" DESC NULLS LAST`;
+  return rows
+    .filter((r) => r.isCorrect === false && r.studentErrorType)
+    .map((r) => ({ questionId: r.questionId, skillKey: r.skillKey, topicId: r.topicId, studentErrorType: r.studentErrorType as StudentErrorTypeT, lastSeenAt: r.at ?? new Date(0) }));
+}
+
 export async function refreshRecommendations(userId: string, now = new Date(), attemptId?: string) {
-  const [topics, states, totalAttempts, patterns, retry] = await Promise.all([
+  const [topics, states, totalAttempts, patterns, retry, tagged, openMistakes] = await Promise.all([
     prisma.topic.findMany({ select: { id: true, name: true } }),
     prisma.studentSkillState.findMany({ where: { userId, level: "TOPIC" } }),
     prisma.response.count({ where: { userId, scored: true } }),
     topicErrorPatterns(userId, new Date(now.getTime() - 60 * 86_400_000)),
     incorrectToRetry(userId),
+    prisma.response.findMany({ where: { userId, studentErrorType: { not: null }, studentTaggedAt: { gte: new Date(now.getTime() - 30 * 86_400_000) } }, select: { studentErrorType: true } }),
+    taggedMistakes(userId),
   ]);
   const sMap = new Map(states.map((s) => [s.nodeId, s]));
   const recTopics: RecTopic[] = topics.map((t) => {
@@ -149,7 +163,7 @@ export async function refreshRecommendations(userId: string, now = new Date(), a
       topErrors: (patterns.get(t.id) ?? []).map((p) => ({ category: p.category, count: p.count, status: p.status })),
     };
   });
-  const recs = buildRecommendations(recTopics, { totalAttempts, now, incorrectToRetry: retry });
+  const recs = buildRecommendations(recTopics, { totalAttempts, now, incorrectToRetry: retry, studentErrors: countByType(tagged), taggedMistakesOpen: openMistakes.length });
   await prisma.$transaction([
     prisma.recommendation.updateMany({ where: { userId, status: "ACTIVE" }, data: { status: "SUPERSEDED" } }),
     prisma.recommendation.createMany({ data: recs.map((r) => ({ userId, kind: r.kind, nodeId: r.nodeId, title: r.title, reason: r.reason, priority: r.priority, attemptId: attemptId ?? null, createdAt: now })) }),

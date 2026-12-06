@@ -88,6 +88,29 @@ enum ErrorCategory {
   UNCLASSIFIED
 }
 
+// The student's own reason for a wrong answer, chosen on the review page after a mock.
+enum StudentErrorType {
+  CONCEPT // did not know the concept or method
+  UNDERSTANDING // did not understand what the question was asking
+  CONFUSED // confused between two options
+  READING // misread the question or options
+  RUSHED // careless, answered too fast
+  CALCULATION // knew the method, slipped in the working
+  FORGOT // knew it once, forgot the fact or formula
+  GUESSED // did not know, guessed
+}
+
+enum NewsCategory {
+  VACANCY
+  APPLICATION
+  ADMIT_CARD
+  EXAM_DATE
+  ANSWER_KEY
+  RESULT
+  SYLLABUS
+  OTHER
+}
+
 enum SkillLevel {
   TOPIC
   SUBTOPIC
@@ -135,6 +158,7 @@ model User {
   recommendations Recommendation[]
   milestones      MasteryMilestone[]
   auditLogs       AuditLog[]
+  announcements   Announcement[]
 }
 
 model Session {
@@ -413,6 +437,8 @@ model Attempt {
   unansweredCount Int?
   timeSpentSec Int?
   summary      Json? // per-subject/topic breakdown, computed at submission
+  // Set once the student has reviewed every question and tagged each wrong answer; the result unlocks then.
+  reviewCompletedAt DateTime?
 
   responses Response[]
 
@@ -445,6 +471,9 @@ model Response {
   errorConfidence    Float?
   errorIsTentative   Boolean?
   errorEvidence      Json?
+  studentErrorType   StudentErrorType? // the student's own reason, required for wrong answers before the result unlocks
+  studentErrorNote   String?
+  studentTaggedAt    DateTime?
   scored             Boolean          @default(false)
   feedbackShown      Boolean          @default(false) // immediate-feedback mode locks the answer once revealed
   createdAt          DateTime         @default(now())
@@ -455,6 +484,7 @@ model Response {
   @@index([userId, subtopicId])
   @@index([userId, questionId])
   @@index([userId, skillKey])
+  @@index([userId, studentErrorType])
 }
 
 // Derived per-student, per-topic/subtopic learning state. Rebuildable from Response.
@@ -550,4 +580,25 @@ model AuditLog {
   createdAt DateTime @default(now())
 
   @@index([createdAt])
+}
+
+// Exam news shown on the home page (vacancies, admit cards, results). Posted by an admin with a link to
+// the official source; nothing is scraped automatically.
+model Announcement {
+  id          String       @id @default(cuid())
+  title       String
+  titleHi     String?
+  summary     String?
+  category    NewsCategory
+  sourceUrl   String
+  sourceName  String?
+  publishedOn DateTime // date of the official notice
+  isPinned    Boolean      @default(false)
+  isPublished Boolean      @default(true)
+  createdById String?
+  createdBy   User?        @relation(fields: [createdById], references: [id], onDelete: SetNull)
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+
+  @@index([isPublished, publishedOn])
 }

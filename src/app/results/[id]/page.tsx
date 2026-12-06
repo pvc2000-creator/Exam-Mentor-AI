@@ -10,6 +10,8 @@ import type { QuestionOption } from "@/lib/questions/types";
 import type { Breakdown } from "@/lib/engine/scoring";
 import { TutorPanel } from "@/components/TutorPanel";
 import { StartMockButton } from "@/components/StartMockButton";
+import { reviewPending } from "@/lib/server/review";
+import { STUDENT_ERROR_INFO, countByType, scoreBandAdvice, STUDENT_ERROR_TYPES, type StudentErrorTypeT } from "@/lib/engine/student-errors";
 
 export const metadata = { title: "Results · ExamMentor AI" };
 
@@ -25,6 +27,8 @@ export default async function Results({ params }: { params: Promise<{ id: string
   });
   if (!attempt) notFound();
   if (attempt.status === "IN_PROGRESS") redirect(`/attempt/${id}`);
+  // The result unlocks only after every question is reviewed and each wrong answer is tagged.
+  if (reviewPending(attempt)) redirect(`/results/${id}/review`);
   const [cat, previous, recs] = await Promise.all([
     topicCatalog(),
     prisma.attempt.findMany({ where: { userId: user.id, status: { not: "IN_PROGRESS" }, submittedAt: { lt: attempt.submittedAt ?? new Date() } }, orderBy: { submittedAt: "desc" }, take: 5, include: { mockTest: { select: { type: true, title: true } } } }),
@@ -46,6 +50,9 @@ export default async function Results({ params }: { params: Promise<{ id: string
   const slotCounts = new Map<string, number>();
   for (const q of attempt.mockTest.questions) slotCounts.set(q.slotCategory, (slotCounts.get(q.slotCategory) ?? 0) + 1);
   const shortages = (attempt.mockTest.shortages ?? []) as Array<{ topicId: string; note: string }>;
+  const myErrors = countByType(responses);
+  const taggedTotal = Object.values(myErrors).reduce((a, b) => a + b, 0);
+  const band = scoreBandAdvice(summary.percentage ?? Math.round(curPct * 100));
   const topicRows = Object.entries(summary.byTopic ?? {}).sort((a, b) => (a[1].accuracy ?? -1) - (b[1].accuracy ?? -1));
 
   return (
@@ -61,6 +68,29 @@ export default async function Results({ params }: { params: Promise<{ id: string
         <Stat label="Incorrect" value={attempt.incorrectCount} />
         <Stat label="Unanswered" value={attempt.unansweredCount} />
         <Stat label="Time spent" value={`${Math.floor((attempt.timeSpentSec ?? 0) / 60)} min`} hint={`of ${Math.round(attempt.mockTest.durationSec / 60)} min`} />
+      </div>
+
+      <div className="grid gap-6 lg:grid-cols-2">
+        <Card title={band.title} subtitle="Advice for your score band (study guidance, not an official cut-off)">
+          <p className="text-sm text-slate-700">{band.reason}</p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            <StartMockButton type="ADAPTIVE_WEAKNESS" label="Personalised mock from my mistakes" />
+            <Link href="/errors" className="btn-secondary">Open my error log</Link>
+          </div>
+        </Card>
+        <Card title="Your mistakes by type" subtitle="From the error types you marked during the review">
+          {taggedTotal ? (
+            <ul className="space-y-1.5 text-sm">
+              {STUDENT_ERROR_TYPES.filter((t) => myErrors[t] > 0).sort((a, b) => myErrors[b] - myErrors[a]).map((t: StudentErrorTypeT) => (
+                <li key={t} className="flex items-center gap-2">
+                  <span className="w-44 shrink-0">{STUDENT_ERROR_INFO[t].label}</span>
+                  <span className="h-2 rounded-full bg-red-400" style={{ width: `${Math.max(6, (myErrors[t] / taggedTotal) * 100)}%` }} />
+                  <span className="text-slate-500">{myErrors[t]}</span>
+                </li>
+              ))}
+            </ul>
+          ) : <p className="muted">No wrong answers to tag in this test.</p>}
+        </Card>
       </div>
 
       <div className="grid gap-6 lg:grid-cols-2">
@@ -151,7 +181,10 @@ export default async function Results({ params }: { params: Promise<{ id: string
                       ))}
                     </ul>
                     {r.question.explanation && <p className="rounded bg-slate-50 p-3"><strong>Explanation:</strong> {r.question.explanation}</p>}
-                    {r.errorCategory && (
+                    {r.studentErrorType && (
+                      <p className="rounded bg-red-50 p-3 text-red-900"><strong>You marked:</strong> {STUDENT_ERROR_INFO[r.studentErrorType as StudentErrorTypeT].label}{r.studentErrorNote ? ` · "${r.studentErrorNote}"` : ""}</p>
+                    )}
+                    {r.errorCategory && !r.studentErrorType && (
                       <div className="rounded bg-amber-50 p-3 text-amber-900">
                         <p><strong>{r.errorIsTentative ? "Possible cause" : "Likely cause"}:</strong> {ERROR_LABEL[r.errorCategory as ErrorCategoryT]} <span className="text-xs">(confidence {Math.round((r.errorConfidence ?? 0) * 100)}%)</span></p>
                         {ev?.evidence?.length ? <ul className="mt-1 list-disc pl-5 text-xs">{ev.evidence.map((e, i) => <li key={i}>{e}</li>)}</ul> : null}

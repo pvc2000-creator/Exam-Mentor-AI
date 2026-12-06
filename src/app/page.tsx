@@ -1,8 +1,13 @@
 import Link from "next/link";
 import { loadConfigFile } from "@/lib/server/syllabus";
+import { latestNews } from "@/lib/server/news";
+import { NewsList } from "@/components/NewsList";
 
-export default function Landing() {
+export const dynamic = "force-dynamic";
+
+export default async function Landing() {
   const cfg = loadConfigFile();
+  const news = await latestNews(5).catch(() => []);
   const p = cfg.pattern;
   return (
     <div className="space-y-14">
@@ -37,6 +42,14 @@ export default function Landing() {
             checked against the rule book PDF itself. Always confirm with MPESB.
           </p>
         </div>
+      </section>
+
+      <section className="card" aria-labelledby="news-h">
+        <div className="mb-2 flex items-center justify-between gap-3">
+          <h2 id="news-h" className="h2">Latest exam news</h2>
+          <Link href="/news" className="text-sm text-brand-700 hover:underline">All updates</Link>
+        </div>
+        <NewsList items={news} empty="No updates yet. Check esb.mp.gov.in for official notices." />
       </section>
 
       <section>

@@ -1,6 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 
-const PROTECTED = ["/dashboard", "/plan", "/mocks", "/practice", "/syllabus", "/review", "/attempt", "/results", "/account", "/admin"];
+const PROTECTED = ["/dashboard", "/plan", "/mocks", "/practice", "/syllabus", "/review", "/errors", "/attempt", "/results", "/account", "/admin"];
 
 /** Cheap cookie-presence gate for pages. Real authentication/authorisation happens on the server for every request. */
 export function middleware(req: NextRequest) {

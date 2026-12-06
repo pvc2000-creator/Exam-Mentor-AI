@@ -25,7 +25,7 @@ test("student A: baseline, results, profile and a personalised mock that targets
 
   // 2–4. Baseline: arithmetic answered wrong, every 7th question skipped, varied response times.
   await page.getByRole("button", { name: "Take the diagnostic baseline" }).click();
-  const base = await answerAttempt(page, ({ topicId, position }) => ({ pick: position % 7 === 0 ? "skip" : ARITH(topicId) ? "wrong" : "correct", waitMs: position % 5 === 0 ? 1500 : 0 }), { screenshotAt: 4, name: "03-exam-interface" });
+  const base = await answerAttempt(page, ({ topicId, position }) => ({ pick: position % 7 === 0 ? "skip" : ARITH(topicId) ? "wrong" : "correct", waitMs: position % 5 === 0 ? 1500 : 0 }), { screenshotAt: 4, name: "03-exam-interface", errorType: "Concept error", reviewShot: "03b-review-tag-mistake" });
   attemptA = base.attemptId;
 
   // 5. Results match the configured rules (+1 / 0 / 0).
@@ -88,6 +88,10 @@ test("student A: improving performance shifts the allocation away from arithmeti
   await shot(page, "08-results-improved");
   await page.goto("/review");
   await shot(page, "09-review");
+  await page.goto("/errors");
+  await expect(page.getByRole("heading", { name: "My error log" })).toBeVisible();
+  await expect(page.getByText("Concept error").first()).toBeVisible();
+  await shot(page, "09b-error-log");
   const topic = (await db.studentSkillState.findFirstOrThrow({ where: { userId: user.id, level: "TOPIC", nodeId: { startsWith: "ar-" } }, orderBy: { attempts: "desc" } })).nodeId;
   await page.goto(`/syllabus/${topic}`);
   await shot(page, "10-topic-detail");

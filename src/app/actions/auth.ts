@@ -5,6 +5,7 @@ import { z } from "zod";
 import { prisma } from "@/lib/server/db";
 import { clientKey, createSession, dummyHash, destroyCurrentSession, hashPassword, setSessionCookie, verifyPassword } from "@/lib/server/auth";
 import { rateLimit } from "@/lib/server/rate-limit";
+import { inviteCodeMatches, registrationMode } from "@/lib/server/registration";
 
 export type FormState = { error?: string; fieldErrors?: Record<string, string> } | undefined;
 
@@ -18,6 +19,9 @@ const registerSchema = z.object({
 export async function registerAction(_: FormState, form: FormData): Promise<FormState> {
   const ip = await clientKey();
   if (!rateLimit(`register:${ip}`, 10, 60 * 60_000).ok) return { error: "Too many sign-up attempts. Please try again later." };
+  const mode = registrationMode();
+  if (mode === "closed") return { error: "Sign-up is closed. Ask your mentor to create an account for you." };
+  if (mode === "invite" && !inviteCodeMatches(form.get("invite"))) return { fieldErrors: { invite: "This invite code is not valid." } };
   const parsed = registerSchema.safeParse(Object.fromEntries(form));
   if (!parsed.success) return { fieldErrors: Object.fromEntries(parsed.error.issues.map((i) => [String(i.path[0]), i.message])) };
   const { name, email, password, language } = parsed.data;

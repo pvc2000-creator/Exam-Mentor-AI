@@ -1,0 +1,124 @@
+/**
+ * The student's own error log. After every mock the student tags each wrong answer with the reason they
+ * think it went wrong. The tag is stored on the response and mapped to the engine's error categories, so
+ * the student's own judgement drives error patterns, personalised mocks and recommendations.
+ */
+import type { ErrorCategoryT } from "./errors";
+
+export const STUDENT_ERROR_TYPES = ["CONCEPT", "UNDERSTANDING", "CONFUSED", "READING", "RUSHED", "CALCULATION", "FORGOT", "GUESSED"] as const;
+export type StudentErrorTypeT = (typeof STUDENT_ERROR_TYPES)[number];
+
+export const STUDENT_ERROR_INFO: Record<StudentErrorTypeT, { label: string; labelHi: string; hint: string; category: ErrorCategoryT }> = {
+  CONCEPT: { label: "Concept error", labelHi: "अवधारणा की गलती", hint: "I didn't know the concept or method.", category: "CONCEPTUAL" },
+  UNDERSTANDING: { label: "Understanding error", labelHi: "प्रश्न समझ नहीं आया", hint: "I didn't understand what the question was asking.", category: "CONCEPTUAL" },
+  CONFUSED: { label: "Confused between options", labelHi: "विकल्पों में भ्रम", hint: "I narrowed it down but picked the wrong one of two.", category: "KNOWLEDGE_GAP" },
+  READING: { label: "Reading error", labelHi: "पढ़ने में गलती", hint: "I misread the question, a number or an option.", category: "MISREAD" },
+  RUSHED: { label: "Rushed / careless", labelHi: "जल्दबाज़ी / लापरवाही", hint: "I knew it but answered too fast.", category: "RUSHED" },
+  CALCULATION: { label: "Calculation error", labelHi: "गणना की गलती", hint: "Right method, wrong working.", category: "CALCULATION" },
+  FORGOT: { label: "Forgot the fact / formula", labelHi: "तथ्य / सूत्र भूल गए", hint: "I knew it once but couldn't recall it.", category: "KNOWLEDGE_GAP" },
+  GUESSED: { label: "Guessed", labelHi: "अनुमान लगाया", hint: "I didn't know and guessed.", category: "GUESSING" },
+};
+
+/** Concrete advice per error type, used in recommendations once the type recurs. */
+export const STUDENT_ERROR_ADVICE: Record<StudentErrorTypeT, string> = {
+  CONCEPT: "Re-learn the method from the topic notes, then practise with instant feedback before timed tests.",
+  UNDERSTANDING: "Before solving, say in one line what the question asks for. Practise the same question types slowly with explanations.",
+  CONFUSED: "Write down why each of the two close options is right or wrong. Revise the differences between similar facts and terms.",
+  READING: "Underline what is asked (e.g. 'NOT', 'remainder', 'percentage') and re-read numbers before choosing.",
+  RUSHED: "You knew these. Take 5 more seconds to re-check before you choose; speed comes from practice, not from skipping the check.",
+  CALCULATION: "Write each step, check units and signs, and verify the answer against the options.",
+  FORGOT: "Make a short revision list of these facts and formulas and revisit it every 2–3 days.",
+  GUESSED: "These topics need fresh study. Remember there is no negative marking, so an educated guess is fine in the exam, but learn them before the next mock.",
+};
+
+/** Error types that point to a gap in knowledge (re-test with a different question on the same skill). */
+export const KNOWLEDGE_TYPES: ReadonlySet<StudentErrorTypeT> = new Set(["CONCEPT", "UNDERSTANDING", "FORGOT", "GUESSED", "CONFUSED"]);
+
+export function countByType(rows: Array<{ studentErrorType: string | null }>) {
+  const out = Object.fromEntries(STUDENT_ERROR_TYPES.map((t) => [t, 0])) as Record<StudentErrorTypeT, number>;
+  for (const r of rows) if (r.studentErrorType && r.studentErrorType in out) out[r.studentErrorType as StudentErrorTypeT]++;
+  return out;
+}
+
+export interface MistakeRow {
+  questionId: string;
+  skillKey: string;
+  topicId: string;
+  studentErrorType: StudentErrorTypeT;
+  lastSeenAt: Date;
+}
+
+export interface RetestCandidate {
+  id: string;
+  skillKey: string;
+  topicId: string;
+}
+
+export interface RetestPick {
+  questionId: string;
+  topicId: string;
+  reason: string;
+  previouslySeen: boolean;
+}
+
+const DAY = 86_400_000;
+
+/**
+ * Picks questions for the "mistake re-test" share of a personalised mock, from questions the student
+ * got wrong and tagged (latest answer still wrong).
+ *
+ * - Knowledge-type mistakes (concept, understanding, forgot, guessed, confused) are re-tested with a
+ *   different question on the same skill when one is available, so the student cannot pass from memory.
+ * - Slip-type mistakes (reading, rushed, calculation) and any mistake without an unseen sibling re-use the
+ *   same question, but only after `minGapDays` so it is not answered from short-term memory.
+ * Most recent mistakes first; at most one pick per skill.
+ */
+export function pickMistakeRetests(input: {
+  mistakes: MistakeRow[];
+  pool: RetestCandidate[];
+  seenIds: Set<string>;
+  max: number;
+  now: Date;
+  minGapDays?: number;
+}): RetestPick[] {
+  const gap = (input.minGapDays ?? 2) * DAY;
+  const poolIds = new Set(input.pool.map((q) => q.id));
+  const bySkill = new Map<string, RetestCandidate[]>();
+  for (const q of input.pool) (bySkill.get(q.skillKey) ?? bySkill.set(q.skillKey, []).get(q.skillKey)!).push(q);
+  const picks: RetestPick[] = [];
+  const usedSkills = new Set<string>();
+  const usedIds = new Set<string>();
+  const ordered = [...input.mistakes].sort((a, b) => b.lastSeenAt.getTime() - a.lastSeenAt.getTime());
+  for (const m of ordered) {
+    if (picks.length >= input.max) break;
+    if (usedSkills.has(m.skillKey)) continue;
+    const label = STUDENT_ERROR_INFO[m.studentErrorType].label.toLowerCase();
+    const when = m.lastSeenAt.toISOString().slice(0, 10);
+    const sibling = KNOWLEDGE_TYPES.has(m.studentErrorType)
+      ? (bySkill.get(m.skillKey) ?? []).find((q) => q.id !== m.questionId && !input.seenIds.has(q.id) && !usedIds.has(q.id))
+      : undefined;
+    if (sibling) {
+      picks.push({ questionId: sibling.id, topicId: sibling.topicId, previouslySeen: false, reason: `Mistake re-test: a new question on the same skill you got wrong on ${when} (you marked it "${label}").` });
+      usedIds.add(sibling.id);
+      usedSkills.add(m.skillKey);
+      continue;
+    }
+    if (poolIds.has(m.questionId) && !usedIds.has(m.questionId) && input.now.getTime() - m.lastSeenAt.getTime() >= gap) {
+      picks.push({ questionId: m.questionId, topicId: m.topicId, previouslySeen: true, reason: `Mistake re-test: the question you got wrong on ${when} (you marked it "${label}"). Get it right this time.` });
+      usedIds.add(m.questionId);
+      usedSkills.add(m.skillKey);
+    }
+  }
+  return picks;
+}
+
+/** Score-band advice after a mock. Bands are study guidance, not official cut-offs. */
+export function scoreBandAdvice(percentage: number): { band: string; title: string; reason: string } {
+  if (percentage < 40)
+    return { band: "foundation", title: "Build the foundation first", reason: `You scored ${percentage}%. Focus on short topic practice with instant feedback in your weakest topics before the next full mock.` };
+  if (percentage < 60)
+    return { band: "building", title: "Fix the most common mistakes", reason: `You scored ${percentage}%. Most marks are being lost in a few topics; one personalised mock and a re-test of your tagged mistakes will lift this fastest.` };
+  if (percentage < 75)
+    return { band: "competitive", title: "Push accuracy and speed", reason: `You scored ${percentage}%. Keep alternating personalised mocks with full-length papers, and cut careless and reading errors.` };
+  return { band: "strong", title: "Maintain and simulate the exam", reason: `You scored ${percentage}%. Take full-length mocks under exam timing and revise mastered topics so they stay strong.` };
+}

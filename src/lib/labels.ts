@@ -50,6 +50,7 @@ export const SLOT_LABEL: Record<string, string> = {
   MAINTENANCE: "Maintenance",
   COVERAGE: "Syllabus coverage",
   FALLBACK: "Filler (bank shortage)",
+  MISTAKE_RETEST: "Re-test of your mistake",
 };
 
 export function originLabel(origin: string, status: string) {
