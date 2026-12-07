@@ -168,6 +168,8 @@ For scripted setup, set `ADMIN_EMAIL` and `ADMIN_PASSWORD` in the environment fo
 ```bash
 npm run import:questions -- data/samples/questions-sample.csv --dry-run   # validate only
 npm run import:questions -- data/samples/questions-sample.csv --topic ar-percentage
+npm run review:export -- --topics gk                                   # reviewer spreadsheet (docs/question-review.md)
+npm run review:import -- reviewed.xlsx --dry-run                       # load approved/rejected decisions
 ```
 
 Or in the browser at **Admin → Import** (CSV, JSON, TXT or PDF up to `MAX_UPLOAD_BYTES`; the format is checked by content, not just the extension). Every imported question is validated (four distinct options, exactly one correct answer, known topic), checked for duplicates, and stored as **pending review**. Nothing imported reaches students until an admin approves it. Imported questions are never labelled as official previous-year questions unless an admin marks the source paper as verified.
