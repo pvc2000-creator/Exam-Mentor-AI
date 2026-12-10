@@ -128,3 +128,17 @@ export const SLOT_WORDS: Record<string, string> = {
   FALLBACK: "Extra questions (not enough in the question bank)",
   MISTAKE_RETEST: "Questions you got wrong before",
 };
+
+/** "How to do it" steps for each kind of to-do item, so a student knows exactly what to do. */
+export const TODO_HOW: Record<string, string[]> = {
+  REVIEW_CONCEPT: ["Open the topic and read the notes slowly.", "Write the main rule or formula in your notebook.", "Then do 5 easy practice questions on it."],
+  TARGETED_PRACTICE: ["Open topic practice for this topic.", "Answer one question at a time and read the explanation after each one.", "Move to harder questions only when most easy ones are right."],
+  REASSESS: ["Do a short practice on this topic.", "If you get many wrong, read the notes again."],
+  RETRY_SIMILAR: ["Open \"See all questions and answers\" and read the explanations of your wrong answers.", "Then try new questions on the same things and see if you get them right now."],
+  TIMED_DRILL: ["Practise this topic with a timer.", "Learn the short method from the explanations.", "Try to finish each question within its fair time."],
+  REVISE: ["Answer a few questions on this topic without looking at notes.", "If you get them right, it means you have really learned it."],
+  MIXED_ASSESSMENT: ["Start the test when you have 30 to 40 quiet minutes.", "Answer every question; don't leave any blank."],
+  DIAGNOSTIC: ["Start the starting test when you have about 40 quiet minutes.", "Answer every question you can."],
+  RETEST_MISTAKES: ["Start your next practice test.", "Your old wrong questions will come again. Try to get them right this time."],
+  FIX_ERROR_TYPE: [],
+};

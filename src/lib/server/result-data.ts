@@ -54,7 +54,7 @@ export const loadResult = cache(async (id: string) => {
   }
 
   const curPct = attempt.maxScore ? (attempt.score ?? 0) / attempt.maxScore : 0;
-  const percentage = summary.percentage ?? Math.round(curPct * 100);
+  const percentage = Math.round(summary.percentage ?? curPct * 100);
   const sameType = previous.find((p) => p.mockTest.type === attempt.mockTest.type) ?? null;
   const prevPct = sameType?.maxScore ? (sameType.score ?? 0) / sameType.maxScore : null;
 

@@ -31,6 +31,7 @@ export interface RecommendationT {
   priority: number; // higher first
 }
 
+const n = (count: number, one: string) => `${count} ${count === 1 ? one : `${one}s`}`;
 const pct = (x: number | null) => (x === null ? "n/a" : `${Math.round(x * 100)}%`);
 
 export function buildRecommendations(topics: RecTopic[], ctx: { totalAttempts: number; now: Date; incorrectToRetry: number; studentErrors?: Partial<Record<StudentErrorTypeT, number>>; taggedMistakesOpen?: number }): RecommendationT[] {
@@ -68,14 +69,14 @@ export function buildRecommendations(topics: RecTopic[], ctx: { totalAttempts: n
     .sort((a, b) => (se[b] ?? 0) - (se[a] ?? 0))
     .slice(0, 2)
     .forEach((t, i) => {
-      recs.push({ kind: "FIX_ERROR_TYPE", nodeId: t, title: `Your most common mistake${i ? " (2nd)" : ""}: ${STUDENT_ERROR_INFO[t].label.toLowerCase()}`, reason: `${se[t]} of your last ${totalTagged} mistakes were like this. ${STUDENT_ERROR_ADVICE[t]}`, priority: 88 - i * 6 });
+      recs.push({ kind: "FIX_ERROR_TYPE", nodeId: t, title: `${i ? "Your second most common mistake" : "Your most common mistake"}: ${STUDENT_ERROR_INFO[t].label}`, reason: `${se[t]} of your last ${totalTagged} mistakes were like this. ${STUDENT_ERROR_ADVICE[t]}`, priority: 88 - i * 6 });
     });
   if ((ctx.taggedMistakesOpen ?? 0) > 0)
-    recs.push({ kind: "RETEST_MISTAKES", nodeId: null, title: "Try your old mistakes again", reason: `${ctx.taggedMistakesOpen} question(s) you got wrong are waiting. Your next practice test will ask them again: a new question on the same thing if you didn't know it, or the same question after 2 days if it was a silly mistake.`, priority: 80 });
+    recs.push({ kind: "RETEST_MISTAKES", nodeId: null, title: "Try your old mistakes again", reason: `${n(ctx.taggedMistakesOpen ?? 0, "question")} you got wrong ${(ctx.taggedMistakesOpen ?? 0) === 1 ? "is" : "are"} waiting. Your next practice test will ask them again: a new question on the same thing if you didn't know it, or the same question after 2 days if it was a silly mistake.`, priority: 80 });
   if (ctx.incorrectToRetry > 0)
-    recs.push({ kind: "RETRY_SIMILAR", nodeId: null, title: "Look at your recent mistakes", reason: `${ctx.incorrectToRetry} wrong answer(s) have explanations waiting for you, plus new questions on the same things.`, priority: 65 });
+    recs.push({ kind: "RETRY_SIMILAR", nodeId: null, title: "Look at your recent mistakes", reason: `${n(ctx.incorrectToRetry, "wrong answer")} ${ctx.incorrectToRetry === 1 ? "has its explanation" : "have explanations"} waiting for you. Read why the right answer is right, then try new questions on the same things.`, priority: 65 });
   const untested = topics.filter((t) => t.state === "NOT_STARTED" || t.state === "INSUFFICIENT_DATA").length;
-  if (untested > 0) recs.push({ kind: "MIXED_ASSESSMENT", nodeId: null, title: "Take a test on all subjects", reason: `You have not answered enough questions in ${untested} topic(s) yet. A test on all subjects will cover them.`, priority: 50 });
+  if (untested > 0) recs.push({ kind: "MIXED_ASSESSMENT", nodeId: null, title: "Take a test on all subjects", reason: `You have not answered enough questions in ${n(untested, "topic")} yet. A test on all subjects will cover them.`, priority: 50 });
   recs.push({ kind: "MIXED_ASSESSMENT", nodeId: null, title: "Take your next practice test", reason: "It is made just for you: more questions from your weak topics, and a few from strong topics so you don't forget them.", priority: 45 });
   // De-duplicate by (kind,node), keep highest priority.
   const seen = new Map<string, RecommendationT>();

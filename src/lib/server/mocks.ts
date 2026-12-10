@@ -33,13 +33,13 @@ export const createMockSchema = z.object({
 export type CreateMockInput = z.infer<typeof createMockSchema>;
 
 const TYPE_TITLES: Record<MockTypeT, string> = {
-  FULL_LENGTH: "Full-length exam simulation",
-  SUBJECT: "Subject mock",
+  FULL_LENGTH: "Full exam practice",
+  SUBJECT: "Subject test",
   TOPIC_PRACTICE: "Topic practice",
-  ADAPTIVE_WEAKNESS: "Personalised weakness mock",
-  SPEED_DRILL: "Speed and accuracy drill",
-  REVISION: "Revision mock",
-  MIXED: "Mixed-syllabus mock",
+  ADAPTIVE_WEAKNESS: "Practice test made for you",
+  SPEED_DRILL: "Speed practice",
+  REVISION: "Revision test",
+  MIXED: "Test on all subjects",
   DIAGNOSTIC: "Starting test",
 };
 

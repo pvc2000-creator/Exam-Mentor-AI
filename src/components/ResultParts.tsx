@@ -4,12 +4,12 @@ import type { ReactNode } from "react";
 
 /** The detail pages behind the buttons on the result summary. */
 export const RESULT_SECTIONS = [
-  { slug: "mistakes", icon: "🔍", title: "Why did I lose marks?", line: "Your mistakes, why they happen and how to fix them" },
-  { slug: "subjects", icon: "📚", title: "Marks in each subject", line: "Which subjects and topics are strong or weak" },
-  { slug: "speed", icon: "⏱️", title: "Am I fast enough?", line: "Where you were quick, where you were slow" },
-  { slug: "questions", icon: "📝", title: "See all questions and answers", line: "Every question with the right answer and explanation" },
-  { slug: "progress", icon: "📈", title: "Am I improving?", line: "This test compared with your old tests" },
-  { slug: "next", icon: "🎯", title: "What should I do next?", line: "Your next steps, and how your next test is made" },
+  { slug: "mistakes", color: "bg-red-100", icon: "🔍", title: "Why did I lose marks?", line: "Your mistakes, why they happen and how to fix them" },
+  { slug: "subjects", color: "bg-sky-100", icon: "📚", title: "Marks in each subject", line: "Which subjects and topics are strong or weak" },
+  { slug: "speed", color: "bg-amber-100", icon: "⏱️", title: "Am I fast enough?", line: "Where you were quick, where you were slow" },
+  { slug: "questions", color: "bg-violet-100", icon: "📝", title: "See all questions and answers", line: "Every question with the right answer and explanation" },
+  { slug: "progress", color: "bg-emerald-100", icon: "📈", title: "Am I improving?", line: "This test compared with your old tests" },
+  { slug: "next", color: "bg-brand-100", icon: "🎯", title: "What should I do next?", line: "Your next steps, and how your next test is made" },
 ] as const;
 
 export type ResultSectionSlug = (typeof RESULT_SECTIONS)[number]["slug"];
@@ -23,7 +23,7 @@ export function SectionButtons({ attemptId, except }: { attemptId: string; excep
           href={`/results/${attemptId}/${s.slug}`}
           className="flex items-center gap-3 rounded-xl border-2 border-slate-200 bg-white p-4 shadow-sm transition hover:border-brand-500 hover:bg-brand-50 focus-visible:border-brand-500"
         >
-          <span className="text-2xl" aria-hidden>{s.icon}</span>
+          <span className={clsx("flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-2xl", s.color)} aria-hidden>{s.icon}</span>
           <span className="flex-1">
             <span className="block font-semibold text-slate-900">{s.title}</span>
             <span className="block text-sm text-slate-600">{s.line}</span>

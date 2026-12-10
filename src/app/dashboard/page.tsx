@@ -1,3 +1,4 @@
+import { testTitle } from "@/lib/labels";
 import Link from "next/link";
 import { requirePageUser } from "@/lib/server/auth";
 import { getDashboard } from "@/lib/server/queries";
@@ -30,14 +31,14 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
 
       {d.inProgress && (
         <div className="card flex flex-wrap items-center justify-between gap-3 border-brand-200 bg-brand-50">
-          <div><p className="font-semibold">You have an unfinished test: {d.inProgress.mockTest.title}</p><p className="muted">Your answers are saved. It will be submitted automatically when time runs out.</p></div>
+          <div><p className="font-semibold">You have an unfinished test: {testTitle(d.inProgress.mockTest)}</p><p className="muted">Your answers are saved. It will be submitted automatically when time runs out.</p></div>
           <Link className="btn-primary" href={`/attempt/${d.inProgress.id}`}>Resume</Link>
         </div>
       )}
 
       {pendingReview && (
         <div className="card flex flex-wrap items-center justify-between gap-3 border-red-200 bg-red-50">
-          <div><p className="font-semibold">Finish reviewing: {pendingReview.mockTest.title}</p><p className="muted">Mark why each wrong answer went wrong to unlock your result.</p></div>
+          <div><p className="font-semibold">Finish reviewing: {testTitle(pendingReview.mockTest)}</p><p className="muted">Mark why each wrong answer went wrong to unlock your result.</p></div>
           <Link className="btn-primary" href={`/results/${pendingReview.id}/review`}>Continue review</Link>
         </div>
       )}
@@ -137,7 +138,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
               <ul className="divide-y divide-slate-100 text-sm">
                 {d.attempts.slice(0, 6).map((a) => (
                   <li key={a.id} className="flex items-center justify-between py-2">
-                    <div><Link href={`/results/${a.id}`} className="font-medium hover:underline">{a.title}</Link><p className="text-xs text-slate-500">{MOCK_TYPE_LABEL[a.type]} · {a.submittedAt?.toLocaleDateString("en-IN")}{a.status === "AUTO_SUBMITTED" ? " · auto-submitted" : ""}</p></div>
+                    <div><Link href={`/results/${a.id}`} className="font-medium hover:underline">{testTitle(a)}</Link><p className="text-xs text-slate-500">{MOCK_TYPE_LABEL[a.type]} · {a.submittedAt?.toLocaleDateString("en-IN")}{a.status === "AUTO_SUBMITTED" ? " · auto-submitted" : ""}</p></div>
                     <span className="font-semibold">{a.score}/{a.maxScore}</span>
                   </li>
                 ))}

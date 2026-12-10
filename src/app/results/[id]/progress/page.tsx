@@ -1,3 +1,4 @@
+import { testTitle } from "@/lib/labels";
 import Link from "next/link";
 import { Badge, Card } from "@/components/ui";
 import { Bar, ResultSubpage } from "@/components/ResultParts";
@@ -10,8 +11,8 @@ export default async function Progress({ params }: { params: Promise<{ id: strin
   const d = await loadResult(id);
   const pctOf = (score: number | null, max: number | null) => (max ? Math.round(((score ?? 0) / max) * 100) : 0);
   const rows = [
-    { id: d.attempt.id, title: d.attempt.mockTest.title, date: d.attempt.submittedAt, p: d.percentage, now: true },
-    ...d.previous.map((p) => ({ id: p.id, title: p.mockTest.title, date: p.submittedAt, p: pctOf(p.score, p.maxScore), now: false })),
+    { id: d.attempt.id, title: testTitle(d.attempt.mockTest), date: d.attempt.submittedAt, p: d.percentage, now: true },
+    ...d.previous.map((p) => ({ id: p.id, title: testTitle(p.mockTest), date: p.submittedAt, p: pctOf(p.score, p.maxScore), now: false })),
   ];
   const prev = d.prevPct === null ? null : Math.round(d.prevPct * 100);
   const change = prev === null ? null : d.percentage - prev;

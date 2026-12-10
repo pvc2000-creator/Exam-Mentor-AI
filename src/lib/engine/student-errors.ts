@@ -21,14 +21,14 @@ export const STUDENT_ERROR_INFO: Record<StudentErrorTypeT, { label: string; labe
 
 /** Concrete advice per error type, used in recommendations once the type recurs. */
 export const STUDENT_ERROR_ADVICE: Record<StudentErrorTypeT, string> = {
-  CONCEPT: "Re-learn the method from the topic notes, then practise with instant feedback before timed tests.",
-  UNDERSTANDING: "Before solving, say in one line what the question asks for. Practise the same question types slowly with explanations.",
-  CONFUSED: "Write down why each of the two close options is right or wrong. Revise the differences between similar facts and terms.",
-  READING: "Underline what is asked (e.g. 'NOT', 'remainder', 'percentage') and re-read numbers before choosing.",
-  RUSHED: "You knew these. Take 5 more seconds to re-check before you choose; speed comes from practice, not from skipping the check.",
-  CALCULATION: "Write each step, check units and signs, and verify the answer against the options.",
-  FORGOT: "Make a short revision list of these facts and formulas and revisit it every 2–3 days.",
-  GUESSED: "These topics need fresh study. Remember there is no negative marking, so an educated guess is fine in the exam, but learn them before the next mock.",
+  CONCEPT: "Read the topic notes again slowly. Then solve a few easy questions and check the answer after each one, before you try a timed test.",
+  UNDERSTANDING: "Before solving, say in one short line what the question wants. Practise the same kind of question slowly and read the explanation every time.",
+  CONFUSED: "For each such question, write why the right answer is right and why the other one is wrong. Make a short list of look-alike facts and revise it.",
+  READING: "Circle words like NOT, EXCEPT and ONLY, and read every number twice before you choose an answer.",
+  RUSHED: "You knew these. Take 5 more seconds to check before you click. Speed comes from practice, not from skipping the check.",
+  CALCULATION: "Write every step on rough paper. Then check that your answer makes sense and matches one of the options.",
+  FORGOT: "Write these facts and formulas on one page and read it every 2 to 3 days.",
+  GUESSED: "Study these topics from the beginning. In the real exam a guess is better than a blank, but in practice, learn them first.",
 };
 
 /** Error types that point to a gap in knowledge (re-test with a different question on the same skill). */
