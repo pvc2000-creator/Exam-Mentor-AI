@@ -9,14 +9,14 @@ export const STUDENT_ERROR_TYPES = ["CONCEPT", "UNDERSTANDING", "CONFUSED", "REA
 export type StudentErrorTypeT = (typeof STUDENT_ERROR_TYPES)[number];
 
 export const STUDENT_ERROR_INFO: Record<StudentErrorTypeT, { label: string; labelHi: string; hint: string; category: ErrorCategoryT }> = {
-  CONCEPT: { label: "Concept error", labelHi: "अवधारणा की गलती", hint: "I didn't know the concept or method.", category: "CONCEPTUAL" },
-  UNDERSTANDING: { label: "Understanding error", labelHi: "प्रश्न समझ नहीं आया", hint: "I didn't understand what the question was asking.", category: "CONCEPTUAL" },
-  CONFUSED: { label: "Confused between options", labelHi: "विकल्पों में भ्रम", hint: "I narrowed it down but picked the wrong one of two.", category: "KNOWLEDGE_GAP" },
-  READING: { label: "Reading error", labelHi: "पढ़ने में गलती", hint: "I misread the question, a number or an option.", category: "MISREAD" },
-  RUSHED: { label: "Rushed / careless", labelHi: "जल्दबाज़ी / लापरवाही", hint: "I knew it but answered too fast.", category: "RUSHED" },
-  CALCULATION: { label: "Calculation error", labelHi: "गणना की गलती", hint: "Right method, wrong working.", category: "CALCULATION" },
-  FORGOT: { label: "Forgot the fact / formula", labelHi: "तथ्य / सूत्र भूल गए", hint: "I knew it once but couldn't recall it.", category: "KNOWLEDGE_GAP" },
-  GUESSED: { label: "Guessed", labelHi: "अनुमान लगाया", hint: "I didn't know and guessed.", category: "GUESSING" },
+  CONCEPT: { label: "Didn't know how to solve it", labelHi: "हल करना नहीं आता था", hint: "I didn't know the topic or the method.", category: "CONCEPTUAL" },
+  UNDERSTANDING: { label: "Didn't understand the question", labelHi: "प्रश्न समझ नहीं आया", hint: "I couldn't tell what the question was asking.", category: "CONCEPTUAL" },
+  CONFUSED: { label: "Confused between two answers", labelHi: "विकल्पों में भ्रम", hint: "I came close but picked the wrong one of two.", category: "KNOWLEDGE_GAP" },
+  READING: { label: "Read the question wrong", labelHi: "पढ़ने में गलती", hint: "I read a word, number or answer wrongly.", category: "MISREAD" },
+  RUSHED: { label: "Answered too fast", labelHi: "जल्दबाज़ी / लापरवाही", hint: "I knew it but clicked without checking.", category: "RUSHED" },
+  CALCULATION: { label: "Mistake in calculation", labelHi: "गणना की गलती", hint: "My method was right but the working went wrong.", category: "CALCULATION" },
+  FORGOT: { label: "Forgot the fact or formula", labelHi: "तथ्य / सूत्र भूल गए", hint: "I learned it before but couldn't remember it.", category: "KNOWLEDGE_GAP" },
+  GUESSED: { label: "Guessed the answer", labelHi: "अनुमान लगाया", hint: "I didn't know, so I guessed.", category: "GUESSING" },
 };
 
 /** Concrete advice per error type, used in recommendations once the type recurs. */

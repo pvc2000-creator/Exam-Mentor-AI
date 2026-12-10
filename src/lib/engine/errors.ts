@@ -213,15 +213,15 @@ export function classifyError(ctx: ErrorContext): ErrorDiagnosis | null {
 }
 
 export const ERROR_LABEL: Record<ErrorCategoryT, string> = {
-  CONCEPTUAL: "Conceptual misunderstanding",
-  KNOWLEDGE_GAP: "Knowledge gap or forgotten fact",
-  CALCULATION: "Calculation or procedural slip",
-  MISREAD: "Misread what was asked",
-  RULE_MISAPPLICATION: "Rule applied incorrectly",
-  GUESSING: "Guess or low-confidence answer",
-  RUSHED: "Possibly rushed",
-  TIME_MANAGEMENT: "Time-management issue",
-  UNCLASSIFIED: "Not enough evidence",
+  CONCEPTUAL: "Topic not clear yet",
+  KNOWLEDGE_GAP: "Fact not known or forgotten",
+  CALCULATION: "Small mistake in working",
+  MISREAD: "Question read wrongly",
+  RULE_MISAPPLICATION: "Rule used the wrong way",
+  GUESSING: "Guess",
+  RUSHED: "Hurried",
+  TIME_MANAGEMENT: "Ran out of time or left it",
+  UNCLASSIFIED: "Reason not clear",
 };
 
 /**

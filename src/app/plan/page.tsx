@@ -42,7 +42,7 @@ export default async function PlanPage() {
         action={<StartMockButton type="ADAPTIVE_WEAKNESS" label="Next personalised mock" />}
       />
       {recs.length === 0 ? (
-        <Empty title="No plan yet">Take the <Link className="underline" href="/mocks">diagnostic baseline</Link> and your plan will appear here.</Empty>
+        <Empty title="No plan yet">Take the <Link className="underline" href="/mocks">starting test</Link> and your plan will appear here.</Empty>
       ) : (
         <ol className="space-y-4">
           {recs.map((r, i) => {

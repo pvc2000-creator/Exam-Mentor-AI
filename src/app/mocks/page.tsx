@@ -27,7 +27,7 @@ export default async function MocksPage({ searchParams }: { searchParams: Promis
       <Card title="Start a new test"><MockPicker subjects={subjects} /></Card>
       <Card title="History" subtitle={`${total} test${total === 1 ? "" : "s"}`}>
         {attempts.length === 0 ? (
-          <Empty title="No tests yet">Start with the diagnostic baseline or a personalised mock above.</Empty>
+          <Empty title="No tests yet">Start with the starting test or a practice test above.</Empty>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-sm">

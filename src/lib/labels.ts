@@ -38,7 +38,7 @@ export const MOCK_TYPE_LABEL: Record<string, string> = {
   SPEED_DRILL: "Speed and accuracy drill",
   REVISION: "Revision mock",
   MIXED: "Mixed-syllabus mock",
-  DIAGNOSTIC: "Diagnostic baseline",
+  DIAGNOSTIC: "Starting test",
 };
 
 export const SLOT_LABEL: Record<string, string> = {

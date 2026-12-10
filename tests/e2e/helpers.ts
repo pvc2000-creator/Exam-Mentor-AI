@@ -25,7 +25,7 @@ export type Decide = (q: { topicId: string; correct: string; position: number })
  * Walks the post-mock review: every wrong answer must be tagged before "Next" works; the last step
  * unlocks the result. Picks `errorType` (a button label) for each wrong answer.
  */
-export async function completeReview(page: Page, errorType = "Concept error", opts: { shotAtWrong?: string } = {}) {
+export async function completeReview(page: Page, errorType = "Didn't know how to solve it", opts: { shotAtWrong?: string } = {}) {
   await page.waitForURL(/\/results\/[^/]+\/review/, { timeout: 60_000 });
   let shotTaken = false;
   for (let guard = 0; guard < 250; guard++) {
