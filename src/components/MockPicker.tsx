@@ -57,9 +57,9 @@ export function MockPicker({ subjects, initialType = "ADAPTIVE_WEAKNESS", initia
           <legend className="label">Type of test</legend>
           <div className="mt-1 grid gap-2 sm:grid-cols-2">
             {types.map((t) => (
-              <label key={t.type} className={`cursor-pointer rounded-lg border p-3 text-sm ${type === t.type ? "border-brand-500 bg-brand-50" : "border-slate-200 bg-white"}`}>
+              <label key={t.type} className={`cursor-pointer rounded-xl border-2 p-3.5 text-sm transition hover:border-brand-300 ${type === t.type ? "border-brand-500 bg-brand-50 shadow-sm ring-4 ring-brand-100" : "border-slate-200 bg-white"}`}>
                 <input type="radio" name="type" className="sr-only" value={t.type} checked={type === t.type} onChange={() => { setType(t.type); setCount(t.count); }} />
-                <span className="font-medium">{t.label}</span>
+                <span className="font-semibold text-slate-900">{t.label}</span>
                 <span className="mt-0.5 block text-slate-600">{t.help}</span>
               </label>
             ))}
@@ -106,7 +106,7 @@ export function MockPicker({ subjects, initialType = "ADAPTIVE_WEAKNESS", initia
         )}
       </div>
       <div className="flex items-center gap-3">
-        <button type="submit" className="btn-primary" disabled={busy} data-testid="start-test">{busy ? "Building your test…" : `Start ${def.label.toLowerCase()}`}</button>
+        <button type="submit" className="btn-primary px-5 py-3 text-base" disabled={busy} data-testid="start-test">{busy ? "Building your test…" : `Start ${def.label.toLowerCase()}`}</button>
         {err && <p role="alert" className="text-sm text-red-600">{err}</p>}
       </div>
     </form>

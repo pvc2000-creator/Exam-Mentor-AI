@@ -21,7 +21,7 @@ test("a student can use the app and take a whole test on a phone", async ({ page
   // The menu is one button; the links open in a panel and close after a tap.
   await expect(page.getByRole("link", { name: "Error log" })).toBeHidden();
   await page.getByRole("button", { name: "Menu" }).click();
-  await page.getByRole("link", { name: "Mocks" }).click();
+  await page.getByRole("link", { name: /Take a mock test/ }).click();
   await page.waitForURL(/\/mocks/);
   await expect(page.getByRole("link", { name: "Error log" })).toBeHidden();
   await noSideScroll(page);
@@ -60,7 +60,7 @@ test("a student can use the app and take a whole test on a phone", async ({ page
   const attempt = await db.attempt.findUniqueOrThrow({ where: { id: attemptId } });
   expect(attempt.unansweredCount).toBe(0);
 
-  for (const path of ["/dashboard", "/plan", "/mocks", "/practice", "/syllabus", "/review", "/errors", "/news", "/account"]) {
+  for (const path of ["/dashboard", "/plan", "/mocks", "/practice", "/syllabus", "/review", "/errors", "/news", "/account", "/results"]) {
     await page.goto(path);
     await noSideScroll(page);
   }

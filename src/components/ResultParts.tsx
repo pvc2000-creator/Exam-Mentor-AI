@@ -21,7 +21,7 @@ export function SectionButtons({ attemptId, except }: { attemptId: string; excep
         <Link
           key={s.slug}
           href={`/results/${attemptId}/${s.slug}`}
-          className="flex items-center gap-3 rounded-xl border-2 border-slate-200 bg-white p-4 shadow-sm transition hover:border-brand-500 hover:bg-brand-50 focus-visible:border-brand-500"
+          className="flex items-center gap-3 rounded-2xl border border-slate-200/80 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-lift focus-visible:border-brand-500"
         >
           <span className={clsx("flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-2xl", s.color)} aria-hidden>{s.icon}</span>
           <span className="flex-1">
@@ -58,7 +58,7 @@ export function ResultSubpage({ attemptId, slug, children }: { attemptId: string
 export function ExplainBox({ means, why, fix, tone = "slate" }: { means: string; why: string; fix: string | readonly string[]; tone?: "slate" | "red" | "amber" | "green" }) {
   const steps = typeof fix === "string" ? [fix] : fix;
   return (
-    <dl className={clsx("space-y-2 rounded-lg p-3 text-sm", { slate: "bg-slate-50", red: "bg-red-50", amber: "bg-amber-50", green: "bg-emerald-50" }[tone])}>
+    <dl className={clsx("space-y-2 rounded-xl p-3 text-sm", { slate: "bg-slate-50", red: "bg-red-50", amber: "bg-amber-50", green: "bg-emerald-50" }[tone])}>
       <div><dt className="font-semibold text-slate-900">What it means</dt><dd className="text-slate-700">{means}</dd></div>
       <div><dt className="font-semibold text-slate-900">Why it happens</dt><dd className="text-slate-700">{why}</dd></div>
       <div>

@@ -58,6 +58,8 @@ export const loadResult = cache(async (id: string) => {
   const sameType = previous.find((p) => p.mockTest.type === attempt.mockTest.type) ?? null;
   const prevPct = sameType?.maxScore ? (sameType.score ?? 0) / sameType.maxScore : null;
 
+  const percentile = await percentileFor(user.id, attempt.mockTest.type, curPct);
+
   const mistakes = countByType(responses);
   const mistakeOrder = STUDENT_ERROR_TYPES.filter((t) => mistakes[t] > 0).sort((a, b) => mistakes[b] - mistakes[a]) as StudentErrorTypeT[];
   const marking = (attempt.mockTest.markingScheme ?? {}) as { incorrect?: number };
@@ -76,9 +78,43 @@ export const loadResult = cache(async (id: string) => {
     prevPct,
     mistakes,
     mistakeOrder,
+    percentile,
     taggedTotal: mistakeOrder.reduce((a, t) => a + mistakes[t], 0),
     negativeMarking: (marking.incorrect ?? 0) < 0,
   };
 });
+
+/** Smallest group the percentile is shown for; with fewer it would mislead. */
+export const PERCENTILE_MIN_STUDENTS = 5;
+
+/**
+ * Percentile among other students' finished tests of the same kind: the share that scored lower
+ * (ties count half). Null until enough other students have taken this kind of test.
+ */
+async function percentileFor(userId: string, type: string, pct: number) {
+  const others = await prisma.attempt.findMany({
+    where: { userId: { not: userId }, status: { not: "IN_PROGRESS" }, maxScore: { gt: 0 }, mockTest: { type: type as never } },
+    select: { userId: true, score: true, maxScore: true },
+    orderBy: { submittedAt: "desc" },
+    take: 5000,
+  });
+  const students = new Set(others.map((o) => o.userId)).size;
+  if (students < PERCENTILE_MIN_STUDENTS) return { value: null, students };
+  let below = 0;
+  for (const o of others) {
+    const p = (o.score ?? 0) / (o.maxScore ?? 1);
+    if (p < pct - 1e-9) below += 1;
+    else if (Math.abs(p - pct) <= 1e-9) below += 0.5;
+  }
+  return { value: Math.round((below / others.length) * 100), students };
+}
+
+/** The latest to-do list made for this test (it is refreshed after the test and again after the review), once each. */
+export async function latestRecs(userId: string, attemptId: string, take = 4) {
+  const latest = await prisma.recommendation.findFirst({ where: { userId, attemptId }, orderBy: { createdAt: "desc" }, select: { createdAt: true } });
+  const all = latest ? await prisma.recommendation.findMany({ where: { userId, attemptId, createdAt: latest.createdAt }, orderBy: { priority: "desc" } }) : [];
+  const seen = new Set<string>();
+  return all.filter((r) => (seen.has(r.title) ? false : (seen.add(r.title), true))).slice(0, take);
+}
 
 export type ResultData = Awaited<ReturnType<typeof loadResult>>;

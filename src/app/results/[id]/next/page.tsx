@@ -2,8 +2,7 @@ import Link from "next/link";
 import { Card } from "@/components/ui";
 import { ResultSubpage } from "@/components/ResultParts";
 import { StartMockButton } from "@/components/StartMockButton";
-import { loadResult } from "@/lib/server/result-data";
-import { prisma } from "@/lib/server/db";
+import { latestRecs, loadResult } from "@/lib/server/result-data";
 import { MISTAKE_WORDS, SLOT_WORDS, TODO_HOW } from "@/lib/result-words";
 import type { StudentErrorTypeT } from "@/lib/engine/student-errors";
 
@@ -12,11 +11,7 @@ export const metadata = { title: "What should I do next? · ExamMentor AI" };
 export default async function Next({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const d = await loadResult(id);
-  // Recommendations are refreshed after the test and again after the review; show only the latest set, once each.
-  const latest = await prisma.recommendation.findFirst({ where: { userId: d.user.id, attemptId: id }, orderBy: { createdAt: "desc" }, select: { createdAt: true } });
-  const all = latest ? await prisma.recommendation.findMany({ where: { userId: d.user.id, attemptId: id, createdAt: latest.createdAt }, orderBy: { priority: "desc" } }) : [];
-  const seen = new Set<string>();
-  const recs = all.filter((r) => (seen.has(r.title) ? false : (seen.add(r.title), true))).slice(0, 4);
+  const recs = await latestRecs(d.user.id, id);
   const howFor = (r: (typeof recs)[number]) =>
     r.kind === "FIX_ERROR_TYPE" && r.nodeId && r.nodeId in MISTAKE_WORDS ? MISTAKE_WORDS[r.nodeId as StudentErrorTypeT].fix : TODO_HOW[r.kind] ?? [];
   const topicLink = (r: (typeof recs)[number]) => (r.nodeId && d.cat.topicName.has(r.nodeId) ? `/syllabus/${r.nodeId}` : null);
