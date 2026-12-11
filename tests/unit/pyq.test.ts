@@ -27,11 +27,11 @@ describe("past-paper records", () => {
 
 const sample: QuestionInput = {
   subjectId: "gk-reasoning", topicId: "gk-mp", skillKey: "gk-mp", language: "EN",
-  stem: "Out of the four dams across river Chambal the first one was", stemHi: "चंबल नदी के चार बांधों में पहला था",
-  options: [{ key: "A", text: "Indira Sagar" }, { key: "B", text: "Gandhi Sagar" }, { key: "C", text: "Jawahar Sagar" }, { key: "D", text: "Rana Pratap Sagar" }],
-  correctOption: "B", explanation: "The first of the four Chambal dams is Gandhi Sagar (1960).", difficulty: "MEDIUM", difficultyBasis: "default",
+  stem: "Test item: which city is the capital of Madhya Pradesh?", stemHi: "परीक्षण प्रश्न: मध्य प्रदेश की राजधानी कौन-सा शहर है?",
+  options: [{ key: "A", text: "Indore" }, { key: "B", text: "Bhopal" }, { key: "C", text: "Gwalior" }, { key: "D", text: "Jabalpur" }],
+  correctOption: "B", explanation: "Bhopal has been the capital since 1 November 1956.", difficulty: "MEDIUM", difficultyBasis: "default",
   expectedTimeSec: 30, origin: "OFFICIAL_PREVIOUS_YEAR", isSynthetic: false, sourceId: "mppeb-mp-constable-papers",
-  sourceRef: "MP Police Constable 2016, 1 Aug, shift 1, Q24", paperId: "mpc-2016-08-01-s1", verificationStatus: "PENDING_REVIEW",
+  sourceRef: "MP Police Constable 2016, 1 Aug, shift 1, Q1 (made-up test item)", paperId: "mpc-2016-08-01-s1", verificationStatus: "PENDING_REVIEW",
   verificationMethod: "NONE", reviewNotes: "Official key says A, but the correct answer is B (see explanation). We use B.",
 };
 
