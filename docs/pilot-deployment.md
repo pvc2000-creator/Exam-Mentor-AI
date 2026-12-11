@@ -17,6 +17,7 @@ You need: a GitHub account (already have), and to sign up at vercel.com and neon
    read -rs -p 'Direct Neon URL: ' DATABASE_URL; export DATABASE_URL; echo   # PowerShell: $env:DATABASE_URL = Read-Host 'Direct Neon URL'
    npx prisma migrate deploy      # creates the tables
    npm run db:seed                # exam configuration + question bank (creates no users)
+   # or: SEED_AI_AUTHORED=false npm run db:seed, then add GK only via reviewed sheets (docs/question-review.md)
    npm run admin:create           # your admin login (12+ characters)
    npm run student:create         # the student's login; or use invite mode below
    unset DATABASE_URL
