@@ -12,6 +12,7 @@ import { importQuestions } from "./importer";
 import type { SyllabusLookup } from "../questions/validate";
 import type { ReviewSheet, ReviewRow } from "../questions/review-sheet";
 import { BANK_SOURCES } from "../questions/bank";
+import { upsertPyqPapers } from "../questions/pyq";
 
 export interface ReviewImportReport {
   approved: number; // now VERIFIED by human review (including inserted)
@@ -61,6 +62,8 @@ export async function applyReviewSheet(
   });
   if (insertable.length && !opts.dryRun) {
     for (const s of BANK_SOURCES) await prisma.source.upsert({ where: { id: s.id }, create: s, update: {} });
+    // Approved past-paper questions point at their paper, so make sure the paper records exist.
+    if (insertable.some((r) => r.question?.paperId)) await upsertPyqPapers(prisma);
     const res = await importQuestions(
       { questions: insertable.map((r) => ({ ...r.question!, verificationStatus: "PENDING_REVIEW", verificationMethod: "NONE" })), unresolved: [] },
       lookup,
@@ -75,6 +78,10 @@ export async function applyReviewSheet(
       select: { id: true, verificationStatus: true, verificationMethod: true, qualityFlags: true },
     });
     for (const q of created) existing.set(q.id, q);
+    const touchedPapers = [...new Set(insertable.map((r) => r.question?.paperId).filter((x): x is string => !!x))];
+    for (const paperId of touchedPapers) {
+      await prisma.paperRecord.update({ where: { id: paperId }, data: { questionCount: await prisma.question.count({ where: { paperId } }) } });
+    }
     report.inserted = res.created;
   } else if (opts.dryRun) {
     report.inserted = insertable.length;

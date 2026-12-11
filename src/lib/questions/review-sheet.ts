@@ -112,6 +112,7 @@ function syllabusNames(cfg: ExamConfig) {
 
 const BASE_HEADERS = ["Question ID", "Subject", "Topic", "Subtopic", "Difficulty"];
 const TAIL_HEADERS = ["Type", "Current status", "Decision", "Reviewer comment"];
+const PAPER_HEADERS = ["Paper and question", "Our check notes"];
 
 /** Builds the reviewer workbook. Returns the .xlsx bytes. */
 export async function buildReviewWorkbook(
@@ -122,7 +123,10 @@ export async function buildReviewWorkbook(
   const { names, subjectOfTopic } = syllabusNames(cfg);
   const optionCount = Math.max(4, ...questions.map((q) => q.options.length));
   const contentHeaders = Object.keys(visibleContent(questions[0] ?? ({ options: [] } as unknown as QuestionInput), optionCount));
-  const headers = [...BASE_HEADERS, ...contentHeaders, ...TAIL_HEADERS];
+  // Past-paper questions also show where they came from and our own check notes (never compared on import).
+  const hasPapers = questions.some((q) => q.paperId);
+  const paperHeaders = hasPapers ? PAPER_HEADERS : [];
+  const headers = [...BASE_HEADERS, ...contentHeaders, ...paperHeaders, ...TAIL_HEADERS];
   const exportedAt = (meta.exportedAt ?? new Date()).toISOString();
 
   const wb = new ExcelJS.Workbook();
@@ -148,6 +152,11 @@ export async function buildReviewWorkbook(
     ["Please do not", "Edit the question, option, answer or explanation cells, or the Question ID. Put every correction in the comment column instead. Rows whose text was edited are not approved."],
     ["Sorting and filtering", "Fine to use. You can also delete rows you did not review; they are simply left as they are."],
     ["Type column", "Shows where the question came from. None of these are official previous-year questions unless the Type says so."],
+    ...(hasPapers
+      ? ([
+          ["Past-paper questions", "\"Paper and question\" says which paper and question number it is. \"Our check notes\" says whether our answer matches the official key, or why it needs a careful look (for example: no official key, the official key looks wrong, or the fact may be out of date). Please read these notes before you approve."],
+        ] as Array<[string, string]>)
+      : []),
   ];
   lines.forEach(([a, b], i) => {
     const r = info.getRow(i + 1);
@@ -166,7 +175,7 @@ export async function buildReviewWorkbook(
   ws.columns = headers.map((h) => ({
     header: h,
     key: h,
-    width: h === "Question ID" ? 25 : h.startsWith("Question (") || h.startsWith("Explanation") ? 50 : h.startsWith("Option") || h === "Correct answer" ? 24 : h === "Reviewer comment" ? 45 : h === "Type" ? 30 : 18,
+    width: h === "Question ID" ? 25 : h.startsWith("Question (") || h.startsWith("Explanation") ? 50 : h.startsWith("Option") || h === "Correct answer" ? 24 : h === "Reviewer comment" || h === "Our check notes" ? 45 : h === "Paper and question" ? 28 : h === "Type" ? 30 : 18,
   }));
   for (const q of questions) {
     const row = ws.addRow({
@@ -176,6 +185,7 @@ export async function buildReviewWorkbook(
       Subtopic: q.subtopicId ? (names.get(q.subtopicId) ?? q.subtopicId) : "",
       Difficulty: q.difficulty[0] + q.difficulty.slice(1).toLowerCase(),
       ...visibleContent(q, optionCount),
+      ...(hasPapers ? { "Paper and question": q.sourceRef ?? "", "Our check notes": q.reviewNotes ?? "" } : {}),
       Type: ORIGIN_LABEL[q.origin],
       "Current status": STATUS_LABEL[q.currentStatus ?? q.verificationStatus],
       Decision: "",
