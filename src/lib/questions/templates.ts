@@ -24,13 +24,13 @@ interface Distractor {
 
 const KEYS: OptionKey[] = ["A", "B", "C", "D"];
 
-function fmt(v: Val): string {
+export function fmt(v: Val): string {
   if (typeof v === "number") return Number.isInteger(v) ? String(v) : String(Math.round(v * 100) / 100);
   return v;
 }
 
 /** Build four shuffled options; duplicates are replaced with nearby numeric values tagged as fillers. */
-function mcq(rng: Rng, correct: Val, distractors: Distractor[], opts: { correctHi?: string; unit?: string; unitHi?: string } = {}) {
+export function mcq(rng: Rng, correct: Val, distractors: Distractor[], opts: { correctHi?: string; unit?: string; unitHi?: string } = {}) {
   const unit = opts.unit ?? "";
   const unitHi = opts.unitHi ?? unit;
   const seen = new Set<string>([fmt(correct)]);
@@ -95,12 +95,12 @@ export interface TemplateDef {
   build(rng: Rng): Pick<QuestionInput, "stem" | "stemHi" | "options" | "correctOption" | "explanation" | "explanationHi">;
 }
 
-const R1 = "Rubric EASY: single operation, small numbers";
-const R2 = "Rubric MEDIUM: two steps or a base/unit conversion";
-const R3 = "Rubric HARD: three or more steps or a well-known trap";
+export const R1 = "Rubric EASY: single operation, small numbers";
+export const R2 = "Rubric MEDIUM: two steps or a base/unit conversion";
+export const R3 = "Rubric HARD: three or more steps or a well-known trap";
 
-const MALE = ["Ravi", "Amit", "Suresh", "Mohan", "Rakesh", "Vikas", "Deepak", "Arjun", "Manoj", "Rahul"];
-const FEMALE = ["Sita", "Priya", "Neha", "Kavita", "Anita", "Pooja", "Meena", "Rekha", "Sunita", "Asha"];
+export const MALE = ["Ravi", "Amit", "Suresh", "Mohan", "Rakesh", "Vikas", "Deepak", "Arjun", "Manoj", "Rahul"];
+export const FEMALE = ["Sita", "Priya", "Neha", "Kavita", "Anita", "Pooja", "Meena", "Rekha", "Sunita", "Asha"];
 const ITEMS = [
   { en: "a bicycle", hi: "एक साइकिल" },
   { en: "a watch", hi: "एक घड़ी" },
@@ -109,15 +109,15 @@ const ITEMS = [
   { en: "a chair", hi: "एक कुर्सी" },
 ];
 const WORDS = ["POLICE", "THANA", "GUARD", "SAFETY", "LAWFUL", "DUTY", "BHOPAL", "RIVER", "PATROL", "CAMP", "MARCH", "BADGE"];
-const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
-const DAYS_HI = ["रविवार", "सोमवार", "मंगलवार", "बुधवार", "गुरुवार", "शुक्रवार", "शनिवार"];
-const DIRS = ["North", "East", "South", "West"];
-const DIRS_HI = ["उत्तर", "पूर्व", "दक्षिण", "पश्चिम"];
+export const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+export const DAYS_HI = ["रविवार", "सोमवार", "मंगलवार", "बुधवार", "गुरुवार", "शुक्रवार", "शनिवार"];
+export const DIRS = ["North", "East", "South", "West"];
+export const DIRS_HI = ["उत्तर", "पूर्व", "दक्षिण", "पश्चिम"];
 
-function gcd(a: number, b: number): number {
+export function gcd(a: number, b: number): number {
   return b === 0 ? a : gcd(b, a % b);
 }
-const lcm = (a: number, b: number) => (a / gcd(a, b)) * b;
+export const lcm = (a: number, b: number) => (a / gcd(a, b)) * b;
 
 export const TEMPLATES: TemplateDef[] = [
   // ───────────── Percentage ─────────────
