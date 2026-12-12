@@ -472,7 +472,7 @@ export const MATHS_TEMPLATES: TemplateDef[] = [
     if (rel === 0) return mathsRetry();
     const ms = (rel * 5) / 18;
     const t = randInt(rng, 6, 30);
-    const total = ms * t;
+    const total = Math.round(ms * t * 1e6) / 1e6;
     if (!isInt(total)) return mathsRetry();
     const L1 = Math.round((total * randInt(rng, 3, 7)) / 10 / 10) * 10;
     const L2 = total - L1;

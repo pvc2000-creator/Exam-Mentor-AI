@@ -125,7 +125,7 @@ function fourWayMcq(rng: Rng, idx: number) {
 // ───────── Word lists for analogy and odd-one-out ─────────
 const PAIRS: Record<string, Array<[string, string, string, string]>> = {
   "worker : tool": [["Carpenter", "बढ़ई", "Saw", "आरी"], ["Tailor", "दर्जी", "Needle", "सुई"], ["Farmer", "किसान", "Plough", "हल"], ["Doctor", "डॉक्टर", "Stethoscope", "स्टेथोस्कोप"], ["Painter", "चित्रकार", "Brush", "ब्रश"], ["Writer", "लेखक", "Pen", "कलम"], ["Barber", "नाई", "Razor", "उस्तरा"], ["Woodcutter", "लकड़हारा", "Axe", "कुल्हाड़ी"]],
-  "animal : young one": [["Cow", "गाय", "Calf", "बछड़ा"], ["Dog", "कुत्ता", "Puppy", "पिल्ला"], ["Hen", "मुर्गी", "Chick", "चूज़ा"], ["Horse", "घोड़ा", "Foal", "बछेड़ा"], ["Lion", "शेर", "Cub", "शावक"], ["Frog", "मेंढक", "Tadpole", "टैडपोल"], ["Sheep", "भेड़", "Lamb", "मेमना"], ["Goat", "बकरी", "Kid", "मेमना (बकरी का बच्चा)"]],
+  "animal : young one": [["Cow", "गाय", "Calf", "बछड़ा"], ["Dog", "कुत्ता", "Puppy", "पिल्ला"], ["Hen", "मुर्गी", "Chick", "चूज़ा"], ["Horse", "घोड़ा", "Foal", "बछेड़ा"], ["Lion", "शेर", "Cub", "शावक"], ["Frog", "मेंढक", "Tadpole", "टैडपोल"], ["Sheep", "भेड़", "Lamb", "मेमना"], ["Cat", "बिल्ली", "Kitten", "बिल्ली का बच्चा"]],
   "animal : home": [["Bird", "पक्षी", "Nest", "घोंसला"], ["Lion", "शेर", "Den", "माँद"], ["Bee", "मधुमक्खी", "Hive", "छत्ता"], ["Horse", "घोड़ा", "Stable", "अस्तबल"], ["Spider", "मकड़ी", "Web", "जाला"], ["Rabbit", "खरगोश", "Burrow", "बिल"], ["Dog", "कुत्ता", "Kennel", "कुत्ताघर"], ["Pig", "सूअर", "Sty", "बाड़ा"]],
   "worker : workplace": [["Doctor", "डॉक्टर", "Hospital", "अस्पताल"], ["Teacher", "शिक्षक", "School", "विद्यालय"], ["Judge", "न्यायाधीश", "Court", "न्यायालय"], ["Farmer", "किसान", "Field", "खेत"], ["Constable", "आरक्षक", "Police station", "थाना"], ["Actor", "अभिनेता", "Stage", "मंच"], ["Cook", "रसोइया", "Kitchen", "रसोई"], ["Sailor", "नाविक", "Ship", "जहाज़"]],
   "instrument : what it measures": [["Thermometer", "थर्मामीटर", "Temperature", "तापमान"], ["Barometer", "बैरोमीटर", "Air pressure", "वायुदाब"], ["Odometer", "ओडोमीटर", "Distance", "दूरी"], ["Hygrometer", "हाइग्रोमीटर", "Humidity", "आर्द्रता"], ["Ammeter", "एमीटर", "Electric current", "विद्युत धारा"], ["Seismograph", "सिस्मोग्राफ", "Earthquake", "भूकंप"], ["Clock", "घड़ी", "Time", "समय"], ["Speedometer", "स्पीडोमीटर", "Speed", "चाल"]],
@@ -133,21 +133,50 @@ const PAIRS: Record<string, Array<[string, string, string, string]>> = {
   "part : whole": [["Page", "पन्ना", "Book", "किताब"], ["Petal", "पंखुड़ी", "Flower", "फूल"], ["Wheel", "पहिया", "Cart", "गाड़ी"], ["Leaf", "पत्ती", "Tree", "पेड़"], ["Finger", "उंगली", "Hand", "हाथ"], ["Room", "कमरा", "House", "घर"], ["Player", "खिलाड़ी", "Team", "टीम"], ["Soldier", "सैनिक", "Army", "सेना"]],
   "organ : work": [["Eye", "आँख", "Seeing", "देखना"], ["Ear", "कान", "Hearing", "सुनना"], ["Nose", "नाक", "Smelling", "सूँघना"], ["Tongue", "जीभ", "Tasting", "चखना"], ["Lungs", "फेफड़े", "Breathing", "साँस लेना"], ["Heart", "हृदय", "Pumping blood", "रक्त पंप करना"], ["Kidney", "गुर्दा", "Cleaning blood", "रक्त साफ़ करना"], ["Teeth", "दाँत", "Chewing", "चबाना"]],
 };
-const GROUPS: Record<string, Array<[string, string]>> = {
-  fruits: [["Mango", "आम"], ["Apple", "सेब"], ["Banana", "केला"], ["Guava", "अमरूद"], ["Grapes", "अंगूर"], ["Papaya", "पपीता"], ["Orange", "संतरा"]],
-  vegetables: [["Potato", "आलू"], ["Onion", "प्याज़"], ["Carrot", "गाजर"], ["Brinjal", "बैंगन"], ["Cabbage", "पत्तागोभी"], ["Radish", "मूली"], ["Spinach", "पालक"]],
-  "musical instruments": [["Sitar", "सितार"], ["Tabla", "तबला"], ["Flute", "बाँसुरी"], ["Veena", "वीणा"], ["Harmonium", "हारमोनियम"], ["Sarangi", "सारंगी"], ["Shehnai", "शहनाई"]],
-  planets: [["Mercury", "बुध"], ["Venus", "शुक्र"], ["Mars", "मंगल"], ["Jupiter", "बृहस्पति"], ["Saturn", "शनि"], ["Neptune", "वरुण"], ["Uranus", "अरुण"]],
-  metals: [["Iron", "लोहा"], ["Copper", "तांबा"], ["Gold", "सोना"], ["Silver", "चाँदी"], ["Zinc", "जस्ता"], ["Aluminium", "एल्युमिनियम"], ["Tin", "टिन"]],
-  "rivers of MP": [["Narmada", "नर्मदा"], ["Chambal", "चंबल"], ["Betwa", "बेतवा"], ["Tapti", "ताप्ती"], ["Ken", "केन"], ["Sindh", "सिंध"], ["Kshipra", "क्षिप्रा"]],
-  "cities of MP": [["Bhopal", "भोपाल"], ["Indore", "इंदौर"], ["Gwalior", "ग्वालियर"], ["Jabalpur", "जबलपुर"], ["Ujjain", "उज्जैन"], ["Sagar", "सागर"], ["Rewa", "रीवा"]],
-  furniture: [["Chair", "कुर्सी"], ["Table", "मेज़"], ["Sofa", "सोफ़ा"], ["Bed", "पलंग"], ["Almirah", "अलमारी"], ["Stool", "स्टूल"]],
-  birds: [["Sparrow", "गौरैया"], ["Parrot", "तोता"], ["Crow", "कौआ"], ["Peacock", "मोर"], ["Pigeon", "कबूतर"], ["Eagle", "चील"], ["Owl", "उल्लू"]],
-  colours: [["Red", "लाल"], ["Blue", "नीला"], ["Green", "हरा"], ["Yellow", "पीला"], ["Black", "काला"], ["White", "सफ़ेद"]],
-  "body parts": [["Hand", "हाथ"], ["Leg", "पैर"], ["Ear", "कान"], ["Nose", "नाक"], ["Eye", "आँख"], ["Knee", "घुटना"]],
-  "units of length": [["Metre", "मीटर"], ["Kilometre", "किलोमीटर"], ["Centimetre", "सेंटीमीटर"], ["Inch", "इंच"], ["Foot", "फुट"], ["Mile", "मील"]],
-};
-const GROUP_HI: Record<string, string> = { fruits: "फल", vegetables: "सब्ज़ियाँ", "musical instruments": "वाद्य यंत्र", planets: "ग्रह", metals: "धातुएँ", "rivers of MP": "मध्य प्रदेश की नदियाँ", "cities of MP": "मध्य प्रदेश के शहर", furniture: "फ़र्नीचर", birds: "पक्षी", colours: "रंग", "body parts": "शरीर के अंग", "units of length": "लंबाई की इकाइयाँ" };
+
+// ───────── Odd one out: close groups (all four words come from the same field, as in real papers) ─────────
+type W = [string, string];
+type Odd = [string, string, string, string]; // English, Hindi, why it is different (EN), (HI)
+const NEAR: Array<{ en: string; hi: string; members: W[]; odd: Odd[] }> = [
+  { en: "noble (inert) gases", hi: "उत्कृष्ट (अक्रिय) गैसें", members: [["Helium", "हीलियम"], ["Neon", "नियॉन"], ["Argon", "आर्गन"], ["Krypton", "क्रिप्टॉन"], ["Xenon", "ज़ेनॉन"]], odd: [["Chlorine", "क्लोरीन", "it is a reactive gas (a halogen)", "यह क्रियाशील गैस (हैलोजन) है"], ["Nitrogen", "नाइट्रोजन", "it is not a noble gas", "यह उत्कृष्ट गैस नहीं है"], ["Oxygen", "ऑक्सीजन", "it is not a noble gas", "यह उत्कृष्ट गैस नहीं है"]] },
+  { en: "diseases caused by lack of a vitamin", hi: "विटामिन की कमी से होने वाले रोग", members: [["Scurvy", "स्कर्वी"], ["Rickets", "रिकेट्स"], ["Night blindness", "रतौंधी"], ["Beriberi", "बेरी-बेरी"], ["Pellagra", "पेलाग्रा"]], odd: [["Typhoid", "टाइफ़ाइड", "it is caused by bacteria", "यह जीवाणु से होता है"], ["Malaria", "मलेरिया", "it is caused by a parasite (Plasmodium)", "यह परजीवी (प्लाज़्मोडियम) से होता है"], ["Cholera", "हैजा", "it is caused by bacteria", "यह जीवाणु से होता है"]] },
+  { en: "diseases caused by viruses", hi: "विषाणु (वायरस) से होने वाले रोग", members: [["Polio", "पोलियो"], ["Measles", "खसरा"], ["Chickenpox", "छोटी माता (चिकनपॉक्स)"], ["Dengue", "डेंगू"], ["Rabies", "रेबीज़"]], odd: [["Tuberculosis", "क्षय रोग (टीबी)", "it is caused by bacteria", "यह जीवाणु से होता है"], ["Typhoid", "टाइफ़ाइड", "it is caused by bacteria", "यह जीवाणु से होता है"], ["Cholera", "हैजा", "it is caused by bacteria", "यह जीवाणु से होता है"]] },
+  { en: "diseases caused by bacteria", hi: "जीवाणु से होने वाले रोग", members: [["Tuberculosis", "क्षय रोग (टीबी)"], ["Typhoid", "टाइफ़ाइड"], ["Cholera", "हैजा"], ["Tetanus", "टिटनेस"], ["Diphtheria", "डिप्थीरिया"]], odd: [["Polio", "पोलियो", "it is caused by a virus", "यह विषाणु से होता है"], ["Measles", "खसरा", "it is caused by a virus", "यह विषाणु से होता है"], ["Malaria", "मलेरिया", "it is caused by a parasite (Plasmodium)", "यह परजीवी (प्लाज़्मोडियम) से होता है"]] },
+  { en: "branches of science", hi: "विज्ञान की शाखाएँ", members: [["Zoology", "प्राणी विज्ञान"], ["Botany", "वनस्पति विज्ञान"], ["Entomology", "कीट विज्ञान"], ["Mycology", "कवक विज्ञान"], ["Ornithology", "पक्षी विज्ञान"]], odd: [["Astrology", "ज्योतिष", "it is not a science", "यह विज्ञान नहीं है"]] },
+  { en: "birds that cannot fly", hi: "न उड़ने वाले पक्षी", members: [["Ostrich", "शुतुरमुर्ग"], ["Emu", "एमू"], ["Penguin", "पेंगुइन"], ["Kiwi", "कीवी"]], odd: [["Eagle", "चील", "it can fly", "यह उड़ सकती है"], ["Sparrow", "गौरैया", "it can fly", "यह उड़ सकती है"], ["Parrot", "तोता", "it can fly", "यह उड़ सकता है"]] },
+  { en: "mammals that live in water", hi: "पानी में रहने वाले स्तनधारी", members: [["Whale", "व्हेल"], ["Dolphin", "डॉल्फ़िन"], ["Seal", "सील"], ["Walrus", "वालरस"]], odd: [["Shark", "शार्क", "it is a fish, not a mammal", "यह मछली है, स्तनधारी नहीं"], ["Rohu", "रोहू", "it is a fish, not a mammal", "यह मछली है, स्तनधारी नहीं"]] },
+  { en: "insects (six legs)", hi: "कीट (छह पैर)", members: [["Ant", "चींटी"], ["Bee", "मधुमक्खी"], ["Mosquito", "मच्छर"], ["Housefly", "मक्खी"], ["Butterfly", "तितली"]], odd: [["Spider", "मकड़ी", "it has eight legs; it is not an insect", "इसके आठ पैर हैं; यह कीट नहीं है"], ["Scorpion", "बिच्छू", "it has eight legs; it is not an insect", "इसके आठ पैर हैं; यह कीट नहीं है"]] },
+  { en: "amphibians", hi: "उभयचर", members: [["Frog", "मेंढक"], ["Toad", "टोड"], ["Salamander", "सैलामैंडर"]], odd: [["Lizard", "छिपकली", "it is a reptile", "यह सरीसृप है"], ["Crocodile", "मगरमच्छ", "it is a reptile", "यह सरीसृप है"], ["Snake", "साँप", "it is a reptile", "यह सरीसृप है"]] },
+  { en: "reptiles", hi: "सरीसृप", members: [["Snake", "साँप"], ["Lizard", "छिपकली"], ["Crocodile", "मगरमच्छ"], ["Tortoise", "कछुआ"]], odd: [["Frog", "मेंढक", "it is an amphibian", "यह उभयचर है"], ["Toad", "टोड", "it is an amphibian", "यह उभयचर है"]] },
+  { en: "kharif (rainy season) crops", hi: "खरीफ़ (वर्षा ऋतु) की फ़सलें", members: [["Rice", "धान"], ["Maize", "मक्का"], ["Cotton", "कपास"], ["Soybean", "सोयाबीन"], ["Jowar", "ज्वार"]], odd: [["Wheat", "गेहूँ", "it is a rabi (winter) crop", "यह रबी (शीत ऋतु) की फ़सल है"], ["Gram", "चना", "it is a rabi (winter) crop", "यह रबी (शीत ऋतु) की फ़सल है"], ["Mustard", "सरसों", "it is a rabi (winter) crop", "यह रबी (शीत ऋतु) की फ़सल है"]] },
+  { en: "rabi (winter) crops", hi: "रबी (शीत ऋतु) की फ़सलें", members: [["Wheat", "गेहूँ"], ["Gram", "चना"], ["Mustard", "सरसों"], ["Barley", "जौ"], ["Pea", "मटर"]], odd: [["Rice", "धान", "it is a kharif (rainy season) crop", "यह खरीफ़ (वर्षा ऋतु) की फ़सल है"], ["Cotton", "कपास", "it is a kharif (rainy season) crop", "यह खरीफ़ (वर्षा ऋतु) की फ़सल है"], ["Soybean", "सोयाबीन", "it is a kharif (rainy season) crop", "यह खरीफ़ (वर्षा ऋतु) की फ़सल है"]] },
+  { en: "solid (3-D) shapes", hi: "ठोस (त्रिविमीय) आकृतियाँ", members: [["Cube", "घन"], ["Sphere", "गोला"], ["Cone", "शंकु"], ["Cylinder", "बेलन"]], odd: [["Square", "वर्ग", "it is a flat (2-D) shape", "यह समतल (द्विविमीय) आकृति है"], ["Circle", "वृत्त", "it is a flat (2-D) shape", "यह समतल (द्विविमीय) आकृति है"], ["Triangle", "त्रिभुज", "it is a flat (2-D) shape", "यह समतल (द्विविमीय) आकृति है"]] },
+  { en: "flat (2-D) shapes", hi: "समतल (द्विविमीय) आकृतियाँ", members: [["Square", "वर्ग"], ["Circle", "वृत्त"], ["Triangle", "त्रिभुज"], ["Rectangle", "आयत"]], odd: [["Cube", "घन", "it is a solid (3-D) shape", "यह ठोस (त्रिविमीय) आकृति है"], ["Sphere", "गोला", "it is a solid (3-D) shape", "यह ठोस (त्रिविमीय) आकृति है"]] },
+  { en: "computer input devices", hi: "कंप्यूटर के इनपुट उपकरण", members: [["Keyboard", "कीबोर्ड"], ["Mouse", "माउस"], ["Scanner", "स्कैनर"], ["Microphone", "माइक्रोफ़ोन"]], odd: [["Printer", "प्रिंटर", "it is an output device", "यह आउटपुट उपकरण है"], ["Monitor", "मॉनिटर", "it is an output device", "यह आउटपुट उपकरण है"], ["Speaker", "स्पीकर", "it is an output device", "यह आउटपुट उपकरण है"]] },
+  { en: "computer output devices", hi: "कंप्यूटर के आउटपुट उपकरण", members: [["Printer", "प्रिंटर"], ["Monitor", "मॉनिटर"], ["Speaker", "स्पीकर"], ["Projector", "प्रोजेक्टर"]], odd: [["Keyboard", "कीबोर्ड", "it is an input device", "यह इनपुट उपकरण है"], ["Mouse", "माउस", "it is an input device", "यह इनपुट उपकरण है"], ["Scanner", "स्कैनर", "it is an input device", "यह इनपुट उपकरण है"]] },
+  { en: "alloys (mixtures of metals)", hi: "मिश्र धातुएँ", members: [["Brass", "पीतल"], ["Bronze", "कांसा"], ["Steel", "स्टील"], ["Solder", "सोल्डर (टाँका)"]], odd: [["Copper", "तांबा", "it is a pure metal (an element)", "यह शुद्ध धातु (तत्व) है"], ["Iron", "लोहा", "it is a pure metal (an element)", "यह शुद्ध धातु (तत्व) है"], ["Zinc", "जस्ता", "it is a pure metal (an element)", "यह शुद्ध धातु (तत्व) है"]] },
+  { en: "pure metals (elements)", hi: "शुद्ध धातुएँ (तत्व)", members: [["Iron", "लोहा"], ["Copper", "तांबा"], ["Zinc", "जस्ता"], ["Aluminium", "एल्युमिनियम"], ["Silver", "चाँदी"]], odd: [["Brass", "पीतल", "it is an alloy (copper + zinc)", "यह मिश्र धातु (तांबा + जस्ता) है"], ["Bronze", "कांसा", "it is an alloy (copper + tin)", "यह मिश्र धातु (तांबा + टिन) है"], ["Steel", "स्टील", "it is an alloy (mainly iron + carbon)", "यह मिश्र धातु (मुख्यतः लोहा + कार्बन) है"]] },
+  { en: "mountain ranges", hi: "पर्वत श्रेणियाँ", members: [["Vindhya", "विंध्याचल"], ["Satpura", "सतपुड़ा"], ["Aravalli", "अरावली"], ["Himalaya", "हिमालय"]], odd: [["Narmada", "नर्मदा", "it is a river", "यह नदी है"], ["Chambal", "चंबल", "it is a river", "यह नदी है"]] },
+  { en: "rivers that flow west into the Arabian Sea", hi: "पश्चिम की ओर अरब सागर में बहने वाली नदियाँ", members: [["Narmada", "नर्मदा"], ["Tapti", "ताप्ती"], ["Mahi", "माही"], ["Sabarmati", "साबरमती"]], odd: [["Son", "सोन", "it flows east (it joins the Ganga)", "यह पूर्व की ओर बहती है (गंगा में मिलती है)"], ["Godavari", "गोदावरी", "it flows east into the Bay of Bengal", "यह पूर्व की ओर बंगाल की खाड़ी में बहती है"], ["Mahanadi", "महानदी", "it flows east into the Bay of Bengal", "यह पूर्व की ओर बंगाल की खाड़ी में बहती है"]] },
+  { en: "tiger reserves of Madhya Pradesh", hi: "मध्य प्रदेश के टाइगर रिज़र्व", members: [["Kanha", "कान्हा"], ["Pench", "पेंच"], ["Bandhavgarh", "बांधवगढ़"], ["Panna", "पन्ना"], ["Sanjay-Dubri", "संजय-दुबरी"]], odd: [["Jim Corbett", "जिम कॉर्बेट", "it is in Uttarakhand", "यह उत्तराखंड में है"], ["Ranthambore", "रणथंभौर", "it is in Rajasthan", "यह राजस्थान में है"], ["Tadoba", "ताडोबा", "it is in Maharashtra", "यह महाराष्ट्र में है"]] },
+  { en: "cities of Madhya Pradesh", hi: "मध्य प्रदेश के शहर", members: [["Indore", "इंदौर"], ["Ujjain", "उज्जैन"], ["Gwalior", "ग्वालियर"], ["Jabalpur", "जबलपुर"], ["Sagar", "सागर"], ["Rewa", "रीवा"]], odd: [["Kota", "कोटा", "it is in Rajasthan", "यह राजस्थान में है"], ["Jhansi", "झाँसी", "it is in Uttar Pradesh", "यह उत्तर प्रदेश में है"], ["Nagpur", "नागपुर", "it is in Maharashtra", "यह महाराष्ट्र में है"], ["Raipur", "रायपुर", "it is in Chhattisgarh", "यह छत्तीसगढ़ में है"]] },
+  { en: "tribes of Madhya Pradesh", hi: "मध्य प्रदेश की जनजातियाँ", members: [["Gond", "गोंड"], ["Bhil", "भील"], ["Baiga", "बैगा"], ["Korku", "कोरकू"], ["Sahariya", "सहरिया"]], odd: [["Toda", "टोडा", "it is a tribe of Tamil Nadu (Nilgiri hills)", "यह तमिलनाडु (नीलगिरि) की जनजाति है"], ["Khasi", "खासी", "it is a tribe of Meghalaya", "यह मेघालय की जनजाति है"]] },
+  { en: "Indian classical dances", hi: "भारतीय शास्त्रीय नृत्य", members: [["Kathak", "कथक"], ["Bharatanatyam", "भरतनाट्यम"], ["Odissi", "ओडिसी"], ["Kuchipudi", "कुचिपुड़ी"], ["Manipuri", "मणिपुरी"]], odd: [["Garba", "गरबा", "it is a folk dance of Gujarat", "यह गुजरात का लोकनृत्य है"], ["Bhangra", "भांगड़ा", "it is a folk dance of Punjab", "यह पंजाब का लोकनृत्य है"], ["Bihu", "बिहू", "it is a folk dance of Assam", "यह असम का लोकनृत्य है"]] },
+  { en: "string instruments", hi: "तार वाले वाद्य", members: [["Sitar", "सितार"], ["Veena", "वीणा"], ["Sarangi", "सारंगी"], ["Violin", "वायलिन"], ["Sarod", "सरोद"]], odd: [["Tabla", "तबला", "it is a drum (percussion)", "यह ताल वाद्य है"], ["Flute", "बाँसुरी", "it is a wind instrument", "यह फूँक से बजने वाला वाद्य है"], ["Dholak", "ढोलक", "it is a drum (percussion)", "यह ताल वाद्य है"]] },
+  { en: "wind instruments (played by blowing)", hi: "फूँक से बजने वाले वाद्य", members: [["Flute", "बाँसुरी"], ["Shehnai", "शहनाई"], ["Trumpet", "तुरही"], ["Saxophone", "सैक्सोफ़ोन"]], odd: [["Sitar", "सितार", "it is a string instrument", "यह तार वाला वाद्य है"], ["Tabla", "तबला", "it is a drum (percussion)", "यह ताल वाद्य है"], ["Veena", "वीणा", "it is a string instrument", "यह तार वाला वाद्य है"]] },
+  { en: "gas giant planets", hi: "गैसीय विशाल ग्रह", members: [["Jupiter", "बृहस्पति"], ["Saturn", "शनि"], ["Uranus", "अरुण"], ["Neptune", "वरुण"]], odd: [["Mars", "मंगल", "it is a rocky planet", "यह चट्टानी ग्रह है"], ["Venus", "शुक्र", "it is a rocky planet", "यह चट्टानी ग्रह है"], ["Earth", "पृथ्वी", "it is a rocky planet", "यह चट्टानी ग्रह है"]] },
+  { en: "rocky planets", hi: "चट्टानी ग्रह", members: [["Mercury", "बुध"], ["Venus", "शुक्र"], ["Earth", "पृथ्वी"], ["Mars", "मंगल"]], odd: [["Jupiter", "बृहस्पति", "it is a gas giant", "यह गैसीय विशाल ग्रह है"], ["Saturn", "शनि", "it is a gas giant", "यह गैसीय विशाल ग्रह है"]] },
+  { en: "parts of the eye", hi: "आँख के भाग", members: [["Pupil", "पुतली"], ["Iris", "आइरिस (परितारिका)"], ["Cornea", "कॉर्निया"], ["Retina", "रेटिना"], ["Lens", "लेंस"]], odd: [["Medulla", "मेडुला", "it is a part of the brain", "यह मस्तिष्क का भाग है"], ["Cochlea", "कॉक्लिया", "it is a part of the ear", "यह कान का भाग है"]] },
+  { en: "plant-eating animals (herbivores)", hi: "शाकाहारी जंतु", members: [["Cow", "गाय"], ["Goat", "बकरी"], ["Deer", "हिरण"], ["Elephant", "हाथी"], ["Rabbit", "खरगोश"]], odd: [["Tiger", "बाघ", "it eats flesh (carnivore)", "यह मांसाहारी है"], ["Lion", "शेर", "it eats flesh (carnivore)", "यह मांसाहारी है"], ["Wolf", "भेड़िया", "it eats flesh (carnivore)", "यह मांसाहारी है"]] },
+  { en: "units of mass", hi: "द्रव्यमान की इकाइयाँ", members: [["Gram", "ग्राम"], ["Kilogram", "किलोग्राम"], ["Quintal", "क्विंटल"], ["Tonne", "टन"]], odd: [["Litre", "लीटर", "it measures volume", "यह आयतन की इकाई है"], ["Metre", "मीटर", "it measures length", "यह लंबाई की इकाई है"]] },
+  { en: "units of length", hi: "लंबाई की इकाइयाँ", members: [["Metre", "मीटर"], ["Kilometre", "किलोमीटर"], ["Centimetre", "सेंटीमीटर"], ["Inch", "इंच"], ["Mile", "मील"]], odd: [["Kilogram", "किलोग्राम", "it measures mass", "यह द्रव्यमान की इकाई है"], ["Litre", "लीटर", "it measures volume", "यह आयतन की इकाई है"], ["Second", "सेकंड", "it measures time", "यह समय की इकाई है"]] },
+  { en: "roots we eat", hi: "खाई जाने वाली जड़ें", members: [["Carrot", "गाजर"], ["Radish", "मूली"], ["Beetroot", "चुकंदर"], ["Turnip", "शलजम"]], odd: [["Potato", "आलू", "it is a stem (tuber), not a root", "यह तना (कंद) है, जड़ नहीं"], ["Ginger", "अदरक", "it is a stem (rhizome), not a root", "यह तना (प्रकंद) है, जड़ नहीं"]] },
+  { en: "oceans", hi: "महासागर", members: [["Pacific Ocean", "प्रशांत महासागर"], ["Atlantic Ocean", "अटलांटिक महासागर"], ["Indian Ocean", "हिंद महासागर"], ["Arctic Ocean", "आर्कटिक महासागर"]], odd: [["Arabian Sea", "अरब सागर", "it is a sea, not an ocean", "यह सागर है, महासागर नहीं"], ["Caspian Sea", "कैस्पियन सागर", "it is a sea (a lake), not an ocean", "यह सागर (झील) है, महासागर नहीं"]] },
+  { en: "continents", hi: "महाद्वीप", members: [["Asia", "एशिया"], ["Africa", "अफ़्रीका"], ["Europe", "यूरोप"], ["South America", "दक्षिण अमेरिका"], ["Antarctica", "अंटार्कटिका"]], odd: [["India", "भारत", "it is a country", "यह देश है"], ["Brazil", "ब्राज़ील", "it is a country", "यह देश है"], ["Greenland", "ग्रीनलैंड", "it is an island", "यह द्वीप है"]] },
+  { en: "countries that share a land border with India", hi: "भारत से स्थल सीमा वाले देश", members: [["Nepal", "नेपाल"], ["Bhutan", "भूटान"], ["Bangladesh", "बांग्लादेश"], ["Myanmar", "म्यांमार"], ["Pakistan", "पाकिस्तान"], ["China", "चीन"]], odd: [["Japan", "जापान", "it has no land border with India", "इसकी भारत से कोई स्थल सीमा नहीं है"], ["Iran", "ईरान", "it has no land border with India", "इसकी भारत से कोई स्थल सीमा नहीं है"], ["Kazakhstan", "कज़ाख़स्तान", "it has no land border with India", "इसकी भारत से कोई स्थल सीमा नहीं है"]] },
+  { en: "sense organs", hi: "ज्ञानेंद्रियाँ", members: [["Eye", "आँख"], ["Ear", "कान"], ["Nose", "नाक"], ["Tongue", "जीभ"], ["Skin", "त्वचा"]], odd: [["Heart", "हृदय", "it is not a sense organ", "यह ज्ञानेंद्रिय नहीं है"], ["Liver", "यकृत", "it is not a sense organ", "यह ज्ञानेंद्रिय नहीं है"], ["Kidney", "गुर्दा", "it is not a sense organ", "यह ज्ञानेंद्रिय नहीं है"]] },
+  { en: "renewable sources of energy", hi: "नवीकरणीय ऊर्जा स्रोत", members: [["Solar energy", "सौर ऊर्जा"], ["Wind energy", "पवन ऊर्जा"], ["Tidal energy", "ज्वारीय ऊर्जा"], ["Geothermal energy", "भूतापीय ऊर्जा"]], odd: [["Coal", "कोयला", "it is a fossil fuel that will run out", "यह जीवाश्म ईंधन है जो खत्म हो जाएगा"], ["Petroleum", "पेट्रोलियम", "it is a fossil fuel that will run out", "यह जीवाश्म ईंधन है जो खत्म हो जाएगा"], ["Natural gas", "प्राकृतिक गैस", "it is a fossil fuel that will run out", "यह जीवाश्म ईंधन है जो खत्म हो जाएगा"]] },
+];
 
 const DIRS8 = ["North", "North-East", "East", "South-East", "South", "South-West", "West", "North-West"];
 const DIRS8_HI = ["उत्तर", "उत्तर-पूर्व", "पूर्व", "दक्षिण-पूर्व", "दक्षिण", "दक्षिण-पश्चिम", "पश्चिम", "उत्तर-पश्चिम"];
@@ -323,8 +352,10 @@ export const REASONING_TEMPLATES: TemplateDef[] = [
     // final position: along d0 by `along`, across d1 by `across`
     const vec = (d: number, m: number) => [[0, 1], [1, 1], [1, 0], [1, -1], [0, -1], [-1, -1], [-1, 0], [-1, 1]][d].map((x) => x * m);
     const p = [vec(d0, firstLeg), vec(d1, across), vec(d2, back)].reduce((s, v) => [s[0] + v[0], s[1] + v[1]], [0, 0]);
-    const ang = Math.atan2(p[0], p[1]);
-    const dirIdx = ((Math.round(ang / (Math.PI / 4)) % 8) + 8) % 8;
+    // Exact compass sector: any sideways offset makes it a diagonal direction (e.g. North-East).
+    const sx = Math.sign(p[0]), sy = Math.sign(p[1]);
+    const dirIdx = [[7, 6, 5], [0, -1, 4], [1, 2, 3]][sx + 1][1 - sy];
+    if (dirIdx < 0) return retry();
     const ans = ask === "dist" ? dist : DIRS8[dirIdx];
     return {
       stem: `${name[0]} walks ${firstLeg} m towards ${DIRS8[d0]}, then ${across} m towards ${DIRS8[d1]}, and then ${back} m towards ${DIRS8[d2]}. ${ask === "dist" ? "How far is she from the starting point?" : "In which direction is she from the starting point?"}`,
@@ -359,10 +390,16 @@ export const REASONING_TEMPLATES: TemplateDef[] = [
     const a = randInt(rng, 2, 12), b = randInt(rng, 2, 14);
     if (a === b) return retry();
     const ans = f(b);
+    // Other simple rules that also turn a into f(a) give a second "right" answer; keep those values out of the options.
+    const alts = new Set<number>(rules.filter(([, , g]) => g(a) === f(a)).map(([, , g]) => g(b)));
+    if (f(a) % a === 0) alts.add((b * f(a)) / a);
+    alts.add(b + f(a) - a);
+    alts.delete(ans);
+    const pool = [ans + 1, ans - 1, b * b === ans ? b ** 3 : b * b, ans + b, ans + 2, ans - 2, ans + b + 1, 2 * ans].filter((v) => v > 0 && !alts.has(v));
     return {
       stem: `${a} : ${f(a)} :: ${b} : ?`,
       stemHi: `${a} : ${f(a)} :: ${b} : ?`,
-      ...mcq(rng, ans, [{ v: ans + 1 }, { v: Math.max(1, ans - 1) }, { v: b * b === ans ? b ** 3 : b * b }, { v: ans + b }]),
+      ...mcq(rng, ans, pool.map((v) => ({ v }))),
       ...ex(`Rule: ${re}. ${a} → ${f(a)}, so ${b} → ${ans}.`, `Try square, cube, ±1 first: most number analogies use them.`, `नियम: ${rh}। ${a} → ${f(a)}, इसलिए ${b} → ${ans}।`, `पहले वर्ग, घन, ±1 आज़माएँ।`),
     };
   }),
@@ -433,10 +470,8 @@ export const REASONING_TEMPLATES: TemplateDef[] = [
     const kind = pick(rng, kinds);
     const [p1, p2] = shuffle(rng, PAIRS[kind]).slice(0, 2);
     if (p1[0] === p2[0] || p1[2] === p2[2]) return retry();
-    const wrongSame = shuffle(rng, PAIRS[kind].filter((p) => p[2] !== p2[2] && p[2] !== p1[2]))[0];
-    const otherKind = pick(rng, kinds.filter((k) => k !== kind));
-    const wrongOther = shuffle(rng, PAIRS[otherKind].filter((p) => p[2] !== p2[2]))[0];
-    const wrong3 = shuffle(rng, PAIRS[pick(rng, kinds.filter((k) => k !== kind && k !== otherKind))])[0];
+    // All wrong options come from the same relation, so the student must know the pair (no give-away options).
+    const [wrongSame, wrongOther, wrong3] = shuffle(rng, PAIRS[kind].filter((p) => p[2] !== p2[2] && p[2] !== p1[2] && p[3] !== p2[3]));
     return {
       stem: `${p1[0]} : ${p1[2]} :: ${p2[0]} : ?`,
       stemHi: `${p1[1]} : ${p1[3]} :: ${p2[1]} : ?`,
@@ -444,16 +479,16 @@ export const REASONING_TEMPLATES: TemplateDef[] = [
       ...ex(`Relation: ${kind}. ${p1[0]} → ${p1[2]}, so ${p2[0]} → ${p2[2]}.`, `Say the first pair in one sentence, then use the same sentence for the second.`, `संबंध: ${p1[1]} → ${p1[3]}, इसलिए ${p2[1]} → ${p2[3]}।`, `पहले जोड़े का संबंध एक वाक्य में बोलें, वही वाक्य दूसरे पर लगाएँ।`),
     };
   }, false),
-  tpl("odd-word-out", "rsn-analogy", "rsn-classification", "EASY", 30, "classification.words", (rng) => {
-    const cats = Object.keys(GROUPS);
-    const [c1, c2] = shuffle(rng, cats).slice(0, 2);
-    const three = shuffle(rng, GROUPS[c1]).slice(0, 3);
-    const odd = pick(rng, GROUPS[c2]);
+  tpl("odd-word-out", "rsn-analogy", "rsn-classification", "MEDIUM", 35, "classification.words", (rng) => {
+    const g = pick(rng, NEAR);
+    const three = shuffle(rng, g.members).slice(0, 3);
+    const odd = pick(rng, g.odd);
+    if (three.some((m) => m[0] === odd[0])) return retry();
     return {
-      stem: `Find the odd one out: ${shuffle(rng, [...three, odd]).map((x) => x[0]).join(", ")}`,
-      stemHi: `बेमेल चुनिए: ${shuffle(rng, [...three, odd]).map((x) => x[1]).join(", ")}`,
-      ...mcq(rng, odd[0], three.map(([v, hi]) => ({ v, hi })), { correctHi: odd[1] }),
-      ...ex(`${three.map((x) => x[0]).join(", ")} are ${c1}; ${odd[0]} is not.`, `Name the group that three of them belong to.`, `${three.map((x) => x[1]).join(", ")} ${GROUP_HI[c1]} हैं; ${odd[1]} नहीं।`, `तीन किस समूह के हैं, यह पहचानें।`),
+      stem: `Find the odd one out: ${shuffle(rng, [...three.map((x) => x[0]), odd[0]]).join(", ")}`,
+      stemHi: `बेमेल चुनिए: ${shuffle(rng, [...three.map((x) => x[1]), odd[1]]).join(", ")}`,
+      ...mcq(rng, odd[0], three.map(([v, hi]) => ({ v, hi, m: "MISSED_PATTERN", r: `This one is one of the ${g.en}.` })), { correctHi: odd[1] }),
+      ...ex(`${three.map((x) => x[0]).join(", ")} are ${g.en}; ${odd[0]} is different because ${odd[2]}.`, `Name the group that three of them belong to, then check the fourth.`, `${three.map((x) => x[1]).join(", ")} ${g.hi} हैं; ${odd[1]} अलग है क्योंकि ${odd[3]}।`, `पहले तीनों का समूह पहचानें, फिर चौथे को जाँचें।`),
     };
   }, false),
 
