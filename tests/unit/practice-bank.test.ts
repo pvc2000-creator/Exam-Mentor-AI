@@ -28,6 +28,14 @@ describe("practice bank", () => {
     }
   });
 
+  it("never repeats the same question wording, and Hindi text is never a copy of the English", () => {
+    const seen = new Set<string>();
+    const qs = [...buildPracticeSet(MATHS_TOPICS, weights, 600, seen).questions, ...buildPracticeSet(REASONING_TOPICS, weights, 600, seen).questions];
+    const stems = qs.map((q) => q.stem.trim().toLowerCase().replace(/\s+/g, " "));
+    expect(new Set(stems).size).toBe(stems.length);
+    for (const q of qs) expect(q.stemHi).not.toBe(q.stem);
+  });
+
   it("every new template uses a topic from the exam config", () => {
     for (const t of [...MATHS_TEMPLATES, ...REASONING_TEMPLATES]) {
       expect(lookup.subjectOfTopic(t.topicId)).toBe(t.subjectId);

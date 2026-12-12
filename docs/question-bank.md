@@ -37,3 +37,14 @@ Fact questions and current affairs carry a review note asking the reviewer to co
 - Fact questions and current affairs: the Python generators and fact tables are kept in the project files
   (`exammentor-ai/generators/`): `python3 build_mp.py out.json`, `python3 build_gk.py out.json`,
   `python3 ca/build_ca.py ca out.json`.
+
+## Revision v2 (12 December 2026, after the reviewer's audit reports)
+
+Use the `-2026-12-12-v2` bank files and `approve-*-2026-12-12-v2.xlsx` sheets in project files; the change list is
+`question-review/audit-fixes-2026-12-12-v2.md`. Code changes in this repo:
+
+- Practice bank: no two questions share the same wording; odd-one-out number questions list their numbers and are
+  redrawn when another option stands out by parity; notation-only questions get a Hindi instruction.
+- Review sheet: Hindi-only questions (`language: "HI"`) appear under the Hindi columns with English left empty.
+- Exam config: two new MP GK subtopics, `gk-mp-districts` and `gk-mp-govt-schemes` (re-install the syllabus on the
+  database before importing the MP GK facts file).

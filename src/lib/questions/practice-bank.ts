@@ -76,7 +76,8 @@ function toQuestion(t: TemplateDef, v: ReturnType<TemplateDef["build"]>, seed: n
     skillKey: t.skillKey,
     language: "EN",
     stem: fixOrdinals(v.stem),
-    stemHi: v.stemHi,
+    // Pure-notation questions (e.g. "√49 + √225 = ?") had the same text in both languages; give Hindi its own instruction.
+    stemHi: v.stemHi && v.stemHi === v.stem ? `प्रश्न चिह्न (?) के स्थान पर सही विकल्प चुनिए: ${v.stem}` : v.stemHi,
     options: v.options,
     correctOption: v.correctOption,
     explanation: explanation ? fixOrdinals(explanation) : explanation,
@@ -124,8 +125,11 @@ class TopicStream {
         }
         const q = toQuestion(t, v, seed);
         const fp = questionFingerprint(q);
-        if (this.seen.has(fp)) continue;
+        // Also skip a question whose wording repeats an earlier one with different options.
+        const stemKey = "stem:" + q.stem.trim().toLowerCase().replace(/\s+/g, " ");
+        if (this.seen.has(fp) || this.seen.has(stemKey)) continue;
         this.seen.add(fp);
+        this.seen.add(stemKey);
         return q;
       }
       this.dead.add(t.id);
