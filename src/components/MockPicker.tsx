@@ -8,14 +8,14 @@ type MockType = StartMockOptions["type"];
 interface Subject { id: string; name: string; topics: Array<{ id: string; name: string }> }
 
 const TYPES: Array<{ type: MockType; label: string; help: string; count: number }> = [
-  { type: "ADAPTIVE_WEAKNESS", label: "Personalised weakness mock", help: "Built from your learning profile: weak topics, repeated errors, speed issues, and spaced revision.", count: 30 },
-  { type: "FULL_LENGTH", label: "Full-length simulation", help: "Exam pattern from the active configuration: 100 questions in 120 minutes, sections in order.", count: 100 },
-  { type: "SUBJECT", label: "Subject mock", help: "One section of the paper, weighted by topic.", count: 25 },
+  { type: "ADAPTIVE_WEAKNESS", label: "Practice test made for you", help: "Made from your own answers: more questions from weak topics and old mistakes, a few from strong topics so you don't forget them.", count: 30 },
+  { type: "FULL_LENGTH", label: "Full exam practice", help: "Just like the real exam: 100 questions in 120 minutes, subjects in the same order.", count: 100 },
+  { type: "SUBJECT", label: "Subject test", help: "Questions from one subject only.", count: 25 },
   { type: "TOPIC_PRACTICE", label: "Topic practice", help: "Questions on one topic. Best with instant feedback.", count: 10 },
-  { type: "SPEED_DRILL", label: "Speed and accuracy drill", help: "Less time per question than the exam, focused on topics where you are slow or rushed.", count: 15 },
-  { type: "REVISION", label: "Revision mock", help: "Topics you have learned, due for spaced revision or a retention check.", count: 20 },
-  { type: "MIXED", label: "Mixed-syllabus mock", help: "A cross-section of the whole syllabus.", count: 30 },
-  { type: "DIAGNOSTIC", label: "Diagnostic baseline", help: "Covers every topic in proportion to the syllabus. Use it at the start, or to re-baseline.", count: 30 },
+  { type: "SPEED_DRILL", label: "Speed practice", help: "Less time for each question than the real exam, from topics where you are slow or hurry too much.", count: 15 },
+  { type: "REVISION", label: "Revision test", help: "Topics you have already learned, asked again so you don't forget them.", count: 20 },
+  { type: "MIXED", label: "Test on all subjects", help: "A few questions from every part of the syllabus.", count: 30 },
+  { type: "DIAGNOSTIC", label: "Starting test", help: "Questions from every topic, to find out what you already know. Take it first, or again later to check your level.", count: 30 },
 ];
 
 export function MockPicker({ subjects, initialType = "ADAPTIVE_WEAKNESS", initialTopic, initialFeedback = "END_OF_SET", only }: { subjects: Subject[]; initialType?: MockType; initialTopic?: string; initialFeedback?: "IMMEDIATE" | "END_OF_SET"; only?: MockType[] }) {

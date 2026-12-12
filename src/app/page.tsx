@@ -20,7 +20,7 @@ export default async function Landing() {
             are slow and what you are starting to forget, then builds your next mock around exactly that.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link href="/register" className="btn-primary px-5 py-3 text-base">Start with a free diagnostic</Link>
+            <Link href="/register" className="btn-primary px-5 py-3 text-base">Start with a free test</Link>
             <Link href="/login" className="btn-secondary px-5 py-3 text-base">I already have an account</Link>
           </div>
         </div>

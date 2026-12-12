@@ -1,3 +1,4 @@
+import { testTitle } from "@/lib/labels";
 import Link from "next/link";
 import { requirePageUser } from "@/lib/server/auth";
 import { prisma } from "@/lib/server/db";
@@ -27,7 +28,7 @@ export default async function MocksPage({ searchParams }: { searchParams: Promis
       <Card title="Start a new test"><MockPicker subjects={subjects} /></Card>
       <Card title="History" subtitle={`${total} test${total === 1 ? "" : "s"}`}>
         {attempts.length === 0 ? (
-          <Empty title="No tests yet">Start with the diagnostic baseline or a personalised mock above.</Empty>
+          <Empty title="No tests yet">Start with the starting test or a practice test above.</Empty>
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
@@ -35,7 +36,7 @@ export default async function MocksPage({ searchParams }: { searchParams: Promis
               <tbody>
                 {attempts.map((a) => (
                   <tr key={a.id} className="border-t border-slate-100">
-                    <td className="py-2">{a.mockTest.title}<span className="ml-2 text-xs text-slate-400">seed {a.mockTest.seed}</span></td>
+                    <td className="py-2">{testTitle(a.mockTest)}</td>
                     <td>{MOCK_TYPE_LABEL[a.mockTest.type]}</td>
                     <td>{(a.submittedAt ?? a.startedAt).toISOString().slice(0, 10)}</td>
                     <td>{a.status === "IN_PROGRESS" ? <Badge tone="amber">In progress</Badge> : a.status === "AUTO_SUBMITTED" ? <Badge tone="purple">Auto-submitted</Badge> : <Badge tone="green">Submitted</Badge>}</td>

@@ -1,3 +1,4 @@
+import { testTitle } from "@/lib/labels";
 import { notFound, redirect } from "next/navigation";
 import { requirePageUser } from "@/lib/server/auth";
 import { prisma } from "@/lib/server/db";
@@ -42,7 +43,7 @@ export default async function ReviewAttempt({ params }: { params: Promise<{ id: 
   return (
     <MistakeReview
       attemptId={attempt.id}
-      title={attempt.mockTest.title}
+      title={testTitle(attempt.mockTest)}
       items={items}
       completed={!!attempt.reviewCompletedAt}
       defaultLanguage={user.preferredLanguage === "HI" ? "HI" : "EN"}

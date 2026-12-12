@@ -24,8 +24,8 @@ test("student A: baseline, results, profile and a personalised mock that targets
   await shot(page, "02-dashboard-new");
 
   // 2–4. Baseline: arithmetic answered wrong, every 7th question skipped, varied response times.
-  await page.getByRole("button", { name: "Take the diagnostic baseline" }).click();
-  const base = await answerAttempt(page, ({ topicId, position }) => ({ pick: position % 7 === 0 ? "skip" : ARITH(topicId) ? "wrong" : "correct", waitMs: position % 5 === 0 ? 1500 : 0 }), { screenshotAt: 4, name: "03-exam-interface", errorType: "Concept error", reviewShot: "03b-review-tag-mistake" });
+  await page.getByRole("button", { name: "Take the starting test" }).click();
+  const base = await answerAttempt(page, ({ topicId, position }) => ({ pick: position % 7 === 0 ? "skip" : ARITH(topicId) ? "wrong" : "correct", waitMs: position % 5 === 0 ? 1500 : 0 }), { screenshotAt: 4, name: "03-exam-interface", errorType: "Didn't know how to solve it", reviewShot: "03b-review-tag-mistake" });
   attemptA = base.attemptId;
 
   // 5. Results match the configured rules (+1 / 0 / 0).
@@ -86,11 +86,19 @@ test("student A: improving performance shifts the allocation away from arithmeti
   await answerAttempt(page, () => ({ pick: "correct" }));
   await page.goto(`/results/${(await db.attempt.findFirstOrThrow({ where: { userId: user.id }, orderBy: { startedAt: "desc" } })).id}`);
   await shot(page, "08-results-improved");
+  // The result summary stays short; details open from buttons, each with a way back.
+  await expect(page.getByText("Your biggest problem in this test").or(page.getByText(/No (wrong answers|mistakes)/)).first()).toBeVisible();
+  for (const title of ["Why did I lose marks?", "Marks in each subject", "Am I fast enough?", "See all questions and answers", "Am I improving?", "What should I do next?"]) {
+    await page.getByRole("link", { name: new RegExp(title.replace(/[?]/g, "\\?")) }).first().click();
+    await expect(page.getByRole("heading", { level: 1, name: new RegExp(title.replace(/[?]/g, "\\?")) })).toBeVisible();
+    await page.getByRole("link", { name: "← Back to my result" }).click();
+    await page.waitForURL(/\/results\/[^/]+$/);
+  }
   await page.goto("/review");
   await shot(page, "09-review");
   await page.goto("/errors");
   await expect(page.getByRole("heading", { name: "My error log" })).toBeVisible();
-  await expect(page.getByText("Concept error").first()).toBeVisible();
+  await expect(page.getByText("Didn't know how to solve it").first()).toBeVisible();
   await shot(page, "09b-error-log");
   const topic = (await db.studentSkillState.findFirstOrThrow({ where: { userId: user.id, level: "TOPIC", nodeId: { startsWith: "ar-" } }, orderBy: { attempts: "desc" } })).nodeId;
   await page.goto(`/syllabus/${topic}`);
@@ -100,7 +108,7 @@ test("student A: improving performance shifts the allocation away from arithmeti
 test("student B: independent profile, and no access to student A's data", async ({ page }) => {
   const before = (await topicStates(emailA)).rows.map((r) => ({ id: r.nodeId, s: r.masteryScore, n: r.attempts }));
   await register(page, "Synthetic Student B", emailB);
-  await page.getByRole("button", { name: "Take the diagnostic baseline" }).click();
+  await page.getByRole("button", { name: "Take the starting test" }).click();
   await answerAttempt(page, ({ topicId }) => ({ pick: GK(topicId) ? "wrong" : "correct" }));
   await page.goto("/dashboard");
   await page.getByRole("button", { name: "Next personalised mock" }).click();

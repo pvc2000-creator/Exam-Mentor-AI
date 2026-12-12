@@ -1,3 +1,4 @@
+import { testTitle } from "@/lib/labels";
 import Link from "next/link";
 import { requirePageUser } from "@/lib/server/auth";
 import { getDashboard } from "@/lib/server/queries";
@@ -26,18 +27,18 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const totalTopics = Object.values(d.stateCounts).reduce((s, x) => s + x, 0);
   return (
     <div className="space-y-6">
-      <PageHeader title={`Hello, ${user.name.split(" ")[0]}`} subtitle="Your private learning profile. Every number here comes only from your own answers." action={<StartMockButton type="ADAPTIVE_WEAKNESS" label={fresh ? "Start diagnostic" : "Next personalised mock"} diagnosticIfNew={fresh} />} />
+      <PageHeader title={`Hello, ${user.name.split(" ")[0]}`} subtitle="Your private learning profile. Every number here comes only from your own answers." action={<StartMockButton type="ADAPTIVE_WEAKNESS" label={fresh ? "Start my first test" : "Next personalised mock"} diagnosticIfNew={fresh} />} />
 
       {d.inProgress && (
         <div className="card flex flex-wrap items-center justify-between gap-3 border-brand-200 bg-brand-50">
-          <div><p className="font-semibold">You have an unfinished test: {d.inProgress.mockTest.title}</p><p className="muted">Your answers are saved. It will be submitted automatically when time runs out.</p></div>
+          <div><p className="font-semibold">You have an unfinished test: {testTitle(d.inProgress.mockTest)}</p><p className="muted">Your answers are saved. It will be submitted automatically when time runs out.</p></div>
           <Link className="btn-primary" href={`/attempt/${d.inProgress.id}`}>Resume</Link>
         </div>
       )}
 
       {pendingReview && (
         <div className="card flex flex-wrap items-center justify-between gap-3 border-red-200 bg-red-50">
-          <div><p className="font-semibold">Finish reviewing: {pendingReview.mockTest.title}</p><p className="muted">Mark why each wrong answer went wrong to unlock your result.</p></div>
+          <div><p className="font-semibold">Finish reviewing: {testTitle(pendingReview.mockTest)}</p><p className="muted">Mark why each wrong answer went wrong to unlock your result.</p></div>
           <Link className="btn-primary" href={`/results/${pendingReview.id}/review`}>Continue review</Link>
         </div>
       )}
@@ -49,9 +50,9 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
       )}
 
       {fresh ? (
-        <Card title={welcome ? "Welcome! Let's find your starting point" : "Start with a diagnostic"}>
-          <p className="text-sm text-slate-600">The diagnostic baseline is a 30-question test covering every topic in proportion to the syllabus. It takes about 36 minutes. After it, the mentor builds your learning profile and your first personalised mock.</p>
-          <div className="mt-4 flex flex-wrap gap-3"><StartMockButton type="DIAGNOSTIC" label="Take the diagnostic baseline" /><Link href="/practice" className="btn-secondary">Or practise one topic first</Link></div>
+        <Card title={welcome ? "Welcome! Let's find your starting point" : "Start with the starting test"}>
+          <p className="text-sm text-slate-600">This first test has 30 questions from every subject. It takes about 36 minutes. It shows what you already know, so the app can make practice tests just for you.</p>
+          <div className="mt-4 flex flex-wrap gap-3"><StartMockButton type="DIAGNOSTIC" label="Take the starting test" /><Link href="/practice" className="btn-secondary">Or practise one topic first</Link></div>
         </Card>
       ) : (
         <>
@@ -137,7 +138,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
               <ul className="divide-y divide-slate-100 text-sm">
                 {d.attempts.slice(0, 6).map((a) => (
                   <li key={a.id} className="flex items-center justify-between py-2">
-                    <div><Link href={`/results/${a.id}`} className="font-medium hover:underline">{a.title}</Link><p className="text-xs text-slate-500">{MOCK_TYPE_LABEL[a.type]} · {a.submittedAt?.toLocaleDateString("en-IN")}{a.status === "AUTO_SUBMITTED" ? " · auto-submitted" : ""}</p></div>
+                    <div><Link href={`/results/${a.id}`} className="font-medium hover:underline">{testTitle(a)}</Link><p className="text-xs text-slate-500">{MOCK_TYPE_LABEL[a.type]} · {a.submittedAt?.toLocaleDateString("en-IN")}{a.status === "AUTO_SUBMITTED" ? " · auto-submitted" : ""}</p></div>
                     <span className="font-semibold">{a.score}/{a.maxScore}</span>
                   </li>
                 ))}

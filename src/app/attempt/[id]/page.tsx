@@ -1,3 +1,4 @@
+import { testTitle } from "@/lib/labels";
 import { notFound, redirect } from "next/navigation";
 import { requirePageUser } from "@/lib/server/auth";
 import { prisma } from "@/lib/server/db";
@@ -48,7 +49,7 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
   return (
     <ExamRunner
       attemptId={attempt.id}
-      title={attempt.mockTest.title}
+      title={testTitle(attempt.mockTest)}
       deadline={attempt.deadlineAt.toISOString()}
       serverNow={new Date().toISOString()}
       feedbackMode={attempt.mockTest.feedbackMode}

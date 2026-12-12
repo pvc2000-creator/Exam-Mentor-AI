@@ -31,14 +31,14 @@ export const STATE_HELP: Record<MasteryStateT, string> = {
 };
 
 export const MOCK_TYPE_LABEL: Record<string, string> = {
-  FULL_LENGTH: "Full-length simulation",
-  SUBJECT: "Subject mock",
+  FULL_LENGTH: "Full exam practice",
+  SUBJECT: "Subject test",
   TOPIC_PRACTICE: "Topic practice",
-  ADAPTIVE_WEAKNESS: "Personalised weakness mock",
-  SPEED_DRILL: "Speed and accuracy drill",
-  REVISION: "Revision mock",
-  MIXED: "Mixed-syllabus mock",
-  DIAGNOSTIC: "Diagnostic baseline",
+  ADAPTIVE_WEAKNESS: "Practice test made for you",
+  SPEED_DRILL: "Speed practice",
+  REVISION: "Revision test",
+  MIXED: "Test on all subjects",
+  DIAGNOSTIC: "Starting test",
 };
 
 export const SLOT_LABEL: Record<string, string> = {
@@ -63,3 +63,25 @@ export function originLabel(origin: string, status: string) {
 
 export const pct = (x: number | null | undefined, digits = 0) => (x === null || x === undefined ? "–" : `${(x * 100).toFixed(digits)}%`);
 export const secs = (ms: number | null | undefined) => (ms === null || ms === undefined ? "–" : `${Math.round(ms / 1000)} s`);
+
+/** Old stored test names, shown with today's plain names (titles are saved when a test is built). */
+const OLD_TEST_TITLES: Record<string, string[]> = {
+  FULL_LENGTH: ["Full-length exam simulation"],
+  SUBJECT: ["Subject mock"],
+  ADAPTIVE_WEAKNESS: ["Personalised weakness mock"],
+  SPEED_DRILL: ["Speed and accuracy drill"],
+  REVISION: ["Revision mock"],
+  MIXED: ["Mixed-syllabus mock"],
+  DIAGNOSTIC: ["Diagnostic baseline test", "Diagnostic baseline"],
+};
+
+export function testTitle(m: { type?: string; title: string }) {
+  for (const [type, olds] of Object.entries(OLD_TEST_TITLES)) {
+    if (m.type && m.type !== type) continue;
+    for (const old of olds) if (m.title.startsWith(old)) return MOCK_TYPE_LABEL[type] + m.title.slice(old.length);
+  }
+  return m.title;
+}
+
+/** "1 question", "3 questions". */
+export const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
