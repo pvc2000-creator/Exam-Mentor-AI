@@ -62,6 +62,19 @@ function visibleContent(q: QuestionInput, optionCount: number) {
     return o.textHi && o.textHi !== o.text ? `${o.text}\n${o.textHi}` : o.text;
   };
   const correct = q.options.find((o) => o.key === q.correctOption);
+  // A Hindi-only question keeps its text in `stem`; show it under Hindi and leave English empty
+  // so the English columns never repeat Hindi text.
+  const hindiOnly = q.language === "HI" && (!q.stemHi || q.stemHi === q.stem);
+  if (hindiOnly) {
+    return {
+      "Question (English)": "",
+      "Question (Hindi)": q.stem,
+      ...Object.fromEntries(Array.from({ length: optionCount }, (_, i) => [`Option ${"ABCDEF"[i]}`, q.options[i]?.text ?? ""])),
+      "Correct answer": correct ? `${correct.key}) ${correct.text}` : q.correctOption,
+      "Explanation (English)": "",
+      "Explanation (Hindi)": q.explanation ?? "",
+    } as Record<string, string>;
+  }
   return {
     "Question (English)": q.stem,
     "Question (Hindi)": q.stemHi ?? "",

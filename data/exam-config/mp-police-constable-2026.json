@@ -57,7 +57,9 @@
           "conceptNote": "Madhya Pradesh was formed on 1 November 1956 with Bhopal as its capital. Learn its rivers (Narmada rises at Amarkantak), national parks (Kanha, Bandhavgarh, Pench), UNESCO sites (Khajuraho, Sanchi, Bhimbetka), tribes (Gond, Bhil, Baiga) and folk culture.",
           "subtopics": [
             { "id": "gk-mp-geography", "name": "MP Geography and Rivers", "nameHi": "मध्यप्रदेश का भूगोल एवं नदियाँ" },
-            { "id": "gk-mp-history-culture", "name": "MP History, Heritage and Culture", "nameHi": "मध्यप्रदेश का इतिहास, धरोहर एवं संस्कृति" }
+            { "id": "gk-mp-history-culture", "name": "MP History, Heritage and Culture", "nameHi": "मध्यप्रदेश का इतिहास, धरोहर एवं संस्कृति" },
+            { "id": "gk-mp-districts", "name": "MP Districts, Divisions and Borders", "nameHi": "मध्यप्रदेश के जिले, संभाग एवं सीमाएँ" },
+            { "id": "gk-mp-govt-schemes", "name": "MP Government, Schemes, Awards and Institutions", "nameHi": "मध्यप्रदेश शासन, योजनाएँ, सम्मान एवं संस्थान" }
           ] },
         { "id": "gk-static", "name": "Static GK, Sports and Awards", "nameHi": "स्थैतिक सामान्य ज्ञान, खेल एवं पुरस्कार", "weight": 3.57,
           "conceptNote": "Books and authors, national symbols, sports terms, international organisations and their headquarters. Learn in pairs (book–author, organisation–headquarters).",
