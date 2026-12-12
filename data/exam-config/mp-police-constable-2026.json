@@ -2,7 +2,7 @@
   "examCode": "MP_POLICE_CONSTABLE",
   "examName": "Madhya Pradesh Police Constable (GD) Recruitment Test",
   "examNameHi": "मध्यप्रदेश पुलिस आरक्षक (जीडी) भर्ती परीक्षा",
-  "version": "2026.1",
+  "version": "2026.2",
   "cycle": "PCRT-GD 2026",
   "conductingBody": "Madhya Pradesh Employees Selection Board (MPESB), Bhopal",
   "verification": "SECONDARY_CONSISTENT",
@@ -24,70 +24,96 @@
     { "subjectId": "mental-ability", "name": "Intelligence and Mental Aptitude", "nameHi": "बुद्धि एवं मानसिक क्षमता", "questions": 30, "marks": 30 },
     { "subjectId": "science-arithmetic", "name": "Science and Simple Arithmetic", "nameHi": "विज्ञान एवं सरल अंकगणित", "questions": 30, "marks": 30 }
   ],
-  "topicWeightsNote": "Official documents give only section totals. Topic weights inside a section are a project assumption used to spread coverage; they are not an official distribution and should be replaced by previous-year paper analysis when verified papers are imported.",
+  "topicWeightsNote": "Official documents give only section totals. Topic weights are the average number of questions per paper in 14 real MP Police Constable papers (MPPEB 2022 and 2023 official answer-key papers, and the 2025 papers), counted on 2026-12-12. The 2025 papers follow the same three sections (General Knowledge and Reasoning 40, Intelligence and Mental Aptitude 30, Science and Simple Arithmetic 30). Weights are relative inside each section.",
   "syllabus": [
     {
       "id": "gk-reasoning",
       "name": "General Knowledge and Logical Reasoning",
       "nameHi": "सामान्य ज्ञान एवं तार्किक ज्ञान",
       "topics": [
-        { "id": "gk-history", "name": "Indian History and Freedom Movement", "nameHi": "भारतीय इतिहास एवं स्वतंत्रता आंदोलन", "weight": 4,
+        { "id": "gk-history", "name": "Indian History and Freedom Movement", "nameHi": "भारतीय इतिहास एवं स्वतंत्रता आंदोलन", "weight": 3.0,
           "conceptNote": "Focus on landmark events, dynasties and leaders: Indus Valley, Mauryas and Guptas, the Delhi Sultanate and Mughals, the 1857 revolt, and the national movement (INC 1885, Non-Cooperation 1920, Civil Disobedience 1930, Quit India 1942). Learn the year, the leader and the outcome together.",
           "subtopics": [
             { "id": "gk-history-ancient", "name": "Ancient India", "nameHi": "प्राचीन भारत" },
             { "id": "gk-history-medieval", "name": "Medieval India", "nameHi": "मध्यकालीन भारत" },
             { "id": "gk-history-modern", "name": "Modern India and Freedom Struggle", "nameHi": "आधुनिक भारत एवं स्वतंत्रता संग्राम" }
           ] },
-        { "id": "gk-geography", "name": "Indian Geography", "nameHi": "भारत का भूगोल", "weight": 3,
+        { "id": "gk-geography", "name": "Indian Geography", "nameHi": "भारत का भूगोल", "weight": 1.71,
           "conceptNote": "Know the major rivers and where they rise, the states and capitals, mountain ranges, soils and the main crops. Rivers that flow west into the Arabian Sea (Narmada, Tapti) are a frequent trap.",
           "subtopics": [
             { "id": "gk-geo-physical", "name": "Physical Geography of India", "nameHi": "भारत का भौतिक भूगोल" },
             { "id": "gk-geo-states", "name": "States, Capitals and Rivers", "nameHi": "राज्य, राजधानियाँ एवं नदियाँ" }
           ] },
-        { "id": "gk-polity", "name": "Indian Constitution and Polity", "nameHi": "भारतीय संविधान एवं राजव्यवस्था", "weight": 3,
+        { "id": "gk-polity", "name": "Indian Constitution and Polity", "nameHi": "भारतीय संविधान एवं राजव्यवस्था", "weight": 1.14,
           "conceptNote": "Remember key articles (Art. 21 life and liberty, Art. 32 constitutional remedies, Art. 356 President's rule), the structure of Parliament (Lok Sabha, Rajya Sabha), who appoints whom, and fundamental rights versus directive principles.",
           "subtopics": [
             { "id": "gk-polity-constitution", "name": "Constitution and Fundamental Rights", "nameHi": "संविधान एवं मौलिक अधिकार" },
             { "id": "gk-polity-parliament", "name": "Parliament and Government", "nameHi": "संसद एवं सरकार" }
           ] },
-        { "id": "gk-economy", "name": "Indian Economy", "nameHi": "भारतीय अर्थव्यवस्था", "weight": 2,
+        { "id": "gk-economy", "name": "Indian Economy", "nameHi": "भारतीय अर्थव्यवस्था", "weight": 2.29,
           "conceptNote": "Know what RBI, NITI Aayog and GST are, the meaning of GDP and inflation, and major welfare schemes. Definitions are tested more than numbers.",
           "subtopics": [ { "id": "gk-economy-basics", "name": "Economic Institutions and Concepts", "nameHi": "आर्थिक संस्थाएँ एवं अवधारणाएँ" } ] },
-        { "id": "gk-mp", "name": "Madhya Pradesh General Knowledge", "nameHi": "मध्यप्रदेश सामान्य ज्ञान", "weight": 5,
+        { "id": "gk-mp", "name": "Madhya Pradesh General Knowledge", "nameHi": "मध्यप्रदेश सामान्य ज्ञान", "weight": 7.57,
           "conceptNote": "Madhya Pradesh was formed on 1 November 1956 with Bhopal as its capital. Learn its rivers (Narmada rises at Amarkantak), national parks (Kanha, Bandhavgarh, Pench), UNESCO sites (Khajuraho, Sanchi, Bhimbetka), tribes (Gond, Bhil, Baiga) and folk culture.",
           "subtopics": [
             { "id": "gk-mp-geography", "name": "MP Geography and Rivers", "nameHi": "मध्यप्रदेश का भूगोल एवं नदियाँ" },
             { "id": "gk-mp-history-culture", "name": "MP History, Heritage and Culture", "nameHi": "मध्यप्रदेश का इतिहास, धरोहर एवं संस्कृति" }
           ] },
-        { "id": "gk-static", "name": "Static GK, Sports and Awards", "nameHi": "स्थैतिक सामान्य ज्ञान, खेल एवं पुरस्कार", "weight": 3,
+        { "id": "gk-static", "name": "Static GK, Sports and Awards", "nameHi": "स्थैतिक सामान्य ज्ञान, खेल एवं पुरस्कार", "weight": 3.57,
           "conceptNote": "Books and authors, national symbols, sports terms, international organisations and their headquarters. Learn in pairs (book–author, organisation–headquarters).",
           "subtopics": [
             { "id": "gk-static-books", "name": "Books, Authors and National Symbols", "nameHi": "पुस्तकें, लेखक एवं राष्ट्रीय प्रतीक" },
             { "id": "gk-static-world", "name": "Sports, Organisations and the World", "nameHi": "खेल, संगठन एवं विश्व" }
           ] },
-        { "id": "gk-computer", "name": "Basic Computer Knowledge", "nameHi": "कंप्यूटर का मूलभूत ज्ञान", "weight": 2,
+        { "id": "gk-computer", "name": "Basic Computer Knowledge", "nameHi": "कंप्यूटर का मूलभूत ज्ञान", "weight": 0.1,
           "conceptNote": "Know input and output devices, memory types (RAM is volatile, ROM is not), units (1 KB = 1024 bytes), common shortcuts and basic internet terms.",
           "subtopics": [ { "id": "gk-computer-basics", "name": "Hardware, Software and Internet", "nameHi": "हार्डवेयर, सॉफ्टवेयर एवं इंटरनेट" } ] },
-        { "id": "rsn-coding", "name": "Coding–Decoding", "nameHi": "कोडिंग–डिकोडिंग", "weight": 4,
+        { "id": "rsn-coding", "name": "Coding–Decoding", "nameHi": "कोडिंग–डिकोडिंग", "weight": 3.64,
           "conceptNote": "Write the alphabet with positions (A=1 … Z=26). Find the rule from the example (shift each letter by +n, reverse, or position sums) and apply exactly the same rule to the new word. Check the rule on every letter, not just the first.",
           "subtopics": [
             { "id": "rsn-coding-letter-shift", "name": "Letter Shift Coding", "nameHi": "अक्षर विस्थापन कोडिंग" },
             { "id": "rsn-coding-number", "name": "Letter-to-Number Coding", "nameHi": "अक्षर-संख्या कोडिंग" }
           ] },
-        { "id": "rsn-series", "name": "Alphabet Series", "nameHi": "अक्षर श्रृंखला", "weight": 3,
+        { "id": "rsn-series", "name": "Alphabet Series", "nameHi": "अक्षर श्रृंखला", "weight": 2.29,
           "conceptNote": "Convert letters to positions, find the gap pattern (constant, increasing, alternating), then convert back. Remember that the alphabet wraps after Z only if the question says so.",
           "subtopics": [ { "id": "rsn-series-letter", "name": "Letter Series", "nameHi": "अक्षर श्रृंखला" } ] },
-        { "id": "rsn-blood", "name": "Blood Relations", "nameHi": "रक्त संबंध", "weight": 3,
+        { "id": "rsn-blood", "name": "Blood Relations", "nameHi": "रक्त संबंध", "weight": 1.86,
           "conceptNote": "Draw a family tree: generations vertically, spouses horizontally, + for male and − for female. Resolve the statement one relation at a time from the end.",
           "subtopics": [ { "id": "rsn-blood-basic", "name": "Family Relation Statements", "nameHi": "पारिवारिक संबंध कथन" } ] },
-        { "id": "rsn-direction", "name": "Direction Sense", "nameHi": "दिशा ज्ञान", "weight": 4,
+        { "id": "rsn-direction", "name": "Direction Sense", "nameHi": "दिशा ज्ञान", "weight": 1.64,
           "conceptNote": "Draw the path with north up. Right turn from North faces East; left turn from North faces West. Final distance from the start uses Pythagoras when the net movement is along two axes.",
           "subtopics": [ { "id": "rsn-direction-distance", "name": "Direction and Distance", "nameHi": "दिशा एवं दूरी" } ] },
-        { "id": "rsn-analogy", "name": "Analogy and Classification", "nameHi": "सादृश्यता एवं वर्गीकरण", "weight": 4,
+        { "id": "rsn-analogy", "name": "Analogy and Classification", "nameHi": "सादृश्यता एवं वर्गीकरण", "weight": 5.36,
           "conceptNote": "State the relationship of the first pair in a sentence (\"a pen is used to write\"), then test each option with the same sentence. For odd-one-out, find the property shared by three options.",
           "subtopics": [
             { "id": "rsn-analogy-number", "name": "Number Analogy", "nameHi": "संख्या सादृश्यता" },
             { "id": "rsn-classification", "name": "Odd One Out", "nameHi": "विषम को चुनें" }
+          ] },
+        { "id": "gk-current", "name": "Current Affairs", "nameHi": "समसामयिकी", "weight": 1.14,
+          "conceptNote": "Recent national and MP news: schemes, awards, sports events, appointments and important days from the last 12 months before the exam. Read one monthly summary and note names with dates.",
+          "subtopics": [
+            { "id": "gk-current-national", "name": "National news", "nameHi": "राष्ट्रीय समाचार" },
+            { "id": "gk-current-mp", "name": "Madhya Pradesh news", "nameHi": "मध्य प्रदेश समाचार" }
+          ] },
+        { "id": "rsn-venn", "name": "Venn Diagrams", "nameHi": "वेन आरेख", "weight": 1.57,
+          "conceptNote": "Draw circles for each group. If one group is fully inside another (dog, animal), draw one circle inside the other. If two groups only share some members (doctor, woman), draw overlapping circles. If they share none (cat, chair), draw separate circles.",
+          "subtopics": [
+            { "id": "rsn-venn-basic", "name": "Venn diagram relations", "nameHi": "वेन आरेख संबंध" }
+          ] },
+        { "id": "rsn-syllogism", "name": "Syllogism", "nameHi": "न्याय निगमन (सिलोजिज़्म)", "weight": 3.36,
+          "conceptNote": "Draw the smallest possible picture that fits the statements. A conclusion follows only if it is true in every possible picture. 'Some A are B' also means 'Some B are A'. 'All A are B' does not mean 'All B are A'.",
+          "subtopics": [
+            { "id": "rsn-syllogism-basic", "name": "Statements and conclusions", "nameHi": "कथन एवं निष्कर्ष" }
+          ] },
+        { "id": "rsn-alphabet", "name": "Alphabet Test", "nameHi": "वर्णमाला परीक्षण", "weight": 0.86,
+          "conceptNote": "Remember letter positions with EJOTY: E=5, J=10, O=15, T=20, Y=25. Opposite letter: the two positions add up to 27 (A-Z, B-Y). Count carefully when the question says 'from the left' or 'from the right'.",
+          "subtopics": [
+            { "id": "rsn-alphabet-position", "name": "Letter positions", "nameHi": "अक्षरों की स्थिति" }
+          ] },
+        { "id": "rsn-inequality", "name": "Inequality", "nameHi": "असमानता", "weight": 0.29,
+          "conceptNote": "Join the statements into one chain through the common letter. A conclusion is true only if every sign on the path points the same way. A mix of > and < on the path means no conclusion.",
+          "subtopics": [
+            { "id": "rsn-inequality-basic", "name": "Coded and direct inequality", "nameHi": "असमानता" }
           ] }
       ]
     },
@@ -96,33 +122,68 @@
       "name": "Intelligence and Mental Aptitude",
       "nameHi": "बुद्धि एवं मानसिक क्षमता",
       "topics": [
-        { "id": "ma-number-series", "name": "Number Series", "nameHi": "संख्या श्रृंखला", "weight": 6,
+        { "id": "ma-number-series", "name": "Number Series", "nameHi": "संख्या श्रृंखला", "weight": 1.86,
           "conceptNote": "Look at the differences between terms first, then the second differences, then ratios. Common patterns: constant difference, increasing difference, ×n, squares and cubes, and alternating patterns.",
           "subtopics": [
             { "id": "ma-series-difference", "name": "Difference-based Series", "nameHi": "अंतर आधारित श्रृंखला" },
             { "id": "ma-series-multiplicative", "name": "Multiplicative and Square Series", "nameHi": "गुणात्मक एवं वर्ग श्रृंखला" }
           ] },
-        { "id": "ma-number-system", "name": "Number System, LCM and HCF", "nameHi": "संख्या पद्धति, ल.स. एवं म.स.", "weight": 5,
+        { "id": "ma-number-system", "name": "Number System, LCM and HCF", "nameHi": "संख्या पद्धति, ल.स. एवं म.स.", "weight": 2.43,
           "conceptNote": "HCF is the largest number dividing all given numbers; LCM is the smallest number divisible by all of them. For two numbers, HCF × LCM = product. Use prime factorisation: HCF takes the lowest powers, LCM the highest.",
           "subtopics": [
             { "id": "ma-lcm-hcf", "name": "LCM and HCF", "nameHi": "ल.स. एवं म.स." },
             { "id": "ma-divisibility", "name": "Divisibility and Remainders", "nameHi": "विभाज्यता एवं शेषफल" }
           ] },
-        { "id": "ma-simplification", "name": "Simplification (BODMAS)", "nameHi": "सरलीकरण (BODMAS)", "weight": 6,
+        { "id": "ma-simplification", "name": "Simplification (BODMAS)", "nameHi": "सरलीकरण (BODMAS)", "weight": 3.86,
           "conceptNote": "Apply BODMAS strictly: Brackets, Orders, Division and Multiplication left to right, then Addition and Subtraction left to right. Most errors come from adding before multiplying.",
           "subtopics": [ { "id": "ma-bodmas", "name": "Order of Operations", "nameHi": "संक्रियाओं का क्रम" } ] },
-        { "id": "ma-ranking", "name": "Order and Ranking", "nameHi": "क्रम एवं रैंकिंग", "weight": 4,
+        { "id": "ma-ranking", "name": "Order and Ranking", "nameHi": "क्रम एवं रैंकिंग", "weight": 2.43,
           "conceptNote": "Total = position from top + position from bottom − 1. Position from the other end = total − position + 1.",
           "subtopics": [ { "id": "ma-ranking-position", "name": "Position in a Row", "nameHi": "पंक्ति में स्थान" } ] },
-        { "id": "ma-calendar-clock", "name": "Calendar and Clock", "nameHi": "कैलेंडर एवं घड़ी", "weight": 4,
+        { "id": "ma-calendar-clock", "name": "Calendar and Clock", "nameHi": "कैलेंडर एवं घड़ी", "weight": 2.36,
           "conceptNote": "Clock: angle = |30H − 5.5M| degrees. Calendar: an ordinary year shifts the weekday by 1, a leap year by 2; count odd days modulo 7.",
           "subtopics": [
             { "id": "ma-clock-angle", "name": "Clock Angles", "nameHi": "घड़ी के कोण" },
             { "id": "ma-calendar-days", "name": "Day of the Week", "nameHi": "सप्ताह का दिन" }
           ] },
-        { "id": "ma-ages", "name": "Problems on Ages", "nameHi": "आयु संबंधी प्रश्न", "weight": 5,
+        { "id": "ma-ages", "name": "Problems on Ages", "nameHi": "आयु संबंधी प्रश्न", "weight": 1.43,
           "conceptNote": "Let the present ages be variables, then move every statement to the same time point. The difference between two people's ages never changes.",
-          "subtopics": [ { "id": "ma-ages-linear", "name": "Age Equations", "nameHi": "आयु समीकरण" } ] }
+          "subtopics": [ { "id": "ma-ages-linear", "name": "Age Equations", "nameHi": "आयु समीकरण" } ] },
+        { "id": "rsn-nonverbal", "name": "Picture Reasoning (Non-verbal)", "nameHi": "चित्र आधारित तर्क", "weight": 5.14,
+          "conceptNote": "Mirror image: left and right swap, top and bottom stay. Water image: top and bottom swap. Paper folding: unfold step by step in reverse. Counting figures: count small shapes first, then shapes made of two, three and more parts.",
+          "subtopics": [
+            { "id": "rsn-nonverbal-figures", "name": "Figures, mirror images and paper folding", "nameHi": "आकृतियाँ, दर्पण प्रतिबिंब, कागज़ मोड़ना" }
+          ] },
+        { "id": "rsn-puzzle", "name": "Seating and Puzzles", "nameHi": "बैठक व्यवस्था एवं पहेली", "weight": 1.5,
+          "conceptNote": "Draw the seats first, then place the sure facts, then try the 'either-or' cases one by one. In a circle facing the centre, your right is anticlockwise.",
+          "subtopics": [
+            { "id": "rsn-puzzle-seating", "name": "Seating arrangement", "nameHi": "बैठक व्यवस्था" }
+          ] },
+        { "id": "rsn-statement", "name": "Statement and Assumptions", "nameHi": "कथन एवं धारणा", "weight": 1.36,
+          "conceptNote": "Use only what the statement says, not your own general knowledge. An assumption is something the speaker must believe for the statement to make sense. Strong arguments are directly about the issue.",
+          "subtopics": [
+            { "id": "rsn-statement-basic", "name": "Statements, assumptions, arguments", "nameHi": "कथन, धारणा, तर्क" }
+          ] },
+        { "id": "ma-signs", "name": "Mathematical Operations (Sign Change)", "nameHi": "गणितीय संक्रियाएँ (चिह्न परिवर्तन)", "weight": 1.29,
+          "conceptNote": "First replace every sign as the question says, write the new expression, then solve with BODMAS. Most mistakes happen from solving before replacing all signs.",
+          "subtopics": [
+            { "id": "ma-signs-replace", "name": "Sign replacement", "nameHi": "चिह्न बदलना" }
+          ] },
+        { "id": "ma-emotional", "name": "Emotional and Social Intelligence", "nameHi": "भावनात्मक एवं सामाजिक बुद्धिमत्ता", "weight": 2.14,
+          "conceptNote": "Pick the answer that is calm, polite, honest, helps others and follows rules. Avoid answers that show anger, ignoring the problem or blaming others.",
+          "subtopics": [
+            { "id": "ma-emotional-situations", "name": "Situations and behaviour", "nameHi": "स्थितियाँ एवं व्यवहार" }
+          ] },
+        { "id": "ma-decision", "name": "Decision Making", "nameHi": "निर्णय क्षमता", "weight": 0.71,
+          "conceptNote": "Choose the action that solves the problem in the right order: safety first, then duty, then informing the proper authority. Avoid extreme or careless actions.",
+          "subtopics": [
+            { "id": "ma-decision-situations", "name": "Situation-based decisions", "nameHi": "स्थिति आधारित निर्णय" }
+          ] },
+        { "id": "ma-sentence", "name": "Sentence Arrangement and Word Meaning", "nameHi": "वाक्य क्रम एवं शब्द ज्ञान", "weight": 0.43,
+          "conceptNote": "Find the opening sentence (it introduces the topic and does not start with 'he', 'this' or 'but'), then link sentences by repeated words and time order.",
+          "subtopics": [
+            { "id": "ma-sentence-order", "name": "Sentence order", "nameHi": "वाक्य क्रम" }
+          ] }
       ]
     },
     {
@@ -130,54 +191,74 @@
       "name": "Science and Simple Arithmetic",
       "nameHi": "विज्ञान एवं सरल अंकगणित",
       "topics": [
-        { "id": "sci-physics", "name": "Physics in Everyday Life", "nameHi": "दैनिक जीवन में भौतिकी", "weight": 3,
+        { "id": "sci-physics", "name": "Physics in Everyday Life", "nameHi": "दैनिक जीवन में भौतिकी", "weight": 3.5,
           "conceptNote": "Know SI units (force: newton, work and energy: joule, power: watt, current: ampere), Newton's laws, speed of light and sound, reflection and refraction, and simple electric circuits.",
           "subtopics": [
             { "id": "sci-physics-units", "name": "Units and Measurement", "nameHi": "मात्रक एवं मापन" },
             { "id": "sci-physics-phenomena", "name": "Motion, Light, Sound and Electricity", "nameHi": "गति, प्रकाश, ध्वनि एवं विद्युत" }
           ] },
-        { "id": "sci-chemistry", "name": "Chemistry in Everyday Life", "nameHi": "दैनिक जीवन में रसायन", "weight": 3,
+        { "id": "sci-chemistry", "name": "Chemistry in Everyday Life", "nameHi": "दैनिक जीवन में रसायन", "weight": 4.07,
           "conceptNote": "Know common chemical formulas (water H2O, common salt NaCl, baking soda NaHCO3), acids and bases (pH below 7 is acidic), metals and non-metals, and everyday reactions such as rusting.",
           "subtopics": [ { "id": "sci-chem-basics", "name": "Elements, Compounds, Acids and Bases", "nameHi": "तत्व, यौगिक, अम्ल एवं क्षार" } ] },
-        { "id": "sci-biology", "name": "Biology, Health and Environment", "nameHi": "जीवविज्ञान, स्वास्थ्य एवं पर्यावरण", "weight": 4,
+        { "id": "sci-biology", "name": "Biology, Health and Environment", "nameHi": "जीवविज्ञान, स्वास्थ्य एवं पर्यावरण", "weight": 7.07,
           "conceptNote": "Know the human organ systems, vitamins and the diseases caused by their deficiency (vitamin C – scurvy, vitamin D – rickets), photosynthesis, and basic ecology (food chains, pollution).",
           "subtopics": [
             { "id": "sci-bio-human", "name": "Human Body and Nutrition", "nameHi": "मानव शरीर एवं पोषण" },
             { "id": "sci-bio-plants-env", "name": "Plants and Environment", "nameHi": "पौधे एवं पर्यावरण" }
           ] },
-        { "id": "ar-percentage", "name": "Percentage", "nameHi": "प्रतिशत", "weight": 3,
+        { "id": "ar-percentage", "name": "Percentage", "nameHi": "प्रतिशत", "weight": 1.43,
           "conceptNote": "x% of N = N × x / 100. Percentage change = (change ÷ original) × 100. Successive changes of a% and b% give a net change of a + b + ab/100 percent, not a + b.",
           "subtopics": [
             { "id": "ar-percentage-basic", "name": "Percentage of a Quantity", "nameHi": "किसी राशि का प्रतिशत" },
             { "id": "ar-percentage-change", "name": "Percentage Change", "nameHi": "प्रतिशत परिवर्तन" }
           ] },
-        { "id": "ar-profit-loss", "name": "Profit and Loss", "nameHi": "लाभ एवं हानि", "weight": 3,
+        { "id": "ar-profit-loss", "name": "Profit and Loss", "nameHi": "लाभ एवं हानि", "weight": 1.14,
           "conceptNote": "Profit % and loss % are always calculated on the cost price, not the selling price. SP = CP × (100 + P%) / 100. Discount is calculated on the marked price.",
           "subtopics": [ { "id": "ar-profit-loss-basic", "name": "Cost Price, Selling Price and Discount", "nameHi": "क्रय मूल्य, विक्रय मूल्य एवं छूट" } ] },
-        { "id": "ar-ratio", "name": "Ratio and Proportion", "nameHi": "अनुपात एवं समानुपात", "weight": 2,
+        { "id": "ar-ratio", "name": "Ratio and Proportion", "nameHi": "अनुपात एवं समानुपात", "weight": 1.86,
           "conceptNote": "To divide N in the ratio a : b, the parts are N × a/(a+b) and N × b/(a+b). Add the ratio parts first, then multiply.",
           "subtopics": [ { "id": "ar-ratio-division", "name": "Dividing in a Ratio", "nameHi": "अनुपात में विभाजन" } ] },
-        { "id": "ar-average", "name": "Average", "nameHi": "औसत", "weight": 2,
+        { "id": "ar-average", "name": "Average", "nameHi": "औसत", "weight": 2.07,
           "conceptNote": "Average = sum ÷ count. When one value is added or removed, find the new sum first: new sum = old average × old count ± value.",
           "subtopics": [ { "id": "ar-average-basic", "name": "Mean of Quantities", "nameHi": "राशियों का माध्य" } ] },
-        { "id": "ar-interest", "name": "Simple and Compound Interest", "nameHi": "साधारण एवं चक्रवृद्धि ब्याज", "weight": 3,
+        { "id": "ar-interest", "name": "Simple and Compound Interest", "nameHi": "साधारण एवं चक्रवृद्धि ब्याज", "weight": 1.29,
           "conceptNote": "Simple interest = P × R × T / 100. Compound amount = P × (1 + R/100)^T. Compound interest = amount − principal. Over 2 years, CI − SI = P × (R/100)².",
           "subtopics": [
             { "id": "ar-interest-simple", "name": "Simple Interest", "nameHi": "साधारण ब्याज" },
             { "id": "ar-interest-compound", "name": "Compound Interest", "nameHi": "चक्रवृद्धि ब्याज" }
           ] },
-        { "id": "ar-time-work", "name": "Time and Work", "nameHi": "समय एवं कार्य", "weight": 3,
+        { "id": "ar-time-work", "name": "Time and Work", "nameHi": "समय एवं कार्य", "weight": 1.64,
           "conceptNote": "If A finishes a job in a days, A does 1/a of it per day. Working together, rates add: 1/a + 1/b. Time together = ab / (a + b).",
           "subtopics": [ { "id": "ar-time-work-combined", "name": "Combined Work", "nameHi": "संयुक्त कार्य" } ] },
-        { "id": "ar-speed", "name": "Time, Speed and Distance", "nameHi": "समय, चाल एवं दूरी", "weight": 3,
+        { "id": "ar-speed", "name": "Time, Speed and Distance", "nameHi": "समय, चाल एवं दूरी", "weight": 1.71,
           "conceptNote": "Distance = speed × time. Convert km/h to m/s by multiplying by 5/18. Average speed for equal distances is 2xy/(x + y), not the simple average.",
           "subtopics": [
             { "id": "ar-speed-basic", "name": "Speed, Time and Distance", "nameHi": "चाल, समय एवं दूरी" },
             { "id": "ar-speed-average", "name": "Average Speed", "nameHi": "औसत चाल" }
           ] },
-        { "id": "ar-mensuration", "name": "Mensuration", "nameHi": "क्षेत्रमिति", "weight": 1,
+        { "id": "ar-mensuration", "name": "Mensuration", "nameHi": "क्षेत्रमिति", "weight": 4.14,
           "conceptNote": "Rectangle area = l × b and perimeter = 2(l + b). Circle area = πr² and circumference = 2πr. Use π = 22/7 when the radius is a multiple of 7.",
-          "subtopics": [ { "id": "ar-mensuration-2d", "name": "Area and Perimeter", "nameHi": "क्षेत्रफल एवं परिमाप" } ] }
+          "subtopics": [ { "id": "ar-mensuration-2d", "name": "Area and Perimeter", "nameHi": "क्षेत्रफल एवं परिमाप" } ] },
+        { "id": "ar-probability", "name": "Probability", "nameHi": "प्रायिकता", "weight": 0.5,
+          "conceptNote": "Probability = favourable cases ÷ total cases. A coin has 2 outcomes, a die 6, a pack of cards 52 (26 red, 4 of each rank). The answer is always between 0 and 1.",
+          "subtopics": [
+            { "id": "ar-probability-basic", "name": "Coins, dice and cards", "nameHi": "सिक्के, पासे, ताश" }
+          ] },
+        { "id": "ar-data", "name": "Data Interpretation", "nameHi": "आँकड़ों का विश्लेषण", "weight": 0.93,
+          "conceptNote": "Read the table or chart heading and units first. Use rough values to drop wrong options, then calculate only what is needed.",
+          "subtopics": [
+            { "id": "ar-data-tables", "name": "Tables and charts", "nameHi": "तालिका एवं चार्ट" }
+          ] },
+        { "id": "ar-trigonometry", "name": "Basic Trigonometry and Geometry", "nameHi": "मूल त्रिकोणमिति एवं ज्यामिति", "weight": 0.29,
+          "conceptNote": "Learn sin, cos, tan for 0°, 30°, 45°, 60°, 90°. sin²θ + cos²θ = 1. Angles of a triangle add to 180°.",
+          "subtopics": [
+            { "id": "ar-trigonometry-basic", "name": "Trigonometric values", "nameHi": "त्रिकोणमितीय मान" }
+          ] },
+        { "id": "sci-general", "name": "General Science", "nameHi": "सामान्य विज्ञान", "weight": 0.1,
+          "conceptNote": "Mixed science facts that do not fit one subject: scientists and inventions, units and instruments.",
+          "subtopics": [
+            { "id": "sci-general-mixed", "name": "Mixed science facts", "nameHi": "मिश्रित विज्ञान" }
+          ] }
       ]
     }
   ],

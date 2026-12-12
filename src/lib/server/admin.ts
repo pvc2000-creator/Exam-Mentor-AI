@@ -163,6 +163,7 @@ export async function paperAnalysis() {
   });
   const reliability =
     verified.length === 0 ? "No verified previous-year papers are loaded, so topic weights come from the syllabus configuration only."
+    : total === 0 ? `${verified.length} verified paper(s) are listed, but none of their questions are loaded yet, so topic weights come from the syllabus configuration only.`
     : verified.length < 3 ? `Only ${verified.length} verified paper(s); treat observed shares as indicative, not as a trend.`
     : `${verified.length} verified papers.`;
   return { papers: papers.map((p) => ({ id: p.id, title: p.title, year: p.year, isVerified: p.isVerified, questionCount: p.questionCount })), verifiedCount: verified.length, totalQuestions: total, difficulty: diffTotals, topics, reliability };

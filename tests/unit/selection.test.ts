@@ -38,6 +38,16 @@ describe("selectQuestions", () => {
     expect(r.selected.filter((s) => s.slotCategory === "FALLBACK")).toHaveLength(3);
   });
 
+  it("fills a topic that has no questions at all from its own section, not another one", () => {
+    const mixed: CandidateQuestion[] = [
+      ...pool.filter((q) => q.topicId === "t1").map((q) => ({ ...q, subjectId: "own" })),
+      ...pool.filter((q) => q.topicId === "t2").map((q) => ({ ...q, subjectId: "other" })),
+    ];
+    const r = selectQuestions({ slots: [{ topicId: "empty", count: 5, category: "COVERAGE", reason: "r" }], pool: mixed, exposure: new Map(), wrongSkills: new Set(), topicStates: new Map(), policy: DEFAULT_POLICY, seed: 2, now, topicSubject: new Map([["empty", "own"], ["t1", "own"], ["t2", "other"]]) });
+    expect(r.selected).toHaveLength(5);
+    expect(r.selected.every((s) => s.topicId === "t1")).toBe(true);
+  });
+
   it("uses easier questions for weak topics", () => {
     expect(difficultyQuota(10, DEFAULT_POLICY.difficultyTargets.WEAK)).toEqual({ EASY: 6, MEDIUM: 4, HARD: 0 });
     const r = selectQuestions({ slots: [{ topicId: "t1", count: 4, category: "REMEDIATION", reason: "r" }], pool, exposure: new Map(), wrongSkills: new Set(), topicStates: new Map([["t1", "WEAK"]]), policy: DEFAULT_POLICY, seed: 9, now });

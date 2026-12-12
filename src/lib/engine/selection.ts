@@ -37,6 +37,8 @@ export interface SelectionInput {
   seed: number;
   now: Date;
   diagnostic?: boolean;
+  /** Subject of every topic in the exam, so a topic with no eligible questions still gets fillers from its own section. */
+  topicSubject?: Map<string, string>;
 }
 
 export interface SelectedQuestion {
@@ -139,7 +141,7 @@ export function selectQuestions(input: SelectionInput): { selected: SelectedQues
       });
     }
     // Fill the gap from the same subject, never from ineligible questions.
-    const subjectId = cands[0]?.subjectId ?? input.pool.find((p) => p.topicId === slot.topicId)?.subjectId;
+    const subjectId = cands[0]?.subjectId ?? input.topicSubject?.get(slot.topicId) ?? input.pool.find((p) => p.topicId === slot.topicId)?.subjectId;
     for (let k = filled; k < slot.count; k++) {
       const alt = take(input.pool.filter((p) => !subjectId || p.subjectId === subjectId), null, "COVERAGE");
       if (!alt) break;

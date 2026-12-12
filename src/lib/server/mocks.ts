@@ -144,6 +144,7 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
     slots, pool: retestIds.size ? pool.filter((q) => !retestIds.has(q.id)) : pool, exposure, wrongSkills, policy, seed, now,
     topicStates: new Map([...profiles.entries()].map(([k, v]) => [k, v.state])),
     diagnostic: type === "DIAGNOSTIC",
+    topicSubject: new Map(cfg.syllabus.flatMap((s) => s.topics.map((t) => [t.id, s.id] as [string, string]))),
   });
   const shortages = picked.shortages;
   const selected = [

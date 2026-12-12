@@ -91,7 +91,9 @@ describe("admin import and review", () => {
     expect(q.totals.VERIFIED).toBeGreaterThan(0);
     expect(q.byOrigin.some((r) => r.origin === "OFFICIAL_PREVIOUS_YEAR")).toBe(false);
     const p = await paperAnalysis();
-    expect(p.verifiedCount).toBe(0);
-    expect(p.reliability).toMatch(/No verified previous-year papers/);
+    // Paper records are seeded, but no past-paper questions are loaded in tests.
+    expect(p.verifiedCount).toBeGreaterThan(0);
+    expect(p.totalQuestions).toBe(0);
+    expect(p.reliability).toMatch(/none of their questions are loaded yet/);
   });
 });
