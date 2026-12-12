@@ -30,7 +30,24 @@ export default async function MocksPage({ searchParams }: { searchParams: Promis
         {attempts.length === 0 ? (
           <Empty title="No tests yet">Start with the starting test or a practice test above.</Empty>
         ) : (
-          <div className="overflow-x-auto">
+          <>
+          <ul className="divide-y divide-slate-100 text-sm sm:hidden">
+            {attempts.map((a) => (
+              <li key={a.id}>
+                <Link href={a.status === "IN_PROGRESS" ? `/attempt/${a.id}` : `/results/${a.id}`} className="flex items-center justify-between gap-3 py-3">
+                  <span className="min-w-0">
+                    <span className="block font-medium text-slate-900">{testTitle(a.mockTest)}</span>
+                    <span className="block text-xs text-slate-500">{(a.submittedAt ?? a.startedAt).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}</span>
+                  </span>
+                  <span className="shrink-0 text-right">
+                    {a.status === "IN_PROGRESS" ? <Badge tone="amber">In progress</Badge> : <span className="block font-semibold">{a.score ?? 0}/{a.maxScore ?? a.mockTest.questionCount}</span>}
+                    <span className="block text-xs text-brand-600 underline">{a.status === "IN_PROGRESS" ? "Resume" : "Results"}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="hidden overflow-x-auto sm:block">
             <table className="w-full text-sm">
               <thead className="text-left text-slate-500"><tr><th className="py-2">Test</th><th>Type</th><th>Date</th><th>Status</th><th className="text-right">Score</th><th /></tr></thead>
               <tbody>
@@ -47,6 +64,7 @@ export default async function MocksPage({ searchParams }: { searchParams: Promis
               </tbody>
             </table>
           </div>
+          </>
         )}
         {pages > 1 && (
           <nav className="mt-4 flex gap-3 text-sm" aria-label="Pagination">

@@ -119,7 +119,7 @@ export function MistakeReview(props: Props) {
           <div className="h-2 rounded-full bg-red-500" style={{ width: `${wrong.length ? (tagged / wrong.length) * 100 : 100}%` }} />
         </div>
         <p className="mt-1 text-xs text-slate-500">Error types marked: {tagged} of {wrong.length}</p>
-        <div className="mt-3 flex flex-wrap gap-1.5" aria-label="Questions">
+        <div className="-mx-1 mt-3 flex gap-1.5 overflow-x-auto px-1 py-1 sm:flex-wrap sm:overflow-visible" aria-label="Questions">
           {items.map((x, i) => (
             <button
               key={x.responseId}
@@ -129,7 +129,7 @@ export function MistakeReview(props: Props) {
               aria-current={i === idx}
               title={i > firstBlocked ? "Mark the earlier wrong answers first" : undefined}
               className={clsx(
-                "h-8 w-8 rounded text-xs font-semibold",
+                "h-10 w-10 shrink-0 rounded text-sm font-semibold sm:h-8 sm:w-8 sm:text-xs",
                 x.isCorrect === true && "bg-emerald-100 text-emerald-800",
                 x.isCorrect === false && (x.errorType ? "bg-red-200 text-red-900" : "bg-red-500 text-white"),
                 x.isCorrect === null && "bg-slate-100 text-slate-600",
@@ -190,7 +190,7 @@ export function MistakeReview(props: Props) {
                     disabled={busy}
                     onClick={() => tag(t)}
                     aria-pressed={on}
-                    className={clsx("rounded-lg border p-2.5 text-left text-sm transition", on ? "border-red-500 bg-red-50 ring-1 ring-red-500" : "border-slate-200 hover:border-slate-400")}
+                    className={clsx("min-h-12 rounded-lg border p-2.5 text-left text-sm transition", on ? "border-red-500 bg-red-50 ring-1 ring-red-500" : "border-slate-200 hover:border-slate-400")}
                   >
                     <span className="block font-medium">{hi ? info.labelHi : info.label}</span>
                     <span className="block text-xs text-slate-500">{info.hint}</span>
@@ -201,7 +201,7 @@ export function MistakeReview(props: Props) {
             <label className="mt-3 block text-xs text-slate-600">
               Note for yourself (optional)
               <input
-                className="mt-1 w-full rounded-md border border-slate-300 px-2 py-1.5 text-sm"
+                className="mt-1 w-full rounded-md border border-slate-300 px-2 py-1.5 text-base sm:text-sm"
                 maxLength={300}
                 value={note}
                 onChange={(e) => setNote(e.target.value)}
@@ -216,7 +216,7 @@ export function MistakeReview(props: Props) {
 
         {error && <p role="alert" className="rounded bg-red-50 p-2 text-sm text-red-700">{error}</p>}
 
-        <div className="flex items-center justify-between gap-2 border-t border-slate-100 pt-3">
+        <div className="flex items-center justify-between gap-2 border-t border-slate-100 bg-white pt-3 max-sm:sticky max-sm:bottom-0 max-sm:-mx-4 max-sm:px-4 max-sm:pb-[max(0.75rem,env(safe-area-inset-bottom))]">
           <button type="button" className="btn-secondary" onClick={() => go(idx - 1)} disabled={idx === 0 || busy}>Previous</button>
           {isLast ? (
             <button type="button" className="btn-primary" onClick={finish} disabled={busy || firstBlocked < items.length}>

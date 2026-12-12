@@ -59,6 +59,7 @@ export function ExamRunner(props: Props) {
   const [lang, setLang] = useState<"EN" | "HI">(props.defaultLanguage);
   const [saveState, setSaveState] = useState<SaveState>("idle");
   const [confirming, setConfirming] = useState(false);
+  const [showNav, setShowNav] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [feedback, setFeedback] = useState<Record<string, Feedback>>({});
   const [error, setError] = useState<string | null>(null);
@@ -205,7 +206,16 @@ export function ExamRunner(props: Props) {
       setSubmitting(true);
       const { total } = commitTime();
       enqueue(qs[idx].mtqId, { timeSpentMs: total });
-      await flush();
+      // A save may already be on its way (common on slow phone data): wait for it, then send what is left,
+      // so the last answers are stored before the test is marked.
+      for (let i = 0; i < 300 && flushing.current; i++) await new Promise((r) => setTimeout(r, 100));
+      const saved = await flush();
+      if (!saved && pending.current.size && !auto) {
+        submitted.current = false;
+        setSubmitting(false);
+        setError("Your last answers could not be saved. Check your internet and press Submit again.");
+        return;
+      }
       const res = await fetch(`/api/attempts/${props.attemptId}/submit`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ auto }) });
       if (!res.ok && res.status !== 409) {
         submitted.current = false;
@@ -236,7 +246,8 @@ export function ExamRunner(props: Props) {
   // Keyboard shortcuts.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (confirming || (e.target as HTMLElement)?.tagName === "INPUT") return;
+      if (e.key === "Escape") setShowNav(false);
+      if (confirming || showNav || (e.target as HTMLElement)?.tagName === "INPUT") return;
       const k = e.key.toUpperCase();
       const map: Record<string, number> = { "1": 0, "2": 1, "3": 2, "4": 3, A: 0, B: 1, C: 2, D: 3 };
       if (k in map && q.options[map[k]]) select(q.options[map[k]].key);
@@ -255,46 +266,85 @@ export function ExamRunner(props: Props) {
   const low = remaining < 5 * 60_000;
   const text = (en: string, hi?: string | null) => (lang === "HI" && hi ? hi : en);
 
+  const langToggle = (
+    <div role="group" aria-label="Question language" className="flex shrink-0 overflow-hidden rounded-lg border border-slate-300 text-xs">
+      {(["EN", "HI"] as const).map((l) => (
+        <button key={l} type="button" onClick={() => setLang(l)} aria-pressed={lang === l} className={clsx("px-2.5 py-1.5 max-sm:min-h-9", lang === l ? "bg-slate-800 text-white" : "bg-white")}>
+          {l === "EN" ? "English" : "हिन्दी"}
+        </button>
+      ))}
+    </div>
+  );
+
+  const navigator = (
+    <>
+      <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-8 lg:grid-cols-6">
+        {qs.map((x, i) => (
+          <button
+            key={x.mtqId}
+            type="button"
+            onClick={() => {
+              go(i);
+              setShowNav(false);
+            }}
+            aria-label={`Question ${x.position}${x.selectedOption ? ", answered" : ", not answered"}${x.markedForReview ? ", marked for review" : ""}`}
+            aria-current={i === idx}
+            className={clsx(
+              "relative h-10 rounded text-sm font-semibold sm:h-8 sm:text-xs",
+              x.selectedOption ? "bg-emerald-500 text-white" : x.visited ? "border-2 border-red-400 bg-white text-red-700" : "bg-slate-100 text-slate-600",
+              i === idx && "ring-2 ring-brand-600 ring-offset-1",
+            )}
+          >
+            {x.position}
+            {x.markedForReview && <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full bg-violet-500" aria-hidden />}
+          </button>
+        ))}
+      </div>
+      <ul className="mt-4 grid grid-cols-2 gap-1 text-xs text-slate-600 lg:grid-cols-1">
+        <li><span className="mr-2 inline-block h-3 w-3 rounded bg-emerald-500 align-middle" />Answered ({answered})</li>
+        <li><span className="mr-2 inline-block h-3 w-3 rounded border-2 border-red-400 align-middle" />Seen, not answered</li>
+        <li><span className="mr-2 inline-block h-3 w-3 rounded bg-slate-100 align-middle" />Not visited</li>
+        <li><span className="mr-2 inline-block h-3 w-3 rounded-full bg-violet-500 align-middle" />Marked for review ({marked})</li>
+      </ul>
+    </>
+  );
+
   return (
-    <div className="-mx-4 -my-8 min-h-[80vh] bg-slate-50 px-4 py-6">
+    <div className="-mx-4 -my-5 min-h-[80vh] bg-slate-50 px-2 pb-28 pt-2 sm:-my-8 sm:px-4 sm:py-6">
       <div className="mx-auto max-w-6xl">
-        <div className="sticky top-0 z-10 mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-sm">
-          <div>
-            <h1 className="font-semibold">{props.title}</h1>
-            <p className="text-xs text-slate-500">
-              {answered}/{qs.length} answered · marking +{props.marking.correct}
-              {props.marking.incorrect ? ` / ${props.marking.incorrect}` : ", no negative marking"} ·{" "}
-              <span aria-live="polite">{saveState === "saving" ? "Saving…" : saveState === "retrying" ? "Connection problem, retrying…" : saveState === "saved" ? "All answers saved" : ""}</span>
+        <div className="sticky top-0 z-10 mb-3 flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 shadow-sm sm:mb-4 sm:gap-3 sm:px-4 sm:py-3">
+          <div className="min-w-0 flex-1">
+            <h1 className="truncate text-sm font-semibold sm:text-base">{props.title}</h1>
+            <p className="truncate text-xs text-slate-500">
+              {answered}/{qs.length} answered
+              <span className="hidden sm:inline">
+                {" "}· marking +{props.marking.correct}
+                {props.marking.incorrect ? ` / ${props.marking.incorrect}` : ", no negative marking"}
+              </span>{" "}
+              · <span aria-live="polite">{saveState === "saving" ? "Saving…" : saveState === "retrying" ? "No internet, retrying…" : saveState === "saved" ? "Saved" : ""}</span>
             </p>
           </div>
-          <div className="flex items-center gap-3">
-            <div role="group" aria-label="Question language" className="flex overflow-hidden rounded-lg border border-slate-300 text-xs">
-              {(["EN", "HI"] as const).map((l) => (
-                <button key={l} type="button" onClick={() => setLang(l)} aria-pressed={lang === l} className={clsx("px-2.5 py-1.5", lang === l ? "bg-slate-800 text-white" : "bg-white")}>
-                  {l === "EN" ? "English" : "हिन्दी"}
-                </button>
-              ))}
-            </div>
-            <div className={clsx("rounded-lg px-3 py-1.5 font-mono text-lg font-bold tabular-nums", low ? "bg-red-100 text-red-700" : "bg-slate-100")} aria-label="Time remaining" role="timer">
-              {fmtClock(remaining)}
-            </div>
-            <button className="btn-primary" type="button" onClick={() => setConfirming(true)} disabled={submitting}>
-              Submit
-            </button>
+          <div className="hidden sm:block">{langToggle}</div>
+          <div className={clsx("shrink-0 rounded-lg px-2 py-1 font-mono text-base font-bold tabular-nums sm:px-3 sm:py-1.5 sm:text-lg", low ? "bg-red-100 text-red-700" : "bg-slate-100")} aria-label="Time remaining" role="timer">
+            {fmtClock(remaining)}
           </div>
+          <button className="btn-primary shrink-0 px-3 sm:px-4" type="button" onClick={() => setConfirming(true)} disabled={submitting}>
+            Submit
+          </button>
         </div>
 
         {error && <p role="alert" className="mb-4 rounded-md bg-red-50 p-3 text-sm text-red-700">{error}</p>}
 
         <div className="grid gap-4 lg:grid-cols-[1fr_280px]">
           <article className="card" aria-labelledby="q-stem">
-            <div className="mb-3 flex flex-wrap items-center gap-2 text-xs text-slate-500">
+            <div className="mb-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
               <span className="font-semibold text-slate-700">Question {q.position} of {qs.length}</span>
-              <span>·</span>
-              <span>{q.subject}</span>
+              <span className="hidden sm:inline">·</span>
+              <span className="hidden sm:inline">{q.subject}</span>
               <span>·</span>
               <span>{q.topic}</span>
-              <span className={clsx("ml-auto rounded-full px-2 py-0.5", q.sourceTone === "amber" ? "bg-amber-100 text-amber-800" : "bg-slate-100 text-slate-600")}>{q.sourceLabel}</span>
+              <span className={clsx("rounded-full px-2 py-0.5 sm:ml-auto", q.sourceTone === "amber" ? "bg-amber-100 text-amber-800" : "bg-slate-100 text-slate-600")}>{q.sourceLabel}</span>
+              <span className="ml-auto sm:hidden">{langToggle}</span>
             </div>
             <p id="q-stem" className="whitespace-pre-line text-lg leading-relaxed">{text(q.stem, q.stemHi)}</p>
             {lang === "HI" && !q.stemHi && <p className="mt-1 text-xs text-amber-700">Hindi text is not available for this question yet.</p>}
@@ -305,8 +355,8 @@ export function ExamRunner(props: Props) {
                 const isRight = fb && fb.correctOption === o.key;
                 const isWrong = fb && chosen && !fb.isCorrect;
                 return (
-                  <label key={o.key} className={clsx("flex cursor-pointer items-start gap-3 rounded-lg border p-3 transition", chosen ? "border-brand-500 bg-brand-50" : "border-slate-200 hover:bg-slate-50", isRight && "border-emerald-500 bg-emerald-50", isWrong && "border-red-500 bg-red-50")}>
-                    <input type="radio" name={`q-${q.mtqId}`} className="mt-1" checked={chosen} onChange={() => select(o.key)} onClick={() => chosen && select(o.key)} />
+                  <label key={o.key} className={clsx("flex min-h-12 cursor-pointer items-start gap-3 rounded-lg border p-3 text-base transition", chosen ? "border-brand-500 bg-brand-50" : "border-slate-200 hover:bg-slate-50", isRight && "border-emerald-500 bg-emerald-50", isWrong && "border-red-500 bg-red-50")}>
+                    <input type="radio" name={`q-${q.mtqId}`} className="mt-1 h-4 w-4 shrink-0" checked={chosen} onChange={() => select(o.key)} onClick={() => chosen && select(o.key)} />
                     <span><span className="font-semibold">{o.key}.</span> {text(o.text, o.textHi)}</span>
                   </label>
                 );
@@ -322,15 +372,19 @@ export function ExamRunner(props: Props) {
             )}
 
             <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-4">
-              <span className="text-xs text-slate-500">How sure are you? (optional)</span>
+              <span className="w-full text-xs text-slate-500 sm:w-auto">How sure are you? (optional)</span>
               {[[3, "Sure"], [2, "Unsure"], [1, "Guessing"]].map(([v, l]) => (
-                <button key={v} type="button" onClick={() => setConfidence(v as number)} aria-pressed={q.selfConfidence === v} className={clsx("rounded-full border px-2.5 py-0.5 text-xs", q.selfConfidence === v ? "border-slate-800 bg-slate-800 text-white" : "border-slate-300")}>
+                <button key={v} type="button" onClick={() => setConfidence(v as number)} aria-pressed={q.selfConfidence === v} className={clsx("rounded-full border px-3 py-1.5 text-sm sm:px-2.5 sm:py-0.5 sm:text-xs", q.selfConfidence === v ? "border-slate-800 bg-slate-800 text-white" : "border-slate-300")}>
                   {l}
                 </button>
               ))}
             </div>
 
-            <div className="mt-4 flex flex-wrap gap-2">
+            {props.feedbackMode === "IMMEDIATE" && !fb && !q.feedbackShown && (
+              <button type="button" className="btn-secondary mt-4 w-full sm:hidden" onClick={checkAnswer} disabled={!q.selectedOption}>Check answer</button>
+            )}
+
+            <div className="mt-4 hidden flex-wrap gap-2 sm:flex">
               <button type="button" className="btn-secondary" onClick={() => go(idx - 1)} disabled={idx === 0}>← Previous</button>
               <button type="button" className={clsx("btn-secondary", q.markedForReview && "border-violet-400 bg-violet-50")} onClick={toggleMark} aria-pressed={q.markedForReview}>
                 {q.markedForReview ? "Marked for review" : "Mark for review"}
@@ -342,39 +396,44 @@ export function ExamRunner(props: Props) {
                 {idx === qs.length - 1 ? "Finish" : "Save & next →"}
               </button>
             </div>
-            <p className="mt-3 text-xs text-slate-400">Shortcuts: A–D or 1–4 to answer, N / P to move, M to mark.</p>
+            <p className="mt-3 hidden text-xs text-slate-400 sm:block">Shortcuts: A–D or 1–4 to answer, N / P to move, M to mark.</p>
           </article>
 
-          <aside className="card h-fit" aria-label="Question navigator">
+          <aside className="card hidden h-fit sm:block" aria-label="Question navigator">
             <h2 className="mb-3 text-sm font-semibold">Questions</h2>
-            <div className="grid grid-cols-8 gap-1.5 lg:grid-cols-6">
-              {qs.map((x, i) => (
-                <button
-                  key={x.mtqId}
-                  type="button"
-                  onClick={() => go(i)}
-                  aria-label={`Question ${x.position}${x.selectedOption ? ", answered" : ", not answered"}${x.markedForReview ? ", marked for review" : ""}`}
-                  aria-current={i === idx}
-                  className={clsx(
-                    "relative h-8 rounded text-xs font-semibold",
-                    x.selectedOption ? "bg-emerald-500 text-white" : x.visited ? "border-2 border-red-400 bg-white text-red-700" : "bg-slate-100 text-slate-600",
-                    i === idx && "ring-2 ring-brand-600 ring-offset-1",
-                  )}
-                >
-                  {x.position}
-                  {x.markedForReview && <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full bg-violet-500" aria-hidden />}
-                </button>
-              ))}
-            </div>
-            <ul className="mt-4 space-y-1 text-xs text-slate-600">
-              <li><span className="mr-2 inline-block h-3 w-3 rounded bg-emerald-500 align-middle" />Answered ({answered})</li>
-              <li><span className="mr-2 inline-block h-3 w-3 rounded border-2 border-red-400 align-middle" />Seen, not answered</li>
-              <li><span className="mr-2 inline-block h-3 w-3 rounded bg-slate-100 align-middle" />Not visited</li>
-              <li><span className="mr-2 inline-block h-3 w-3 rounded-full bg-violet-500 align-middle" />Marked for review ({marked})</li>
-            </ul>
+            {navigator}
           </aside>
         </div>
       </div>
+
+      {/* Phone: the buttons stay at the bottom of the screen, where the thumb is, so no scrolling is needed. */}
+      <div className="fixed inset-x-0 bottom-0 z-20 border-t border-slate-200 bg-white px-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 shadow-[0_-2px_8px_rgba(15,23,42,0.06)] sm:hidden">
+        <div className="mx-auto flex max-w-md items-stretch gap-1.5">
+          <button type="button" className="btn-secondary min-h-12 px-3" onClick={() => go(idx - 1)} disabled={idx === 0} aria-label="Previous question">←</button>
+          <button type="button" className="btn-secondary min-h-12 flex-col gap-0 px-2 text-xs leading-tight" onClick={() => setShowNav(true)} aria-haspopup="dialog">
+            <span className="text-sm">{q.position}/{qs.length}</span>
+            <span className="font-normal text-slate-500">All Qs</span>
+          </button>
+          <button type="button" className={clsx("btn-secondary min-h-12 px-2 text-xs", q.markedForReview && "border-violet-400 bg-violet-50 text-violet-800")} onClick={toggleMark} aria-pressed={q.markedForReview}>
+            {q.markedForReview ? "Marked ✓" : "Mark"}
+          </button>
+          <button type="button" className="btn-primary min-h-12 flex-1 text-base" onClick={() => (idx === qs.length - 1 ? setConfirming(true) : go(idx + 1))}>
+            {idx === qs.length - 1 ? "Finish" : "Save & next →"}
+          </button>
+        </div>
+      </div>
+
+      {showNav && (
+        <div className="fixed inset-0 z-40 flex items-end bg-slate-900/40 sm:hidden" role="dialog" aria-modal="true" aria-labelledby="nav-title" onClick={() => setShowNav(false)}>
+          <div className="max-h-[85dvh] w-full overflow-y-auto rounded-t-2xl bg-white p-4 pb-[max(1rem,env(safe-area-inset-bottom))]" onClick={(e) => e.stopPropagation()}>
+            <div className="mb-3 flex items-center justify-between">
+              <h2 id="nav-title" className="font-semibold">All questions</h2>
+              <button type="button" className="btn-secondary px-3" onClick={() => setShowNav(false)} autoFocus>Close</button>
+            </div>
+            {navigator}
+          </div>
+        </div>
+      )}
 
       {confirming && (
         <div className="fixed inset-0 z-50 grid place-items-center bg-slate-900/40 p-4" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
@@ -387,7 +446,7 @@ export function ExamRunner(props: Props) {
               <li>Time left: <strong>{fmtClock(remaining)}</strong></li>
             </ul>
             {unanswered > 0 && props.marking.incorrect === 0 && <p className="mt-3 rounded bg-amber-50 p-2 text-xs text-amber-800">There is no negative marking in this exam pattern, so an unanswered question can only cost you marks.</p>}
-            <div className="mt-5 flex justify-end gap-2">
+            <div className="mt-5 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
               <button type="button" className="btn-secondary" onClick={() => setConfirming(false)} autoFocus>Keep working</button>
               <button type="button" className="btn-primary" onClick={() => submit(false)} disabled={submitting}>{submitting ? "Submitting…" : "Submit now"}</button>
             </div>
