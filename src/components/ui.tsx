@@ -1,14 +1,17 @@
 import clsx from "clsx";
 import type { ReactNode } from "react";
 
-export function Card({ title, children, className, action, subtitle }: { title?: ReactNode; subtitle?: ReactNode; children: ReactNode; className?: string; action?: ReactNode }) {
+export function Card({ title, children, className, action, subtitle, icon, id }: { title?: ReactNode; subtitle?: ReactNode; children: ReactNode; className?: string; action?: ReactNode; icon?: ReactNode; id?: string }) {
   return (
-    <section className={clsx("card", className)}>
+    <section id={id} className={clsx("card animate-rise", className)}>
       {(title || action) && (
-        <div className="mb-4 flex items-start justify-between gap-3">
-          <div>
-            {title && <h2 className="h2">{title}</h2>}
-            {subtitle && <p className="muted mt-0.5">{subtitle}</p>}
+        <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
+          <div className="flex min-w-0 items-start gap-3">
+            {icon && <span aria-hidden className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600">{icon}</span>}
+            <div className="min-w-0">
+              {title && <h2 className="h2">{title}</h2>}
+              {subtitle && <p className="muted mt-0.5">{subtitle}</p>}
+            </div>
           </div>
           {action}
         </div>
@@ -37,9 +40,9 @@ export function Badge({ children, tone = "gray", title }: { children: ReactNode;
 
 export function Stat({ label, value, hint }: { label: string; value: ReactNode; hint?: ReactNode }) {
   return (
-    <div className="card p-4">
-      <div className="text-xs font-medium uppercase tracking-wide text-slate-500">{label}</div>
-      <div className="mt-1 text-2xl font-bold text-slate-900">{value}</div>
+    <div className="rounded-2xl border border-slate-200/70 bg-white p-4 shadow-soft">
+      <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{label}</div>
+      <div className="mt-1 text-2xl font-bold text-slate-900 sm:text-3xl">{value}</div>
       {hint && <div className="mt-1 text-xs text-slate-500">{hint}</div>}
     </div>
   );
@@ -57,7 +60,7 @@ export function Progress({ value, tone = "blue", label }: { value: number; tone?
 
 export function Empty({ title, children }: { title: string; children?: ReactNode }) {
   return (
-    <div className="rounded-xl border border-dashed border-slate-300 bg-white p-8 text-center">
+    <div className="rounded-2xl border border-dashed border-slate-300 bg-white/70 p-8 text-center">
       <p className="font-medium text-slate-800">{title}</p>
       {children && <div className="muted mt-2">{children}</div>}
     </div>
@@ -66,12 +69,27 @@ export function Empty({ title, children }: { title: string; children?: ReactNode
 
 export function PageHeader({ title, subtitle, action }: { title: string; subtitle?: ReactNode; action?: ReactNode }) {
   return (
-    <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+    <div className="mb-6 flex animate-rise flex-wrap items-end justify-between gap-3">
       <div>
         <h1 className="h1">{title}</h1>
         {subtitle && <p className="muted mt-1 max-w-3xl">{subtitle}</p>}
       </div>
       {action}
     </div>
+  );
+}
+
+/** Small circle showing a percentage. */
+export function ScoreRing({ value, size = 44 }: { value: number; size?: number }) {
+  const v = Math.max(0, Math.min(100, value));
+  const color = v >= 75 ? "#10b981" : v >= 60 ? "#6366f1" : v >= 40 ? "#f59e0b" : "#ef4444";
+  return (
+    <span
+      aria-hidden
+      className="grid shrink-0 place-items-center rounded-full"
+      style={{ width: size, height: size, background: `conic-gradient(${color} ${v * 3.6}deg, #e2e8f0 0deg)` }}
+    >
+      <span className="grid place-items-center rounded-full bg-white text-[11px] font-bold text-slate-700" style={{ width: size - 8, height: size - 8 }}>{v}%</span>
+    </span>
   );
 }

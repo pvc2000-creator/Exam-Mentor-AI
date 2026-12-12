@@ -3,6 +3,7 @@
  * register → baseline → mixed answers with varied times → results → profile changes → personalised
  * mock targets weaknesses → improving mocks shift the allocation → a second student stays independent.
  */
+import { RESULT_SECTIONS } from "../../src/components/ResultParts";
 import { expect, test } from "@playwright/test";
 import { answerAttempt, db, latestMock, register, shot, topicStates } from "./helpers";
 
@@ -42,7 +43,7 @@ test("student A: baseline, results, profile and a personalised mock that targets
   const { user, rows } = await topicStates(emailA);
   expect(rows.length).toBeGreaterThan(10);
   await page.goto("/dashboard");
-  await expect(page.getByText("Recommended next")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "What to do next" })).toBeVisible();
   await shot(page, "05-dashboard-after-baseline");
   await page.goto("/syllabus");
   await shot(page, "06-syllabus");
@@ -86,11 +87,19 @@ test("student A: improving performance shifts the allocation away from arithmeti
   await answerAttempt(page, () => ({ pick: "correct" }));
   await page.goto(`/results/${(await db.attempt.findFirstOrThrow({ where: { userId: user.id }, orderBy: { startedAt: "desc" } })).id}`);
   await shot(page, "08-results-improved");
-  // The result summary stays short; details open from buttons, each with a way back.
-  await expect(page.getByText("Your biggest problem in this test").or(page.getByText(/No (wrong answers|mistakes)/)).first()).toBeVisible();
-  for (const title of ["Why did I lose marks?", "Marks in each subject", "Am I fast enough?", "See all questions and answers", "Am I improving?", "What should I do next?"]) {
-    await page.getByRole("link", { name: new RegExp(title.replace(/[?]/g, "\\?")) }).first().click();
-    await expect(page.getByRole("heading", { level: 1, name: new RegExp(title.replace(/[?]/g, "\\?")) })).toBeVisible();
+  // The result page shows marks, accuracy and percentile, then the error log, to-do list and topics, and ends
+  // with the two next-step choices. Detail pages open from links, each with a way back.
+  await expect(page.getByText("Accuracy").first()).toBeVisible();
+  await expect(page.getByText("Percentile").first()).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Why you lost marks" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Start personalised mock" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Prepare first" })).toBeVisible();
+  const resultUrl = page.url();
+  for (const s of RESULT_SECTIONS) {
+    const link = page.locator(`main a[href$="/${s.slug}"]`).first();
+    if (await link.count()) await link.click();
+    else await page.goto(`${resultUrl}/${s.slug}`);
+    await expect(page.getByRole("heading", { level: 1, name: new RegExp(s.title.replace(/[?]/g, "\\?")) })).toBeVisible();
     await page.getByRole("link", { name: "← Back to my result" }).click();
     await page.waitForURL(/\/results\/[^/]+$/);
   }

@@ -12,6 +12,12 @@ const KEYS: OptionKey[] = ["A", "B", "C", "D", "E", "F"];
 export const SYNTHETIC_SOURCE_ID = "exammentor-synthetic";
 export const AUTHORED_SOURCE_ID = "exammentor-authored";
 
+/** Source records the bank's questions point at. Seeding and the review importer upsert these. */
+export const BANK_SOURCES = [
+  { id: SYNTHETIC_SOURCE_ID, title: "ExamMentor synthetic template bank", organization: "ExamMentor AI", license: "Project-owned synthetic content", allowsRepublish: true, notes: "Parameterised templates; answers computed in code (src/lib/questions/templates.ts). Not official questions." },
+  { id: AUTHORED_SOURCE_ID, title: "ExamMentor AI-authored factual set", organization: "ExamMentor AI", license: "Project-owned synthetic content", allowsRepublish: true, notes: "AI-authored during development; provisional until human-reviewed. Not official questions." },
+];
+
 export function templateQuestions(variantsPerTemplate = 14): QuestionInput[] {
   const out: QuestionInput[] = [];
   for (const t of TEMPLATES) {

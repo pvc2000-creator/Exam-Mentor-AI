@@ -9,7 +9,8 @@ export default async function setup() {
   const url = process.env.TEST_DATABASE_URL ?? "postgresql://postgres@localhost:5432/exammentor_test?schema=public";
   const dbName = new URL(url).pathname.slice(1);
   if (!/test/i.test(dbName)) throw new Error(`Refusing to prepare database "${dbName}": its name must contain "test".`);
-  const env = { ...process.env, DATABASE_URL: url };
+  // SEED_PYQ=false: the past-paper question file is not in the repository, so tests never depend on it.
+  const env = { ...process.env, DATABASE_URL: url, SEED_PYQ: "false" };
   execSync("npx prisma migrate deploy", { env, stdio: "pipe" });
   const db = new PrismaClient({ datasourceUrl: url });
   const tables = await db.$queryRaw<Array<{ tablename: string }>>`SELECT tablename FROM pg_tables WHERE schemaname = 'public' AND tablename <> '_prisma_migrations'`;

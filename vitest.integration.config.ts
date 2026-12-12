@@ -12,7 +12,7 @@ export default defineConfig({
     include: ["tests/integration/**/*.test.ts"],
     globalSetup: ["tests/integration/global-setup.ts"],
     setupFiles: ["tests/integration/setup.ts"],
-    env: { DATABASE_URL: testDb, AI_PROVIDER: "none", ALLOW_PROVISIONAL_QUESTIONS: "true" },
+    env: { DATABASE_URL: testDb, AI_PROVIDER: "none", ALLOW_PROVISIONAL_QUESTIONS: "true", SEED_PYQ: "false" },
     fileParallelism: false,
     testTimeout: 120_000,
     hookTimeout: 300_000,

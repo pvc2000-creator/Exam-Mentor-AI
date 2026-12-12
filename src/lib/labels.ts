@@ -54,10 +54,10 @@ export const SLOT_LABEL: Record<string, string> = {
 };
 
 export function originLabel(origin: string, status: string) {
-  if (origin === "OFFICIAL_PREVIOUS_YEAR") return { text: "Previous-year (official)", tone: "green" as const };
+  if (origin === "OFFICIAL_PREVIOUS_YEAR") return { text: "Past exam question", tone: "green" as const };
   if (origin === "SYNTHETIC_TEMPLATE") return { text: "Synthetic · computed answer", tone: "blue" as const };
   if (origin === "AI_AUTHORED") return { text: status === "VERIFIED" ? "AI-authored · reviewed" : "AI-authored · provisional", tone: status === "VERIFIED" ? ("blue" as const) : ("amber" as const) };
-  if (origin === "SOURCE_MATERIAL") return { text: "Source material", tone: "gray" as const };
+  if (origin === "SOURCE_MATERIAL") return { text: "Past exam question (unofficial copy)", tone: "gray" as const };
   return { text: "Human-authored", tone: "gray" as const };
 }
 
