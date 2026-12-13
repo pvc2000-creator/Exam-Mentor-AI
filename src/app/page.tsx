@@ -156,7 +156,7 @@ export default async function Landing() {
               <h2 id="news-h" className="h2 flex items-center gap-2"><Bell aria-hidden className="h-5 w-5 text-sky-500" /> Latest exam news</h2>
               <Link href="/news" className="link text-sm">All updates</Link>
             </div>
-            <NewsList items={news} empty="No updates yet. Check esb.mp.gov.in for official notices." />
+            <NewsList items={news} empty="No updates yet. New exam notices will show here." />
           </div>
         </section>
 
