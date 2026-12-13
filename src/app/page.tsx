@@ -92,7 +92,7 @@ export default async function Landing() {
               </div>
             </div>
             <div className="absolute -right-3 top-3 rounded-2xl bg-white px-3 py-2 text-xs font-extrabold text-night-900 shadow-xl">+8 marks 📈</div>
-            <div className="absolute -left-4 bottom-6 rounded-2xl bg-accent-500 px-3 py-2 text-xs font-extrabold text-night-900 shadow-glow">Made for you ✨</div>
+            <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-2xl bg-accent-500 px-3 py-2 text-xs font-extrabold text-night-900 shadow-glow">Made for you ✨</div>
           </div>
         </div>
       </section>
@@ -119,7 +119,7 @@ export default async function Landing() {
 
         {/* Features */}
         <section aria-labelledby="feat-h">
-          <h2 id="feat-h" className="h1 text-center">Why students like it</h2>
+          <h2 id="feat-h" className="h1 text-center">What makes ExamMentor different</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
             {FEATURES.map((f, i) => {
               const Icon = f.icon;
@@ -162,11 +162,12 @@ export default async function Landing() {
 
         {/* Final call to action */}
         <section className="hero text-center">
-          <h2 className="relative text-3xl font-extrabold tracking-tight">Ready for your first test?</h2>
-          <p className="relative mx-auto mt-2 max-w-md text-white/75">It takes about an hour. You will see your marks and what to study next.</p>
+          <h2 className="relative text-3xl font-extrabold tracking-tight sm:text-4xl">Your next mark starts here.</h2>
+          <p className="relative mx-auto mt-2 max-w-md text-white/75">Discover your strengths, understand your mistakes and find out what to practise next.</p>
           <div className="relative mt-6 flex flex-wrap justify-center gap-3">
-            <Link href="/register" className="btn-accent px-6 py-3.5 text-base">Create account</Link>
+            <Link href="/register" className="btn-accent px-6 py-3.5 text-base">Start my free test <ArrowRight aria-hidden className="h-5 w-5" /></Link>
           </div>
+          <p className="relative mt-3 text-sm font-semibold text-white/70">Free during our pilot programme.</p>
           <ul className="relative mx-auto mt-6 flex max-w-lg flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-white/70">
             {["Works on any phone", "Answers saved as you go", "Plain, simple words"].map((t) => (
               <li key={t} className="inline-flex items-center gap-1.5"><CheckCircle2 aria-hidden className="h-4 w-4 text-emerald-300" />{t}</li>
