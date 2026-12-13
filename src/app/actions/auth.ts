@@ -32,7 +32,7 @@ export async function registerAction(_: FormState, form: FormData): Promise<Form
   const user = await prisma.user.create({ data: { name, email, passwordHash: await hashPassword(password), preferredLanguage: language } });
   const s = await createSession(user.id);
   await setSessionCookie(s.token, s.expiresAt);
-  redirect("/dashboard?welcome=1");
+  redirect("/exams?welcome=1");
 }
 
 const loginSchema = z.object({ email: z.string().trim().toLowerCase().email().max(200), password: z.string().min(1).max(200) });

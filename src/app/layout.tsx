@@ -15,7 +15,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: "ExamMentor AI",
-  description: "An adaptive, personalised mentor for the Madhya Pradesh Police Constable examination.",
+  description: "Personal mock tests and mistake tracking for competitive exams in India.",
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {

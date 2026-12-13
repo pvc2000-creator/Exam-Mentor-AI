@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { ArrowRight, BarChart3, Bell, Brain, CheckCircle2, Clock, Flame, ListChecks, Sparkles, Target } from "lucide-react";
-import { loadConfigFile } from "@/lib/server/syllabus";
+import { ArrowRight, BarChart3, Bell, Brain, CheckCircle2, Flame, GraduationCap, ListChecks, Sparkles, Target } from "lucide-react";
+import { EXAMS } from "@/lib/exams";
 import { latestNews } from "@/lib/server/news";
 import { NewsList } from "@/components/NewsList";
 
@@ -21,9 +21,7 @@ const FEATURES = [
 ];
 
 export default async function Landing() {
-  const cfg = loadConfigFile();
   const news = await latestNews(5).catch(() => []);
-  const p = cfg.pattern;
   return (
     <div>
       {/* Hero */}
@@ -36,7 +34,7 @@ export default async function Landing() {
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pb-16 pt-10 md:grid-cols-[1.1fr_0.9fr] md:pb-24 md:pt-16">
           <div className="animate-rise">
             <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-xs font-bold text-white/85 ring-1 ring-white/15">
-              <span className="h-2 w-2 rounded-full bg-accent-400" /> MP Police Constable · {cfg.cycle}
+              <span className="h-2 w-2 rounded-full bg-accent-400" /> For competitive exams in India
             </p>
             <h1 className="mt-5 text-[40px] font-extrabold leading-[1.05] tracking-tight md:text-6xl">
               Every mistake tells a <span className="bg-gradient-to-r from-accent-300 to-accent-500 bg-clip-text text-transparent">story.</span>
@@ -49,7 +47,7 @@ export default async function Landing() {
               <Link href="/login" className="btn-ghost-light px-6 py-3.5 text-base">I have an account</Link>
             </div>
             <dl className="mt-8 grid max-w-md grid-cols-3 gap-3 text-center">
-              {[[`${p.totalQuestions}`, "questions"], [`${p.durationMinutes}`, "minutes"], [p.marking.incorrect === 0 ? "No" : `${p.marking.incorrect}`, "negative marks"]].map(([v, l]) => (
+              {[["50", "question strength test"], ["1 tap", "to log a mistake"], [`${EXAMS.length}`, "exams planned"]].map(([v, l]) => (
                 <div key={l} className="glass p-3">
                   <dt className="sr-only">{l}</dt>
                   <dd className="text-2xl font-extrabold">{v}</dd>
@@ -139,20 +137,19 @@ export default async function Landing() {
         {/* Exam pattern + news */}
         <section className="grid items-start gap-4 lg:grid-cols-2">
           <div className="card">
-            <h2 className="h2 flex items-center gap-2"><Clock aria-hidden className="h-5 w-5 text-brand-600" /> Exam pattern used for full mocks</h2>
-            <ul className="mt-4 space-y-2.5">
-              {cfg.sections.map((s) => (
-                <li key={s.subjectId}>
-                  <div className="flex justify-between gap-3 text-sm"><span className="font-semibold">{s.name}</span><span className="shrink-0 whitespace-nowrap font-extrabold">{s.questions} Q</span></div>
-                  <div className="mt-1 h-2.5 rounded-full bg-slate-100">
-                    <div className="h-2.5 rounded-full bg-gradient-to-r from-brand-400 to-brand-700" style={{ width: `${(s.questions / p.totalQuestions) * 100}%` }} />
-                  </div>
+            <h2 className="h2 flex items-center gap-2"><GraduationCap aria-hidden className="h-5 w-5 text-brand-600" /> Exams on ExamMentor</h2>
+            <p className="muted mt-1">Pick your exam after you sign up. More exams open as their question banks are checked.</p>
+            <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
+              {EXAMS.map((e) => (
+                <li key={e.code} className={`flex items-center gap-3 rounded-2xl border p-3 ${e.open ? "border-accent-300 bg-accent-50/60" : "border-slate-200/70 bg-slate-50/60"}`}>
+                  <span aria-hidden className={`grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br text-lg ${e.tint} ${e.open ? "" : "opacity-60"}`}>{e.emoji}</span>
+                  <span className="min-w-0">
+                    <span className={`block text-sm font-extrabold ${e.open ? "text-slate-900" : "text-slate-500"}`}>{e.name}</span>
+                    <span className={`block text-[11px] font-bold ${e.open ? "text-emerald-700" : "text-slate-400"}`}>{e.open ? "Mocks available now" : "Coming soon"}</span>
+                  </span>
                 </li>
               ))}
             </ul>
-            <p className="mt-4 rounded-2xl bg-accent-50 p-3 text-xs text-amber-900 ring-1 ring-accent-100">
-              Always check the official rule book on the MPESB website. This pattern is taken from the published rules (version {cfg.version}).
-            </p>
           </div>
           <div className="card" aria-labelledby="news-h">
             <div className="mb-2 flex items-center justify-between gap-3">

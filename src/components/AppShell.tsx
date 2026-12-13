@@ -10,6 +10,7 @@ import {
   BookOpen,
   CalendarCheck,
   ClipboardList,
+  GraduationCap,
   House,
   LayoutGrid,
   LogOut,
@@ -59,6 +60,7 @@ function menu(isAdmin: boolean): Group[] {
     {
       title: "Me",
       items: [
+        { href: "/exams", label: "My exam", icon: GraduationCap, hint: "Change the exam you are preparing for", tint: "bg-accent-600" },
         { href: "/account", label: "My account", icon: UserRound, tint: "bg-slate-500" },
         ...(isAdmin ? [{ href: "/admin", label: "Admin", icon: Shield, tint: "bg-night-700" }] : []),
       ],
@@ -83,7 +85,7 @@ function Logo({ href, dark = false }: { href: string; dark?: boolean }) {
       </span>
       <span className="leading-tight">
         ExamMentor <span className={dark ? "text-accent-400" : "text-brand-600"}>AI</span>
-        <span className={clsx("block text-[11px] font-semibold", dark ? "text-white/50" : "text-slate-500")}>MP Police Constable</span>
+        <span className={clsx("block text-[11px] font-semibold", dark ? "text-white/50" : "text-slate-500")}>Your personal exam mentor</span>
       </span>
     </Link>
   );
@@ -186,8 +188,8 @@ function Avatar({ name, className }: { name: string; className?: string }) {
 function Footer({ withBar }: { withBar: boolean }) {
   return (
     <footer className={clsx("mx-auto max-w-5xl px-4 pt-4 text-xs text-slate-500 sm:px-6", withBar ? "pb-28 lg:pb-10" : "pb-10")}>
-      ExamMentor AI is an independent study tool, not affiliated with MPESB or MP Police. Practice questions are labelled with where they come from.
-      Always confirm exam rules in the official rule book.
+      ExamMentor AI is an independent study tool, not affiliated with any exam board or government body. Practice questions are labelled with where they come from.
+      Always confirm exam rules on the official website.
     </footer>
   );
 }

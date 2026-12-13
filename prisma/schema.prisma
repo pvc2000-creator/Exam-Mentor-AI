@@ -147,6 +147,7 @@ model User {
   passwordHash String
   role         Role      @default(STUDENT)
   preferredLanguage Language @default(EN)
+  targetExam   String?   // exam the student is preparing for (code from src/lib/exams.ts); null = not chosen yet
   createdAt    DateTime  @default(now())
   updatedAt    DateTime  @updatedAt
 

@@ -1,7 +1,9 @@
 import Link from "next/link";
 import clsx from "clsx";
 import { AlertTriangle, ArrowRight, BookOpen, CalendarCheck, Check, ChevronRight, CircleCheck, ClipboardList, Flame, Layers, Lightbulb, Megaphone, PlayCircle, RotateCcw, Sparkles, Sun, Target, TrendingDown, TrendingUp, Trophy } from "lucide-react";
+import { redirect } from "next/navigation";
 import { requirePageUser } from "@/lib/server/auth";
+import { examByCode } from "@/lib/exams";
 import { getDashboard } from "@/lib/server/queries";
 import { prisma } from "@/lib/server/db";
 import { latestNews, NEWS_LABEL } from "@/lib/server/news";
@@ -20,6 +22,8 @@ const TONE_TEXT = { red: "text-red-300", amber: "text-accent-300", blue: "text-b
 
 export default async function Dashboard({ searchParams }: { searchParams: Promise<{ welcome?: string }> }) {
   const user = await requirePageUser();
+  const exam = examByCode(user.targetExam);
+  if (!exam?.open) redirect("/exams");
   const d = await getDashboard(user.id);
   const [pendingReview, news, mistakes] = await Promise.all([
     prisma.attempt.findFirst({ where: { userId: user.id, status: { not: "IN_PROGRESS" }, reviewCompletedAt: null }, orderBy: { submittedAt: "desc" }, select: { id: true, mockTest: { select: { title: true, type: true } } } }),
@@ -84,9 +88,14 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
       <section className="hero animate-rise" aria-label="Welcome">
         <div className="relative flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
           <div className="min-w-0">
-            <p className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-white/80">
-              <Sun aria-hidden className="h-3.5 w-3.5 text-accent-300" /> {greet}, {first}
-            </p>
+            <div className="flex flex-wrap items-center gap-2">
+              <p className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-white/80">
+                <Sun aria-hidden className="h-3.5 w-3.5 text-accent-300" /> {greet}, {first}
+              </p>
+              <Link href="/exams" className="inline-flex items-center gap-1.5 rounded-full bg-accent-500/15 px-3 py-1 text-xs font-bold text-accent-300 ring-1 ring-accent-400/30 hover:bg-accent-500/25">
+                <span aria-hidden>{exam.emoji}</span> {exam.name} <span className="text-white/50">· Change</span>
+              </Link>
+            </div>
             <h1 className="mt-3 text-[32px] font-extrabold leading-[1.1] tracking-tight sm:text-5xl">
               Every mistake tells a <span className="bg-gradient-to-r from-accent-300 to-accent-500 bg-clip-text text-transparent">story.</span>
             </h1>
@@ -97,8 +106,8 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
               <Sparkles aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-accent-400" />
               {fresh
                 ? welcome
-                  ? "Smart students first find their level. One short test is all it takes."
-                  : "Smart students first find their level. Take the starting test and the app will make practice tests just for you."
+                  ? "Smart students first find their level. Check your strength with a 50-question test, and every mock after it is made just for you."
+                  : "Smart students first find their level. Check your strength with the 50-question starting test, and every mock after it is made just for you."
                 : `${d.attempts.length} ${d.attempts.length === 1 ? "test" : "tests"} done. You are getting sharper. Turn today's mistakes into tomorrow's marks.`}
             </p>
             <div className="mt-5 flex flex-wrap gap-2.5">
@@ -186,7 +195,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
         <div className="mb-3 flex items-center justify-between gap-3">
           <div>
             <h2 id="updates-h" className="h2 flex items-center gap-2"><Megaphone aria-hidden className="h-5 w-5 text-sky-500" /> Government updates</h2>
-            <p className="muted">Latest notices for MP Police Constable</p>
+            <p className="muted">Latest notices for {exam.name}</p>
           </div>
           <div className="flex shrink-0 items-center gap-2">
             <RefreshButton className="hidden sm:inline-flex" />

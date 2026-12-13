@@ -60,7 +60,7 @@ test("a student can use the app and take a whole test on a phone", async ({ page
   const attempt = await db.attempt.findUniqueOrThrow({ where: { id: attemptId } });
   expect(attempt.unansweredCount).toBe(0);
 
-  for (const path of ["/dashboard", "/plan", "/mocks", "/practice", "/syllabus", "/review", "/errors", "/news", "/account", "/results"]) {
+  for (const path of ["/exams", "/dashboard", "/plan", "/mocks", "/practice", "/syllabus", "/review", "/errors", "/news", "/account", "/results"]) {
     await page.goto(path);
     await noSideScroll(page);
   }
