@@ -2,7 +2,8 @@ import Link from "next/link";
 import clsx from "clsx";
 import { ArrowLeft, ArrowRight, BookOpenCheck, ChevronDown, Lightbulb, ListChecks, PieChart, Rocket, SearchCheck, ThumbsUp, Timer, TrendingDown, TrendingUp, Trophy } from "lucide-react";
 import { testTitle } from "@/lib/labels";
-import { Badge, Card, ScoreRing } from "@/components/ui";
+import { Badge, Card } from "@/components/ui";
+import { CountUp, Ring } from "@/components/Motion";
 import { StartMockButton } from "@/components/StartMockButton";
 import { Bar, ExplainBox } from "@/components/ResultParts";
 import { latestRecs, loadResult, PERCENTILE_MIN_STUDENTS } from "@/lib/server/result-data";
@@ -60,7 +61,9 @@ export default async function Results({ params }: { params: Promise<{ id: string
             <p className="mt-3 text-lg font-semibold">{verdict.title}</p>
             <p className="max-w-md text-sm text-white/85">{verdict.line}</p>
           </div>
-          <div className="rounded-full bg-white/15 p-1.5"><ScoreRing value={d.percentage} size={104} /></div>
+          <Ring value={d.percentage} size={116} stroke={12} label={`${d.percentage}% marks`}>
+            <span className="text-2xl font-extrabold"><CountUp value={d.percentage} suffix="%" /></span>
+          </Ring>
         </div>
         <div className="relative mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
           <HeroStat label="Accuracy" value={accuracy === null ? "–" : `${accuracy}%`} hint="right out of answered" />
@@ -133,7 +136,7 @@ export default async function Results({ params }: { params: Promise<{ id: string
               const how = r.kind === "FIX_ERROR_TYPE" && r.nodeId && r.nodeId in MISTAKE_WORDS ? MISTAKE_WORDS[r.nodeId as StudentErrorTypeT].fix : TODO_HOW[r.kind] ?? [];
               return (
                 <li key={r.id} className="flex gap-3 rounded-xl border border-slate-200/80 bg-white p-3">
-                  <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-gradient-to-br from-brand-600 to-violet-600 text-sm font-bold text-white">{i + 1}</span>
+                  <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-gradient-to-br from-accent-400 to-accent-600 text-sm font-extrabold text-white">{i + 1}</span>
                   <span className="min-w-0 flex-1">
                     <span className="block font-semibold text-slate-900">{r.title}</span>
                     <span className="block text-sm text-slate-600">{r.reason}</span>
@@ -194,11 +197,11 @@ export default async function Results({ params }: { params: Promise<{ id: string
         <h2 className="h2">What do you want to do now?</h2>
         <p className="muted mt-1">Your next mock is made from this result: more questions from your weak topics and the mistakes above.</p>
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
-          <div className="flex flex-col gap-2 rounded-2xl bg-gradient-to-br from-brand-600 to-violet-600 p-4 text-white shadow-lift">
-            <Rocket aria-hidden className="h-6 w-6" />
+          <div className="flex flex-col gap-2 rounded-2xl bg-night-900 p-4 text-white shadow-lift ring-1 ring-accent-400/40">
+            <Rocket aria-hidden className="h-6 w-6 text-accent-400" />
             <p className="font-semibold">I&apos;m ready</p>
             <p className="text-sm text-white/85">Start the next personalised mock right now.</p>
-            <StartMockButton type="ADAPTIVE_WEAKNESS" label="Start personalised mock" className="btn-light mt-auto w-full" />
+            <StartMockButton type="ADAPTIVE_WEAKNESS" label="Start personalised mock" className="btn-accent mt-auto w-full" />
           </div>
           <div className="flex flex-col gap-2 rounded-2xl border border-slate-200 bg-white p-4">
             <ThumbsUp aria-hidden className="h-6 w-6 text-brand-600" />
@@ -214,10 +217,10 @@ export default async function Results({ params }: { params: Promise<{ id: string
 
 function HeroStat({ label, value, hint }: { label: string; value: string; hint: string }) {
   return (
-    <div className="rounded-2xl bg-white/15 p-3 ring-1 ring-white/20 backdrop-blur-sm">
-      <p className="text-[11px] font-semibold uppercase tracking-wide text-white/75">{label}</p>
-      <p className="mt-0.5 text-2xl font-bold">{value}</p>
-      <p className="text-xs text-white/75">{hint}</p>
+    <div className="glass p-3">
+      <p className="text-[11px] font-bold uppercase tracking-wide text-white/60">{label}</p>
+      <p className="mt-0.5 text-2xl font-extrabold">{value}</p>
+      <p className="text-xs text-white/60">{hint}</p>
     </div>
   );
 }

@@ -10,7 +10,11 @@ import { testTitle } from "@/lib/labels";
 
 export const metadata = { title: "Take a mock test · ExamMentor AI" };
 
-export default async function MocksPage() {
+const KNOWN = ["ADAPTIVE_WEAKNESS", "FULL_LENGTH", "SUBJECT", "TOPIC_PRACTICE", "SPEED_DRILL", "REVISION", "MIXED", "DIAGNOSTIC"] as const;
+
+export default async function MocksPage({ searchParams }: { searchParams: Promise<{ type?: string }> }) {
+  const { type } = await searchParams;
+  const initialType = (KNOWN as readonly string[]).includes(type ?? "") ? (type as (typeof KNOWN)[number]) : undefined;
   const user = await requirePageUser();
   await expireOverdue(user.id);
   const [catalog, total, open] = await Promise.all([
@@ -28,7 +32,7 @@ export default async function MocksPage() {
           <span className="btn-primary shrink-0">Resume</span>
         </Link>
       )}
-      <Card><MockPicker subjects={subjects} /></Card>
+      <Card><MockPicker key={initialType ?? "default"} subjects={subjects} initialType={initialType} /></Card>
       {total > 0 && (
         <Link href="/results" className="card-link group flex items-center gap-3">
           <span aria-hidden className="grid h-10 w-10 place-items-center rounded-xl bg-brand-50 text-brand-600"><ClipboardList className="h-5 w-5" /></span>

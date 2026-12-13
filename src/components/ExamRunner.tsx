@@ -267,9 +267,9 @@ export function ExamRunner(props: Props) {
   const text = (en: string, hi?: string | null) => (lang === "HI" && hi ? hi : en);
 
   const langToggle = (
-    <div role="group" aria-label="Question language" className="flex shrink-0 overflow-hidden rounded-lg border border-slate-300 text-xs">
+    <div role="group" aria-label="Question language" className="flex shrink-0 overflow-hidden rounded-full border border-slate-300 text-xs font-semibold text-slate-700">
       {(["EN", "HI"] as const).map((l) => (
-        <button key={l} type="button" onClick={() => setLang(l)} aria-pressed={lang === l} className={clsx("px-2.5 py-1.5 max-sm:min-h-9", lang === l ? "bg-slate-800 text-white" : "bg-white")}>
+        <button key={l} type="button" onClick={() => setLang(l)} aria-pressed={lang === l} className={clsx("px-2.5 py-1.5 max-sm:min-h-9", lang === l ? "bg-night-900 text-white" : "bg-white")}>
           {l === "EN" ? "English" : "हिन्दी"}
         </button>
       ))}
@@ -290,7 +290,7 @@ export function ExamRunner(props: Props) {
             aria-label={`Question ${x.position}${x.selectedOption ? ", answered" : ", not answered"}${x.markedForReview ? ", marked for review" : ""}`}
             aria-current={i === idx}
             className={clsx(
-              "relative h-10 rounded text-sm font-semibold sm:h-8 sm:text-xs",
+              "relative h-10 rounded-xl text-sm font-bold sm:h-9 sm:text-xs",
               x.selectedOption ? "bg-emerald-500 text-white" : x.visited ? "border-2 border-red-400 bg-white text-red-700" : "bg-slate-100 text-slate-600",
               i === idx && "ring-2 ring-brand-600 ring-offset-1",
             )}
@@ -310,12 +310,13 @@ export function ExamRunner(props: Props) {
   );
 
   return (
-    <div className="-mx-4 -my-5 min-h-[80vh] bg-slate-50 px-2 pb-28 pt-2 sm:-my-8 sm:px-4 sm:py-6">
+    <div className="-mx-4 -my-5 min-h-[80vh] px-2 pb-28 pt-2 sm:-my-8 sm:px-4 sm:py-6">
       <div className="mx-auto max-w-6xl">
-        <div className="sticky top-0 z-10 mb-3 flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 shadow-sm sm:mb-4 sm:gap-3 sm:px-4 sm:py-3">
+        <div className="sticky top-[62px] z-10 mb-3 overflow-hidden rounded-2xl bg-night-900 text-white shadow-lift sm:top-[66px] sm:mb-4">
+          <div className="flex items-center gap-2 px-3 py-2.5 sm:gap-3 sm:px-4 sm:py-3">
           <div className="min-w-0 flex-1">
             <h1 className="truncate text-sm font-semibold sm:text-base">{props.title}</h1>
-            <p className="truncate text-xs text-slate-500">
+            <p className="truncate text-xs text-white/60">
               {answered}/{qs.length} answered
               <span className="hidden sm:inline">
                 {" "}· marking +{props.marking.correct}
@@ -325,12 +326,16 @@ export function ExamRunner(props: Props) {
             </p>
           </div>
           <div className="hidden sm:block">{langToggle}</div>
-          <div className={clsx("shrink-0 rounded-lg px-2 py-1 font-mono text-base font-bold tabular-nums sm:px-3 sm:py-1.5 sm:text-lg", low ? "bg-red-100 text-red-700" : "bg-slate-100")} aria-label="Time remaining" role="timer">
+          <div className={clsx("shrink-0 rounded-lg px-2 py-1 font-mono text-base font-bold tabular-nums sm:px-3 sm:py-1.5 sm:text-lg", low ? "animate-pulse bg-red-500 text-white" : "bg-white/10 text-white")} aria-label="Time remaining" role="timer">
             {fmtClock(remaining)}
           </div>
-          <button className="btn-primary shrink-0 px-3 sm:px-4" type="button" onClick={() => setConfirming(true)} disabled={submitting}>
+          <button className="btn-accent shrink-0 px-3 sm:px-4" type="button" onClick={() => setConfirming(true)} disabled={submitting}>
             Submit
           </button>
+          </div>
+          <div className="h-1.5 bg-white/10" aria-hidden>
+            <div className="h-1.5 rounded-r-full bg-gradient-to-r from-accent-300 to-accent-500 transition-all duration-500" style={{ width: `${(answered / Math.max(1, qs.length)) * 100}%` }} />
+          </div>
         </div>
 
         {error && <p role="alert" className="mb-4 rounded-md bg-red-50 p-3 text-sm text-red-700">{error}</p>}
@@ -338,7 +343,7 @@ export function ExamRunner(props: Props) {
         <div className="grid gap-4 lg:grid-cols-[1fr_280px]">
           <article className="card" aria-labelledby="q-stem">
             <div className="mb-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
-              <span className="font-semibold text-slate-700">Question {q.position} of {qs.length}</span>
+              <span className="rounded-full bg-night-900 px-2.5 py-1 font-bold text-white">Question {q.position} of {qs.length}</span>
               <span className="hidden sm:inline">·</span>
               <span className="hidden sm:inline">{q.subject}</span>
               <span>·</span>
@@ -346,7 +351,7 @@ export function ExamRunner(props: Props) {
               <span className={clsx("rounded-full px-2 py-0.5 sm:ml-auto", q.sourceTone === "amber" ? "bg-amber-100 text-amber-800" : "bg-slate-100 text-slate-600")}>{q.sourceLabel}</span>
               <span className="ml-auto sm:hidden">{langToggle}</span>
             </div>
-            <p id="q-stem" className="whitespace-pre-line text-lg leading-relaxed">{text(q.stem, q.stemHi)}</p>
+            <p id="q-stem" className="whitespace-pre-line text-lg font-semibold leading-relaxed text-slate-900">{text(q.stem, q.stemHi)}</p>
             {lang === "HI" && !q.stemHi && <p className="mt-1 text-xs text-amber-700">Hindi text is not available for this question yet.</p>}
             <fieldset className="mt-5 space-y-2" disabled={!!fb || q.feedbackShown}>
               <legend className="sr-only">Options</legend>
@@ -355,9 +360,10 @@ export function ExamRunner(props: Props) {
                 const isRight = fb && fb.correctOption === o.key;
                 const isWrong = fb && chosen && !fb.isCorrect;
                 return (
-                  <label key={o.key} className={clsx("flex min-h-12 cursor-pointer items-start gap-3 rounded-lg border p-3 text-base transition", chosen ? "border-brand-500 bg-brand-50" : "border-slate-200 hover:bg-slate-50", isRight && "border-emerald-500 bg-emerald-50", isWrong && "border-red-500 bg-red-50")}>
-                    <input type="radio" name={`q-${q.mtqId}`} className="mt-1 h-4 w-4 shrink-0" checked={chosen} onChange={() => select(o.key)} onClick={() => chosen && select(o.key)} />
-                    <span><span className="font-semibold">{o.key}.</span> {text(o.text, o.textHi)}</span>
+                  <label key={o.key} className={clsx("flex min-h-14 cursor-pointer items-center gap-3 rounded-2xl border-2 p-3 text-base transition active:scale-[0.99] has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand-200", chosen ? "border-brand-500 bg-brand-50 shadow-md shadow-brand-500/10" : "border-slate-200 bg-white hover:border-brand-200", isRight && "border-emerald-500 bg-emerald-50", isWrong && "border-red-500 bg-red-50")}>
+                    <input type="radio" name={`q-${q.mtqId}`} className="sr-only" checked={chosen} onChange={() => select(o.key)} onClick={() => chosen && select(o.key)} />
+                    <span className={clsx("grid h-9 w-9 shrink-0 place-items-center rounded-xl text-sm font-extrabold transition", isRight ? "bg-emerald-500 text-white" : isWrong ? "bg-red-500 text-white" : chosen ? "bg-brand-600 text-white" : "bg-slate-100 text-slate-600")}>{o.key}<span className="sr-only">.</span></span>
+                    <span className="font-medium text-slate-800">{text(o.text, o.textHi)}</span>
                   </label>
                 );
               })}
@@ -407,7 +413,7 @@ export function ExamRunner(props: Props) {
       </div>
 
       {/* Phone: the buttons stay at the bottom of the screen, where the thumb is, so no scrolling is needed. */}
-      <div className="fixed inset-x-0 bottom-0 z-20 border-t border-slate-200 bg-white px-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 shadow-[0_-2px_8px_rgba(15,23,42,0.06)] sm:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-20 border-t border-slate-200 bg-white/95 px-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 shadow-[0_-8px_24px_-8px_rgba(13,19,48,0.2)] backdrop-blur sm:hidden">
         <div className="mx-auto flex max-w-md items-stretch gap-1.5">
           <button type="button" className="btn-secondary min-h-12 px-3" onClick={() => go(idx - 1)} disabled={idx === 0} aria-label="Previous question">←</button>
           <button type="button" className="btn-secondary min-h-12 flex-col gap-0 px-2 text-xs leading-tight" onClick={() => setShowNav(true)} aria-haspopup="dialog">
@@ -425,7 +431,7 @@ export function ExamRunner(props: Props) {
 
       {showNav && (
         <div className="fixed inset-0 z-40 flex items-end bg-slate-900/40 sm:hidden" role="dialog" aria-modal="true" aria-labelledby="nav-title" onClick={() => setShowNav(false)}>
-          <div className="max-h-[85dvh] w-full overflow-y-auto rounded-t-2xl bg-white p-4 pb-[max(1rem,env(safe-area-inset-bottom))]" onClick={(e) => e.stopPropagation()}>
+          <div className="max-h-[85dvh] w-full animate-[slideup_0.25s_ease-out] overflow-y-auto rounded-t-[28px] bg-white p-4 pb-[max(1rem,env(safe-area-inset-bottom))]" onClick={(e) => e.stopPropagation()}>
             <div className="mb-3 flex items-center justify-between">
               <h2 id="nav-title" className="font-semibold">All questions</h2>
               <button type="button" className="btn-secondary px-3" onClick={() => setShowNav(false)} autoFocus>Close</button>

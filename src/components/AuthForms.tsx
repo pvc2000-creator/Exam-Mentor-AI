@@ -44,8 +44,8 @@ export function RegisterForm({ needsInvite = false }: { needsInvite?: boolean })
           <option value="HI">हिन्दी (Hindi)</option>
         </select>
       </div>
-      <button className="btn-primary w-full" disabled={pending} type="submit">{pending ? "Creating account…" : "Create account"}</button>
-      <p className="muted text-center">Already registered? <Link className="text-brand-600 underline" href="/login">Sign in</Link></p>
+      <button className="btn-accent w-full py-3.5 text-base" disabled={pending} type="submit">{pending ? "Creating account…" : "Create account"}</button>
+      <p className="muted text-center">Already registered? <Link className="link" href="/login">Sign in</Link></p>
     </form>
   );
 }
@@ -63,8 +63,8 @@ export function LoginForm() {
         <label className="label" htmlFor="password">Password</label>
         <input className="input" id="password" name="password" type="password" autoComplete="current-password" required />
       </div>
-      <button className="btn-primary w-full" disabled={pending} type="submit">{pending ? "Signing in…" : "Sign in"}</button>
-      <p className="muted text-center">New here? <Link className="text-brand-600 underline" href="/register">Create an account</Link></p>
+      <button className="btn-accent w-full py-3.5 text-base" disabled={pending} type="submit">{pending ? "Signing in…" : "Sign in"}</button>
+      <p className="muted text-center">New here? <Link className="link" href="/register">Create an account</Link></p>
     </form>
   );
 }

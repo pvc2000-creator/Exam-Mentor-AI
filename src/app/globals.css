@@ -1,29 +1,51 @@
 @import "tailwindcss";
 
 /*
- * Theme: indigo/violet brand with soft surfaces, rounded cards, gentle shadows and small motion.
- * Every page uses these tokens and component classes, so changing them here changes the whole app.
+ * Theme "Night & Saffron": deep-night hero surfaces, a royal-blue brand colour and a saffron accent for
+ * the most important buttons. Every page uses these tokens and component classes, so changing them here
+ * changes the whole app.
  */
 @theme {
-  --color-brand-50: #eef2ff;
-  --color-brand-100: #e0e7ff;
-  --color-brand-200: #c7d2fe;
-  --color-brand-300: #a5b4fc;
-  --color-brand-400: #818cf8;
-  --color-brand-500: #6366f1;
-  --color-brand-600: #4f46e5;
-  --color-brand-700: #4338ca;
-  --color-brand-800: #3730a3;
-  --color-brand-900: #312e81;
-  --color-ink: #0f172a;
-  --font-sans: "Inter", "Noto Sans Devanagari", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --shadow-soft: 0 1px 2px rgb(15 23 42 / 0.04), 0 4px 16px -4px rgb(15 23 42 / 0.08);
-  --shadow-lift: 0 2px 4px rgb(15 23 42 / 0.05), 0 12px 28px -8px rgb(79 70 229 / 0.25);
-  --animate-rise: rise 0.35s ease-out both;
+  --color-brand-50: #eef3ff;
+  --color-brand-100: #dce6ff;
+  --color-brand-200: #bccfff;
+  --color-brand-300: #8eacff;
+  --color-brand-400: #5b82fb;
+  --color-brand-500: #3b5bf6;
+  --color-brand-600: #2a40e6;
+  --color-brand-700: #2231c4;
+  --color-brand-800: #1f2b9e;
+  --color-brand-900: #1d297d;
+  --color-accent-50: #fff6ea;
+  --color-accent-100: #ffe8c7;
+  --color-accent-300: #ffc36b;
+  --color-accent-400: #ffa83d;
+  --color-accent-500: #ff8a00;
+  --color-accent-600: #e66f00;
+  --color-night-700: #1c2560;
+  --color-night-800: #131a48;
+  --color-night-900: #0b1030;
+  --color-night-950: #070a20;
+  --color-ink: #0d1330;
+  --font-sans: var(--font-jakarta), "Noto Sans Devanagari", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --shadow-soft: 0 1px 2px rgb(13 19 48 / 0.04), 0 6px 20px -6px rgb(13 19 48 / 0.10);
+  --shadow-lift: 0 2px 4px rgb(13 19 48 / 0.05), 0 16px 32px -10px rgb(42 64 230 / 0.30);
+  --shadow-glow: 0 10px 30px -8px rgb(255 138 0 / 0.55);
+  --animate-rise: rise 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-pop: pop 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-float: float 6s ease-in-out infinite;
 
   @keyframes rise {
-    from { opacity: 0; transform: translateY(6px); }
+    from { opacity: 0; transform: translateY(10px); }
     to { opacity: 1; transform: none; }
+  }
+  @keyframes pop {
+    0% { opacity: 0; transform: scale(0.92); }
+    100% { opacity: 1; transform: none; }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
   }
 }
 
@@ -34,13 +56,14 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  scroll-behavior: smooth;
 }
 
 body {
   background:
-    radial-gradient(1200px 500px at 100% -10%, rgb(224 231 255 / 0.7), transparent 60%),
-    radial-gradient(900px 400px at -10% 0%, rgb(237 233 254 / 0.6), transparent 60%),
-    #f7f8fc;
+    radial-gradient(900px 420px at 100% -8%, rgb(220 230 255 / 0.75), transparent 62%),
+    radial-gradient(700px 360px at -10% 4%, rgb(255 232 199 / 0.45), transparent 60%),
+    #f4f6fc;
   background-attachment: fixed;
   color: var(--color-ink);
   -webkit-tap-highlight-color: transparent;
@@ -52,54 +75,78 @@ body {
   outline-offset: 2px;
 }
 
+/* Rows that scroll sideways on phones (quick actions, updates) hide the scroll bar. */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}
+
+@utility btn-base {
+  @apply max-sm:min-h-11 inline-flex items-center justify-center gap-2 rounded-2xl px-4 py-2.5 text-sm font-bold transition duration-150 active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50;
 }
 
 /* Component classes sit in the components layer so utilities (e.g. px-2, text-xs) can override them. */
 @layer components {
   .card {
-    @apply rounded-2xl border border-slate-200/70 bg-white/90 p-4 shadow-soft backdrop-blur-sm sm:p-6;
+    @apply rounded-3xl border border-slate-200/60 bg-white p-4 shadow-soft sm:p-6;
   }
-  /* A card the whole of which is a link: lifts a little on hover. */
+  /* A card the whole of which is a link: lifts a little on hover and presses in on tap. */
   .card-link {
-    @apply rounded-2xl border border-slate-200/70 bg-white/90 p-4 shadow-soft backdrop-blur-sm sm:p-6 block transition duration-200 hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-lift active:translate-y-0;
+    @apply block rounded-3xl border border-slate-200/60 bg-white p-4 shadow-soft transition duration-200 hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-lift active:scale-[0.99] sm:p-6;
   }
   .btn-primary {
-    @apply max-sm:min-h-11 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition duration-150 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 bg-gradient-to-r from-brand-600 to-violet-600 text-white shadow-md shadow-brand-600/20 hover:from-brand-700 hover:to-violet-700 hover:shadow-lg hover:shadow-brand-600/30;
+    @apply btn-base bg-gradient-to-br from-brand-500 to-brand-700 text-white shadow-lg shadow-brand-600/25 hover:shadow-xl hover:shadow-brand-600/35 hover:brightness-110;
+  }
+  /* The one most important action on a screen (start a test). */
+  .btn-accent {
+    @apply btn-base bg-gradient-to-br from-accent-400 to-accent-500 text-night-900 shadow-glow hover:brightness-105;
   }
   .btn-secondary {
-    @apply max-sm:min-h-11 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition duration-150 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 border border-slate-200 bg-white text-slate-800 shadow-sm hover:border-brand-200 hover:bg-brand-50 hover:text-brand-800;
+    @apply btn-base border border-slate-200 bg-white text-slate-800 shadow-sm hover:border-brand-200 hover:bg-brand-50 hover:text-brand-800;
   }
   .btn-danger {
-    @apply max-sm:min-h-11 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition duration-150 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 bg-red-600 text-white hover:bg-red-700;
+    @apply btn-base bg-red-600 text-white hover:bg-red-700;
   }
   .btn-light {
-    @apply max-sm:min-h-11 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition duration-150 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 bg-white text-brand-700 shadow-md hover:bg-brand-50;
+    @apply btn-base bg-white text-night-900 shadow-md hover:bg-brand-50;
   }
   .btn-ghost-light {
-    @apply max-sm:min-h-11 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition duration-150 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 border border-white/40 bg-white/10 text-white hover:bg-white/20;
+    @apply btn-base border border-white/25 bg-white/10 text-white backdrop-blur hover:bg-white/20;
   }
   .input {
-    @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-base shadow-sm transition sm:text-sm focus:border-brand-500 focus:ring-4 focus:ring-brand-100 focus:outline-none;
+    @apply w-full rounded-2xl border border-slate-200 bg-slate-50/60 px-3.5 py-3 text-base transition sm:text-sm focus:border-brand-500 focus:bg-white focus:ring-4 focus:ring-brand-100 focus:outline-none;
   }
   .label {
-    @apply mb-1 block text-sm font-medium text-slate-700;
+    @apply mb-1.5 block text-sm font-semibold text-slate-700;
   }
   .h1 {
-    @apply text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl;
+    @apply text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl;
   }
   .h2 {
-    @apply text-lg font-semibold tracking-tight text-slate-900;
+    @apply text-lg font-bold tracking-tight text-slate-900;
   }
   .muted {
     @apply text-sm text-slate-500;
   }
   .link {
-    @apply inline-flex items-center gap-1 font-semibold text-brand-700 hover:text-brand-900 hover:underline;
+    @apply inline-flex items-center gap-1 font-bold text-brand-600 hover:text-brand-800;
   }
+  .chip {
+    @apply inline-flex shrink-0 items-center gap-1.5 rounded-full px-3.5 py-2 text-sm font-semibold transition;
+  }
+  /* Deep-night banner with soft coloured glows, used for the welcome and score sections. */
   .hero {
-    @apply relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-600 via-violet-600 to-fuchsia-500 p-5 text-white shadow-lift sm:p-8;
+    @apply relative isolate overflow-hidden rounded-[28px] bg-night-900 p-5 text-white shadow-lift sm:p-8;
+    background-image:
+      radial-gradient(420px 260px at 105% -10%, rgb(59 91 246 / 0.65), transparent 70%),
+      radial-gradient(360px 240px at -10% 115%, rgb(255 138 0 / 0.35), transparent 70%),
+      radial-gradient(300px 200px at 60% 120%, rgb(139 92 246 / 0.35), transparent 70%);
+  }
+  .glass {
+    @apply rounded-2xl border border-white/10 bg-white/[0.07] backdrop-blur;
   }
 }
 
@@ -109,5 +156,9 @@ body {
 }
 @keyframes slidein {
   from { transform: translateX(100%); }
+  to { transform: none; }
+}
+@keyframes slideup {
+  from { transform: translateY(100%); }
   to { transform: none; }
 }

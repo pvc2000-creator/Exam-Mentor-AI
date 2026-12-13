@@ -25,6 +25,10 @@ export default async function MockResults({ searchParams }: { searchParams: Prom
     }),
   ]);
   const pages = Math.max(1, Math.ceil(total / PAGE));
+  const done = attempts.filter((a) => a.status !== "IN_PROGRESS" && a.maxScore);
+  const pcts = done.map((a) => Math.round(((a.score ?? 0) / (a.maxScore ?? 1)) * 100));
+  const best = pcts.length ? Math.max(...pcts) : null;
+  const avg = pcts.length ? Math.round(pcts.reduce((x, y) => x + y, 0) / pcts.length) : null;
 
   return (
     <div className="space-y-6">
@@ -33,6 +37,16 @@ export default async function MockResults({ searchParams }: { searchParams: Prom
         subtitle={`${total} ${total === 1 ? "test" : "tests"}. Tap any test to open its full result.`}
         action={<StartMockButton type="ADAPTIVE_WEAKNESS" label="Next personalised mock" />}
       />
+      {best !== null && (
+        <section aria-label="Summary" className="hero grid animate-rise grid-cols-3 gap-2 p-4 sm:gap-3 sm:p-5">
+          {[["Tests", String(total)], ["Best", `${best}%`], ["Average", `${avg}%`]].map(([l, v]) => (
+            <div key={l} className="glass relative p-3 text-center">
+              <p className="text-2xl font-extrabold sm:text-3xl">{v}</p>
+              <p className="text-xs font-semibold text-white/60">{l}{l !== "Tests" && total > PAGE ? " (shown)" : ""}</p>
+            </div>
+          ))}
+        </section>
+      )}
       {attempts.length === 0 ? (
         <Empty title="No tests yet">
           <Link href="/mocks" className="link">Take your first mock test</Link>

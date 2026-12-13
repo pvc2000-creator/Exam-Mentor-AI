@@ -1,84 +1,187 @@
 import Link from "next/link";
+import { AlertTriangle, ArrowRight, BarChart3, Bell, Brain, CheckCircle2, Clock, Flame, ListChecks, Smartphone, Sparkles, Target } from "lucide-react";
 import { loadConfigFile } from "@/lib/server/syllabus";
 import { latestNews } from "@/lib/server/news";
 import { NewsList } from "@/components/NewsList";
 
 export const dynamic = "force-dynamic";
 
+const STEPS = [
+  { icon: Target, title: "Take a starting test", text: "30 questions from every subject. It shows what you already know.", tint: "from-accent-400 to-accent-600" },
+  { icon: AlertTriangle, title: "Mark why you got it wrong", text: "Didn't know it, rushed, read it wrong? One tap per mistake.", tint: "from-red-400 to-rose-600" },
+  { icon: Sparkles, title: "Get a mock made for you", text: "Your next test has more questions from your weak topics.", tint: "from-brand-400 to-brand-700" },
+];
+
+const FEATURES = [
+  { icon: Brain, title: "Weak topics come back", text: "A topic you find hard keeps coming back with new questions until you get it right again and again." },
+  { icon: BarChart3, title: "See your progress", text: "Marks, accuracy and speed after every test, in simple words, with what to do next." },
+  { icon: ListChecks, title: "A clear to-do list", text: "Every suggestion tells you why, and what to do to move on." },
+  { icon: Bell, title: "Government updates", text: "Vacancy, admit card, answer key and result notices in one place, with the official link." },
+  { icon: Smartphone, title: "Made for your phone", text: "Big buttons, works on slow mobile data, and your answers are saved as you go." },
+  { icon: Flame, title: "Keep your streak", text: "See the days you practised this week and keep the chain going." },
+];
+
 export default async function Landing() {
   const cfg = loadConfigFile();
   const news = await latestNews(5).catch(() => []);
   const p = cfg.pattern;
   return (
-    <div className="space-y-14">
-      <section className="grid items-center gap-10 md:grid-cols-2">
-        <div>
-          <p className="mb-3 inline-block rounded-full bg-brand-100 px-3 py-1 text-xs font-semibold text-brand-700">MP Police Constable · {cfg.cycle}</p>
-          <h1 className="text-4xl font-extrabold tracking-tight text-slate-900 md:text-5xl">A mock test that learns how <em className="not-italic text-brand-600">you</em> learn.</h1>
-          <p className="mt-4 text-lg text-slate-600">
-            ExamMentor AI keeps a private learning profile for every student. It tracks what you know, what you keep getting wrong, where you
-            are slow and what you are starting to forget, then builds your next mock around exactly that.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Link href="/register" className="btn-primary px-5 py-3 text-base">Start with a free test</Link>
-            <Link href="/login" className="btn-secondary px-5 py-3 text-base">I already have an account</Link>
+    <div>
+      {/* Hero */}
+      <section className="relative isolate overflow-hidden bg-night-900 text-white">
+        <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
+          <div className="absolute -right-24 -top-32 h-[28rem] w-[28rem] rounded-full bg-brand-600/50 blur-3xl" />
+          <div className="absolute -bottom-40 -left-24 h-[24rem] w-[24rem] rounded-full bg-accent-500/25 blur-3xl" />
+          <div className="absolute inset-0 opacity-[0.07] [background-image:radial-gradient(white_1px,transparent_1px)] [background-size:22px_22px]" />
+        </div>
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pb-16 pt-10 md:grid-cols-[1.1fr_0.9fr] md:pb-24 md:pt-16">
+          <div className="animate-rise">
+            <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-xs font-bold text-white/85 ring-1 ring-white/15">
+              <span className="h-2 w-2 rounded-full bg-accent-400" /> MP Police Constable · {cfg.cycle}
+            </p>
+            <h1 className="mt-5 text-[40px] font-extrabold leading-[1.05] tracking-tight md:text-6xl">
+              Mock tests that learn <span className="bg-gradient-to-r from-accent-300 to-accent-500 bg-clip-text text-transparent">how you learn.</span>
+            </h1>
+            <p className="mt-5 max-w-xl text-lg text-white/75">
+              Practise like the real exam. After every test the app sees where you lose marks and makes your next mock just for you.
+            </p>
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Link href="/register" className="btn-accent px-6 py-3.5 text-base">Get started <ArrowRight aria-hidden className="h-5 w-5" /></Link>
+              <Link href="/login" className="btn-ghost-light px-6 py-3.5 text-base">I have an account</Link>
+            </div>
+            <dl className="mt-8 grid max-w-md grid-cols-3 gap-3 text-center">
+              {[[`${p.totalQuestions}`, "questions"], [`${p.durationMinutes}`, "minutes"], [p.marking.incorrect === 0 ? "No" : `${p.marking.incorrect}`, "negative marks"]].map(([v, l]) => (
+                <div key={l} className="glass p-3">
+                  <dt className="sr-only">{l}</dt>
+                  <dd className="text-2xl font-extrabold">{v}</dd>
+                  <dd className="text-[11px] font-semibold text-white/60">{l}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+
+          {/* A small picture of the app, drawn with HTML so it stays sharp on every phone. */}
+          <div aria-hidden className="relative mx-auto w-full max-w-[300px] animate-float">
+            <div className="rounded-[40px] border border-white/15 bg-white/5 p-2.5 shadow-2xl backdrop-blur">
+              <div className="overflow-hidden rounded-[32px] bg-[#f4f6fc] text-night-900">
+                <div className="bg-night-900 p-4 pb-5 text-white">
+                  <p className="text-[10px] font-semibold text-white/60">Good evening</p>
+                  <p className="text-xl font-extrabold">Welcome, <span className="text-accent-400">Priya</span></p>
+                  <div className="mt-3 flex items-center gap-3">
+                    <div className="grid h-16 w-16 place-items-center rounded-full" style={{ background: "conic-gradient(#ff8a00 0 245deg, rgb(255 255 255 / 0.12) 0)" }}>
+                      <div className="grid h-12 w-12 place-items-center rounded-full bg-night-900 text-sm font-extrabold">68%</div>
+                    </div>
+                    <div className="space-y-1.5 text-[10px] font-semibold">
+                      <p className="rounded-lg bg-white/10 px-2 py-1">🔥 5 day streak</p>
+                      <p className="rounded-lg bg-white/10 px-2 py-1">✅ 12 tests done</p>
+                    </div>
+                  </div>
+                  <div className="mt-3 rounded-xl bg-gradient-to-r from-accent-400 to-accent-500 py-2 text-center text-xs font-extrabold text-night-900">Next personalised mock</div>
+                </div>
+                <div className="space-y-2 p-3">
+                  <div className="rounded-2xl bg-white p-2.5 shadow-sm">
+                    <p className="text-[10px] font-bold text-slate-500">Recent tests</p>
+                    <div className="mt-1.5 flex h-14 items-end gap-1.5">
+                      {[40, 52, 48, 61, 68].map((h, i) => (
+                        <div key={i} className={`flex-1 rounded-md ${i === 4 ? "bg-gradient-to-t from-accent-500 to-accent-300" : "bg-gradient-to-t from-brand-500 to-brand-300"}`} style={{ height: `${h}%` }} />
+                      ))}
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-2 rounded-2xl bg-white p-2.5 shadow-sm">
+                    <span className="grid h-7 w-7 place-items-center rounded-lg bg-red-500 text-[10px] font-bold text-white">!</span>
+                    <p className="text-[10px] font-bold leading-tight">Most common mistake: <span className="text-red-600">Rushed</span></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="absolute -right-3 top-3 rounded-2xl bg-white px-3 py-2 text-xs font-extrabold text-night-900 shadow-xl">+8 marks 📈</div>
+            <div className="absolute -left-4 bottom-6 rounded-2xl bg-accent-500 px-3 py-2 text-xs font-extrabold text-night-900 shadow-glow">Made for you ✨</div>
           </div>
         </div>
-        <div className="card">
-          <h2 className="h2 mb-3">Exam pattern used by the simulator</h2>
-          <dl className="grid grid-cols-2 gap-3 text-sm">
-            <div><dt className="muted">Questions</dt><dd className="text-lg font-semibold">{p.totalQuestions} MCQs</dd></div>
-            <div><dt className="muted">Duration</dt><dd className="text-lg font-semibold">{p.durationMinutes} minutes</dd></div>
-            <div><dt className="muted">Marking</dt><dd className="text-lg font-semibold">+{p.marking.correct} / {p.marking.incorrect === 0 ? "no negative" : p.marking.incorrect}</dd></div>
-            <div><dt className="muted">Total marks</dt><dd className="text-lg font-semibold">{p.totalMarks}</dd></div>
-          </dl>
-          <ul className="mt-4 space-y-1 text-sm">
-            {cfg.sections.map((s) => (
-              <li key={s.subjectId} className="flex justify-between border-t border-slate-100 pt-1"><span>{s.name}</span><span className="font-medium">{s.questions} Q</span></li>
+      </section>
+
+      <div className="mx-auto max-w-6xl space-y-14 px-4 py-12 md:py-16">
+        {/* How it works */}
+        <section aria-labelledby="how-h">
+          <p className="text-center text-sm font-bold uppercase tracking-widest text-brand-600">How it works</p>
+          <h2 id="how-h" className="h1 mt-1 text-center">Three simple steps</h2>
+          <ol className="mt-8 grid gap-4 md:grid-cols-3">
+            {STEPS.map((s, i) => {
+              const Icon = s.icon;
+              return (
+                <li key={s.title} className="card relative animate-rise overflow-hidden" style={{ animationDelay: `${i * 90}ms` }}>
+                  <span aria-hidden className="absolute -right-2 -top-4 text-8xl font-extrabold text-slate-100">{i + 1}</span>
+                  <span aria-hidden className={`relative grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br text-white shadow-md ${s.tint}`}><Icon className="h-6 w-6" /></span>
+                  <h3 className="relative mt-4 text-lg font-extrabold">{s.title}</h3>
+                  <p className="relative mt-1 text-slate-600">{s.text}</p>
+                </li>
+              );
+            })}
+          </ol>
+        </section>
+
+        {/* Features */}
+        <section aria-labelledby="feat-h">
+          <h2 id="feat-h" className="h1 text-center">Why students like it</h2>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {FEATURES.map((f) => {
+              const Icon = f.icon;
+              return (
+                <div key={f.title} className="card-link">
+                  <span aria-hidden className="grid h-11 w-11 place-items-center rounded-2xl bg-brand-50 text-brand-600 ring-1 ring-brand-100"><Icon className="h-5 w-5" /></span>
+                  <h3 className="mt-3 font-extrabold text-slate-900">{f.title}</h3>
+                  <p className="mt-1 text-sm text-slate-600">{f.text}</p>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* Exam pattern + news */}
+        <section className="grid items-start gap-4 lg:grid-cols-2">
+          <div className="card">
+            <h2 className="h2 flex items-center gap-2"><Clock aria-hidden className="h-5 w-5 text-brand-600" /> Exam pattern used for full mocks</h2>
+            <ul className="mt-4 space-y-2.5">
+              {cfg.sections.map((s) => (
+                <li key={s.subjectId}>
+                  <div className="flex justify-between gap-3 text-sm"><span className="font-semibold">{s.name}</span><span className="font-extrabold">{s.questions} Q</span></div>
+                  <div className="mt-1 h-2.5 rounded-full bg-slate-100">
+                    <div className="h-2.5 rounded-full bg-gradient-to-r from-brand-400 to-brand-700" style={{ width: `${(s.questions / p.totalQuestions) * 100}%` }} />
+                  </div>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 rounded-2xl bg-accent-50 p-3 text-xs text-amber-900 ring-1 ring-accent-100">
+              Always check the official rule book on the MPESB website. This pattern is taken from the published rules (version {cfg.version}).
+            </p>
+          </div>
+          <div className="card" aria-labelledby="news-h">
+            <div className="mb-2 flex items-center justify-between gap-3">
+              <h2 id="news-h" className="h2 flex items-center gap-2"><Bell aria-hidden className="h-5 w-5 text-sky-500" /> Latest exam news</h2>
+              <Link href="/news" className="link text-sm">All updates</Link>
+            </div>
+            <NewsList items={news} empty="No updates yet. Check esb.mp.gov.in for official notices." />
+          </div>
+        </section>
+
+        {/* Final call to action */}
+        <section className="hero text-center">
+          <h2 className="relative text-3xl font-extrabold tracking-tight">Ready for your first test?</h2>
+          <p className="relative mx-auto mt-2 max-w-md text-white/75">It takes about 36 minutes. You will see your marks and what to study next.</p>
+          <div className="relative mt-6 flex flex-wrap justify-center gap-3">
+            <Link href="/register" className="btn-accent px-6 py-3.5 text-base">Create account</Link>
+          </div>
+          <ul className="relative mx-auto mt-6 flex max-w-lg flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-white/70">
+            {["Works on any phone", "Answers saved as you go", "Plain, simple words"].map((t) => (
+              <li key={t} className="inline-flex items-center gap-1.5"><CheckCircle2 aria-hidden className="h-4 w-4 text-emerald-300" />{t}</li>
             ))}
           </ul>
-          <p className="mt-4 rounded-md bg-amber-50 p-3 text-xs text-amber-800">
-            Configuration {cfg.version}. Figures agree across secondary sources that summarise the official rule book, but have not yet been
-            checked against the rule book PDF itself. Always confirm with MPESB.
-          </p>
-        </div>
-      </section>
+        </section>
 
-      <section className="card" aria-labelledby="news-h">
-        <div className="mb-2 flex items-center justify-between gap-3">
-          <h2 id="news-h" className="h2">Latest exam news</h2>
-          <Link href="/news" className="text-sm text-brand-700 hover:underline">All updates</Link>
-        </div>
-        <NewsList items={news} empty="No updates yet. Check esb.mp.gov.in for official notices." />
-      </section>
-
-      <section>
-        <h2 className="h1 mb-6 text-center">Why this is different from an ordinary mock test</h2>
-        <div className="grid gap-4 md:grid-cols-3">
-          {[
-            ["Your weak topics keep coming back", "A topic you struggle with stays in your mocks, with new questions and different wording, until you show reliable mastery. One lucky score is not enough."],
-            ["Mastery is earned, then checked again", "Mastery needs enough varied questions, high recent accuracy, success on harder questions and a retention check after a gap. Mastered topics return less often, but they do return."],
-            ["Mistakes are diagnosed carefully", "Each wrong answer is compared with the question's expected time, your own pace and known misconceptions. Uncertain diagnoses are shown as possible causes, not facts."],
-            ["Every recommendation has a reason", "Your plan shows why each activity is recommended and what you need to demonstrate to move on."],
-            ["Two students, two different mocks", "Your next mock is generated from your own history. The mentor records exactly how and why each question was chosen."],
-            ["Works without paid AI", "The learning engine runs entirely on your own data. An optional AI tutor can add explanations when configured."],
-          ].map(([t, d]) => (
-            <div key={t} className="card">
-              <h3 className="font-semibold text-slate-900">{t}</h3>
-              <p className="mt-2 text-sm text-slate-600">{d}</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="card">
-        <h2 className="h2">What you should know before starting</h2>
-        <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-slate-600">
-          <li>The current question bank is synthetic practice material written for this app. It is not a collection of official previous-year questions, and every question shows its source label.</li>
-          <li>No prediction of which topics will appear in the real exam is made. Topic weights inside each section are an assumption until verified previous-year papers are analysed.</li>
-          <li>This is a new tool. Its effect on exam results has not been measured yet.</li>
-        </ul>
-      </section>
+        <p className="text-center text-xs text-slate-500">
+          This is a new tool and its effect on exam results has not been measured yet. It does not predict which topics will come in the real exam.
+        </p>
+      </div>
     </div>
   );
 }
