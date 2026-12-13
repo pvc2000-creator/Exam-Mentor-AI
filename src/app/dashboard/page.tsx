@@ -199,7 +199,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
       {/* 3. Performance */}
       <Card title="My performance" subtitle={fresh ? "Shows after your first test" : `From ${d.attempts.length} ${d.attempts.length === 1 ? "test" : "tests"}`} icon={<TrendingUp className="h-5 w-5" />}>
         {fresh ? (
-          <p className="text-slate-600">Your marks, accuracy and speed will show here after your first test. The starting test has 30 questions and takes about 36 minutes.</p>
+          <p className="text-slate-600">Your marks, accuracy and speed will show here after your first test. The starting test has 50 questions and takes about 60 minutes.</p>
         ) : (
           <div className="grid gap-4 md:grid-cols-5">
             <div className="space-y-3 md:col-span-2">

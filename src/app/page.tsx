@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AlertTriangle, ArrowRight, BarChart3, Bell, Brain, CheckCircle2, Clock, Flame, ListChecks, Smartphone, Sparkles, Target } from "lucide-react";
+import { ArrowRight, BarChart3, Bell, Brain, CheckCircle2, Clock, Flame, ListChecks, Sparkles, Target } from "lucide-react";
 import { loadConfigFile } from "@/lib/server/syllabus";
 import { latestNews } from "@/lib/server/news";
 import { NewsList } from "@/components/NewsList";
@@ -7,18 +7,17 @@ import { NewsList } from "@/components/NewsList";
 export const dynamic = "force-dynamic";
 
 const STEPS = [
-  { icon: Target, title: "Take a starting test", text: "30 questions from every subject. It shows what you already know.", tint: "from-accent-400 to-accent-600" },
-  { icon: AlertTriangle, title: "Mark why you got it wrong", text: "Didn't know it, rushed, read it wrong? One tap per mistake.", tint: "from-red-400 to-rose-600" },
-  { icon: Sparkles, title: "Get a mock made for you", text: "Your next test has more questions from your weak topics.", tint: "from-brand-400 to-brand-700" },
+  { icon: Target, title: "Discover where you stand", text: "Take a 50-question starting test to find your strengths and weaknesses.", tint: "from-accent-400 to-accent-600" },
+  { icon: Brain, title: "Understand your mistakes", text: "Didn't know the answer? Rushed? Misread the question? One tap helps ExamMentor understand why.", tint: "from-red-400 to-rose-600" },
+  { icon: Sparkles, title: "Practise with purpose", text: "Your next mock is personalised to focus on the areas where you need the most improvement.", tint: "from-brand-400 to-brand-700" },
 ];
 
 const FEATURES = [
-  { icon: Brain, title: "Weak topics come back", text: "A topic you find hard keeps coming back with new questions until you get it right again and again." },
-  { icon: BarChart3, title: "See your progress", text: "Marks, accuracy and speed after every test, in simple words, with what to do next." },
-  { icon: ListChecks, title: "A clear to-do list", text: "Every suggestion tells you why, and what to do to move on." },
-  { icon: Bell, title: "Government updates", text: "Vacancy, admit card, answer key and result notices in one place, with the official link." },
-  { icon: Smartphone, title: "Made for your phone", text: "Big buttons, works on slow mobile data, and your answers are saved as you go." },
-  { icon: Flame, title: "Keep your streak", text: "See the days you practised this week and keep the chain going." },
+  { icon: Target, title: "Turn weaknesses into strengths", text: "A topic you find hard keeps coming back with new questions until you get it right again and again." },
+  { icon: BarChart3, title: "See how far you've come", text: "Marks, accuracy and speed after every test, in simple words, with what to do next." },
+  { icon: ListChecks, title: "Know exactly what to study next", text: "Every suggestion tells you why, and what to do to move on." },
+  { icon: Bell, title: "Never miss important exam updates", text: "Vacancy, admit card, answer key and result notices in one place, with the official link." },
+  { icon: Flame, title: "Build a winning habit", text: "See the days you practised this week and keep the chain going." },
 ];
 
 export default async function Landing() {
@@ -123,11 +122,11 @@ export default async function Landing() {
         {/* Features */}
         <section aria-labelledby="feat-h">
           <h2 id="feat-h" className="h1 text-center">Why students like it</h2>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {FEATURES.map((f) => {
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
+            {FEATURES.map((f, i) => {
               const Icon = f.icon;
               return (
-                <div key={f.title} className="card-link">
+                <div key={f.title} className={`card-link ${i < 3 ? "lg:col-span-2" : "lg:col-span-3"}`}>
                   <span aria-hidden className="grid h-11 w-11 place-items-center rounded-2xl bg-brand-50 text-brand-600 ring-1 ring-brand-100"><Icon className="h-5 w-5" /></span>
                   <h3 className="mt-3 font-extrabold text-slate-900">{f.title}</h3>
                   <p className="mt-1 text-sm text-slate-600">{f.text}</p>
@@ -144,7 +143,7 @@ export default async function Landing() {
             <ul className="mt-4 space-y-2.5">
               {cfg.sections.map((s) => (
                 <li key={s.subjectId}>
-                  <div className="flex justify-between gap-3 text-sm"><span className="font-semibold">{s.name}</span><span className="font-extrabold">{s.questions} Q</span></div>
+                  <div className="flex justify-between gap-3 text-sm"><span className="font-semibold">{s.name}</span><span className="shrink-0 whitespace-nowrap font-extrabold">{s.questions} Q</span></div>
                   <div className="mt-1 h-2.5 rounded-full bg-slate-100">
                     <div className="h-2.5 rounded-full bg-gradient-to-r from-brand-400 to-brand-700" style={{ width: `${(s.questions / p.totalQuestions) * 100}%` }} />
                   </div>
@@ -167,7 +166,7 @@ export default async function Landing() {
         {/* Final call to action */}
         <section className="hero text-center">
           <h2 className="relative text-3xl font-extrabold tracking-tight">Ready for your first test?</h2>
-          <p className="relative mx-auto mt-2 max-w-md text-white/75">It takes about 36 minutes. You will see your marks and what to study next.</p>
+          <p className="relative mx-auto mt-2 max-w-md text-white/75">It takes about an hour. You will see your marks and what to study next.</p>
           <div className="relative mt-6 flex flex-wrap justify-center gap-3">
             <Link href="/register" className="btn-accent px-6 py-3.5 text-base">Create account</Link>
           </div>

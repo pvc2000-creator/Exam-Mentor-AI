@@ -138,7 +138,7 @@ export const TODO_HOW: Record<string, string[]> = {
   TIMED_DRILL: ["Practise this topic with a timer.", "Learn the short method from the explanations.", "Try to finish each question within its fair time."],
   REVISE: ["Answer a few questions on this topic without looking at notes.", "If you get them right, it means you have really learned it."],
   MIXED_ASSESSMENT: ["Start the test when you have 30 to 40 quiet minutes.", "Answer every question; don't leave any blank."],
-  DIAGNOSTIC: ["Start the starting test when you have about 40 quiet minutes.", "Answer every question you can."],
+  DIAGNOSTIC: ["Start the starting test when you have about an hour of quiet time.", "Answer every question you can."],
   RETEST_MISTAKES: ["Start your next practice test.", "Your old wrong questions will come again. Try to get them right this time."],
   FIX_ERROR_TYPE: [],
 };

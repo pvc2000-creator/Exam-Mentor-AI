@@ -28,7 +28,7 @@ const TYPES: Array<{ type: MockType; label: string; help: string; count: number 
   { type: "SPEED_DRILL", label: "Speed practice", help: "Less time for each question than the real exam, from topics where you are slow or hurry too much.", count: 15 },
   { type: "REVISION", label: "Revision test", help: "Topics you have already learned, asked again so you don't forget them.", count: 20 },
   { type: "MIXED", label: "Test on all subjects", help: "A few questions from every part of the syllabus.", count: 30 },
-  { type: "DIAGNOSTIC", label: "Starting test", help: "Questions from every topic, to find out what you already know. Take it first, or again later to check your level.", count: 30 },
+  { type: "DIAGNOSTIC", label: "Starting test", help: "Questions from every topic, to find out what you already know. Take it first, or again later to check your level.", count: 50 },
 ];
 
 export function MockPicker({ subjects, initialType = "ADAPTIVE_WEAKNESS", initialTopic, initialFeedback = "END_OF_SET", only }: { subjects: Subject[]; initialType?: MockType; initialTopic?: string; initialFeedback?: "IMMEDIATE" | "END_OF_SET"; only?: MockType[] }) {
