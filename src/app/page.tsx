@@ -40,10 +40,10 @@ export default async function Landing() {
               <span className="h-2 w-2 rounded-full bg-accent-400" /> MP Police Constable · {cfg.cycle}
             </p>
             <h1 className="mt-5 text-[40px] font-extrabold leading-[1.05] tracking-tight md:text-6xl">
-              Mock tests that learn <span className="bg-gradient-to-r from-accent-300 to-accent-500 bg-clip-text text-transparent">how you learn.</span>
+              Every mistake tells a <span className="bg-gradient-to-r from-accent-300 to-accent-500 bg-clip-text text-transparent">story.</span>
             </h1>
             <p className="mt-5 max-w-xl text-lg text-white/75">
-              Practise like the real exam. After every test the app sees where you lose marks and makes your next mock just for you.
+              ExamMentor helps you understand yours: where you lose marks, why you lose them, and what to practise next. Then it makes your next mock just for you.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link href="/register" className="btn-accent px-6 py-3.5 text-base">Get started <ArrowRight aria-hidden className="h-5 w-5" /></Link>

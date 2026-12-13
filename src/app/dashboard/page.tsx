@@ -85,17 +85,21 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
         <div className="relative flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
           <div className="min-w-0">
             <p className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-white/80">
-              <Sun aria-hidden className="h-3.5 w-3.5 text-accent-300" /> {greet}
+              <Sun aria-hidden className="h-3.5 w-3.5 text-accent-300" /> {greet}, {first}
             </p>
-            <h1 className="mt-3 text-[32px] font-extrabold leading-tight tracking-tight sm:text-5xl">
-              Welcome, <span className="bg-gradient-to-r from-accent-300 to-accent-500 bg-clip-text text-transparent">{first}</span>
+            <h1 className="mt-3 text-[32px] font-extrabold leading-[1.1] tracking-tight sm:text-5xl">
+              Every mistake tells a <span className="bg-gradient-to-r from-accent-300 to-accent-500 bg-clip-text text-transparent">story.</span>
             </h1>
-            <p className="mt-2 max-w-md text-[15px] text-white/75">
+            <p className="mt-3 max-w-lg text-[15px] text-white/80 sm:text-base">
+              ExamMentor helps you understand yours: where you lose marks, why you lose them, and what to practise next.
+            </p>
+            <p className="mt-3 inline-flex max-w-lg items-start gap-2 rounded-2xl bg-white/[0.08] px-3 py-2 text-sm font-semibold text-accent-100 ring-1 ring-white/10">
+              <Sparkles aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-accent-400" />
               {fresh
                 ? welcome
-                  ? "Let's find your starting point with one short test."
-                  : "Take the starting test so the app can make practice tests just for you."
-                : "Here is how you are doing, and what to do next."}
+                  ? "Smart students first find their level. One short test is all it takes."
+                  : "Smart students first find their level. Take the starting test and the app will make practice tests just for you."
+                : `${d.attempts.length} ${d.attempts.length === 1 ? "test" : "tests"} done. You are getting sharper. Turn today's mistakes into tomorrow's marks.`}
             </p>
             <div className="mt-5 flex flex-wrap gap-2.5">
               {fresh ? (
