@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { useT } from "./Lang";
 
 export interface StartMockOptions {
   type: string;
@@ -20,6 +21,7 @@ export async function startMock(opts: StartMockOptions): Promise<string> {
 }
 
 export function StartMockButton({ label, className, diagnosticIfNew, ...opts }: StartMockOptions & { label: string; className?: string; diagnosticIfNew?: boolean }) {
+  const t = useT();
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
@@ -36,12 +38,12 @@ export function StartMockButton({ label, className, diagnosticIfNew, ...opts }: 
             const id = await startMock(diagnosticIfNew ? { ...opts, type: "DIAGNOSTIC" } : opts);
             router.push(`/attempt/${id}`);
           } catch (e) {
-            setErr((e as Error).message);
+            setErr(t((e as Error).message));
             setBusy(false);
           }
         }}
       >
-        {busy ? "Building your test…" : label}
+        {busy ? t("Building your test…") : label}
       </button>
       {err && <p role="alert" className="text-xs text-red-600">{err}</p>}
     </div>

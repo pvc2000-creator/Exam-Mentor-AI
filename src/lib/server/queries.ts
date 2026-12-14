@@ -1,19 +1,24 @@
 import { prisma } from "./db";
 import { expireOverdue } from "./mocks";
 import type { MasteryStateT } from "../engine/mastery";
+import type { Lang } from "../i18n/core";
 
 export async function topicCatalog() {
   const subjects = await prisma.subject.findMany({ orderBy: { sortOrder: "asc" }, include: { topics: { orderBy: { sortOrder: "asc" }, include: { subtopics: { orderBy: { sortOrder: "asc" } } } } } });
   const topicName = new Map<string, string>();
   const topicSubject = new Map<string, string>();
   const subtopicName = new Map<string, string>();
+  const topicNameHi = new Map<string, string>();
   for (const s of subjects)
     for (const t of s.topics) {
       topicName.set(t.id, t.name);
+      if (t.nameHi) topicNameHi.set(t.id, t.nameHi);
       topicSubject.set(t.id, s.id);
       for (const st of t.subtopics) subtopicName.set(st.id, st.name);
     }
-  return { subjects, topicName, topicSubject, subtopicName };
+  /** Topic name in the picked language (Hindi when on and known). */
+  const topicIn = (id: string, lang: Lang) => (lang === "HI" ? topicNameHi.get(id) : undefined) ?? topicName.get(id) ?? id;
+  return { subjects, topicName, topicSubject, subtopicName, topicIn };
 }
 
 export async function getDashboard(userId: string) {

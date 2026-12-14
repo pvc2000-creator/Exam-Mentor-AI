@@ -563,6 +563,8 @@ model Recommendation {
   nodeId      String?
   title       String
   reason      String
+  titleHi     String? // Hindi, shown when the student picks हिन्दी
+  reasonHi    String?
   priority    Int
   status      RecommendationStatus @default(ACTIVE)
   attemptId   String?

@@ -77,7 +77,7 @@ export async function completeReview(userId: string, attemptId: string, now = ne
 export async function errorLog(userId: string, opts: { since?: Date } = {}) {
   return prisma.response.findMany({
     where: { userId, isCorrect: false, studentErrorType: { not: null }, ...(opts.since ? { studentTaggedAt: { gte: opts.since } } : {}) },
-    select: { id: true, topicId: true, studentErrorType: true, studentErrorNote: true, studentTaggedAt: true, attemptId: true, difficulty: true, question: { select: { stem: true, subjectId: true } } },
+    select: { id: true, topicId: true, studentErrorType: true, studentErrorNote: true, studentTaggedAt: true, attemptId: true, difficulty: true, question: { select: { stem: true, stemHi: true, subjectId: true } } },
     orderBy: { studentTaggedAt: "desc" },
   });
 }

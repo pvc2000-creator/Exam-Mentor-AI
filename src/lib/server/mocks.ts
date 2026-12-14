@@ -1,3 +1,4 @@
+import { tx } from "../i18n/core";
 /**
  * Mock generation, timed attempts, answer persistence and submission.
  * Every function takes the authenticated userId and scopes all queries to it (no IDOR).
@@ -104,11 +105,11 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
 
   let topics = cfg.syllabus.flatMap((s) => s.topics.map((t) => ({ id: t.id, subjectId: s.id, name: t.name, weight: t.weight })));
   if (type === "SUBJECT") {
-    if (!input.subjectId || !cfg.syllabus.some((s) => s.id === input.subjectId)) throw new HttpError(400, "Choose a valid subject.");
+    if (!input.subjectId || !cfg.syllabus.some((s) => s.id === input.subjectId)) throw new HttpError(400, tx("Choose a valid subject."));
     topics = topics.filter((t) => t.subjectId === input.subjectId);
   }
   if (type === "TOPIC_PRACTICE") {
-    if (!input.topicId || !topics.some((t) => t.id === input.topicId)) throw new HttpError(400, "Choose a valid topic.");
+    if (!input.topicId || !topics.some((t) => t.id === input.topicId)) throw new HttpError(400, tx("Choose a valid topic."));
     topics = topics.filter((t) => t.id === input.topicId);
   }
   const count = type === "FULL_LENGTH" ? cfg.pattern.totalQuestions : input.questionCount ?? DEFAULT_COUNTS[type];
@@ -132,7 +133,7 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
     }),
   ]);
   const pool: CandidateQuestion[] = poolRows;
-  if (pool.length === 0) throw new HttpError(409, "The question bank has no eligible questions for this selection yet.");
+  if (pool.length === 0) throw new HttpError(409, tx("The question bank has no eligible questions for this selection yet."));
 
   // Personalised mocks start with re-tests of the student's own tagged mistakes (see pickMistakeRetests).
   const retests = type === "ADAPTIVE_WEAKNESS"
@@ -151,7 +152,7 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
     ...retests.map((r) => ({ questionId: r.questionId, topicId: r.topicId, slotCategory: "MISTAKE_RETEST" as const, reason: r.reason, previouslySeen: r.previouslySeen })),
     ...picked.selected,
   ];
-  if (selected.length === 0) throw new HttpError(409, "Not enough eligible questions to build this mock.");
+  if (selected.length === 0) throw new HttpError(409, tx("Not enough eligible questions to build this mock."));
 
   // Order: full-length mocks follow the paper's section order; others are interleaved by seed.
   const subjectOrder = new Map(cfg.sections.map((s, i) => [s.subjectId, i]));
@@ -237,14 +238,14 @@ async function loadOwnedAttempt(userId: string, attemptId: string) {
 export async function saveAnswer(userId: string, attemptId: string, raw: unknown, now = new Date()) {
   const input = saveAnswerSchema.parse(raw);
   const attempt = await loadOwnedAttempt(userId, attemptId);
-  if (attempt.status !== "IN_PROGRESS") throw new HttpError(409, "This attempt has already been submitted.");
+  if (attempt.status !== "IN_PROGRESS") throw new HttpError(409, tx("This attempt has already been submitted."));
   if (now.getTime() > attempt.deadlineAt.getTime() + GRACE_MS) {
     await submitAttempt(userId, attemptId, { auto: true, now });
-    throw new HttpError(409, "Time is up. Your answers were submitted automatically.");
+    throw new HttpError(409, tx("Time is up. Your answers were submitted automatically."));
   }
   const resp = await prisma.response.findFirst({ where: { attemptId, mockTestQuestionId: input.mockTestQuestionId }, include: { mockTestQuestion: { select: { question: { select: { options: true } } } } } });
   if (!resp) throw new HttpError(404, "Question not found in this attempt.");
-  if (resp.feedbackShown && input.selectedOption !== undefined && input.selectedOption !== resp.selectedOption) throw new HttpError(409, "Feedback has been shown for this question; the answer is locked.");
+  if (resp.feedbackShown && input.selectedOption !== undefined && input.selectedOption !== resp.selectedOption) throw new HttpError(409, tx("Feedback has been shown for this question; the answer is locked."));
   const options = resp.mockTestQuestion.question.options as unknown as QuestionOption[];
   if (input.selectedOption && !options.some((o) => o.key === input.selectedOption)) throw new HttpError(400, "That option does not exist for this question.");
   const elapsed = now.getTime() - attempt.startedAt.getTime();
@@ -269,7 +270,7 @@ export async function revealFeedback(userId: string, attemptId: string, mockTest
   if (attempt.mockTest.feedbackMode !== "IMMEDIATE") throw new HttpError(400, "This set shows feedback at the end.");
   const resp = await prisma.response.findFirst({ where: { attemptId, mockTestQuestionId }, include: { mockTestQuestion: { include: { question: true } } } });
   if (!resp) throw new HttpError(404, "Question not found in this attempt.");
-  if (!resp.selectedOption) throw new HttpError(400, "Answer the question first.");
+  if (!resp.selectedOption) throw new HttpError(400, tx("Answer the question first."));
   await prisma.response.update({ where: { id: resp.id }, data: { feedbackShown: true } });
   const q = resp.mockTestQuestion.question;
   return {

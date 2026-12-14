@@ -2,8 +2,9 @@
 
 import clsx from "clsx";
 import { useRouter } from "next/navigation";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { TutorPanel } from "./TutorPanel";
+import { useT } from "./Lang";
 import { STUDENT_ERROR_INFO, STUDENT_ERROR_TYPES, type StudentErrorTypeT } from "@/lib/engine/student-errors";
 
 export interface ReviewItem {
@@ -36,13 +37,16 @@ interface Props {
  * the student must pick an error type before moving on. The result unlocks after the last question.
  */
 export function MistakeReview(props: Props) {
+  const t = useT();
   const router = useRouter();
   const [items, setItems] = useState(props.items);
   const [idx, setIdx] = useState(() => {
     const first = props.items.findIndex((i) => i.isCorrect === false && !i.errorType);
     return props.completed || first < 0 ? 0 : first;
   });
+  // Follows the English / हिन्दी button; the small switch here flips only the question and explanation.
   const [lang, setLang] = useState<"EN" | "HI">(props.defaultLanguage);
+  useEffect(() => setLang(props.defaultLanguage), [props.defaultLanguage]);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [note, setNote] = useState(items[idx]?.note ?? "");
@@ -80,7 +84,7 @@ export function MistakeReview(props: Props) {
     setBusy(false);
     if (!res?.ok) {
       const body = await res?.json().catch(() => ({}));
-      setError(body?.error ?? "Could not save. Check your connection and try again.");
+      setError(t(body?.error ?? "Could not save. Check your connection and try again."));
       return;
     }
     setItems((list) => list.map((x, i) => (i === idx ? { ...x, errorType: type, note: note.trim() || null } : x)));
@@ -93,14 +97,14 @@ export function MistakeReview(props: Props) {
     if (!res?.ok) {
       setBusy(false);
       const body = await res?.json().catch(() => ({}));
-      setError(body?.error ?? "Could not open the result. Check your connection and try again.");
+      setError(t(body?.error ?? "Could not open the result. Check your connection and try again."));
       return;
     }
     router.replace(`/results/${props.attemptId}`);
     router.refresh();
   };
 
-  if (!q) return <p className="muted">This test has no questions.</p>;
+  if (!q) return <p className="muted">{t("This test has no questions.")}</p>;
   const hi = lang === "HI";
 
   return (
@@ -108,18 +112,18 @@ export function MistakeReview(props: Props) {
       <div className="card p-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h1 className="text-lg font-bold text-slate-900">Review: {props.title}</h1>
+            <h1 className="text-lg font-bold text-slate-900">{t("Review:")} {props.title}</h1>
             <p className="muted text-sm">
-              {correct} correct · {wrong.length} wrong · {unanswered} unanswered. Mark why each wrong answer went wrong to unlock your result.
+              {t("{right} correct · {wrong} wrong · {blank} unanswered.", { right: correct, wrong: wrong.length, blank: unanswered })} {t("Mark why each wrong answer went wrong to unlock your result.")}
             </p>
           </div>
-          <button type="button" className="btn-secondary px-3 py-1.5 text-sm" onClick={() => setLang(hi ? "EN" : "HI")}>{hi ? "English" : "हिन्दी"}</button>
+          <button type="button" className="btn-secondary px-3 py-1.5 text-sm" onClick={() => setLang(hi ? "EN" : "HI")} title={t("Show this question in the other language")}>{hi ? "Question in English" : "प्रश्न हिन्दी में"}</button>
         </div>
-        <div className="mt-3 h-2 w-full rounded-full bg-slate-100" role="progressbar" aria-label="Wrong answers tagged" aria-valuenow={tagged} aria-valuemin={0} aria-valuemax={wrong.length}>
+        <div className="mt-3 h-2 w-full rounded-full bg-slate-100" role="progressbar" aria-label={t("Wrong answers tagged")} aria-valuenow={tagged} aria-valuemin={0} aria-valuemax={wrong.length}>
           <div className="h-2 rounded-full bg-red-500" style={{ width: `${wrong.length ? (tagged / wrong.length) * 100 : 100}%` }} />
         </div>
-        <p className="mt-1 text-xs text-slate-500">Error types marked: {tagged} of {wrong.length}</p>
-        <div className="-mx-1 mt-3 flex gap-1.5 overflow-x-auto px-1 py-1 sm:flex-wrap sm:overflow-visible" aria-label="Questions">
+        <p className="mt-1 text-xs text-slate-500">{t("Reasons marked: {n} of {total}", { n: tagged, total: wrong.length })}</p>
+        <div className="-mx-1 mt-3 flex gap-1.5 overflow-x-auto px-1 py-1 sm:flex-wrap sm:overflow-visible" aria-label={t("Questions")}>
           {items.map((x, i) => (
             <button
               key={x.responseId}
@@ -127,7 +131,7 @@ export function MistakeReview(props: Props) {
               onClick={() => go(i)}
               disabled={i > firstBlocked}
               aria-current={i === idx}
-              title={i > firstBlocked ? "Mark the earlier wrong answers first" : undefined}
+              title={i > firstBlocked ? t("Mark the earlier wrong answers first") : undefined}
               className={clsx(
                 "h-10 w-10 shrink-0 rounded text-sm font-semibold sm:h-8 sm:w-8 sm:text-xs",
                 x.isCorrect === true && "bg-emerald-100 text-emerald-800",
@@ -147,7 +151,7 @@ export function MistakeReview(props: Props) {
         <div className="flex flex-wrap items-center gap-2 text-sm">
           <span className="font-semibold text-slate-500">Q{q.position}</span>
           <span className={clsx("rounded-full px-2 py-0.5 text-xs font-medium", q.isCorrect ? "bg-emerald-100 text-emerald-800" : q.isCorrect === false ? "bg-red-100 text-red-700" : "bg-slate-100 text-slate-700")}>
-            {q.isCorrect ? "Correct" : q.isCorrect === false ? "Wrong" : "Not answered"}
+            {q.isCorrect ? t("Correct") : q.isCorrect === false ? t("Wrong") : t("Not answered")}
           </span>
           <span className="text-xs text-slate-500">{q.topic}</span>
         </div>
@@ -165,48 +169,48 @@ export function MistakeReview(props: Props) {
                 )}
               >
                 <span className="font-semibold">{o.key}.</span> {hi && o.textHi ? o.textHi : o.text}
-                {isRight && <span className="ml-2 text-xs font-semibold text-emerald-700">✓ Correct answer</span>}
-                {isMine && !isRight && <span className="ml-2 text-xs font-semibold text-red-700">Your answer</span>}
-                {isMine && !isRight && o.rationale && <span className="mt-1 block text-xs text-slate-600">Why it is wrong: {o.rationale}</span>}
+                {isRight && <span className="ml-2 text-xs font-semibold text-emerald-700">{t("✓ Correct answer")}</span>}
+                {isMine && !isRight && <span className="ml-2 text-xs font-semibold text-red-700">{t("Your answer")}</span>}
+                {isMine && !isRight && o.rationale && <span className="mt-1 block text-xs text-slate-600">{t("Why it is wrong:")} {o.rationale}</span>}
               </li>
             );
           })}
         </ul>
         {(q.explanation || q.explanationHi) && (
-          <p className="rounded-lg bg-slate-50 p-3 text-sm"><strong>Explanation:</strong> {hi && q.explanationHi ? q.explanationHi : q.explanation ?? q.explanationHi}</p>
+          <p className="whitespace-pre-line rounded-lg bg-slate-50 p-3 text-sm"><strong>{t("Explanation:")}</strong> {hi && q.explanationHi ? q.explanationHi : q.explanation ?? q.explanationHi}</p>
         )}
 
         {q.isCorrect === false && (
           <fieldset className="rounded-lg border-2 border-red-200 p-3">
-            <legend className="px-1 text-sm font-semibold text-red-800">Why did you get this wrong? {needsTag && <span className="font-normal">(required)</span>}</legend>
+            <legend className="px-1 text-sm font-semibold text-red-800">{t("Why did you get this wrong?")} {needsTag && <span className="font-normal">{t("(required)")}</span>}</legend>
             <div className="grid gap-2 sm:grid-cols-2">
-              {STUDENT_ERROR_TYPES.map((t) => {
-                const info = STUDENT_ERROR_INFO[t];
-                const on = q.errorType === t;
+              {STUDENT_ERROR_TYPES.map((k) => {
+                const info = STUDENT_ERROR_INFO[k];
+                const on = q.errorType === k;
                 return (
                   <button
-                    key={t}
+                    key={k}
                     type="button"
                     disabled={busy}
-                    onClick={() => tag(t)}
+                    onClick={() => tag(k)}
                     aria-pressed={on}
                     className={clsx("min-h-12 rounded-lg border p-2.5 text-left text-sm transition", on ? "border-red-500 bg-red-50 ring-1 ring-red-500" : "border-slate-200 hover:border-slate-400")}
                   >
-                    <span className="block font-medium">{hi ? info.labelHi : info.label}</span>
-                    <span className="block text-xs text-slate-500">{info.hint}</span>
+                    <span className="block font-medium">{t(info.label)}</span>
+                    <span className="block text-xs text-slate-500">{t(info.hint)}</span>
                   </button>
                 );
               })}
             </div>
             <label className="mt-3 block text-xs text-slate-600">
-              Note for yourself (optional)
+              {t("Note for yourself (optional)")}
               <input
                 className="mt-1 w-full rounded-md border border-slate-300 px-2 py-1.5 text-base sm:text-sm"
                 maxLength={300}
                 value={note}
                 onChange={(e) => setNote(e.target.value)}
                 onBlur={() => q.errorType && note.trim() !== (q.note ?? "") && tag(q.errorType)}
-                placeholder="e.g. forgot to convert minutes to hours"
+                placeholder={t("e.g. forgot to convert minutes to hours")}
               />
             </label>
           </fieldset>
@@ -217,20 +221,20 @@ export function MistakeReview(props: Props) {
         {error && <p role="alert" className="rounded bg-red-50 p-2 text-sm text-red-700">{error}</p>}
 
         <div className="flex items-center justify-between gap-2 border-t border-slate-100 bg-white pt-3 max-sm:sticky max-sm:bottom-0 max-sm:-mx-4 max-sm:px-4 max-sm:pb-[max(0.75rem,env(safe-area-inset-bottom))]">
-          <button type="button" className="btn-secondary" onClick={() => go(idx - 1)} disabled={idx === 0 || busy}>Previous</button>
+          <button type="button" className="btn-secondary" onClick={() => go(idx - 1)} disabled={idx === 0 || busy}>{t("Previous")}</button>
           {isLast ? (
             <button type="button" className="btn-primary" onClick={finish} disabled={busy || firstBlocked < items.length}>
-              {busy ? "Opening…" : "See my result"}
+              {busy ? t("Opening…") : t("See my result")}
             </button>
           ) : (
             <button type="button" className="btn-primary" onClick={() => go(idx + 1)} disabled={needsTag || busy}>
-              {needsTag ? "Mark the error type to continue" : "Next question"}
+              {needsTag ? t("Mark the reason to continue") : t("Next question")}
             </button>
           )}
         </div>
         {!isLast && firstBlocked >= items.length && !props.completed && (
           <p className="text-right text-xs text-slate-500">
-            All wrong answers are marked. <button type="button" className="underline" onClick={finish} disabled={busy}>See my result now</button>
+            {t("All wrong answers are marked.")} <button type="button" className="underline" onClick={finish} disabled={busy}>{t("See my result now")}</button>
           </p>
         )}
       </div>

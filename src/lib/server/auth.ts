@@ -7,6 +7,7 @@ import { createHash, randomBytes } from "node:crypto";
 import bcrypt from "bcryptjs";
 import { cookies, headers } from "next/headers";
 import { notFound, redirect } from "next/navigation";
+import { cache } from "react";
 import { prisma } from "./db";
 import type { Role } from "@prisma/client";
 
@@ -71,10 +72,11 @@ export async function userFromToken(token: string | undefined | null) {
 
 export type SessionUser = NonNullable<Awaited<ReturnType<typeof userFromToken>>>;
 
-export async function getCurrentUser(): Promise<SessionUser | null> {
+/** Cached per request, so the layout, the language switch and the page share one lookup. */
+export const getCurrentUser = cache(async (): Promise<SessionUser | null> => {
   const token = (await cookies()).get(SESSION_COOKIE)?.value;
   return userFromToken(token);
-}
+});
 
 export async function requireUser(role?: Role): Promise<SessionUser> {
   const user = await getCurrentUser();

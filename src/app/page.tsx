@@ -3,25 +3,27 @@ import { ArrowRight, BarChart3, Bell, Brain, CheckCircle2, Flame, GraduationCap,
 import { EXAMS } from "@/lib/exams";
 import { latestNews } from "@/lib/server/news";
 import { NewsList } from "@/components/NewsList";
+import { getT } from "@/lib/i18n/server";
+import { tx } from "@/lib/i18n/core";
 
 export const dynamic = "force-dynamic";
 
 const STEPS = [
-  { icon: Target, title: "Discover where you stand", text: "Take a 50-question starting test to find your strengths and weaknesses.", tint: "from-accent-400 to-accent-600" },
-  { icon: Brain, title: "Understand your mistakes", text: "Didn't know the answer? Rushed? Misread the question? One tap helps ExamMentor understand why.", tint: "from-red-400 to-rose-600" },
-  { icon: Sparkles, title: "Practise with purpose", text: "Your next mock is personalised to focus on the areas where you need the most improvement.", tint: "from-brand-400 to-brand-700" },
+  { icon: Target, title: tx("Discover where you stand"), text: tx("Take a 50-question starting test to find your strengths and weaknesses."), tint: "from-accent-400 to-accent-600" },
+  { icon: Brain, title: tx("Understand your mistakes"), text: tx("Didn't know the answer? Rushed? Misread the question? One tap helps ExamMentor understand why."), tint: "from-red-400 to-rose-600" },
+  { icon: Sparkles, title: tx("Practise with purpose"), text: tx("Your next mock is personalised to focus on the areas where you need the most improvement."), tint: "from-brand-400 to-brand-700" },
 ];
 
 const FEATURES = [
-  { icon: Target, title: "Turn weaknesses into strengths", text: "A topic you find hard keeps coming back with new questions until you get it right again and again." },
-  { icon: BarChart3, title: "See how far you've come", text: "Marks, accuracy and speed after every test, in simple words, with what to do next." },
-  { icon: ListChecks, title: "Know exactly what to study next", text: "Every suggestion tells you why, and what to do to move on." },
-  { icon: Bell, title: "Never miss important exam updates", text: "Vacancy, admit card, answer key and result notices in one place, with the official link." },
-  { icon: Flame, title: "Build a winning habit", text: "See the days you practised this week and keep the chain going." },
+  { icon: Target, title: tx("Turn weaknesses into strengths"), text: tx("A topic you find hard keeps coming back with new questions until you get it right again and again.") },
+  { icon: BarChart3, title: tx("See how far you've come"), text: tx("Marks, accuracy and speed after every test, in simple words, with what to do next.") },
+  { icon: ListChecks, title: tx("Know exactly what to study next"), text: tx("Every suggestion tells you why, and what to do to move on.") },
+  { icon: Bell, title: tx("Never miss important exam updates"), text: tx("Vacancy, admit card, answer key and result notices in one place, with the official link.") },
+  { icon: Flame, title: tx("Build a winning habit"), text: tx("See the days you practised this week and keep the chain going.") },
 ];
 
 export default async function Landing() {
-  const news = await latestNews(5).catch(() => []);
+  const [news, t] = await Promise.all([latestNews(5).catch(() => []), getT()]);
   return (
     <div>
       {/* Hero */}
@@ -34,20 +36,20 @@ export default async function Landing() {
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pb-16 pt-10 md:grid-cols-[1.1fr_0.9fr] md:pb-24 md:pt-16">
           <div className="animate-rise">
             <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-xs font-bold text-white/85 ring-1 ring-white/15">
-              <span className="h-2 w-2 rounded-full bg-accent-400" /> For competitive exams in India
+              <span className="h-2 w-2 rounded-full bg-accent-400" /> {t("For competitive exams in India")}
             </p>
             <h1 className="mt-5 text-[40px] font-extrabold leading-[1.05] tracking-tight md:text-6xl">
-              Every mistake tells a <span className="bg-gradient-to-r from-accent-300 to-accent-500 bg-clip-text text-transparent">story.</span>
+              {t("Every mistake tells a")} <span className="bg-gradient-to-r from-accent-300 to-accent-500 bg-clip-text text-transparent">{t("story.")}</span>
             </h1>
             <p className="mt-5 max-w-xl text-lg text-white/75">
-              ExamMentor helps you understand yours: where you lose marks, why you lose them, and what to practise next. Then it makes your next mock just for you.
+              {t("ExamMentor helps you understand yours: where you lose marks, why you lose them, and what to practise next. Then it makes your next mock just for you.")}
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
-              <Link href="/register" className="btn-accent px-6 py-3.5 text-base">Get started <ArrowRight aria-hidden className="h-5 w-5" /></Link>
-              <Link href="/login" className="btn-ghost-light px-6 py-3.5 text-base">I have an account</Link>
+              <Link href="/register" className="btn-accent px-6 py-3.5 text-base">{t("Get started")} <ArrowRight aria-hidden className="h-5 w-5" /></Link>
+              <Link href="/login" className="btn-ghost-light px-6 py-3.5 text-base">{t("I have an account")}</Link>
             </div>
             <dl className="mt-8 grid max-w-md grid-cols-3 gap-3 text-center">
-              {[["50", "question strength test"], ["1 tap", "to log a mistake"], [`${EXAMS.length}`, "exams planned"]].map(([v, l]) => (
+              {[["50", t("question strength test")], [t("1 tap"), t("to log a mistake")], [`${EXAMS.length}`, t("exams planned")]].map(([v, l]) => (
                 <div key={l} className="glass p-3">
                   <dt className="sr-only">{l}</dt>
                   <dd className="text-2xl font-extrabold">{v}</dd>
@@ -62,22 +64,22 @@ export default async function Landing() {
             <div className="rounded-[40px] border border-white/15 bg-white/5 p-2.5 shadow-2xl backdrop-blur">
               <div className="overflow-hidden rounded-[32px] bg-[#f4f6fc] text-night-900">
                 <div className="bg-night-900 p-4 pb-5 text-white">
-                  <p className="text-[10px] font-semibold text-white/60">Good evening</p>
-                  <p className="text-xl font-extrabold">Welcome, <span className="text-accent-400">Priya</span></p>
+                  <p className="text-[10px] font-semibold text-white/60">{t("Good evening")}</p>
+                  <p className="text-xl font-extrabold">{t("Welcome,")} <span className="text-accent-400">Priya</span></p>
                   <div className="mt-3 flex items-center gap-3">
                     <div className="grid h-16 w-16 place-items-center rounded-full" style={{ background: "conic-gradient(#ff8a00 0 245deg, rgb(255 255 255 / 0.12) 0)" }}>
                       <div className="grid h-12 w-12 place-items-center rounded-full bg-night-900 text-sm font-extrabold">68%</div>
                     </div>
                     <div className="space-y-1.5 text-[10px] font-semibold">
-                      <p className="rounded-lg bg-white/10 px-2 py-1">🔥 5 day streak</p>
-                      <p className="rounded-lg bg-white/10 px-2 py-1">✅ 12 tests done</p>
+                      <p className="rounded-lg bg-white/10 px-2 py-1">🔥 {t("{n} day streak", { n: 5 })}</p>
+                      <p className="rounded-lg bg-white/10 px-2 py-1">✅ {t("{n} tests done", { n: 12 })}</p>
                     </div>
                   </div>
-                  <div className="mt-3 rounded-xl bg-gradient-to-r from-accent-400 to-accent-500 py-2 text-center text-xs font-extrabold text-night-900">Next personalised mock</div>
+                  <div className="mt-3 rounded-xl bg-gradient-to-r from-accent-400 to-accent-500 py-2 text-center text-xs font-extrabold text-night-900">{t("Next personalised mock")}</div>
                 </div>
                 <div className="space-y-2 p-3">
                   <div className="rounded-2xl bg-white p-2.5 shadow-sm">
-                    <p className="text-[10px] font-bold text-slate-500">Recent tests</p>
+                    <p className="text-[10px] font-bold text-slate-500">{t("Recent tests")}</p>
                     <div className="mt-1.5 flex h-14 items-end gap-1.5">
                       {[40, 52, 48, 61, 68].map((h, i) => (
                         <div key={i} className={`flex-1 rounded-md ${i === 4 ? "bg-gradient-to-t from-accent-500 to-accent-300" : "bg-gradient-to-t from-brand-500 to-brand-300"}`} style={{ height: `${h}%` }} />
@@ -86,13 +88,13 @@ export default async function Landing() {
                   </div>
                   <div className="flex items-center gap-2 rounded-2xl bg-white p-2.5 shadow-sm">
                     <span className="grid h-7 w-7 place-items-center rounded-lg bg-red-500 text-[10px] font-bold text-white">!</span>
-                    <p className="text-[10px] font-bold leading-tight">Most common mistake: <span className="text-red-600">Rushed</span></p>
+                    <p className="text-[10px] font-bold leading-tight">{t("Most common mistake:")} <span className="text-red-600">{t("Rushed")}</span></p>
                   </div>
                 </div>
               </div>
             </div>
-            <div className="absolute -right-3 top-3 rounded-2xl bg-white px-3 py-2 text-xs font-extrabold text-night-900 shadow-xl">+8 marks 📈</div>
-            <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-2xl bg-accent-500 px-3 py-2 text-xs font-extrabold text-night-900 shadow-glow">Made for you ✨</div>
+            <div className="absolute -right-3 top-3 rounded-2xl bg-white px-3 py-2 text-xs font-extrabold text-night-900 shadow-xl">{t("+{n} marks", { n: 8 })} 📈</div>
+            <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-2xl bg-accent-500 px-3 py-2 text-xs font-extrabold text-night-900 shadow-glow">{t("Made for you")} ✨</div>
           </div>
         </div>
       </section>
@@ -100,8 +102,8 @@ export default async function Landing() {
       <div className="mx-auto max-w-6xl space-y-14 px-4 py-12 md:py-16">
         {/* How it works */}
         <section aria-labelledby="how-h">
-          <p className="text-center text-sm font-bold uppercase tracking-widest text-brand-600">How it works</p>
-          <h2 id="how-h" className="h1 mt-1 text-center">Three simple steps</h2>
+          <p className="text-center text-sm font-bold uppercase tracking-widest text-brand-600">{t("How it works")}</p>
+          <h2 id="how-h" className="h1 mt-1 text-center">{t("Three simple steps")}</h2>
           <ol className="mt-8 grid gap-4 md:grid-cols-3">
             {STEPS.map((s, i) => {
               const Icon = s.icon;
@@ -109,8 +111,8 @@ export default async function Landing() {
                 <li key={s.title} className="card relative animate-rise overflow-hidden" style={{ animationDelay: `${i * 90}ms` }}>
                   <span aria-hidden className="absolute -right-2 -top-4 text-8xl font-extrabold text-slate-100">{i + 1}</span>
                   <span aria-hidden className={`relative grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br text-white shadow-md ${s.tint}`}><Icon className="h-6 w-6" /></span>
-                  <h3 className="relative mt-4 text-lg font-extrabold">{s.title}</h3>
-                  <p className="relative mt-1 text-slate-600">{s.text}</p>
+                  <h3 className="relative mt-4 text-lg font-extrabold">{t(s.title)}</h3>
+                  <p className="relative mt-1 text-slate-600">{t(s.text)}</p>
                 </li>
               );
             })}
@@ -119,15 +121,15 @@ export default async function Landing() {
 
         {/* Features */}
         <section aria-labelledby="feat-h">
-          <h2 id="feat-h" className="h1 text-center">What makes ExamMentor different</h2>
+          <h2 id="feat-h" className="h1 text-center">{t("What makes ExamMentor different")}</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
             {FEATURES.map((f, i) => {
               const Icon = f.icon;
               return (
                 <div key={f.title} className={`card-link ${i < 3 ? "lg:col-span-2" : "lg:col-span-3"}`}>
                   <span aria-hidden className="grid h-11 w-11 place-items-center rounded-2xl bg-brand-50 text-brand-600 ring-1 ring-brand-100"><Icon className="h-5 w-5" /></span>
-                  <h3 className="mt-3 font-extrabold text-slate-900">{f.title}</h3>
-                  <p className="mt-1 text-sm text-slate-600">{f.text}</p>
+                  <h3 className="mt-3 font-extrabold text-slate-900">{t(f.title)}</h3>
+                  <p className="mt-1 text-sm text-slate-600">{t(f.text)}</p>
                 </div>
               );
             })}
@@ -137,15 +139,15 @@ export default async function Landing() {
         {/* Exam pattern + news */}
         <section className="grid items-start gap-4 lg:grid-cols-2">
           <div className="card">
-            <h2 className="h2 flex items-center gap-2"><GraduationCap aria-hidden className="h-5 w-5 text-brand-600" /> Exams on ExamMentor</h2>
-            <p className="muted mt-1">Pick your exam after you sign up. More exams open as their question banks are checked.</p>
+            <h2 className="h2 flex items-center gap-2"><GraduationCap aria-hidden className="h-5 w-5 text-brand-600" /> {t("Exams on ExamMentor")}</h2>
+            <p className="muted mt-1">{t("Pick your exam after you sign up. More exams open as their question banks are checked.")}</p>
             <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
               {EXAMS.map((e) => (
                 <li key={e.code} className={`flex items-center gap-3 rounded-2xl border p-3 ${e.open ? "border-accent-300 bg-accent-50/60" : "border-slate-200/70 bg-slate-50/60"}`}>
                   <span aria-hidden className={`grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br text-lg ${e.tint} ${e.open ? "" : "opacity-60"}`}>{e.emoji}</span>
                   <span className="min-w-0">
-                    <span className={`block text-sm font-extrabold ${e.open ? "text-slate-900" : "text-slate-500"}`}>{e.name}</span>
-                    <span className={`block text-[11px] font-bold ${e.open ? "text-emerald-700" : "text-slate-400"}`}>{e.open ? "Mocks available now" : "Coming soon"}</span>
+                    <span className={`block text-sm font-extrabold ${e.open ? "text-slate-900" : "text-slate-500"}`}>{t(e.name)}</span>
+                    <span className={`block text-[11px] font-bold ${e.open ? "text-emerald-700" : "text-slate-400"}`}>{e.open ? t("Mocks available now") : t("Coming soon")}</span>
                   </span>
                 </li>
               ))}
@@ -153,30 +155,30 @@ export default async function Landing() {
           </div>
           <div className="card" aria-labelledby="news-h">
             <div className="mb-2 flex items-center justify-between gap-3">
-              <h2 id="news-h" className="h2 flex items-center gap-2"><Bell aria-hidden className="h-5 w-5 text-sky-500" /> Latest exam news</h2>
-              <Link href="/news" className="link text-sm">All updates</Link>
+              <h2 id="news-h" className="h2 flex items-center gap-2"><Bell aria-hidden className="h-5 w-5 text-sky-500" /> {t("Latest exam news")}</h2>
+              <Link href="/news" className="link text-sm">{t("All updates")}</Link>
             </div>
-            <NewsList items={news} empty="No updates yet. New exam notices will show here." />
+            <NewsList items={news} empty={t("No updates yet. New exam notices will show here.")} />
           </div>
         </section>
 
         {/* Final call to action */}
         <section className="hero text-center">
-          <h2 className="relative text-3xl font-extrabold tracking-tight sm:text-4xl">Your next mark starts here.</h2>
-          <p className="relative mx-auto mt-2 max-w-md text-white/75">Discover your strengths, understand your mistakes and find out what to practise next.</p>
+          <h2 className="relative text-3xl font-extrabold tracking-tight sm:text-4xl">{t("Your next mark starts here.")}</h2>
+          <p className="relative mx-auto mt-2 max-w-md text-white/75">{t("Discover your strengths, understand your mistakes and find out what to practise next.")}</p>
           <div className="relative mt-6 flex flex-wrap justify-center gap-3">
-            <Link href="/register" className="btn-accent px-6 py-3.5 text-base">Start my free test <ArrowRight aria-hidden className="h-5 w-5" /></Link>
+            <Link href="/register" className="btn-accent px-6 py-3.5 text-base">{t("Start my free test")} <ArrowRight aria-hidden className="h-5 w-5" /></Link>
           </div>
-          <p className="relative mt-3 text-sm font-semibold text-white/70">Free during our pilot programme.</p>
+          <p className="relative mt-3 text-sm font-semibold text-white/70">{t("Free during our pilot programme.")}</p>
           <ul className="relative mx-auto mt-6 flex max-w-lg flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-white/70">
-            {["Works on any phone", "Answers saved as you go", "Plain, simple words"].map((t) => (
-              <li key={t} className="inline-flex items-center gap-1.5"><CheckCircle2 aria-hidden className="h-4 w-4 text-emerald-300" />{t}</li>
+            {[t("Works on any phone"), t("Answers saved as you go"), t("Plain, simple words")].map((w) => (
+              <li key={w} className="inline-flex items-center gap-1.5"><CheckCircle2 aria-hidden className="h-4 w-4 text-emerald-300" />{w}</li>
             ))}
           </ul>
         </section>
 
         <p className="text-center text-xs text-slate-500">
-          This is a new tool and its effect on exam results has not been measured yet. It does not predict which topics will come in the real exam.
+          {t("This is a new tool and its effect on exam results has not been measured yet. It does not predict which topics will come in the real exam.")}
         </p>
       </div>
     </div>

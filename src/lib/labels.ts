@@ -1,4 +1,5 @@
 import type { MasteryStateT } from "./engine/mastery";
+import type { T } from "./i18n/core";
 
 export const STATE_LABEL: Record<MasteryStateT, string> = {
   NOT_STARTED: "Not started",
@@ -22,12 +23,12 @@ export const STATE_TONE: Record<MasteryStateT, "gray" | "red" | "amber" | "blue"
 
 export const STATE_HELP: Record<MasteryStateT, string> = {
   NOT_STARTED: "You have not answered questions on this yet.",
-  INSUFFICIENT_DATA: "Fewer than 3 answers, so the mentor will not judge it yet.",
-  WEAK: "Estimated chance of answering a new question correctly is below 50%, or your recent accuracy is below 50%.",
-  DEVELOPING: "Progressing, but not yet consistent across varied questions.",
-  PROFICIENT: "All mastery gates are met. A retention check after the revision interval is needed before it counts as mastered.",
-  MASTERED: "Mastery gates met and confirmed after a revision interval. Practised less often, but still revised.",
-  NEEDS_REVIEW: "Was mastered, but recent performance dropped or it has not been practised for a long time.",
+  INSUFFICIENT_DATA: "Fewer than 3 answers, so the app will not judge it yet.",
+  WEAK: "You are likely to get fewer than half of new questions on this right, or fewer than half of your recent answers were right.",
+  DEVELOPING: "Getting better, but not yet right on many different kinds of questions.",
+  PROFICIENT: "You have done all the steps. It counts as mastered once you get it right again after some days.",
+  MASTERED: "Done all the steps and still right after some days. It will come less often, but still now and then.",
+  NEEDS_REVIEW: "You knew this well, but lately your answers went wrong or you have not practised it for a long time.",
 };
 
 export const MOCK_TYPE_LABEL: Record<string, string> = {
@@ -75,12 +76,25 @@ const OLD_TEST_TITLES: Record<string, string[]> = {
   DIAGNOSTIC: ["Diagnostic baseline test", "Diagnostic baseline"],
 };
 
-export function testTitle(m: { type?: string; title: string }) {
+function englishTitle(m: { type?: string; title: string }) {
   for (const [type, olds] of Object.entries(OLD_TEST_TITLES)) {
     if (m.type && m.type !== type) continue;
     for (const old of olds) if (m.title.startsWith(old)) return MOCK_TYPE_LABEL[type] + m.title.slice(old.length);
   }
   return m.title;
+}
+
+/**
+ * A test's name, e.g. "Subject test: Science and Simple Arithmetic". With Hindi on (`t`), the kind of
+ * test and the subject or topic name (from `names`, English name to Hindi name) are shown in Hindi.
+ */
+export function testTitle(m: { type?: string; title: string }, t?: T, names?: ReadonlyMap<string, string>) {
+  const en = englishTitle(m);
+  if (!t || t.lang !== "HI") return en;
+  const i = en.indexOf(": ");
+  if (i < 0) return t(en);
+  const tail = en.slice(i + 2);
+  return `${t(en.slice(0, i))}: ${names?.get(tail) ?? tail}`;
 }
 
 /** "1 question", "3 questions". */

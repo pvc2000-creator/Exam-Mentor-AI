@@ -9,6 +9,7 @@ import { computeSkillState, type ResponseEvent, type SkillMetrics } from "../eng
 import { DEFAULT_POLICY, type LearningPolicy } from "../engine/policy";
 import { summariseErrorPatterns, type ErrorCategoryT } from "../engine/errors";
 import { buildRecommendations, type RecTopic } from "../engine/recommendations";
+import { makeT } from "../i18n/core";
 import type { QuestionOption } from "../questions/types";
 import { countByType, type MistakeRow, type StudentErrorTypeT } from "../engine/student-errors";
 
@@ -145,7 +146,7 @@ export async function taggedMistakes(userId: string): Promise<MistakeRow[]> {
 
 export async function refreshRecommendations(userId: string, now = new Date(), attemptId?: string) {
   const [topics, states, totalAttempts, patterns, retry, tagged, openMistakes] = await Promise.all([
-    prisma.topic.findMany({ select: { id: true, name: true } }),
+    prisma.topic.findMany({ select: { id: true, name: true, nameHi: true } }),
     prisma.studentSkillState.findMany({ where: { userId, level: "TOPIC" } }),
     prisma.response.count({ where: { userId, scored: true } }),
     topicErrorPatterns(userId, new Date(now.getTime() - 60 * 86_400_000)),
@@ -157,16 +158,19 @@ export async function refreshRecommendations(userId: string, now = new Date(), a
   const recTopics: RecTopic[] = topics.map((t) => {
     const s = sMap.get(t.id);
     return {
-      topicId: t.id, name: t.name, state: (s?.state ?? "NOT_STARTED") as RecTopic["state"], masteryScore: s?.masteryScore ?? 0,
+      topicId: t.id, name: t.name, nameHi: t.nameHi, state: (s?.state ?? "NOT_STARTED") as RecTopic["state"], masteryScore: s?.masteryScore ?? 0,
       confidence: s?.confidence ?? 0, attempts: s?.attempts ?? 0, accuracy: s?.accuracy ?? 0, recentAccuracy: s?.recentAccuracy ?? null,
       slowShare: s?.slowShare ?? 0, repeatedMistakes: s?.repeatedMistakes ?? 0, trend: s?.trend ?? null, retentionDueAt: s?.retentionDueAt ?? null,
       topErrors: (patterns.get(t.id) ?? []).map((p) => ({ category: p.category, count: p.count, status: p.status })),
     };
   });
-  const recs = buildRecommendations(recTopics, { totalAttempts, now, incorrectToRetry: retry, studentErrors: countByType(tagged), taggedMistakesOpen: openMistakes.length });
+  const ctx = { totalAttempts, now, incorrectToRetry: retry, studentErrors: countByType(tagged), taggedMistakesOpen: openMistakes.length };
+  const recs = buildRecommendations(recTopics, ctx);
+  // Same data, same order, in Hindi: stored next to the English so the language switch needs no rebuild.
+  const recsHi = buildRecommendations(recTopics, ctx, makeT("HI"));
   await prisma.$transaction([
     prisma.recommendation.updateMany({ where: { userId, status: "ACTIVE" }, data: { status: "SUPERSEDED" } }),
-    prisma.recommendation.createMany({ data: recs.map((r) => ({ userId, kind: r.kind, nodeId: r.nodeId, title: r.title, reason: r.reason, priority: r.priority, attemptId: attemptId ?? null, createdAt: now })) }),
+    prisma.recommendation.createMany({ data: recs.map((r, i) => ({ userId, kind: r.kind, nodeId: r.nodeId, title: r.title, reason: r.reason, titleHi: recsHi[i]?.title ?? null, reasonHi: recsHi[i]?.reason ?? null, priority: r.priority, attemptId: attemptId ?? null, createdAt: now })) }),
   ]);
   return recs;
 }

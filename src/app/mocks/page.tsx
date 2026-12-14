@@ -7,6 +7,8 @@ import { topicCatalog } from "@/lib/server/queries";
 import { Card, PageHeader } from "@/components/ui";
 import { MockPicker } from "@/components/MockPicker";
 import { testTitle } from "@/lib/labels";
+import { getHindiNames, getT } from "@/lib/i18n/server";
+import { nameIn } from "@/lib/i18n/core";
 
 export const metadata = { title: "Take a mock test · ExamMentor AI" };
 
@@ -17,26 +19,28 @@ export default async function MocksPage({ searchParams }: { searchParams: Promis
   const initialType = (KNOWN as readonly string[]).includes(type ?? "") ? (type as (typeof KNOWN)[number]) : undefined;
   const user = await requirePageUser();
   await expireOverdue(user.id);
-  const [catalog, total, open] = await Promise.all([
+  const [t, names, catalog, total, open] = await Promise.all([
+    getT(),
+    getHindiNames(),
     topicCatalog(),
     prisma.attempt.count({ where: { userId: user.id } }),
     prisma.attempt.findFirst({ where: { userId: user.id, status: "IN_PROGRESS" }, orderBy: { startedAt: "desc" }, include: { mockTest: { select: { type: true, title: true } } } }),
   ]);
-  const subjects = catalog.subjects.map((s) => ({ id: s.id, name: s.name, topics: s.topics.map((t) => ({ id: t.id, name: t.name })) }));
+  const subjects = catalog.subjects.map((s) => ({ id: s.id, name: nameIn(t.lang, s), topics: s.topics.map((tp) => ({ id: tp.id, name: nameIn(t.lang, tp) })) }));
   return (
     <div className="space-y-6">
-      <PageHeader title="Take a mock test" subtitle="Pick the kind of test you want: full exam, one subject, one topic, or a test made just for you." />
+      <PageHeader title={t("Take a mock test")} subtitle={t("Pick the kind of test you want: full exam, one subject, one topic, or a test made just for you.")} />
       {open && (
         <Link href={`/attempt/${open.id}`} className="card-link flex items-center justify-between gap-3 border-brand-200 bg-brand-50/80">
-          <span><span className="block font-semibold">You have an unfinished test: {testTitle(open.mockTest)}</span><span className="muted">Your answers are saved.</span></span>
-          <span className="btn-primary shrink-0">Resume</span>
+          <span><span className="block font-semibold">{t("You have an unfinished test:")} {testTitle(open.mockTest, t, names)}</span><span className="muted">{t("Your answers are saved.")}</span></span>
+          <span className="btn-primary shrink-0">{t("Resume")}</span>
         </Link>
       )}
       <Card><MockPicker key={initialType ?? "default"} subjects={subjects} initialType={initialType} /></Card>
       {total > 0 && (
         <Link href="/results" className="card-link group flex items-center gap-3">
           <span aria-hidden className="grid h-10 w-10 place-items-center rounded-xl bg-brand-50 text-brand-600"><ClipboardList className="h-5 w-5" /></span>
-          <span className="flex-1"><span className="block font-semibold text-slate-900">My mock results</span><span className="muted">{total} {total === 1 ? "test" : "tests"} taken. See the result of each one.</span></span>
+          <span className="flex-1"><span className="block font-semibold text-slate-900">{t("My mock results")}</span><span className="muted">{t.n(total, "{n} test taken. See the result of each one.", "{n} tests taken. See the result of each one.")}</span></span>
           <ArrowRight aria-hidden className="h-5 w-5 text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-brand-600" />
         </Link>
       )}

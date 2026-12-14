@@ -6,6 +6,8 @@ import { expireOverdue } from "@/lib/server/mocks";
 import { Badge, Empty, PageHeader, ScoreRing } from "@/components/ui";
 import { StartMockButton } from "@/components/StartMockButton";
 import { MOCK_TYPE_LABEL, testTitle } from "@/lib/labels";
+import { getHindiNames, getT } from "@/lib/i18n/server";
+import { locale, tx } from "@/lib/i18n/core";
 
 export const metadata = { title: "My mock results · ExamMentor AI" };
 const PAGE = 20;
@@ -14,7 +16,9 @@ export default async function MockResults({ searchParams }: { searchParams: Prom
   const user = await requirePageUser();
   await expireOverdue(user.id);
   const page = Math.max(1, Number((await searchParams).page) || 1);
-  const [total, attempts] = await Promise.all([
+  const [t, names, total, attempts] = await Promise.all([
+    getT(),
+    getHindiNames(),
     prisma.attempt.count({ where: { userId: user.id } }),
     prisma.attempt.findMany({
       where: { userId: user.id },
@@ -33,23 +37,23 @@ export default async function MockResults({ searchParams }: { searchParams: Prom
   return (
     <div className="space-y-6">
       <PageHeader
-        title="My mock results"
-        subtitle={`${total} ${total === 1 ? "test" : "tests"}. Tap any test to open its full result.`}
-        action={<StartMockButton type="ADAPTIVE_WEAKNESS" label="Next personalised mock" />}
+        title={t("My mock results")}
+        subtitle={t.n(total, "{n} test. Tap any test to open its full result.", "{n} tests. Tap any test to open its full result.")}
+        action={<StartMockButton type="ADAPTIVE_WEAKNESS" label={t("Next personalised mock")} />}
       />
       {best !== null && (
-        <section aria-label="Summary" className="hero grid animate-rise grid-cols-3 gap-2 p-4 sm:gap-3 sm:p-5">
-          {[["Tests", String(total)], ["Best", `${best}%`], ["Average", `${avg}%`]].map(([l, v]) => (
+        <section aria-label={t("Summary")} className="hero grid animate-rise grid-cols-3 gap-2 p-4 sm:gap-3 sm:p-5">
+          {[[tx("Tests"), String(total)], [tx("Best"), `${best}%`], [tx("Average"), `${avg}%`]].map(([l, v]) => (
             <div key={l} className="glass relative p-3 text-center">
               <p className="text-2xl font-extrabold sm:text-3xl">{v}</p>
-              <p className="text-xs font-semibold text-white/60">{l}{l !== "Tests" && total > PAGE ? " (shown)" : ""}</p>
+              <p className="text-xs font-semibold text-white/60">{t(l)}{l !== "Tests" && total > PAGE ? ` ${t("(shown)")}` : ""}</p>
             </div>
           ))}
         </section>
       )}
       {attempts.length === 0 ? (
-        <Empty title="No tests yet">
-          <Link href="/mocks" className="link">Take your first mock test</Link>
+        <Empty title={t("No tests yet")}>
+          <Link href="/mocks" className="link">{t("Take your first mock test")}</Link>
         </Empty>
       ) : (
         <ul className="grid gap-3 md:grid-cols-2">
@@ -67,19 +71,19 @@ export default async function MockResults({ searchParams }: { searchParams: Prom
                     <ScoreRing value={p} size={48} />
                   )}
                   <span className="min-w-0 flex-1">
-                    <span className="line-clamp-2 block font-semibold text-slate-900">{testTitle(a.mockTest)}</span>
+                    <span className="line-clamp-2 block font-semibold text-slate-900">{testTitle(a.mockTest, t, names)}</span>
                     <span className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
-                      {testTitle(a.mockTest) !== MOCK_TYPE_LABEL[a.mockTest.type] && <span>{MOCK_TYPE_LABEL[a.mockTest.type] ?? a.mockTest.type}</span>}
-                      <span className="inline-flex items-center gap-1"><Clock aria-hidden className="h-3 w-3" />{(a.submittedAt ?? a.startedAt).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })}</span>
+                      {testTitle(a.mockTest) !== MOCK_TYPE_LABEL[a.mockTest.type] && <span>{t(MOCK_TYPE_LABEL[a.mockTest.type] ?? a.mockTest.type)}</span>}
+                      <span className="inline-flex items-center gap-1"><Clock aria-hidden className="h-3 w-3" />{(a.submittedAt ?? a.startedAt).toLocaleDateString(locale(t.lang), { day: "numeric", month: "short", year: "numeric" })}</span>
                     </span>
                     <span className="mt-1 block">
-                      {open ? <Badge tone="amber">Not finished · tap to resume</Badge> : locked ? <Badge tone="red">Mark your mistakes to see the result</Badge> : a.status === "AUTO_SUBMITTED" ? <Badge tone="purple">Time ran out</Badge> : null}
+                      {open ? <Badge tone="amber">{t("Not finished · tap to resume")}</Badge> : locked ? <Badge tone="red">{t("Mark your mistakes to see the result")}</Badge> : a.status === "AUTO_SUBMITTED" ? <Badge tone="purple">{t("Time ran out")}</Badge> : null}
                     </span>
                   </span>
                   {!open && (
                     <span className="shrink-0 text-right">
                       <span className="block text-lg font-bold text-slate-900">{a.score ?? 0}<span className="text-sm font-medium text-slate-400">/{a.maxScore ?? a.mockTest.questionCount}</span></span>
-                      <span className="block text-xs text-slate-500">{a.correctCount ?? 0} right</span>
+                      <span className="block text-xs text-slate-500">{t("{n} right", { n: a.correctCount ?? 0 })}</span>
                     </span>
                   )}
                   <ChevronRight aria-hidden className="h-5 w-5 shrink-0 text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-brand-600" />
@@ -90,10 +94,10 @@ export default async function MockResults({ searchParams }: { searchParams: Prom
         </ul>
       )}
       {pages > 1 && (
-        <nav className="flex items-center justify-center gap-3 text-sm" aria-label="Pages">
-          {page > 1 && <Link className="btn-secondary" href={`/results?page=${page - 1}`}>← Newer</Link>}
-          <span className="text-slate-500">Page {page} of {pages}</span>
-          {page < pages && <Link className="btn-secondary" href={`/results?page=${page + 1}`}>Older →</Link>}
+        <nav className="flex items-center justify-center gap-3 text-sm" aria-label={t("Pages")}>
+          {page > 1 && <Link className="btn-secondary" href={`/results?page=${page - 1}`}>{t("← Newer")}</Link>}
+          <span className="text-slate-500">{t("Page {n} of {total}", { n: page, total: pages })}</span>
+          {page < pages && <Link className="btn-secondary" href={`/results?page=${page + 1}`}>{t("Older →")}</Link>}
         </nav>
       )}
     </div>

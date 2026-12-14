@@ -3,6 +3,7 @@
 import clsx from "clsx";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useT } from "./Lang";
 
 export interface RunnerQuestion {
   mtqId: string;
@@ -52,11 +53,14 @@ function fmtClock(ms: number) {
 }
 
 export function ExamRunner(props: Props) {
+  const t = useT();
   const router = useRouter();
   const storageKey = `em-pending-${props.attemptId}`;
   const [qs, setQs] = useState(props.questions);
   const [idx, setIdx] = useState(() => Math.max(0, props.questions.findIndex((q) => !q.selectedOption)));
+  // Questions follow the English / हिन्दी button; the small switch on the question can flip just the questions.
   const [lang, setLang] = useState<"EN" | "HI">(props.defaultLanguage);
+  useEffect(() => setLang(props.defaultLanguage), [props.defaultLanguage]);
   const [saveState, setSaveState] = useState<SaveState>("idle");
   const [confirming, setConfirming] = useState(false);
   const [showNav, setShowNav] = useState(false);
@@ -96,7 +100,7 @@ export function ExamRunner(props: Props) {
             const b = await res.json().catch(() => ({}));
             pending.current.clear();
             persistQueue();
-            setError(b.error ?? "This test has ended.");
+            setError(t(b.error ?? "This test has ended."));
             submitted.current = true;
             router.replace(`/results/${props.attemptId}/review`);
             return false;
@@ -194,7 +198,7 @@ export function ExamRunner(props: Props) {
     await flush();
     const res = await fetch(`/api/attempts/${props.attemptId}/feedback`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ mockTestQuestionId: q.mtqId }) });
     const body = await res.json().catch(() => ({}));
-    if (!res.ok) return setError(body.error ?? "Could not load feedback.");
+    if (!res.ok) return setError(t(body.error ?? "Could not load feedback."));
     setFeedback((f) => ({ ...f, [q.mtqId]: body }));
     setQs((list) => list.map((x, i) => (i === idx ? { ...x, feedbackShown: true } : x)));
   };
@@ -213,14 +217,14 @@ export function ExamRunner(props: Props) {
       if (!saved && pending.current.size && !auto) {
         submitted.current = false;
         setSubmitting(false);
-        setError("Your last answers could not be saved. Check your internet and press Submit again.");
+        setError(t("Your last answers could not be saved. Check your internet and press Submit again."));
         return;
       }
       const res = await fetch(`/api/attempts/${props.attemptId}/submit`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ auto }) });
       if (!res.ok && res.status !== 409) {
         submitted.current = false;
         setSubmitting(false);
-        setError("Submission failed. Your answers are saved; please try again.");
+        setError(t("Submission failed. Your answers are saved; please try again."));
         return;
       }
       try {
@@ -235,12 +239,12 @@ export function ExamRunner(props: Props) {
 
   // Countdown and automatic submission.
   useEffect(() => {
-    const t = setInterval(() => {
+    const timer = setInterval(() => {
       const left = deadline - (Date.now() + offset);
       setRemaining(left);
       if (left <= 0) void submit(true);
     }, 500);
-    return () => clearInterval(t);
+    return () => clearInterval(timer);
   }, [deadline, offset, submit]);
 
   // Keyboard shortcuts.
@@ -267,7 +271,7 @@ export function ExamRunner(props: Props) {
   const text = (en: string, hi?: string | null) => (lang === "HI" && hi ? hi : en);
 
   const langToggle = (
-    <div role="group" aria-label="Question language" className="flex shrink-0 overflow-hidden rounded-full border border-slate-300 text-xs font-semibold text-slate-700">
+    <div role="group" aria-label={t("Question language")} className="flex shrink-0 overflow-hidden rounded-full border border-slate-300 text-xs font-semibold text-slate-700">
       {(["EN", "HI"] as const).map((l) => (
         <button key={l} type="button" onClick={() => setLang(l)} aria-pressed={lang === l} className={clsx("px-2.5 py-1.5 max-sm:min-h-9", lang === l ? "bg-night-900 text-white" : "bg-white")}>
           {l === "EN" ? "English" : "हिन्दी"}
@@ -287,7 +291,7 @@ export function ExamRunner(props: Props) {
               go(i);
               setShowNav(false);
             }}
-            aria-label={`Question ${x.position}${x.selectedOption ? ", answered" : ", not answered"}${x.markedForReview ? ", marked for review" : ""}`}
+            aria-label={[t("Question {n}", { n: x.position }), x.selectedOption ? t("answered") : t("not answered"), x.markedForReview ? t("marked for review") : ""].filter(Boolean).join(", ")}
             aria-current={i === idx}
             className={clsx(
               "relative h-10 rounded-xl text-sm font-bold sm:h-9 sm:text-xs",
@@ -301,10 +305,10 @@ export function ExamRunner(props: Props) {
         ))}
       </div>
       <ul className="mt-4 grid grid-cols-2 gap-1 text-xs text-slate-600 lg:grid-cols-1">
-        <li><span className="mr-2 inline-block h-3 w-3 rounded bg-emerald-500 align-middle" />Answered ({answered})</li>
-        <li><span className="mr-2 inline-block h-3 w-3 rounded border-2 border-red-400 align-middle" />Seen, not answered</li>
-        <li><span className="mr-2 inline-block h-3 w-3 rounded bg-slate-100 align-middle" />Not visited</li>
-        <li><span className="mr-2 inline-block h-3 w-3 rounded-full bg-violet-500 align-middle" />Marked for review ({marked})</li>
+        <li><span className="mr-2 inline-block h-3 w-3 rounded bg-emerald-500 align-middle" />{t("Answered")} ({answered})</li>
+        <li><span className="mr-2 inline-block h-3 w-3 rounded border-2 border-red-400 align-middle" />{t("Seen, not answered")}</li>
+        <li><span className="mr-2 inline-block h-3 w-3 rounded bg-slate-100 align-middle" />{t("Not visited")}</li>
+        <li><span className="mr-2 inline-block h-3 w-3 rounded-full bg-violet-500 align-middle" />{t("Marked for review")} ({marked})</li>
       </ul>
     </>
   );
@@ -317,20 +321,20 @@ export function ExamRunner(props: Props) {
           <div className="min-w-0 flex-1">
             <h1 className="truncate text-sm font-semibold sm:text-base">{props.title}</h1>
             <p className="truncate text-xs text-white/60">
-              {answered}/{qs.length} answered
+              {t("{done}/{total} answered", { done: answered, total: qs.length })}
               <span className="hidden sm:inline">
-                {" "}· marking +{props.marking.correct}
-                {props.marking.incorrect ? ` / ${props.marking.incorrect}` : ", no negative marking"}
+                {" "}· {t("marking")} +{props.marking.correct}
+                {props.marking.incorrect ? ` / ${props.marking.incorrect}` : `, ${t("no negative marking")}`}
               </span>{" "}
-              · <span aria-live="polite">{saveState === "saving" ? "Saving…" : saveState === "retrying" ? "No internet, retrying…" : saveState === "saved" ? "Saved" : ""}</span>
+              · <span aria-live="polite">{saveState === "saving" ? t("Saving…") : saveState === "retrying" ? t("No internet, retrying…") : saveState === "saved" ? t("Saved") : ""}</span>
             </p>
           </div>
           <div className="hidden sm:block">{langToggle}</div>
-          <div className={clsx("shrink-0 rounded-lg px-2 py-1 font-mono text-base font-bold tabular-nums sm:px-3 sm:py-1.5 sm:text-lg", low ? "animate-pulse bg-red-500 text-white" : "bg-white/10 text-white")} aria-label="Time remaining" role="timer">
+          <div className={clsx("shrink-0 rounded-lg px-2 py-1 font-mono text-base font-bold tabular-nums sm:px-3 sm:py-1.5 sm:text-lg", low ? "animate-pulse bg-red-500 text-white" : "bg-white/10 text-white")} aria-label={t("Time remaining")} role="timer">
             {fmtClock(remaining)}
           </div>
           <button className="btn-accent shrink-0 px-3 sm:px-4" type="button" onClick={() => setConfirming(true)} disabled={submitting}>
-            Submit
+            {t("Submit")}
           </button>
           </div>
           <div className="h-1.5 bg-white/10" aria-hidden>
@@ -343,7 +347,7 @@ export function ExamRunner(props: Props) {
         <div className="grid gap-4 lg:grid-cols-[1fr_280px]">
           <article className="card" aria-labelledby="q-stem">
             <div className="mb-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
-              <span className="rounded-full bg-night-900 px-2.5 py-1 font-bold text-white">Question {q.position} of {qs.length}</span>
+              <span className="rounded-full bg-night-900 px-2.5 py-1 font-bold text-white">{t("Question {n} of {total}", { n: q.position, total: qs.length })}</span>
               <span className="hidden sm:inline">·</span>
               <span className="hidden sm:inline">{q.subject}</span>
               <span>·</span>
@@ -352,9 +356,9 @@ export function ExamRunner(props: Props) {
               <span className="ml-auto sm:hidden">{langToggle}</span>
             </div>
             <p id="q-stem" className="whitespace-pre-line text-lg font-semibold leading-relaxed text-slate-900">{text(q.stem, q.stemHi)}</p>
-            {lang === "HI" && !q.stemHi && <p className="mt-1 text-xs text-amber-700">Hindi text is not available for this question yet.</p>}
+            {lang === "HI" && !q.stemHi && <p className="mt-1 text-xs text-amber-700">{t("Hindi text is not available for this question yet.")}</p>}
             <fieldset className="mt-5 space-y-2" disabled={!!fb || q.feedbackShown}>
-              <legend className="sr-only">Options</legend>
+              <legend className="sr-only">{t("Options")}</legend>
               {q.options.map((o) => {
                 const chosen = q.selectedOption === o.key;
                 const isRight = fb && fb.correctOption === o.key;
@@ -371,15 +375,15 @@ export function ExamRunner(props: Props) {
 
             {fb && (
               <div className={clsx("mt-4 rounded-lg p-4 text-sm", fb.isCorrect ? "bg-emerald-50 text-emerald-900" : "bg-red-50 text-red-900")} aria-live="polite">
-                <p className="font-semibold">{fb.isCorrect ? "Correct." : `Not quite. The answer is ${fb.correctOption}.`}</p>
+                <p className="font-semibold">{fb.isCorrect ? t("Correct.") : t("Not quite. The answer is {key}.", { key: fb.correctOption })}</p>
                 <p className="mt-1">{text(fb.explanation ?? "", fb.explanationHi)}</p>
-                {!fb.isCorrect && fb.options.find((o) => o.key === q.selectedOption)?.rationale && <p className="mt-1">Your choice: {fb.options.find((o) => o.key === q.selectedOption)?.rationale}</p>}
+                {!fb.isCorrect && fb.options.find((o) => o.key === q.selectedOption)?.rationale && <p className="mt-1">{t("Your choice:")} {fb.options.find((o) => o.key === q.selectedOption)?.rationale}</p>}
               </div>
             )}
 
             <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-4">
-              <span className="w-full text-xs text-slate-500 sm:w-auto">How sure are you? (optional)</span>
-              {[[3, "Sure"], [2, "Unsure"], [1, "Guessing"]].map(([v, l]) => (
+              <span className="w-full text-xs text-slate-500 sm:w-auto">{t("How sure are you? (optional)")}</span>
+              {[[3, t("Sure")], [2, t("Unsure")], [1, t("Guessing")]].map(([v, l]) => (
                 <button key={v} type="button" onClick={() => setConfidence(v as number)} aria-pressed={q.selfConfidence === v} className={clsx("rounded-full border px-3 py-1.5 text-sm sm:px-2.5 sm:py-0.5 sm:text-xs", q.selfConfidence === v ? "border-slate-800 bg-slate-800 text-white" : "border-slate-300")}>
                   {l}
                 </button>
@@ -387,26 +391,26 @@ export function ExamRunner(props: Props) {
             </div>
 
             {props.feedbackMode === "IMMEDIATE" && !fb && !q.feedbackShown && (
-              <button type="button" className="btn-secondary mt-4 w-full sm:hidden" onClick={checkAnswer} disabled={!q.selectedOption}>Check answer</button>
+              <button type="button" className="btn-secondary mt-4 w-full sm:hidden" onClick={checkAnswer} disabled={!q.selectedOption}>{t("Check answer")}</button>
             )}
 
             <div className="mt-4 hidden flex-wrap gap-2 sm:flex">
-              <button type="button" className="btn-secondary" onClick={() => go(idx - 1)} disabled={idx === 0}>← Previous</button>
+              <button type="button" className="btn-secondary" onClick={() => go(idx - 1)} disabled={idx === 0}>{t("← Previous")}</button>
               <button type="button" className={clsx("btn-secondary", q.markedForReview && "border-violet-400 bg-violet-50")} onClick={toggleMark} aria-pressed={q.markedForReview}>
-                {q.markedForReview ? "Marked for review" : "Mark for review"}
+                {q.markedForReview ? t("Marked for review") : t("Mark for review")}
               </button>
               {props.feedbackMode === "IMMEDIATE" && !fb && !q.feedbackShown && (
-                <button type="button" className="btn-secondary" onClick={checkAnswer} disabled={!q.selectedOption}>Check answer</button>
+                <button type="button" className="btn-secondary" onClick={checkAnswer} disabled={!q.selectedOption}>{t("Check answer")}</button>
               )}
               <button type="button" className="btn-primary ml-auto" onClick={() => (idx === qs.length - 1 ? setConfirming(true) : go(idx + 1))}>
-                {idx === qs.length - 1 ? "Finish" : "Save & next →"}
+                {idx === qs.length - 1 ? t("Finish") : t("Save & next →")}
               </button>
             </div>
-            <p className="mt-3 hidden text-xs text-slate-400 sm:block">Shortcuts: A–D or 1–4 to answer, N / P to move, M to mark.</p>
+            <p className="mt-3 hidden text-xs text-slate-400 sm:block">{t("Shortcuts: A–D or 1–4 to answer, N / P to move, M to mark.")}</p>
           </article>
 
-          <aside className="card hidden h-fit sm:block" aria-label="Question navigator">
-            <h2 className="mb-3 text-sm font-semibold">Questions</h2>
+          <aside className="card hidden h-fit sm:block" aria-label={t("Question navigator")}>
+            <h2 className="mb-3 text-sm font-semibold">{t("Questions")}</h2>
             {navigator}
           </aside>
         </div>
@@ -415,16 +419,16 @@ export function ExamRunner(props: Props) {
       {/* Phone: the buttons stay at the bottom of the screen, where the thumb is, so no scrolling is needed. */}
       <div className="fixed inset-x-0 bottom-0 z-20 border-t border-slate-200 bg-white/95 px-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 shadow-[0_-8px_24px_-8px_rgba(13,19,48,0.2)] backdrop-blur sm:hidden">
         <div className="mx-auto flex max-w-md items-stretch gap-1.5">
-          <button type="button" className="btn-secondary min-h-12 px-3" onClick={() => go(idx - 1)} disabled={idx === 0} aria-label="Previous question">←</button>
+          <button type="button" className="btn-secondary min-h-12 px-3" onClick={() => go(idx - 1)} disabled={idx === 0} aria-label={t("Previous question")}>←</button>
           <button type="button" className="btn-secondary min-h-12 flex-col gap-0 px-2 text-xs leading-tight" onClick={() => setShowNav(true)} aria-haspopup="dialog">
             <span className="text-sm">{q.position}/{qs.length}</span>
-            <span className="font-normal text-slate-500">All Qs</span>
+            <span className="font-normal text-slate-500">{t("All Qs")}</span>
           </button>
           <button type="button" className={clsx("btn-secondary min-h-12 px-2 text-xs", q.markedForReview && "border-violet-400 bg-violet-50 text-violet-800")} onClick={toggleMark} aria-pressed={q.markedForReview}>
-            {q.markedForReview ? "Marked ✓" : "Mark"}
+            {q.markedForReview ? t("Marked ✓") : t("Mark")}
           </button>
           <button type="button" className="btn-primary min-h-12 flex-1 text-base" onClick={() => (idx === qs.length - 1 ? setConfirming(true) : go(idx + 1))}>
-            {idx === qs.length - 1 ? "Finish" : "Save & next →"}
+            {idx === qs.length - 1 ? t("Finish") : t("Save & next →")}
           </button>
         </div>
       </div>
@@ -433,8 +437,8 @@ export function ExamRunner(props: Props) {
         <div className="fixed inset-0 z-40 flex items-end bg-slate-900/40 sm:hidden" role="dialog" aria-modal="true" aria-labelledby="nav-title" onClick={() => setShowNav(false)}>
           <div className="max-h-[85dvh] w-full animate-[slideup_0.25s_ease-out] overflow-y-auto rounded-t-[28px] bg-white p-4 pb-[max(1rem,env(safe-area-inset-bottom))]" onClick={(e) => e.stopPropagation()}>
             <div className="mb-3 flex items-center justify-between">
-              <h2 id="nav-title" className="font-semibold">All questions</h2>
-              <button type="button" className="btn-secondary px-3" onClick={() => setShowNav(false)} autoFocus>Close</button>
+              <h2 id="nav-title" className="font-semibold">{t("All questions")}</h2>
+              <button type="button" className="btn-secondary px-3" onClick={() => setShowNav(false)} autoFocus>{t("Close")}</button>
             </div>
             {navigator}
           </div>
@@ -444,17 +448,17 @@ export function ExamRunner(props: Props) {
       {confirming && (
         <div className="fixed inset-0 z-50 grid place-items-center bg-slate-900/40 p-4" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
           <div className="card w-full max-w-md">
-            <h2 id="confirm-title" className="h2">Submit this test?</h2>
+            <h2 id="confirm-title" className="h2">{t("Submit this test?")}</h2>
             <ul className="mt-3 space-y-1 text-sm">
-              <li>Answered: <strong>{answered}</strong></li>
-              <li className={unanswered ? "text-red-700" : ""}>Unanswered: <strong>{unanswered}</strong></li>
-              <li>Marked for review: <strong>{marked}</strong></li>
-              <li>Time left: <strong>{fmtClock(remaining)}</strong></li>
+              <li>{t("Answered:")} <strong>{answered}</strong></li>
+              <li className={unanswered ? "text-red-700" : ""}>{t("Unanswered:")} <strong>{unanswered}</strong></li>
+              <li>{t("Marked for review:")} <strong>{marked}</strong></li>
+              <li>{t("Time left:")} <strong>{fmtClock(remaining)}</strong></li>
             </ul>
-            {unanswered > 0 && props.marking.incorrect === 0 && <p className="mt-3 rounded bg-amber-50 p-2 text-xs text-amber-800">There is no negative marking in this exam pattern, so an unanswered question can only cost you marks.</p>}
+            {unanswered > 0 && props.marking.incorrect === 0 && <p className="mt-3 rounded bg-amber-50 p-2 text-xs text-amber-800">{t("There is no negative marking in this exam pattern, so an unanswered question can only cost you marks.")}</p>}
             <div className="mt-5 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
-              <button type="button" className="btn-secondary" onClick={() => setConfirming(false)} autoFocus>Keep working</button>
-              <button type="button" className="btn-primary" onClick={() => submit(false)} disabled={submitting}>{submitting ? "Submitting…" : "Submit now"}</button>
+              <button type="button" className="btn-secondary" onClick={() => setConfirming(false)} autoFocus>{t("Keep working")}</button>
+              <button type="button" className="btn-primary" onClick={() => submit(false)} disabled={submitting}>{submitting ? t("Submitting…") : t("Submit now")}</button>
             </div>
           </div>
         </div>

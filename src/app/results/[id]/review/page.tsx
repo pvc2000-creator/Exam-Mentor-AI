@@ -1,4 +1,5 @@
 import { testTitle } from "@/lib/labels";
+import { getHindiNames, getT } from "@/lib/i18n/server";
 import { notFound, redirect } from "next/navigation";
 import { requirePageUser } from "@/lib/server/auth";
 import { prisma } from "@/lib/server/db";
@@ -21,14 +22,14 @@ export default async function ReviewAttempt({ params }: { params: Promise<{ id: 
   });
   if (!attempt) notFound();
   if (attempt.status === "IN_PROGRESS") redirect(`/attempt/${id}`);
-  const cat = await topicCatalog();
+  const [cat, t, names] = await Promise.all([topicCatalog(), getT(), getHindiNames()]);
   const items: ReviewItem[] = [...attempt.responses]
     .sort((a, b) => a.mockTestQuestion.position - b.mockTestQuestion.position)
     .map((r) => ({
       responseId: r.id,
       questionId: r.questionId,
       position: r.mockTestQuestion.position,
-      topic: cat.topicName.get(r.topicId) ?? r.topicId,
+      topic: cat.topicIn(r.topicId, t.lang),
       stem: r.question.stem,
       stemHi: r.question.stemHi,
       options: (r.question.options as unknown as QuestionOption[]).map((o) => ({ key: o.key, text: o.text, textHi: o.textHi ?? null, rationale: o.rationale ?? null })),
@@ -43,10 +44,10 @@ export default async function ReviewAttempt({ params }: { params: Promise<{ id: 
   return (
     <MistakeReview
       attemptId={attempt.id}
-      title={testTitle(attempt.mockTest)}
+      title={testTitle(attempt.mockTest, t, names)}
       items={items}
       completed={!!attempt.reviewCompletedAt}
-      defaultLanguage={user.preferredLanguage === "HI" ? "HI" : "EN"}
+      defaultLanguage={t.lang}
     />
   );
 }

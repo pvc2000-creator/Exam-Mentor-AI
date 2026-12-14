@@ -1,5 +1,6 @@
 "use client";
 
+import { useT } from "./Lang";
 import { Bar, BarChart, CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis, ReferenceLine } from "recharts";
 
 export function ScoreTrend({ data }: { data: Array<{ label: string; score: number; accuracy: number | null }> }) {
@@ -37,15 +38,16 @@ export function SubjectBars({ data }: { data: Array<{ name: string; accuracy: nu
 }
 
 export function MasteryHistory({ data }: { data: Array<{ label: string; mastery: number }> }) {
+  const t = useT();
   return (
-    <div className="h-48 w-full" role="img" aria-label="Line chart of estimated mastery after each attempt">
+    <div className="h-48 w-full" role="img" aria-label={t("How well you knew this topic after each test")}>
       <ResponsiveContainer>
         <LineChart data={data} margin={{ top: 8, right: 16, left: -16, bottom: 0 }}>
           <CartesianGrid stroke="#e2e8f0" strokeDasharray="3 3" />
           <XAxis dataKey="label" tick={{ fontSize: 11 }} />
           <YAxis domain={[0, 100]} unit="%" tick={{ fontSize: 11 }} />
           <Tooltip formatter={(v: number) => `${v}%`} />
-          <ReferenceLine y={72} stroke="#10b981" strokeDasharray="4 3" label={{ value: "mastery gate", fontSize: 10, fill: "#10b981", position: "insideTopRight" }} />
+          <ReferenceLine y={72} stroke="#10b981" strokeDasharray="4 3" label={{ value: t("target"), fontSize: 10, fill: "#10b981", position: "insideTopRight" }} />
           <Line isAnimationActive={false} type="monotone" dataKey="mastery" stroke="#2453e0" strokeWidth={2} dot={{ r: 3 }} />
         </LineChart>
       </ResponsiveContainer>
