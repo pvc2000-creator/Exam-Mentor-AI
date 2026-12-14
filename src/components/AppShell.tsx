@@ -78,7 +78,7 @@ function useActive(groups: Group[]) {
   return { pathname, active: match };
 }
 
-function Logo({ href, dark = false }: { href: string; dark?: boolean }) {
+function Logo({ href, dark = false, compact = false }: { href: string; dark?: boolean; compact?: boolean }) {
   const t = useT();
   return (
     <Link href={href} className={clsx("flex shrink-0 items-center gap-2.5 font-extrabold", dark ? "text-white" : "text-night-900")}>
@@ -88,7 +88,7 @@ function Logo({ href, dark = false }: { href: string; dark?: boolean }) {
       </span>
       <span className="leading-tight">
         ExamMentor <span className={dark ? "text-accent-400" : "text-brand-600"}>AI</span>
-        <span className={clsx("block text-[11px] font-semibold", dark ? "text-white/50" : "text-slate-500")}>{t("Your personal exam mentor")}</span>
+        <span className={clsx("block text-[11px] font-semibold", compact && "max-[379px]:hidden", dark ? "text-white/50" : "text-slate-500")}>{t("Your personal exam mentor")}</span>
       </span>
     </Link>
   );
@@ -269,11 +269,11 @@ export function AppShell({ user, children }: { user: { name: string; role: strin
     return (
       <>
         <header className={clsx("sticky top-0 z-40", landing ? "bg-night-900/85 backdrop-blur-md" : "border-b border-slate-200/70 bg-white/80 backdrop-blur")}>
-          <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
-            <Logo href="/" dark={landing} />
-            <div className="flex items-center gap-2 text-sm">
-              <LangSwitch dark={landing} />
-              <Link href="/login" className={clsx(landing ? "btn-ghost-light" : "btn-secondary", "px-3.5 py-2")}>{t("Sign in")}</Link>
+          <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3">
+            <Logo href="/" dark={landing} compact />
+            <div className="flex items-center gap-1.5 text-sm sm:gap-2">
+              <LangSwitch dark={landing} className="px-2.5 sm:px-3" />
+              <Link href="/login" className={clsx(landing ? "btn-ghost-light" : "btn-secondary", "px-3 py-2 sm:px-3.5")}>{t("Sign in")}</Link>
               <Link href="/register" className="btn-accent hidden px-3.5 py-2 sm:inline-flex">{t("Create account")}</Link>
             </div>
           </div>
