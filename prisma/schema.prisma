@@ -160,6 +160,7 @@ model User {
   milestones      MasteryMilestone[]
   auditLogs       AuditLog[]
   announcements   Announcement[]
+  questionReports QuestionReport[]
 }
 
 model Session {
@@ -343,6 +344,7 @@ model Question {
   @@index([subtopicId])
   @@index([skillKey])
   @@index([verificationStatus])
+  reports            QuestionReport[]
 }
 
 model ReviewEvent {
@@ -604,4 +606,24 @@ model Announcement {
   updatedAt   DateTime     @updatedAt
 
   @@index([isPublished, publishedOn])
+}
+
+// A student's report that a question has a problem (wrong answer, mistake in the question, ...).
+// reason: WRONG_ANSWER | QUESTION_MISTAKE | OPTIONS_WRONG | TRANSLATION | NEEDS_PICTURE | OTHER
+// status: OPEN | FIXED | DISMISSED
+model QuestionReport {
+  id         String   @id @default(cuid())
+  questionId String
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  userId     String?
+  user       User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  attemptId  String?
+  reason     String
+  note       String?
+  status     String   @default("OPEN")
+  createdAt  DateTime @default(now())
+  resolvedAt DateTime?
+
+  @@unique([questionId, userId])
+  @@index([status, createdAt])
 }

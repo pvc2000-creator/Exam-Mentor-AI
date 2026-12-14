@@ -63,8 +63,13 @@ export const SLOT_LABEL: Record<string, string> = {
   MISTAKE_RETEST: "Re-test of your mistake",
 };
 
-export function originLabel(origin: string, status: string, lang: "EN" | "HI" = "EN") {
+export function originLabel(origin: string, status: string, lang: "EN" | "HI" = "EN"): { text: string; tone: "green" | "blue" | "amber" | "gray" } {
   const hi = lang === "HI";
+  // Not yet checked by a person: say so on every kind of question.
+  if (status === "PROVISIONAL" && origin !== "AI_AUTHORED") {
+    const base = originLabel(origin, "VERIFIED", lang).text;
+    return { text: `${base} · ${hi ? "जाँच बाकी" : "not yet reviewed"}`, tone: "amber" as const };
+  }
   if (origin === "OFFICIAL_PREVIOUS_YEAR") return { text: hi ? "पिछली परीक्षा का प्रश्न" : "Past exam question", tone: "green" as const };
   if (origin === "SYNTHETIC_TEMPLATE") return { text: hi ? "अभ्यास प्रश्न · उत्तर गणना से जाँचा" : "Synthetic · computed answer", tone: "blue" as const };
   if (origin === "AI_AUTHORED")

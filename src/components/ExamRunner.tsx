@@ -3,6 +3,7 @@
 import clsx from "clsx";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Flag } from "lucide-react";
 
 export interface RunnerQuestion {
   mtqId: string;
@@ -60,6 +61,9 @@ export function ExamRunner(props: Props) {
   const [saveState, setSaveState] = useState<SaveState>("idle");
   const [confirming, setConfirming] = useState(false);
   const [showNav, setShowNav] = useState(false);
+  const [reporting, setReporting] = useState(false);
+  const [reported, setReported] = useState<Record<string, boolean>>({});
+  const [toast, setToast] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [feedback, setFeedback] = useState<Record<string, Feedback>>({});
   const [error, setError] = useState<string | null>(null);
@@ -247,7 +251,7 @@ export function ExamRunner(props: Props) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setShowNav(false);
-      if (confirming || showNav || (e.target as HTMLElement)?.tagName === "INPUT") return;
+      if (confirming || showNav || reporting || ["INPUT", "TEXTAREA"].includes((e.target as HTMLElement)?.tagName)) return;
       const k = e.key.toUpperCase();
       const map: Record<string, number> = { "1": 0, "2": 1, "3": 2, "4": 3, A: 0, B: 1, C: 2, D: 3 };
       if (k in map && q.options[map[k]]) select(q.options[map[k]].key);
@@ -352,6 +356,15 @@ export function ExamRunner(props: Props) {
               <span>{q.topic}</span>
               <span className={clsx("rounded-full px-2 py-0.5 sm:ml-auto", q.sourceTone === "amber" ? "bg-amber-100 text-amber-800" : "bg-slate-100 text-slate-600")}>{q.sourceLabel}</span>
               <span className="ml-auto sm:hidden">{langToggle}</span>
+              <button
+                type="button"
+                onClick={() => setReporting(true)}
+                disabled={reported[q.mtqId]}
+                className={clsx("inline-flex min-h-8 items-center gap-1 rounded-full border px-2.5 py-1 font-semibold transition", reported[q.mtqId] ? "border-emerald-200 bg-emerald-50 text-emerald-700" : "border-slate-200 bg-white text-slate-600 hover:border-red-200 hover:text-red-600")}
+                aria-label={reported[q.mtqId] ? ui("Question reported", "प्रश्न की शिकायत भेजी") : ui("Report a problem with this question", "इस प्रश्न में गलती बताएँ")}
+              >
+                <Flag aria-hidden className="h-3.5 w-3.5" /> {reported[q.mtqId] ? ui("Reported", "भेजा") : ui("Report", "गलती बताएँ")}
+              </button>
             </div>
             <p id="q-stem" className="whitespace-pre-line text-lg font-semibold leading-relaxed text-slate-900">{text(q.stem, q.stemHi)}</p>
             {lang === "HI" && !q.stemHi && <p className="mt-1 text-xs text-amber-700">इस प्रश्न का हिन्दी अनुवाद अभी उपलब्ध नहीं है।</p>}
@@ -443,6 +456,27 @@ export function ExamRunner(props: Props) {
         </div>
       )}
 
+      {reporting && (
+        <ReportDialog
+          lang={lang}
+          onClose={() => setReporting(false)}
+          onSend={async (reason, note) => {
+            const res = await fetch(`/api/attempts/${props.attemptId}/report`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ mockTestQuestionId: q.mtqId, reason, note }) });
+            if (!res.ok) throw new Error((await res.json().catch(() => ({})))?.error ?? "Could not send.");
+            setReported((m) => ({ ...m, [q.mtqId]: true }));
+            setReporting(false);
+            setToast(ui("Thank you! We will check this question.", "धन्यवाद! हम इस प्रश्न की जाँच करेंगे।"));
+            setTimeout(() => setToast(null), 3500);
+          }}
+        />
+      )}
+
+      {toast && (
+        <div role="status" className="fixed inset-x-0 bottom-24 z-50 mx-auto w-fit max-w-[90vw] animate-pop rounded-2xl bg-night-900 px-4 py-3 text-sm font-semibold text-white shadow-lift sm:bottom-8">
+          {toast}
+        </div>
+      )}
+
       {confirming && (
         <div className="fixed inset-0 z-50 grid place-items-center bg-slate-900/40 p-4" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
           <div className="card w-full max-w-md">
@@ -461,6 +495,62 @@ export function ExamRunner(props: Props) {
           </div>
         </div>
       )}
+    </div>
+  );
+}
+
+const REASONS: Array<[string, string, string]> = [
+  ["WRONG_ANSWER", "The answer seems wrong", "उत्तर गलत लगता है"],
+  ["QUESTION_MISTAKE", "Mistake in the question", "प्रश्न में गलती है"],
+  ["OPTIONS_WRONG", "Options are wrong or repeated", "विकल्प गलत या दोहराए गए हैं"],
+  ["TRANSLATION", "Hindi / English text is wrong", "हिन्दी / अंग्रेज़ी में गलती है"],
+  ["NEEDS_PICTURE", "Picture or table is missing", "चित्र या तालिका नहीं है"],
+  ["OTHER", "Something else", "कुछ और"],
+];
+
+/** Lets a student tell us a question looks wrong, without leaving the test. */
+function ReportDialog({ lang, onClose, onSend }: { lang: string; onClose: () => void; onSend: (reason: string, note: string) => Promise<void> }) {
+  const hi = lang === "HI";
+  const [reason, setReason] = useState("WRONG_ANSWER");
+  const [note, setNote] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+  return (
+    <div className="fixed inset-0 z-50 flex items-end justify-center bg-night-950/50 sm:items-center sm:p-4" role="dialog" aria-modal="true" aria-labelledby="report-title" onClick={onClose}>
+      <form
+        className="max-h-[90dvh] w-full animate-[slideup_0.25s_ease-out] overflow-y-auto rounded-t-[28px] bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:max-w-md sm:rounded-3xl"
+        onClick={(e) => e.stopPropagation()}
+        onSubmit={async (e) => {
+          e.preventDefault();
+          setBusy(true);
+          setErr(null);
+          try {
+            await onSend(reason, note);
+          } catch (e2) {
+            setErr((e2 as Error).message);
+            setBusy(false);
+          }
+        }}
+      >
+        <h2 id="report-title" className="h2 flex items-center gap-2"><Flag aria-hidden className="h-5 w-5 text-red-500" /> {hi ? "इस प्रश्न में क्या गलत है?" : "What is wrong with this question?"}</h2>
+        <p className="muted mt-1">{hi ? "आपकी शिकायत से हम प्रश्न ठीक करते हैं। आपका टेस्ट चलता रहेगा।" : "Your report helps us fix questions. Your test keeps going."}</p>
+        <fieldset className="mt-4 space-y-2">
+          <legend className="sr-only">{hi ? "कारण" : "Reason"}</legend>
+          {REASONS.map(([k, en, h]) => (
+            <label key={k} className={clsx("flex min-h-12 cursor-pointer items-center gap-3 rounded-2xl border-2 px-3 py-2 text-sm font-semibold transition", reason === k ? "border-red-400 bg-red-50 text-red-800" : "border-slate-200 text-slate-700")}>
+              <input type="radio" name="report-reason" value={k} checked={reason === k} onChange={() => setReason(k)} className="h-4 w-4 accent-red-500" />
+              {hi ? h : en}
+            </label>
+          ))}
+        </fieldset>
+        <label className="label mt-4" htmlFor="report-note">{hi ? "और बताएँ (ज़रूरी नहीं)" : "Tell us more (optional)"}</label>
+        <textarea id="report-note" className="input min-h-20" maxLength={500} value={note} onChange={(e) => setNote(e.target.value)} placeholder={hi ? "जैसे: सही उत्तर C होना चाहिए" : "For example: the right answer should be C"} />
+        {err && <p role="alert" className="mt-2 text-sm text-red-600">{err}</p>}
+        <div className="mt-4 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+          <button type="button" className="btn-secondary" onClick={onClose}>{hi ? "रद्द करें" : "Cancel"}</button>
+          <button type="submit" className="btn-primary" disabled={busy}>{busy ? (hi ? "भेज रहे हैं…" : "Sending…") : hi ? "शिकायत भेजें" : "Send report"}</button>
+        </div>
+      </form>
     </div>
   );
 }

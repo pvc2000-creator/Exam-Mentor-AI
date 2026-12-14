@@ -46,6 +46,15 @@ test("a student can use the app and take a whole test on a phone", async ({ page
   await expect(page.getByRole("dialog", { name: "All questions" })).toBeVisible();
   await page.getByRole("dialog").getByRole("button", { name: "Close" }).click();
 
+  // A student can report a question that looks wrong without leaving the test.
+  await page.getByRole("button", { name: "Report a problem with this question" }).click();
+  const report = page.getByRole("dialog", { name: "What is wrong with this question?" });
+  await report.getByLabel("Mistake in the question").check();
+  await report.getByLabel("Tell us more (optional)").fill("Two options are the same");
+  await report.getByRole("button", { name: "Send report" }).click();
+  await expect(page.getByRole("status").filter({ hasText: "We will check this question" })).toBeVisible();
+  expect(await db.questionReport.count({ where: { attemptId, reason: "QUESTION_MISTAKE" } })).toBe(1);
+
   for (let i = 0; i < total; i++) {
     await expect(page.getByText(`Question ${i + 1} of ${total}`)).toBeVisible();
     await page.locator("fieldset label").first().click();
