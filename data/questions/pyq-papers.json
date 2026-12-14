@@ -24,6 +24,14 @@
       "license": "Exam paper: reference use only, not for republishing",
       "allowsRepublish": false,
       "notes": "No official answer key. Answers were solved by ExamMentor and must be checked by the reviewer. Supplied by the project owner."
+    },
+    {
+      "id": "coaching-notes-gk",
+      "title": "Free MP GK, GK and MP current affairs notes supplied by the project owner",
+      "organization": "Free coaching notes (no logos or note pages reused)",
+      "license": "Facts reused with the owner's confirmation; the notes themselves are not republished or sold",
+      "allowsRepublish": false,
+      "notes": "Questions were rewritten from the notes as 4-option questions and the answers checked by ExamMentor. Unclear or doubtful items were dropped. Each must be approved by the reviewer."
     }
   ],
   "papers": [

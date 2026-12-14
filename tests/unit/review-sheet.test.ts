@@ -73,4 +73,22 @@ describe("reviewer spreadsheet", () => {
     expect(sheet.rows[0].decision).toBe("APPROVE");
     expect(sheet.rows[0].problem).toBeNull();
   });
+
+  it("puts a Hindi-only question under the Hindi columns and leaves English empty", async () => {
+    const hi = { ...gk[0], language: "HI" as const, stem: "मध्य प्रदेश की राजधानी क्या है?", stemHi: null, explanation: "भोपाल मध्य प्रदेश की राजधानी है।", explanationHi: null };
+    const bytes = await buildReviewWorkbook([hi], cfg, { title: "t" });
+    const wb = new ExcelJS.Workbook();
+    await wb.xlsx.load(bytes as unknown as ArrayBuffer);
+    const ws = wb.getWorksheet("Questions")!;
+    const headers = (ws.getRow(1).values as unknown[]).map((v) => String(v ?? ""));
+    const cell = (h: string) => String(ws.getCell(2, headers.indexOf(h)).value ?? "");
+    expect(cell("Question (English)")).toBe("");
+    expect(cell("Question (Hindi)")).toBe(hi.stem);
+    expect(cell("Explanation (English)")).toBe("");
+    expect(cell("Explanation (Hindi)")).toBe(hi.explanation);
+    const reviewed = await edit(bytes, (w, col) => { w.getCell(2, col("Decision")).value = "Approve"; });
+    const sheet = await readReviewWorkbook(reviewed);
+    expect(sheet.rows[0].decision).toBe("APPROVE");
+    expect(sheet.rows[0].problem).toBeNull();
+  });
 });

@@ -39,17 +39,29 @@ export const PYQ_SOURCES: PyqSource[] = papersFile.sources;
 export const PYQ_PAPERS: PyqPaper[] = papersFile.papers;
 
 export function pyqFilePath(file = process.env.PYQ_FILE) {
-  return path.resolve(file || DEFAULT_PYQ_FILE);
+  return pyqFilePaths(file)[0];
 }
 
-/** Reads the checked past-paper file. Returns [] when the file is not on this machine. */
+/**
+ * PYQ_FILE may list several files separated by commas (past papers, questions from the supplied notes,
+ * newly written questions). Each is read the same way.
+ */
+export function pyqFilePaths(file = process.env.PYQ_FILE) {
+  const list = (file || DEFAULT_PYQ_FILE).split(",").map((f) => f.trim()).filter(Boolean);
+  return (list.length ? list : [DEFAULT_PYQ_FILE]).map((f) => path.resolve(f));
+}
+
+/** Reads the checked question files. Files not on this machine are skipped. */
 export function loadPyqQuestions(file?: string): QuestionInput[] {
-  const p = pyqFilePath(file);
-  if (!existsSync(p)) return [];
-  const data = JSON.parse(readFileSync(p, "utf8")) as { questions?: QuestionInput[] } | QuestionInput[];
-  const list = Array.isArray(data) ? data : (data.questions ?? []);
-  // Never let a file promote itself: past-paper questions always start waiting for review.
-  return list.map((q) => ({ ...q, verificationStatus: "PENDING_REVIEW" as const }));
+  const out: QuestionInput[] = [];
+  for (const p of pyqFilePaths(file)) {
+    if (!existsSync(p)) continue;
+    const data = JSON.parse(readFileSync(p, "utf8")) as { questions?: QuestionInput[] } | QuestionInput[];
+    const list = Array.isArray(data) ? data : (data.questions ?? []);
+    // Never let a file promote itself: these questions always start waiting for review.
+    for (const q of list) out.push({ ...q, verificationStatus: "PENDING_REVIEW" as const });
+  }
+  return out;
 }
 
 /** Creates or updates the past-paper sources and papers, so questions can point at them. */

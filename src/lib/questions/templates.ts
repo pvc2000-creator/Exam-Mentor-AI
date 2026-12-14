@@ -24,13 +24,13 @@ interface Distractor {
 
 const KEYS: OptionKey[] = ["A", "B", "C", "D"];
 
-function fmt(v: Val): string {
+export function fmt(v: Val): string {
   if (typeof v === "number") return Number.isInteger(v) ? String(v) : String(Math.round(v * 100) / 100);
   return v;
 }
 
 /** Build four shuffled options; duplicates are replaced with nearby numeric values tagged as fillers. */
-function mcq(rng: Rng, correct: Val, distractors: Distractor[], opts: { correctHi?: string; unit?: string; unitHi?: string } = {}) {
+export function mcq(rng: Rng, correct: Val, distractors: Distractor[], opts: { correctHi?: string; unit?: string; unitHi?: string } = {}) {
   const unit = opts.unit ?? "";
   const unitHi = opts.unitHi ?? unit;
   const seen = new Set<string>([fmt(correct)]);
@@ -43,8 +43,10 @@ function mcq(rng: Rng, correct: Val, distractors: Distractor[], opts: { correctH
     if (chosen.length === 3) break;
   }
   let step = 1;
+  // Near misses scale with the answer: 28000 → 27000 / 29000, not 27999 / 28001 (which look silly and give the answer away).
+  const unitStep = typeof correct !== "number" ? 1 : !Number.isInteger(correct) ? 0.5 : Math.abs(correct) >= 100 ? 10 ** (String(Math.trunc(Math.abs(correct))).length - 2) : 1;
   while (chosen.length < 3 && typeof correct === "number") {
-    for (const cand of [correct + step * (Number.isInteger(correct) ? 1 : 0.5), correct - step * (Number.isInteger(correct) ? 1 : 0.5)]) {
+    for (const cand of [correct + step * unitStep, correct - step * unitStep]) {
       if (chosen.length < 3 && cand > 0 && !seen.has(fmt(cand))) {
         seen.add(fmt(cand));
         chosen.push({ v: cand, m: "NEAR_MISS", r: "Close to the correct value; usually an arithmetic slip." });
@@ -95,12 +97,12 @@ export interface TemplateDef {
   build(rng: Rng): Pick<QuestionInput, "stem" | "stemHi" | "options" | "correctOption" | "explanation" | "explanationHi">;
 }
 
-const R1 = "Rubric EASY: single operation, small numbers";
-const R2 = "Rubric MEDIUM: two steps or a base/unit conversion";
-const R3 = "Rubric HARD: three or more steps or a well-known trap";
+export const R1 = "Rubric EASY: single operation, small numbers";
+export const R2 = "Rubric MEDIUM: two steps or a base/unit conversion";
+export const R3 = "Rubric HARD: three or more steps or a well-known trap";
 
-const MALE = ["Ravi", "Amit", "Suresh", "Mohan", "Rakesh", "Vikas", "Deepak", "Arjun", "Manoj", "Rahul"];
-const FEMALE = ["Sita", "Priya", "Neha", "Kavita", "Anita", "Pooja", "Meena", "Rekha", "Sunita", "Asha"];
+export const MALE = ["Ravi", "Amit", "Suresh", "Mohan", "Rakesh", "Vikas", "Deepak", "Arjun", "Manoj", "Rahul"];
+export const FEMALE = ["Sita", "Priya", "Neha", "Kavita", "Anita", "Pooja", "Meena", "Rekha", "Sunita", "Asha"];
 const ITEMS = [
   { en: "a bicycle", hi: "एक साइकिल" },
   { en: "a watch", hi: "एक घड़ी" },
@@ -109,15 +111,15 @@ const ITEMS = [
   { en: "a chair", hi: "एक कुर्सी" },
 ];
 const WORDS = ["POLICE", "THANA", "GUARD", "SAFETY", "LAWFUL", "DUTY", "BHOPAL", "RIVER", "PATROL", "CAMP", "MARCH", "BADGE"];
-const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
-const DAYS_HI = ["रविवार", "सोमवार", "मंगलवार", "बुधवार", "गुरुवार", "शुक्रवार", "शनिवार"];
-const DIRS = ["North", "East", "South", "West"];
-const DIRS_HI = ["उत्तर", "पूर्व", "दक्षिण", "पश्चिम"];
+export const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+export const DAYS_HI = ["रविवार", "सोमवार", "मंगलवार", "बुधवार", "गुरुवार", "शुक्रवार", "शनिवार"];
+export const DIRS = ["North", "East", "South", "West"];
+export const DIRS_HI = ["उत्तर", "पूर्व", "दक्षिण", "पश्चिम"];
 
-function gcd(a: number, b: number): number {
+export function gcd(a: number, b: number): number {
   return b === 0 ? a : gcd(b, a % b);
 }
-const lcm = (a: number, b: number) => (a / gcd(a, b)) * b;
+export const lcm = (a: number, b: number) => (a / gcd(a, b)) * b;
 
 export const TEMPLATES: TemplateDef[] = [
   // ───────────── Percentage ─────────────
@@ -841,13 +843,14 @@ export const TEMPLATES: TemplateDef[] = [
     skillKey: "calendar.year-shift", difficulty: "HARD", difficultyBasis: R3, expectedTimeSec: 60, isNumerical: false,
     requiredSkill: "Ordinary year shifts weekday by 1, leap year by 2",
     build(rng) {
-      const year = pick(rng, [2019, 2021, 2022, 2023, 2024, 2025, 2027, 2028]);
+      const year = randInt(rng, 1990, 2030);
       const leap = (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
-      const d = randInt(rng, 0, 6);
+      // The real weekday of 1 January, so the question never states something false.
+      const d = new Date(Date.UTC(year, 0, 1)).getUTCDay(); // DAYS starts on Sunday, like getUTCDay
       const ans = (d + (leap ? 2 : 1)) % 7;
       return {
-        stem: `1 January ${year} was a ${DAYS[d]}. What day of the week was 1 January ${year + 1}? (Assume this weekday for the question.)`,
-        stemHi: `मान लीजिए 1 जनवरी ${year} को ${DAYS_HI[d]} था। 1 जनवरी ${year + 1} को कौन-सा दिन होगा?`,
+        stem: `1 January ${year} was a ${DAYS[d]}. What day of the week was 1 January ${year + 1}?`,
+        stemHi: `1 जनवरी ${year} को ${DAYS_HI[d]} था। 1 जनवरी ${year + 1} को कौन-सा दिन था?`,
         ...mcq(rng, DAYS[ans], [
           { v: DAYS[(d + (leap ? 1 : 2)) % 7], hi: DAYS_HI[(d + (leap ? 1 : 2)) % 7], m: "LEAP_YEAR_RULE", r: leap ? `${year} is a leap year, so the shift is 2 days.` : `${year} is not a leap year, so the shift is 1 day.` },
           { v: DAYS[d], hi: DAYS_HI[d], m: "NO_SHIFT", r: "A year is not a whole number of weeks." },
@@ -1046,14 +1049,24 @@ export const TEMPLATES: TemplateDef[] = [
       let b = randInt(rng, 3, 12);
       if (b === a) b++;
       const ans = r.f(b);
+      // Values that another simple rule (×k, +k, or one of the rules above) would also give are never offered.
+      const fa = r.f(a);
+      const alts = new Set<number>(rules.filter((x) => x.f(a) === fa).map((x) => x.f(b)));
+      if (fa % a === 0) alts.add((b * fa) / a);
+      alts.add(b + fa - a);
+      alts.delete(ans);
+      const pool: Array<{ v: number; m?: string; r?: string }> = [
+        { v: b * b === ans ? b * b + 1 : b * b, m: "WRONG_RULE", r: "Applied a different rule from the first pair." },
+        { v: ans + b, m: "NEAR_MISS", r: "Arithmetic slip." },
+        { v: ans + 1, m: "NEAR_MISS", r: "Off by one." },
+        { v: ans - 1, m: "NEAR_MISS", r: "Off by one." },
+        { v: ans + 2, m: "NEAR_MISS", r: "Arithmetic slip." },
+        { v: 2 * ans, m: "NEAR_MISS", r: "Arithmetic slip." },
+      ].filter((d) => d.v > 0 && !alts.has(d.v));
       return {
-        stem: `${a} : ${r.f(a)} :: ${b} : ?`,
-        stemHi: `${a} : ${r.f(a)} :: ${b} : ?`,
-        ...mcq(rng, ans, [
-          { v: b * b === ans ? b * b + 1 : b * b, m: "WRONG_RULE", r: "Applied a different rule from the first pair." },
-          { v: r.f(a) + (b - a), m: "ADDED_DIFFERENCE", r: "Added the difference of the bases; the rule is a function of the number." },
-          { v: ans + b, m: "NEAR_MISS", r: "Arithmetic slip." },
-        ]),
+        stem: `${a} : ${fa} :: ${b} : ?`,
+        stemHi: `${a} : ${fa} :: ${b} : ?`,
+        ...mcq(rng, ans, pool),
         explanation: `The rule is ${r.d}: ${a} → ${r.f(a)}. So ${b} → ${ans}.`,
         explanationHi: `नियम ${r.dHi}: ${a} → ${r.f(a)}। अतः ${b} → ${ans}।`,
       };
@@ -1064,31 +1077,41 @@ export const TEMPLATES: TemplateDef[] = [
     skillKey: "classification.number-property", difficulty: "EASY", difficultyBasis: R1, expectedTimeSec: 40, isNumerical: true,
     requiredSkill: "Find the number that lacks a shared property",
     build(rng) {
-      const kind = pick(rng, ["prime", "square", "multiple7"] as const);
-      let group: number[] = [];
-      let odd = 0;
-      let rule = "";
-      let ruleHi = "";
-      if (kind === "prime") {
-        group = shuffle(rng, [11, 13, 17, 19, 23, 29, 31, 37, 41, 43]).slice(0, 3);
-        odd = pick(rng, [21, 27, 33, 39, 49, 51, 57]);
-        rule = "prime numbers"; ruleHi = "अभाज्य संख्याएँ";
-      } else if (kind === "square") {
-        group = shuffle(rng, [16, 25, 36, 49, 64, 81, 100, 121]).slice(0, 3);
-        odd = pick(rng, [24, 35, 48, 50, 63, 80]);
-        rule = "perfect squares"; ruleHi = "पूर्ण वर्ग";
-      } else {
-        group = shuffle(rng, [14, 21, 28, 35, 42, 49, 56, 63]).slice(0, 3);
-        odd = pick(rng, [22, 34, 45, 52, 61]);
-        rule = "multiples of 7"; ruleHi = "7 के गुणज";
+      // Re-draw until no other option stands out by being the only even (or only odd) number,
+      // so exactly one answer can be defended.
+      for (let attempt = 0; ; attempt++) {
+        const kind = pick(rng, ["prime", "square", "multiple7"] as const);
+        let group: number[] = [];
+        let odd = 0;
+        let rule = "";
+        let ruleHi = "";
+        if (kind === "prime") {
+          group = shuffle(rng, [11, 13, 17, 19, 23, 29, 31, 37, 41, 43]).slice(0, 3);
+          odd = pick(rng, [21, 27, 33, 39, 49, 51, 57]);
+          rule = "prime numbers"; ruleHi = "अभाज्य संख्याएँ";
+        } else if (kind === "square") {
+          group = shuffle(rng, [16, 25, 36, 49, 64, 81, 100, 121]).slice(0, 3);
+          odd = pick(rng, [24, 35, 48, 50, 63, 80]);
+          rule = "perfect squares"; ruleHi = "पूर्ण वर्ग";
+        } else {
+          group = shuffle(rng, [14, 21, 28, 35, 42, 49, 56, 63]).slice(0, 3);
+          odd = pick(rng, [22, 34, 45, 52, 61]);
+          rule = "multiples of 7"; ruleHi = "7 के गुणज";
+        }
+        const all = [...group, odd];
+        const evens = all.filter((x) => x % 2 === 0);
+        const parityOdd = evens.length === 1 ? evens[0] : evens.length === 3 ? all.find((x) => x % 2 === 1) : undefined;
+        if (parityOdd !== undefined && parityOdd !== odd && attempt < 50) continue;
+        const m = mcq(rng, odd, group.map((g) => ({ v: g, m: "MISSED_PROPERTY", r: `${g} is one of the ${rule}.` })));
+        const list = m.options.map((o) => o.text).join(", ");
+        return {
+          stem: `Find the odd number out: ${list}`,
+          stemHi: `विषम संख्या चुनिए: ${list}`,
+          ...m,
+          explanation: `${group.join(", ")} are ${rule}; ${odd} is not.`,
+          explanationHi: `${group.join(", ")} ${ruleHi} हैं; ${odd} नहीं है।`,
+        };
       }
-      return {
-        stem: `Find the odd one out.`,
-        stemHi: `विषम संख्या चुनिए।`,
-        ...mcq(rng, odd, group.map((g) => ({ v: g, m: "MISSED_PROPERTY", r: `${g} is one of the ${rule}.` }))),
-        explanation: `${group.join(", ")} are ${rule}; ${odd} is not.`,
-        explanationHi: `${group.join(", ")} ${ruleHi} हैं; ${odd} नहीं है।`,
-      };
     },
   },
   // ───────────── Blood relations ─────────────
