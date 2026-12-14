@@ -8,27 +8,51 @@ import type { ErrorCategoryT } from "./errors";
 export const STUDENT_ERROR_TYPES = ["CONCEPT", "UNDERSTANDING", "CONFUSED", "READING", "RUSHED", "CALCULATION", "FORGOT", "GUESSED"] as const;
 export type StudentErrorTypeT = (typeof STUDENT_ERROR_TYPES)[number];
 
-export const STUDENT_ERROR_INFO: Record<StudentErrorTypeT, { label: string; labelHi: string; hint: string; category: ErrorCategoryT }> = {
-  CONCEPT: { label: "Didn't know how to solve it", labelHi: "हल करना नहीं आता था", hint: "I didn't know the topic or the method.", category: "CONCEPTUAL" },
-  UNDERSTANDING: { label: "Didn't understand the question", labelHi: "प्रश्न समझ नहीं आया", hint: "I couldn't tell what the question was asking.", category: "CONCEPTUAL" },
-  CONFUSED: { label: "Confused between two answers", labelHi: "विकल्पों में भ्रम", hint: "I came close but picked the wrong one of two.", category: "KNOWLEDGE_GAP" },
-  READING: { label: "Read the question wrong", labelHi: "पढ़ने में गलती", hint: "I read a word, number or answer wrongly.", category: "MISREAD" },
-  RUSHED: { label: "Answered too fast", labelHi: "जल्दबाज़ी / लापरवाही", hint: "I knew it but clicked without checking.", category: "RUSHED" },
-  CALCULATION: { label: "Mistake in calculation", labelHi: "गणना की गलती", hint: "My method was right but the working went wrong.", category: "CALCULATION" },
-  FORGOT: { label: "Forgot the fact or formula", labelHi: "तथ्य / सूत्र भूल गए", hint: "I learned it before but couldn't remember it.", category: "KNOWLEDGE_GAP" },
-  GUESSED: { label: "Guessed the answer", labelHi: "अनुमान लगाया", hint: "I didn't know, so I guessed.", category: "GUESSING" },
+export const STUDENT_ERROR_INFO: Record<StudentErrorTypeT, { label: string; labelHi: string; hint: string; hintHi: string; category: ErrorCategoryT }> = {
+  CONCEPT: { label: "Didn't know how to solve it", labelHi: "हल करने का तरीका नहीं आता था", hint: "I didn't know the topic or the method.", hintHi: "मुझे यह टॉपिक या हल करने का तरीका नहीं पता था।", category: "CONCEPTUAL" },
+  UNDERSTANDING: { label: "Didn't understand the question", labelHi: "प्रश्न समझ नहीं आया", hint: "I couldn't tell what the question was asking.", hintHi: "प्रश्न क्या पूछ रहा है, यह समझ नहीं आया।", category: "CONCEPTUAL" },
+  CONFUSED: { label: "Confused between two answers", labelHi: "दो विकल्पों में उलझ गए", hint: "I came close but picked the wrong one of two.", hintHi: "दो उत्तरों में से गलत वाला चुन लिया।", category: "KNOWLEDGE_GAP" },
+  READING: { label: "Read the question wrong", labelHi: "प्रश्न गलत पढ़ लिया", hint: "I read a word, number or answer wrongly.", hintHi: "कोई शब्द, संख्या या विकल्प गलत पढ़ लिया।", category: "MISREAD" },
+  RUSHED: { label: "Answered too fast", labelHi: "जल्दबाज़ी में उत्तर दिया", hint: "I knew it but clicked without checking.", hintHi: "उत्तर आता था, पर बिना जाँचे क्लिक कर दिया।", category: "RUSHED" },
+  CALCULATION: { label: "Mistake in calculation", labelHi: "गणना (हिसाब) में गलती", hint: "My method was right but the working went wrong.", hintHi: "तरीका सही था, पर हिसाब लगाने में गलती हो गई।", category: "CALCULATION" },
+  FORGOT: { label: "Forgot the fact or formula", labelHi: "तथ्य या सूत्र भूल गए", hint: "I learned it before but couldn't remember it.", hintHi: "पहले पढ़ा था, पर परीक्षा में याद नहीं आया।", category: "KNOWLEDGE_GAP" },
+  GUESSED: { label: "Guessed the answer", labelHi: "अंदाज़े से उत्तर दिया", hint: "I didn't know, so I guessed.", hintHi: "उत्तर नहीं पता था, इसलिए अंदाज़ा लगाया।", category: "GUESSING" },
 };
 
-/** Concrete advice per error type, used in recommendations once the type recurs. */
-export const STUDENT_ERROR_ADVICE: Record<StudentErrorTypeT, string> = {
-  CONCEPT: "Read the topic notes again slowly. Then solve a few easy questions and check the answer after each one, before you try a timed test.",
-  UNDERSTANDING: "Before solving, say in one short line what the question wants. Practise the same kind of question slowly and read the explanation every time.",
-  CONFUSED: "For each such question, write why the right answer is right and why the other one is wrong. Make a short list of look-alike facts and revise it.",
-  READING: "Circle words like NOT, EXCEPT and ONLY, and read every number twice before you choose an answer.",
-  RUSHED: "You knew these. Take 5 more seconds to check before you click. Speed comes from practice, not from skipping the check.",
-  CALCULATION: "Write every step on rough paper. Then check that your answer makes sense and matches one of the options.",
-  FORGOT: "Write these facts and formulas on one page and read it every 2 to 3 days.",
-  GUESSED: "Study these topics from the beginning. In the real exam a guess is better than a blank, but in practice, learn them first.",
+/** Short advice per error type, used in the to-do list once the type keeps coming back. */
+export const STUDENT_ERROR_ADVICE: Record<StudentErrorTypeT, { en: string; hi: string }> = {
+  CONCEPT: {
+    en: "Read the topic notes again slowly. Then solve a few easy questions and check the answer after each one, before you try a timed test.",
+    hi: "टॉपिक के नोट्स दोबारा धीरे-धीरे पढ़ें। फिर कुछ आसान प्रश्न हल करें और हर प्रश्न के बाद उत्तर मिलाएँ। उसके बाद ही समय वाला टेस्ट दें।",
+  },
+  UNDERSTANDING: {
+    en: "Before solving, say in one short line what the question wants. Practise the same kind of question slowly and read the explanation every time.",
+    hi: "हल करने से पहले एक छोटी लाइन में बोलें कि प्रश्न क्या पूछ रहा है। इसी तरह के प्रश्न धीरे-धीरे हल करें और हर बार हल (explanation) पढ़ें।",
+  },
+  CONFUSED: {
+    en: "For each such question, write why the right answer is right and why the other one is wrong. Make a short list of look-alike facts and revise it.",
+    hi: "ऐसे हर प्रश्न के लिए लिखें कि सही उत्तर सही क्यों है और दूसरा गलत क्यों है। मिलते-जुलते तथ्यों की एक छोटी सूची बनाकर दोहराते रहें।",
+  },
+  READING: {
+    en: "Circle words like NOT, EXCEPT and ONLY, and read every number twice before you choose an answer.",
+    hi: "\"नहीं\", \"को छोड़कर\", \"केवल\" जैसे शब्दों पर गोला बनाएँ, और उत्तर चुनने से पहले हर संख्या दो बार पढ़ें।",
+  },
+  RUSHED: {
+    en: "You knew these. Take 5 more seconds to check before you click. Speed comes from practice, not from skipping the check.",
+    hi: "ये उत्तर आपको आते थे। क्लिक करने से पहले 5 सेकंड रुककर जाँच लें। तेज़ी अभ्यास से आती है, जाँच छोड़ने से नहीं।",
+  },
+  CALCULATION: {
+    en: "Write every step on rough paper. Then check that your answer makes sense and matches one of the options.",
+    hi: "हर स्टेप रफ़ पेपर पर लिखें। फिर देखें कि उत्तर सही लगता है और किसी विकल्प से मिलता है।",
+  },
+  FORGOT: {
+    en: "Write these facts and formulas on one page and read it every 2 to 3 days.",
+    hi: "ये तथ्य और सूत्र एक पेज पर लिख लें और हर 2-3 दिन में उसे पढ़ें।",
+  },
+  GUESSED: {
+    en: "Study these topics from the beginning. In the real exam a guess is better than a blank, but in practice, learn them first.",
+    hi: "ये टॉपिक शुरू से पढ़ें। असली परीक्षा में खाली छोड़ने से अंदाज़ा लगाना बेहतर है, पर अभ्यास में पहले इन्हें सीखें।",
+  },
 };
 
 /** Error types that point to a gap in knowledge (re-test with a different question on the same skill). */
@@ -64,13 +88,16 @@ export interface RetestPick {
 const DAY = 86_400_000;
 
 /**
- * Picks questions for the "mistake re-test" share of a personalised mock, from questions the student
- * got wrong and tagged (latest answer still wrong).
+ * Picks questions for the "mistake re-test" share of a personalised mock, from the student's open tagged
+ * mistakes (see openMistakes in profile.ts: a mistake closes once that question, or another question on
+ * the same skill, is answered correctly later).
  *
  * - Knowledge-type mistakes (concept, understanding, forgot, guessed, confused) are re-tested with a
- *   different question on the same skill when one is available, so the student cannot pass from memory.
- * - Slip-type mistakes (reading, rushed, calculation) and any mistake without an unseen sibling re-use the
- *   same question, but only after `minGapDays` so it is not answered from short-term memory.
+ *   different question on the same skill, so the student cannot pass from memory of the answer. With no
+ *   such question left, the same question comes back once `minGapDays` have passed.
+ * - Slip-type mistakes (reading, rushed, calculation) bring back the same question once `minGapDays` have
+ *   passed (the student knew the method, so the same question is a fair check). Before that, a different
+ *   question on the same skill is used, so the slip is still practised in this mock.
  * Most recent mistakes first; at most one pick per skill.
  */
 export function pickMistakeRetests(input: {
@@ -94,19 +121,23 @@ export function pickMistakeRetests(input: {
     if (usedSkills.has(m.skillKey)) continue;
     const label = STUDENT_ERROR_INFO[m.studentErrorType].label.toLowerCase();
     const when = m.lastSeenAt.toISOString().slice(0, 10);
-    const sibling = KNOWLEDGE_TYPES.has(m.studentErrorType)
-      ? (bySkill.get(m.skillKey) ?? []).find((q) => q.id !== m.questionId && !input.seenIds.has(q.id) && !usedIds.has(q.id))
-      : undefined;
-    if (sibling) {
-      picks.push({ questionId: sibling.id, topicId: sibling.topicId, previouslySeen: false, reason: `Mistake re-test: a new question on the same skill you got wrong on ${when} (you marked it "${label}").` });
-      usedIds.add(sibling.id);
+    const sibling = () => (bySkill.get(m.skillKey) ?? []).find((q) => q.id !== m.questionId && !input.seenIds.has(q.id) && !usedIds.has(q.id));
+    const same = () => poolIds.has(m.questionId) && !usedIds.has(m.questionId) && input.now.getTime() - m.lastSeenAt.getTime() >= gap;
+    const knowledge = KNOWLEDGE_TYPES.has(m.studentErrorType);
+    const order: Array<"sibling" | "same"> = knowledge ? ["sibling", "same"] : ["same", "sibling"];
+    for (const way of order) {
+      if (way === "sibling") {
+        const q = sibling();
+        if (!q) continue;
+        picks.push({ questionId: q.id, topicId: q.topicId, previouslySeen: false, reason: `Mistake re-test: a new question on the same skill you got wrong on ${when} (you marked it "${label}").` });
+        usedIds.add(q.id);
+      } else {
+        if (!same()) continue;
+        picks.push({ questionId: m.questionId, topicId: m.topicId, previouslySeen: true, reason: `Mistake re-test: the question you got wrong on ${when} (you marked it "${label}"). Get it right this time.` });
+        usedIds.add(m.questionId);
+      }
       usedSkills.add(m.skillKey);
-      continue;
-    }
-    if (poolIds.has(m.questionId) && !usedIds.has(m.questionId) && input.now.getTime() - m.lastSeenAt.getTime() >= gap) {
-      picks.push({ questionId: m.questionId, topicId: m.topicId, previouslySeen: true, reason: `Mistake re-test: the question you got wrong on ${when} (you marked it "${label}"). Get it right this time.` });
-      usedIds.add(m.questionId);
-      usedSkills.add(m.skillKey);
+      break;
     }
   }
   return picks;

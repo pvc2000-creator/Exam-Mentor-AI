@@ -7,7 +7,7 @@ export function Card({ title, children, className, action, subtitle, icon, id }:
       {(title || action) && (
         <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
           <div className="flex min-w-0 items-start gap-3">
-            {icon && <span aria-hidden className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600">{icon}</span>}
+            {icon && <span aria-hidden className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-brand-50 to-brand-100 text-brand-600 ring-1 ring-brand-100">{icon}</span>}
             <div className="min-w-0">
               {title && <h2 className="h2">{title}</h2>}
               {subtitle && <p className="muted mt-0.5">{subtitle}</p>}
@@ -60,7 +60,7 @@ export function Progress({ value, tone = "blue", label }: { value: number; tone?
 
 export function Empty({ title, children }: { title: string; children?: ReactNode }) {
   return (
-    <div className="rounded-2xl border border-dashed border-slate-300 bg-white/70 p-8 text-center">
+    <div className="rounded-3xl border-2 border-dashed border-slate-200 bg-white/70 p-8 text-center">
       <p className="font-medium text-slate-800">{title}</p>
       {children && <div className="muted mt-2">{children}</div>}
     </div>
@@ -71,6 +71,7 @@ export function PageHeader({ title, subtitle, action }: { title: string; subtitl
   return (
     <div className="mb-6 flex animate-rise flex-wrap items-end justify-between gap-3">
       <div>
+        <span aria-hidden className="mb-2 block h-1.5 w-10 rounded-full bg-gradient-to-r from-brand-500 to-accent-500" />
         <h1 className="h1">{title}</h1>
         {subtitle && <p className="muted mt-1 max-w-3xl">{subtitle}</p>}
       </div>
@@ -82,14 +83,14 @@ export function PageHeader({ title, subtitle, action }: { title: string; subtitl
 /** Small circle showing a percentage. */
 export function ScoreRing({ value, size = 44 }: { value: number; size?: number }) {
   const v = Math.max(0, Math.min(100, value));
-  const color = v >= 75 ? "#10b981" : v >= 60 ? "#6366f1" : v >= 40 ? "#f59e0b" : "#ef4444";
+  const color = v >= 75 ? "#10b981" : v >= 60 ? "#3b5bf6" : v >= 40 ? "#ff8a00" : "#ef4444";
   return (
     <span
       aria-hidden
       className="grid shrink-0 place-items-center rounded-full"
       style={{ width: size, height: size, background: `conic-gradient(${color} ${v * 3.6}deg, #e2e8f0 0deg)` }}
     >
-      <span className="grid place-items-center rounded-full bg-white text-[11px] font-bold text-slate-700" style={{ width: size - 8, height: size - 8 }}>{v}%</span>
+      <span className="grid place-items-center rounded-full bg-white text-[11px] font-extrabold text-slate-800" style={{ width: size - 8, height: size - 8 }}>{v}%</span>
     </span>
   );
 }

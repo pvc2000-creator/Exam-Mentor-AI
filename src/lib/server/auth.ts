@@ -59,7 +59,7 @@ export async function userFromToken(token: string | undefined | null) {
   if (!token || token.length > 100) return null;
   const session = await prisma.session.findUnique({
     where: { tokenHash: hashToken(token) },
-    include: { user: { select: { id: true, email: true, name: true, role: true, preferredLanguage: true, createdAt: true } } },
+    include: { user: { select: { id: true, email: true, name: true, role: true, preferredLanguage: true, targetExam: true, createdAt: true } } },
   });
   if (!session) return null;
   if (session.expiresAt < new Date()) {

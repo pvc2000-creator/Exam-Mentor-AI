@@ -43,7 +43,7 @@ const TYPE_TITLES: Record<MockTypeT, string> = {
   DIAGNOSTIC: "Starting test",
 };
 
-const DEFAULT_COUNTS: Record<MockTypeT, number> = { FULL_LENGTH: 100, SUBJECT: 25, TOPIC_PRACTICE: 10, ADAPTIVE_WEAKNESS: 30, SPEED_DRILL: 15, REVISION: 20, MIXED: 30, DIAGNOSTIC: 30 };
+const DEFAULT_COUNTS: Record<MockTypeT, number> = { FULL_LENGTH: 100, SUBJECT: 25, TOPIC_PRACTICE: 10, ADAPTIVE_WEAKNESS: 30, SPEED_DRILL: 15, REVISION: 20, MIXED: 30, DIAGNOSTIC: 50 };
 
 export function allowProvisional() {
   return (process.env.ALLOW_PROVISIONAL_QUESTIONS ?? "true") !== "false";

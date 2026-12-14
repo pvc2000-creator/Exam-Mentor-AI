@@ -38,6 +38,23 @@ describe("pickMistakeRetests", () => {
     expect(later[0]).toMatchObject({ questionId: "q3", previouslySeen: true });
   });
 
+  it("inside the gap, a slip is re-tested with a new question on the same skill instead of being skipped", () => {
+    const picks = pickMistakeRetests({ mistakes: [{ questionId: "q1", skillKey: "pct", topicId: "t-pct", studentErrorType: "RUSHED", lastSeenAt: new Date(now.getTime() - DAY) }], pool, seenIds: new Set(["q1"]), max: 5, now });
+    expect(picks).toHaveLength(1);
+    expect(picks[0]).toMatchObject({ questionId: "q2", previouslySeen: false });
+  });
+
+  it("a knowledge mistake with no new question left falls back to the same question after the gap", () => {
+    const picks = pickMistakeRetests({ mistakes: [{ questionId: "q3", skillKey: "avg", topicId: "t-avg", studentErrorType: "CONCEPT", lastSeenAt: new Date(now.getTime() - 3 * DAY) }], pool, seenIds: new Set(["q3"]), max: 5, now });
+    expect(picks[0]).toMatchObject({ questionId: "q3", previouslySeen: true });
+  });
+
+  it("every error type has Hindi advice and a Hindi hint", () => {
+    for (const t of STUDENT_ERROR_TYPES) {
+      expect(STUDENT_ERROR_INFO[t].hintHi.length).toBeGreaterThan(5);
+    }
+  });
+
   it("respects the cap, one pick per skill, most recent first", () => {
     const mistakes = [
       { questionId: "q1", skillKey: "pct", topicId: "t-pct", studentErrorType: "FORGOT" as const, lastSeenAt: new Date(now.getTime() - 5 * DAY) },
@@ -65,7 +82,7 @@ describe("recommendations from the error log", () => {
     const recs = buildRecommendations([], { totalAttempts: 30, now, incorrectToRetry: 0, studentErrors: { READING: 4, CONCEPT: 2, RUSHED: 1 }, taggedMistakesOpen: 3 });
     const fix = recs.filter((r) => r.kind === "FIX_ERROR_TYPE");
     expect(fix.map((r) => r.nodeId)).toEqual(["READING", "CONCEPT"]);
-    expect(fix[0].reason).toMatch(/4 of your last 7/);
+    expect(fix[0].reason).toMatch(/4 of your 7 wrong answers/);
     expect(recs.some((r) => r.kind === "RETEST_MISTAKES")).toBe(true);
   });
 });

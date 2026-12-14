@@ -3,6 +3,7 @@
 import clsx from "clsx";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Flag } from "lucide-react";
 
 export interface RunnerQuestion {
   mtqId: string;
@@ -60,6 +61,9 @@ export function ExamRunner(props: Props) {
   const [saveState, setSaveState] = useState<SaveState>("idle");
   const [confirming, setConfirming] = useState(false);
   const [showNav, setShowNav] = useState(false);
+  const [reporting, setReporting] = useState(false);
+  const [reported, setReported] = useState<Record<string, boolean>>({});
+  const [toast, setToast] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [feedback, setFeedback] = useState<Record<string, Feedback>>({});
   const [error, setError] = useState<string | null>(null);
@@ -213,14 +217,14 @@ export function ExamRunner(props: Props) {
       if (!saved && pending.current.size && !auto) {
         submitted.current = false;
         setSubmitting(false);
-        setError("Your last answers could not be saved. Check your internet and press Submit again.");
+        setError(ui("Your last answers could not be saved. Check your internet and press Submit again.", "आपके पिछले उत्तर सेव नहीं हो पाए। इंटरनेट जाँचें और फिर से जमा करें दबाएँ।"));
         return;
       }
       const res = await fetch(`/api/attempts/${props.attemptId}/submit`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ auto }) });
       if (!res.ok && res.status !== 409) {
         submitted.current = false;
         setSubmitting(false);
-        setError("Submission failed. Your answers are saved; please try again.");
+        setError(ui("Submission failed. Your answers are saved; please try again.", "जमा नहीं हो पाया। आपके उत्तर सेव हैं; फिर से कोशिश करें।"));
         return;
       }
       try {
@@ -247,7 +251,7 @@ export function ExamRunner(props: Props) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setShowNav(false);
-      if (confirming || showNav || (e.target as HTMLElement)?.tagName === "INPUT") return;
+      if (confirming || showNav || reporting || ["INPUT", "TEXTAREA"].includes((e.target as HTMLElement)?.tagName)) return;
       const k = e.key.toUpperCase();
       const map: Record<string, number> = { "1": 0, "2": 1, "3": 2, "4": 3, A: 0, B: 1, C: 2, D: 3 };
       if (k in map && q.options[map[k]]) select(q.options[map[k]].key);
@@ -265,11 +269,13 @@ export function ExamRunner(props: Props) {
   const fb = feedback[q.mtqId];
   const low = remaining < 5 * 60_000;
   const text = (en: string, hi?: string | null) => (lang === "HI" && hi ? hi : en);
+  /** Words of the test screen itself (buttons, labels) follow the same language switch as the questions. */
+  const ui = (en: string, hi: string) => (lang === "HI" ? hi : en);
 
   const langToggle = (
-    <div role="group" aria-label="Question language" className="flex shrink-0 overflow-hidden rounded-lg border border-slate-300 text-xs">
+    <div role="group" aria-label={ui("Question language", "प्रश्न की भाषा")} className="flex shrink-0 overflow-hidden rounded-full border border-slate-300 text-xs font-semibold text-slate-700">
       {(["EN", "HI"] as const).map((l) => (
-        <button key={l} type="button" onClick={() => setLang(l)} aria-pressed={lang === l} className={clsx("px-2.5 py-1.5 max-sm:min-h-9", lang === l ? "bg-slate-800 text-white" : "bg-white")}>
+        <button key={l} type="button" onClick={() => setLang(l)} aria-pressed={lang === l} className={clsx("px-2.5 py-1.5 max-sm:min-h-9", lang === l ? "bg-night-900 text-white" : "bg-white")}>
           {l === "EN" ? "English" : "हिन्दी"}
         </button>
       ))}
@@ -287,10 +293,10 @@ export function ExamRunner(props: Props) {
               go(i);
               setShowNav(false);
             }}
-            aria-label={`Question ${x.position}${x.selectedOption ? ", answered" : ", not answered"}${x.markedForReview ? ", marked for review" : ""}`}
+            aria-label={ui(`Question ${x.position}${x.selectedOption ? ", answered" : ", not answered"}${x.markedForReview ? ", marked for review" : ""}`, `प्रश्न ${x.position}${x.selectedOption ? ", हल किया" : ", हल नहीं किया"}${x.markedForReview ? ", मार्क किया" : ""}`)}
             aria-current={i === idx}
             className={clsx(
-              "relative h-10 rounded text-sm font-semibold sm:h-8 sm:text-xs",
+              "relative h-10 rounded-xl text-sm font-bold sm:h-9 sm:text-xs",
               x.selectedOption ? "bg-emerald-500 text-white" : x.visited ? "border-2 border-red-400 bg-white text-red-700" : "bg-slate-100 text-slate-600",
               i === idx && "ring-2 ring-brand-600 ring-offset-1",
             )}
@@ -301,36 +307,41 @@ export function ExamRunner(props: Props) {
         ))}
       </div>
       <ul className="mt-4 grid grid-cols-2 gap-1 text-xs text-slate-600 lg:grid-cols-1">
-        <li><span className="mr-2 inline-block h-3 w-3 rounded bg-emerald-500 align-middle" />Answered ({answered})</li>
-        <li><span className="mr-2 inline-block h-3 w-3 rounded border-2 border-red-400 align-middle" />Seen, not answered</li>
-        <li><span className="mr-2 inline-block h-3 w-3 rounded bg-slate-100 align-middle" />Not visited</li>
-        <li><span className="mr-2 inline-block h-3 w-3 rounded-full bg-violet-500 align-middle" />Marked for review ({marked})</li>
+        <li><span className="mr-2 inline-block h-3 w-3 rounded bg-emerald-500 align-middle" />{ui("Answered", "हल किए")} ({answered})</li>
+        <li><span className="mr-2 inline-block h-3 w-3 rounded border-2 border-red-400 align-middle" />{ui("Seen, not answered", "देखा, हल नहीं किया")}</li>
+        <li><span className="mr-2 inline-block h-3 w-3 rounded bg-slate-100 align-middle" />{ui("Not visited", "नहीं देखा")}</li>
+        <li><span className="mr-2 inline-block h-3 w-3 rounded-full bg-violet-500 align-middle" />{ui("Marked for review", "दोबारा देखने के लिए मार्क")} ({marked})</li>
       </ul>
     </>
   );
 
   return (
-    <div className="-mx-4 -my-5 min-h-[80vh] bg-slate-50 px-2 pb-28 pt-2 sm:-my-8 sm:px-4 sm:py-6">
+    <div className="-mx-4 -my-5 min-h-[80vh] px-2 pb-28 pt-2 sm:-my-8 sm:px-4 sm:py-6">
       <div className="mx-auto max-w-6xl">
-        <div className="sticky top-0 z-10 mb-3 flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 shadow-sm sm:mb-4 sm:gap-3 sm:px-4 sm:py-3">
+        <div className="sticky top-[62px] z-10 mb-3 overflow-hidden rounded-2xl bg-night-900 text-white shadow-lift sm:top-[66px] sm:mb-4">
+          <div className="flex items-center gap-2 px-3 py-2.5 sm:gap-3 sm:px-4 sm:py-3">
           <div className="min-w-0 flex-1">
             <h1 className="truncate text-sm font-semibold sm:text-base">{props.title}</h1>
-            <p className="truncate text-xs text-slate-500">
-              {answered}/{qs.length} answered
+            <p className="truncate text-xs text-white/60">
+              {answered}/{qs.length} {ui("answered", "हल किए")}
               <span className="hidden sm:inline">
-                {" "}· marking +{props.marking.correct}
-                {props.marking.incorrect ? ` / ${props.marking.incorrect}` : ", no negative marking"}
+                {" "}· {ui("marking", "अंक")} +{props.marking.correct}
+                {props.marking.incorrect ? ` / ${props.marking.incorrect}` : ui(", no negative marking", ", नेगेटिव मार्किंग नहीं")}
               </span>{" "}
-              · <span aria-live="polite">{saveState === "saving" ? "Saving…" : saveState === "retrying" ? "No internet, retrying…" : saveState === "saved" ? "Saved" : ""}</span>
+              · <span aria-live="polite">{saveState === "saving" ? ui("Saving…", "सेव हो रहा है…") : saveState === "retrying" ? ui("No internet, retrying…", "इंटरनेट नहीं, फिर कोशिश…") : saveState === "saved" ? ui("Saved", "सेव हुआ") : ""}</span>
             </p>
           </div>
           <div className="hidden sm:block">{langToggle}</div>
-          <div className={clsx("shrink-0 rounded-lg px-2 py-1 font-mono text-base font-bold tabular-nums sm:px-3 sm:py-1.5 sm:text-lg", low ? "bg-red-100 text-red-700" : "bg-slate-100")} aria-label="Time remaining" role="timer">
+          <div className={clsx("shrink-0 rounded-lg px-2 py-1 font-mono text-base font-bold tabular-nums sm:px-3 sm:py-1.5 sm:text-lg", low ? "animate-pulse bg-red-500 text-white" : "bg-white/10 text-white")} aria-label={ui("Time remaining", "बचा समय")} role="timer">
             {fmtClock(remaining)}
           </div>
-          <button className="btn-primary shrink-0 px-3 sm:px-4" type="button" onClick={() => setConfirming(true)} disabled={submitting}>
-            Submit
+          <button className="btn-accent shrink-0 px-3 sm:px-4" type="button" onClick={() => setConfirming(true)} disabled={submitting}>
+            {ui("Submit", "जमा करें")}
           </button>
+          </div>
+          <div className="h-1.5 bg-white/10" aria-hidden>
+            <div className="h-1.5 rounded-r-full bg-gradient-to-r from-accent-300 to-accent-500 transition-all duration-500" style={{ width: `${(answered / Math.max(1, qs.length)) * 100}%` }} />
+          </div>
         </div>
 
         {error && <p role="alert" className="mb-4 rounded-md bg-red-50 p-3 text-sm text-red-700">{error}</p>}
@@ -338,26 +349,36 @@ export function ExamRunner(props: Props) {
         <div className="grid gap-4 lg:grid-cols-[1fr_280px]">
           <article className="card" aria-labelledby="q-stem">
             <div className="mb-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
-              <span className="font-semibold text-slate-700">Question {q.position} of {qs.length}</span>
+              <span className="rounded-full bg-night-900 px-2.5 py-1 font-bold text-white">{ui(`Question ${q.position} of ${qs.length}`, `प्रश्न ${q.position} / ${qs.length}`)}</span>
               <span className="hidden sm:inline">·</span>
               <span className="hidden sm:inline">{q.subject}</span>
               <span>·</span>
               <span>{q.topic}</span>
               <span className={clsx("rounded-full px-2 py-0.5 sm:ml-auto", q.sourceTone === "amber" ? "bg-amber-100 text-amber-800" : "bg-slate-100 text-slate-600")}>{q.sourceLabel}</span>
               <span className="ml-auto sm:hidden">{langToggle}</span>
+              <button
+                type="button"
+                onClick={() => setReporting(true)}
+                disabled={reported[q.mtqId]}
+                className={clsx("inline-flex min-h-8 items-center gap-1 rounded-full border px-2.5 py-1 font-semibold transition", reported[q.mtqId] ? "border-emerald-200 bg-emerald-50 text-emerald-700" : "border-slate-200 bg-white text-slate-600 hover:border-red-200 hover:text-red-600")}
+                aria-label={reported[q.mtqId] ? ui("Question reported", "प्रश्न की शिकायत भेजी") : ui("Report a problem with this question", "इस प्रश्न में गलती बताएँ")}
+              >
+                <Flag aria-hidden className="h-3.5 w-3.5" /> {reported[q.mtqId] ? ui("Reported", "भेजा") : ui("Report", "गलती बताएँ")}
+              </button>
             </div>
-            <p id="q-stem" className="whitespace-pre-line text-lg leading-relaxed">{text(q.stem, q.stemHi)}</p>
-            {lang === "HI" && !q.stemHi && <p className="mt-1 text-xs text-amber-700">Hindi text is not available for this question yet.</p>}
+            <p id="q-stem" className="whitespace-pre-line text-lg font-semibold leading-relaxed text-slate-900">{text(q.stem, q.stemHi)}</p>
+            {lang === "HI" && !q.stemHi && <p className="mt-1 text-xs text-amber-700">इस प्रश्न का हिन्दी अनुवाद अभी उपलब्ध नहीं है।</p>}
             <fieldset className="mt-5 space-y-2" disabled={!!fb || q.feedbackShown}>
-              <legend className="sr-only">Options</legend>
+              <legend className="sr-only">{ui("Options", "विकल्प")}</legend>
               {q.options.map((o) => {
                 const chosen = q.selectedOption === o.key;
                 const isRight = fb && fb.correctOption === o.key;
                 const isWrong = fb && chosen && !fb.isCorrect;
                 return (
-                  <label key={o.key} className={clsx("flex min-h-12 cursor-pointer items-start gap-3 rounded-lg border p-3 text-base transition", chosen ? "border-brand-500 bg-brand-50" : "border-slate-200 hover:bg-slate-50", isRight && "border-emerald-500 bg-emerald-50", isWrong && "border-red-500 bg-red-50")}>
-                    <input type="radio" name={`q-${q.mtqId}`} className="mt-1 h-4 w-4 shrink-0" checked={chosen} onChange={() => select(o.key)} onClick={() => chosen && select(o.key)} />
-                    <span><span className="font-semibold">{o.key}.</span> {text(o.text, o.textHi)}</span>
+                  <label key={o.key} className={clsx("flex min-h-14 cursor-pointer items-center gap-3 rounded-2xl border-2 p-3 text-base transition active:scale-[0.99] has-[:focus-visible]:ring-4 has-[:focus-visible]:ring-brand-200", chosen ? "border-brand-500 bg-brand-50 shadow-md shadow-brand-500/10" : "border-slate-200 bg-white hover:border-brand-200", isRight && "border-emerald-500 bg-emerald-50", isWrong && "border-red-500 bg-red-50")}>
+                    <input type="radio" name={`q-${q.mtqId}`} className="sr-only" checked={chosen} onChange={() => select(o.key)} onClick={() => chosen && select(o.key)} />
+                    <span className={clsx("grid h-9 w-9 shrink-0 place-items-center rounded-xl text-sm font-extrabold transition", isRight ? "bg-emerald-500 text-white" : isWrong ? "bg-red-500 text-white" : chosen ? "bg-brand-600 text-white" : "bg-slate-100 text-slate-600")}>{o.key}<span className="sr-only">.</span></span>
+                    <span className="font-medium text-slate-800">{text(o.text, o.textHi)}</span>
                   </label>
                 );
               })}
@@ -365,15 +386,15 @@ export function ExamRunner(props: Props) {
 
             {fb && (
               <div className={clsx("mt-4 rounded-lg p-4 text-sm", fb.isCorrect ? "bg-emerald-50 text-emerald-900" : "bg-red-50 text-red-900")} aria-live="polite">
-                <p className="font-semibold">{fb.isCorrect ? "Correct." : `Not quite. The answer is ${fb.correctOption}.`}</p>
+                <p className="font-semibold">{fb.isCorrect ? ui("Correct.", "सही!") : ui(`Not quite. The answer is ${fb.correctOption}.`, `सही नहीं। उत्तर ${fb.correctOption} है।`)}</p>
                 <p className="mt-1">{text(fb.explanation ?? "", fb.explanationHi)}</p>
-                {!fb.isCorrect && fb.options.find((o) => o.key === q.selectedOption)?.rationale && <p className="mt-1">Your choice: {fb.options.find((o) => o.key === q.selectedOption)?.rationale}</p>}
+                {!fb.isCorrect && fb.options.find((o) => o.key === q.selectedOption)?.rationale && <p className="mt-1">{ui("Your choice:", "आपका चुनाव:")} {fb.options.find((o) => o.key === q.selectedOption)?.rationale}</p>}
               </div>
             )}
 
             <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-4">
-              <span className="w-full text-xs text-slate-500 sm:w-auto">How sure are you? (optional)</span>
-              {[[3, "Sure"], [2, "Unsure"], [1, "Guessing"]].map(([v, l]) => (
+              <span className="w-full text-xs text-slate-500 sm:w-auto">{ui("How sure are you? (optional)", "आप कितने पक्के हैं? (चाहें तो)")}</span>
+              {[[3, ui("Sure", "पक्का")], [2, ui("Unsure", "पक्का नहीं")], [1, ui("Guessing", "अंदाज़ा")]].map(([v, l]) => (
                 <button key={v} type="button" onClick={() => setConfidence(v as number)} aria-pressed={q.selfConfidence === v} className={clsx("rounded-full border px-3 py-1.5 text-sm sm:px-2.5 sm:py-0.5 sm:text-xs", q.selfConfidence === v ? "border-slate-800 bg-slate-800 text-white" : "border-slate-300")}>
                   {l}
                 </button>
@@ -381,78 +402,155 @@ export function ExamRunner(props: Props) {
             </div>
 
             {props.feedbackMode === "IMMEDIATE" && !fb && !q.feedbackShown && (
-              <button type="button" className="btn-secondary mt-4 w-full sm:hidden" onClick={checkAnswer} disabled={!q.selectedOption}>Check answer</button>
+              <button type="button" className="btn-secondary mt-4 w-full sm:hidden" onClick={checkAnswer} disabled={!q.selectedOption}>{ui("Check answer", "उत्तर जाँचें")}</button>
             )}
 
             <div className="mt-4 hidden flex-wrap gap-2 sm:flex">
-              <button type="button" className="btn-secondary" onClick={() => go(idx - 1)} disabled={idx === 0}>← Previous</button>
+              <button type="button" className="btn-secondary" onClick={() => go(idx - 1)} disabled={idx === 0}>← {ui("Previous", "पिछला")}</button>
               <button type="button" className={clsx("btn-secondary", q.markedForReview && "border-violet-400 bg-violet-50")} onClick={toggleMark} aria-pressed={q.markedForReview}>
-                {q.markedForReview ? "Marked for review" : "Mark for review"}
+                {q.markedForReview ? ui("Marked for review", "मार्क किया") : ui("Mark for review", "दोबारा देखने के लिए मार्क करें")}
               </button>
               {props.feedbackMode === "IMMEDIATE" && !fb && !q.feedbackShown && (
-                <button type="button" className="btn-secondary" onClick={checkAnswer} disabled={!q.selectedOption}>Check answer</button>
+                <button type="button" className="btn-secondary" onClick={checkAnswer} disabled={!q.selectedOption}>{ui("Check answer", "उत्तर जाँचें")}</button>
               )}
               <button type="button" className="btn-primary ml-auto" onClick={() => (idx === qs.length - 1 ? setConfirming(true) : go(idx + 1))}>
-                {idx === qs.length - 1 ? "Finish" : "Save & next →"}
+                {idx === qs.length - 1 ? ui("Finish", "समाप्त करें") : ui("Save & next →", "सेव करें, आगे →")}
               </button>
             </div>
-            <p className="mt-3 hidden text-xs text-slate-400 sm:block">Shortcuts: A–D or 1–4 to answer, N / P to move, M to mark.</p>
+            <p className="mt-3 hidden text-xs text-slate-400 sm:block">{ui("Shortcuts: A–D or 1–4 to answer, N / P to move, M to mark.", "शॉर्टकट: उत्तर के लिए A–D या 1–4, आगे-पीछे के लिए N / P, मार्क के लिए M।")}</p>
           </article>
 
-          <aside className="card hidden h-fit sm:block" aria-label="Question navigator">
-            <h2 className="mb-3 text-sm font-semibold">Questions</h2>
+          <aside className="card hidden h-fit sm:block" aria-label={ui("Question navigator", "प्रश्न सूची")}>
+            <h2 className="mb-3 text-sm font-semibold">{ui("Questions", "प्रश्न")}</h2>
             {navigator}
           </aside>
         </div>
       </div>
 
       {/* Phone: the buttons stay at the bottom of the screen, where the thumb is, so no scrolling is needed. */}
-      <div className="fixed inset-x-0 bottom-0 z-20 border-t border-slate-200 bg-white px-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 shadow-[0_-2px_8px_rgba(15,23,42,0.06)] sm:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-20 border-t border-slate-200 bg-white/95 px-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 shadow-[0_-8px_24px_-8px_rgba(13,19,48,0.2)] backdrop-blur sm:hidden">
         <div className="mx-auto flex max-w-md items-stretch gap-1.5">
-          <button type="button" className="btn-secondary min-h-12 px-3" onClick={() => go(idx - 1)} disabled={idx === 0} aria-label="Previous question">←</button>
+          <button type="button" className="btn-secondary min-h-12 px-3" onClick={() => go(idx - 1)} disabled={idx === 0} aria-label={ui("Previous question", "पिछला प्रश्न")}>←</button>
           <button type="button" className="btn-secondary min-h-12 flex-col gap-0 px-2 text-xs leading-tight" onClick={() => setShowNav(true)} aria-haspopup="dialog">
             <span className="text-sm">{q.position}/{qs.length}</span>
-            <span className="font-normal text-slate-500">All Qs</span>
+            <span className="font-normal text-slate-500">{ui("All Qs", "सभी")}</span>
           </button>
           <button type="button" className={clsx("btn-secondary min-h-12 px-2 text-xs", q.markedForReview && "border-violet-400 bg-violet-50 text-violet-800")} onClick={toggleMark} aria-pressed={q.markedForReview}>
-            {q.markedForReview ? "Marked ✓" : "Mark"}
+            {q.markedForReview ? ui("Marked ✓", "मार्क ✓") : ui("Mark", "मार्क")}
           </button>
           <button type="button" className="btn-primary min-h-12 flex-1 text-base" onClick={() => (idx === qs.length - 1 ? setConfirming(true) : go(idx + 1))}>
-            {idx === qs.length - 1 ? "Finish" : "Save & next →"}
+            {idx === qs.length - 1 ? ui("Finish", "समाप्त करें") : ui("Save & next →", "सेव करें, आगे →")}
           </button>
         </div>
       </div>
 
       {showNav && (
         <div className="fixed inset-0 z-40 flex items-end bg-slate-900/40 sm:hidden" role="dialog" aria-modal="true" aria-labelledby="nav-title" onClick={() => setShowNav(false)}>
-          <div className="max-h-[85dvh] w-full overflow-y-auto rounded-t-2xl bg-white p-4 pb-[max(1rem,env(safe-area-inset-bottom))]" onClick={(e) => e.stopPropagation()}>
+          <div className="max-h-[85dvh] w-full animate-[slideup_0.25s_ease-out] overflow-y-auto rounded-t-[28px] bg-white p-4 pb-[max(1rem,env(safe-area-inset-bottom))]" onClick={(e) => e.stopPropagation()}>
             <div className="mb-3 flex items-center justify-between">
-              <h2 id="nav-title" className="font-semibold">All questions</h2>
-              <button type="button" className="btn-secondary px-3" onClick={() => setShowNav(false)} autoFocus>Close</button>
+              <h2 id="nav-title" className="font-semibold">{ui("All questions", "सभी प्रश्न")}</h2>
+              <button type="button" className="btn-secondary px-3" onClick={() => setShowNav(false)} autoFocus>{ui("Close", "बंद करें")}</button>
             </div>
             {navigator}
           </div>
         </div>
       )}
 
+      {reporting && (
+        <ReportDialog
+          lang={lang}
+          onClose={() => setReporting(false)}
+          onSend={async (reason, note) => {
+            const res = await fetch(`/api/attempts/${props.attemptId}/report`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ mockTestQuestionId: q.mtqId, reason, note }) });
+            if (!res.ok) throw new Error((await res.json().catch(() => ({})))?.error ?? "Could not send.");
+            setReported((m) => ({ ...m, [q.mtqId]: true }));
+            setReporting(false);
+            setToast(ui("Thank you! We will check this question.", "धन्यवाद! हम इस प्रश्न की जाँच करेंगे।"));
+            setTimeout(() => setToast(null), 3500);
+          }}
+        />
+      )}
+
+      {toast && (
+        <div role="status" className="fixed inset-x-0 bottom-24 z-50 mx-auto w-fit max-w-[90vw] animate-pop rounded-2xl bg-night-900 px-4 py-3 text-sm font-semibold text-white shadow-lift sm:bottom-8">
+          {toast}
+        </div>
+      )}
+
       {confirming && (
         <div className="fixed inset-0 z-50 grid place-items-center bg-slate-900/40 p-4" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
           <div className="card w-full max-w-md">
-            <h2 id="confirm-title" className="h2">Submit this test?</h2>
+            <h2 id="confirm-title" className="h2">{ui("Submit this test?", "यह टेस्ट जमा करें?")}</h2>
             <ul className="mt-3 space-y-1 text-sm">
-              <li>Answered: <strong>{answered}</strong></li>
-              <li className={unanswered ? "text-red-700" : ""}>Unanswered: <strong>{unanswered}</strong></li>
-              <li>Marked for review: <strong>{marked}</strong></li>
-              <li>Time left: <strong>{fmtClock(remaining)}</strong></li>
+              <li>{ui("Answered:", "हल किए:")} <strong>{answered}</strong></li>
+              <li className={unanswered ? "text-red-700" : ""}>{ui("Unanswered:", "खाली:")} <strong>{unanswered}</strong></li>
+              <li>{ui("Marked for review:", "मार्क किए:")} <strong>{marked}</strong></li>
+              <li>{ui("Time left:", "बचा समय:")} <strong>{fmtClock(remaining)}</strong></li>
             </ul>
-            {unanswered > 0 && props.marking.incorrect === 0 && <p className="mt-3 rounded bg-amber-50 p-2 text-xs text-amber-800">There is no negative marking in this exam pattern, so an unanswered question can only cost you marks.</p>}
+            {unanswered > 0 && props.marking.incorrect === 0 && <p className="mt-3 rounded bg-amber-50 p-2 text-xs text-amber-800">{ui("There is no negative marking in this exam pattern, so leaving a question blank can only cost you marks. Make your best guess.", "इस परीक्षा में नेगेटिव मार्किंग नहीं है, इसलिए खाली छोड़ने से केवल नुकसान है। अपना सबसे अच्छा अंदाज़ा लगाएँ।")}</p>}
             <div className="mt-5 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
-              <button type="button" className="btn-secondary" onClick={() => setConfirming(false)} autoFocus>Keep working</button>
-              <button type="button" className="btn-primary" onClick={() => submit(false)} disabled={submitting}>{submitting ? "Submitting…" : "Submit now"}</button>
+              <button type="button" className="btn-secondary" onClick={() => setConfirming(false)} autoFocus>{ui("Keep working", "जारी रखें")}</button>
+              <button type="button" className="btn-primary" onClick={() => submit(false)} disabled={submitting}>{submitting ? ui("Submitting…", "जमा हो रहा है…") : ui("Submit now", "अभी जमा करें")}</button>
             </div>
           </div>
         </div>
       )}
+    </div>
+  );
+}
+
+const REASONS: Array<[string, string, string]> = [
+  ["WRONG_ANSWER", "The answer seems wrong", "उत्तर गलत लगता है"],
+  ["QUESTION_MISTAKE", "Mistake in the question", "प्रश्न में गलती है"],
+  ["OPTIONS_WRONG", "Options are wrong or repeated", "विकल्प गलत या दोहराए गए हैं"],
+  ["TRANSLATION", "Hindi / English text is wrong", "हिन्दी / अंग्रेज़ी में गलती है"],
+  ["NEEDS_PICTURE", "Picture or table is missing", "चित्र या तालिका नहीं है"],
+  ["OTHER", "Something else", "कुछ और"],
+];
+
+/** Lets a student tell us a question looks wrong, without leaving the test. */
+function ReportDialog({ lang, onClose, onSend }: { lang: string; onClose: () => void; onSend: (reason: string, note: string) => Promise<void> }) {
+  const hi = lang === "HI";
+  const [reason, setReason] = useState("WRONG_ANSWER");
+  const [note, setNote] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+  return (
+    <div className="fixed inset-0 z-50 flex items-end justify-center bg-night-950/50 sm:items-center sm:p-4" role="dialog" aria-modal="true" aria-labelledby="report-title" onClick={onClose}>
+      <form
+        className="max-h-[90dvh] w-full animate-[slideup_0.25s_ease-out] overflow-y-auto rounded-t-[28px] bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:max-w-md sm:rounded-3xl"
+        onClick={(e) => e.stopPropagation()}
+        onSubmit={async (e) => {
+          e.preventDefault();
+          setBusy(true);
+          setErr(null);
+          try {
+            await onSend(reason, note);
+          } catch (e2) {
+            setErr((e2 as Error).message);
+            setBusy(false);
+          }
+        }}
+      >
+        <h2 id="report-title" className="h2 flex items-center gap-2"><Flag aria-hidden className="h-5 w-5 text-red-500" /> {hi ? "इस प्रश्न में क्या गलत है?" : "What is wrong with this question?"}</h2>
+        <p className="muted mt-1">{hi ? "आपकी शिकायत से हम प्रश्न ठीक करते हैं। आपका टेस्ट चलता रहेगा।" : "Your report helps us fix questions. Your test keeps going."}</p>
+        <fieldset className="mt-4 space-y-2">
+          <legend className="sr-only">{hi ? "कारण" : "Reason"}</legend>
+          {REASONS.map(([k, en, h]) => (
+            <label key={k} className={clsx("flex min-h-12 cursor-pointer items-center gap-3 rounded-2xl border-2 px-3 py-2 text-sm font-semibold transition", reason === k ? "border-red-400 bg-red-50 text-red-800" : "border-slate-200 text-slate-700")}>
+              <input type="radio" name="report-reason" value={k} checked={reason === k} onChange={() => setReason(k)} className="h-4 w-4 accent-red-500" />
+              {hi ? h : en}
+            </label>
+          ))}
+        </fieldset>
+        <label className="label mt-4" htmlFor="report-note">{hi ? "और बताएँ (ज़रूरी नहीं)" : "Tell us more (optional)"}</label>
+        <textarea id="report-note" className="input min-h-20" maxLength={500} value={note} onChange={(e) => setNote(e.target.value)} placeholder={hi ? "जैसे: सही उत्तर C होना चाहिए" : "For example: the right answer should be C"} />
+        {err && <p role="alert" className="mt-2 text-sm text-red-600">{err}</p>}
+        <div className="mt-4 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+          <button type="button" className="btn-secondary" onClick={onClose}>{hi ? "रद्द करें" : "Cancel"}</button>
+          <button type="submit" className="btn-primary" disabled={busy}>{busy ? (hi ? "भेज रहे हैं…" : "Sending…") : hi ? "शिकायत भेजें" : "Send report"}</button>
+        </div>
+      </form>
     </div>
   );
 }

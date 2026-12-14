@@ -15,6 +15,9 @@ export async function register(page: Page, name: string, email: string) {
   await page.getByLabel("Email").fill(email);
   await page.getByLabel("Password", { exact: true }).fill("synthetic-pass-123");
   await page.getByRole("button", { name: /create account/i }).click();
+  // New students first choose their exam; only open exams have mocks.
+  await page.waitForURL(/\/exams/);
+  await page.getByRole("button", { name: /MP Police Constable/ }).click();
   await page.waitForURL(/\/dashboard/);
 }
 

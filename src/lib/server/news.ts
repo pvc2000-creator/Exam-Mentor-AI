@@ -18,6 +18,17 @@ export const NEWS_LABEL: Record<(typeof NEWS_CATEGORIES)[number], string> = {
   OTHER: "Update",
 };
 
+export const NEWS_LABEL_HI: Record<(typeof NEWS_CATEGORIES)[number], string> = {
+  VACANCY: "भर्ती",
+  APPLICATION: "आवेदन",
+  ADMIT_CARD: "एडमिट कार्ड",
+  EXAM_DATE: "परीक्षा तिथि",
+  ANSWER_KEY: "आंसर की",
+  RESULT: "रिज़ल्ट",
+  SYLLABUS: "सिलेबस",
+  OTHER: "अपडेट",
+};
+
 export const newsSchema = z.object({
   title: z.string().trim().min(5).max(200),
   titleHi: z.string().trim().max(200).optional().transform((v) => v || null),

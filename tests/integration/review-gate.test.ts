@@ -7,6 +7,7 @@ import { POST as completeRoute } from "@/app/api/attempts/[id]/review-complete/r
 import { POST as newsCreate } from "@/app/api/admin/news/route";
 import { POST as newsChange } from "@/app/api/admin/news/[id]/route";
 import { latestNews } from "@/lib/server/news";
+import { openMistakes } from "@/lib/server/profile";
 
 const DAY = 86_400_000;
 
@@ -85,6 +86,36 @@ describe("post-mock review gate", () => {
     expect(retests.every((q) => wrongIds.has(q.questionId))).toBe(true);
     expect(qs).toHaveLength(20);
     expect(new Set(qs.map((q) => q.questionId)).size).toBe(20);
+  });
+});
+
+describe("mistake loop accuracy", () => {
+  it("changing a reason after the review refreshes the to-do list, in English and Hindi", async () => {
+    const { user, token, attempt, wrongResponses } = await submitted(3);
+    signInAs(token);
+    for (const r of wrongResponses) await tagRoute(req("POST", { responseId: r.id, errorType: "RUSHED" }), params(attempt.id));
+    await completeRoute(req("POST"), params(attempt.id));
+    let recs = await prisma.recommendation.findMany({ where: { userId: user.id, status: "ACTIVE", kind: "FIX_ERROR_TYPE" } });
+    expect(recs.map((r) => r.nodeId)).toContain("RUSHED");
+    for (const r of wrongResponses) expect((await tagRoute(req("POST", { responseId: r.id, errorType: "READING" }), params(attempt.id))).status).toBe(200);
+    recs = await prisma.recommendation.findMany({ where: { userId: user.id, status: "ACTIVE", kind: "FIX_ERROR_TYPE" } });
+    expect(recs.map((r) => r.nodeId)).toContain("READING");
+    expect(recs.map((r) => r.nodeId)).not.toContain("RUSHED");
+    const all = await prisma.recommendation.findMany({ where: { userId: user.id, status: "ACTIVE" } });
+    for (const r of all) { expect(r.titleHi).toBeTruthy(); expect(r.reasonHi).toBeTruthy(); }
+  });
+
+  it("a mistake closes once a later question on the same skill is answered right", async () => {
+    const { user, attempt, wrongResponses } = await submitted(2);
+    const before = await openMistakes(user.id);
+    expect(before.map((m) => m.responseId).sort()).toEqual(wrongResponses.map((r) => r.id).sort());
+    // Simulate a later correct answer on the first mistake's skill (a sibling question in a later test).
+    const target = wrongResponses[0];
+    const correct = await prisma.response.findFirstOrThrow({ where: { attemptId: attempt.id, isCorrect: true } });
+    await prisma.response.update({ where: { id: correct.id }, data: { skillKey: target.skillKey, answeredAt: new Date(Date.now() + DAY) } });
+    const after = await openMistakes(user.id);
+    expect(after.map((m) => m.responseId)).not.toContain(target.id);
+    expect(after.map((m) => m.responseId)).toContain(wrongResponses[1].id);
   });
 });
 
