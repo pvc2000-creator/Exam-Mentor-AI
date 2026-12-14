@@ -6,6 +6,7 @@ import { expireOverdue } from "@/lib/server/mocks";
 import { ExamRunner, type RunnerQuestion } from "@/components/ExamRunner";
 import type { QuestionOption } from "@/lib/questions/types";
 import { originLabel } from "@/lib/labels";
+import { getLang } from "@/lib/server/lang";
 
 export const metadata = { title: "Test in progress · ExamMentor AI" };
 
@@ -13,10 +14,11 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
   const user = await requirePageUser();
   const { id } = await params;
   await expireOverdue(user.id);
+  const lang = await getLang();
   const attempt = await prisma.attempt.findFirst({
     where: { id, userId: user.id },
     include: {
-      mockTest: { include: { questions: { orderBy: { position: "asc" }, include: { question: { include: { topic: { select: { name: true, subject: { select: { name: true } } } } } } } } } },
+      mockTest: { include: { questions: { orderBy: { position: "asc" }, include: { question: { include: { topic: { select: { name: true, nameHi: true, subject: { select: { name: true, nameHi: true } } } } } } } } } },
       responses: true,
     },
   });
@@ -27,12 +29,12 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
   const questions: RunnerQuestion[] = attempt.mockTest.questions.map((mq) => {
     const q = mq.question;
     const r = respByMtq.get(mq.id);
-    const label = originLabel(q.origin, q.verificationStatus);
+    const label = originLabel(q.origin, q.verificationStatus, lang);
     return {
       mtqId: mq.id,
       position: mq.position,
-      subject: q.topic.subject.name,
-      topic: q.topic.name,
+      subject: (lang === "HI" && q.topic.subject.nameHi) || q.topic.subject.name,
+      topic: (lang === "HI" && q.topic.nameHi) || q.topic.name,
       stem: q.stem,
       stemHi: q.stemHi,
       options: (q.options as unknown as QuestionOption[]).map((o) => ({ key: o.key, text: o.text, textHi: o.textHi })),
@@ -49,12 +51,12 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
   return (
     <ExamRunner
       attemptId={attempt.id}
-      title={testTitle(attempt.mockTest)}
+      title={testTitle(attempt.mockTest, lang)}
       deadline={attempt.deadlineAt.toISOString()}
       serverNow={new Date().toISOString()}
       feedbackMode={attempt.mockTest.feedbackMode}
       questions={questions}
-      defaultLanguage={user.preferredLanguage}
+      defaultLanguage={lang}
       marking={attempt.mockTest.markingScheme as { correct: number; incorrect: number; unanswered: number }}
     />
   );

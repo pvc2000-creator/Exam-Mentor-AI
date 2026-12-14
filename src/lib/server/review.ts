@@ -31,7 +31,7 @@ async function ownedFinishedAttempt(userId: string, attemptId: string) {
 
 export async function tagError(userId: string, attemptId: string, raw: unknown, now = new Date()) {
   const input = tagSchema.parse(raw);
-  await ownedFinishedAttempt(userId, attemptId);
+  const attempt = await ownedFinishedAttempt(userId, attemptId);
   const resp = await prisma.response.findFirst({ where: { id: input.responseId, attemptId, userId }, select: { id: true, isCorrect: true, errorCategory: true, errorConfidence: true, errorEvidence: true } });
   if (!resp) throw new HttpError(404, "Question not found in this attempt.");
   if (resp.isCorrect !== false) throw new HttpError(400, "Only wrong answers are tagged.");
@@ -54,6 +54,8 @@ export async function tagError(userId: string, attemptId: string, raw: unknown, 
       errorEvidence: evidence as Prisma.InputJsonValue,
     },
   });
+  // Changing a reason after the result is open must update the result's patterns and the to-do list too.
+  if (attempt.reviewCompletedAt) await rebuildAfterTags(userId, attemptId, (attempt.summary ?? {}) as Record<string, unknown>, now);
   return { ok: true };
 }
 
@@ -64,20 +66,23 @@ export async function completeReview(userId: string, attemptId: string, now = ne
   if (missing > 0) throw new HttpError(409, `Mark the error type for ${missing} more wrong answer(s) first.`);
   const claimed = await prisma.attempt.updateMany({ where: { id: attemptId, userId, reviewCompletedAt: null }, data: { reviewCompletedAt: now } });
   if (claimed.count === 0) return { ok: true, alreadyCompleted: true };
-  // Rebuild this attempt's error patterns from the student's tags, then refresh recommendations.
+  await rebuildAfterTags(userId, attemptId, (attempt.summary ?? {}) as Record<string, unknown>, now);
+  return { ok: true, alreadyCompleted: false };
+}
+
+/** Rebuilds this attempt's error patterns from the student's tags, then refreshes the to-do list. */
+async function rebuildAfterTags(userId: string, attemptId: string, summary: Record<string, unknown>, now: Date) {
   const rows = await prisma.response.findMany({ where: { attemptId, isCorrect: { not: true }, errorCategory: { not: null } }, select: { errorCategory: true, errorConfidence: true } });
   const patterns = summariseErrorPatterns(rows.map((r) => ({ category: r.errorCategory as ErrorCategoryT, confidence: r.errorConfidence ?? 0.3 })));
-  const summary = { ...((attempt.summary ?? {}) as Record<string, unknown>), errorPatterns: patterns };
-  await prisma.attempt.update({ where: { id: attemptId }, data: { summary: summary as Prisma.InputJsonValue } });
+  await prisma.attempt.update({ where: { id: attemptId }, data: { summary: { ...summary, errorPatterns: patterns } as Prisma.InputJsonValue } });
   await refreshRecommendations(userId, now, attemptId);
-  return { ok: true, alreadyCompleted: false };
 }
 
 /** The student's tagged mistakes, for the error log page and the admin view. */
 export async function errorLog(userId: string, opts: { since?: Date } = {}) {
   return prisma.response.findMany({
     where: { userId, isCorrect: false, studentErrorType: { not: null }, ...(opts.since ? { studentTaggedAt: { gte: opts.since } } : {}) },
-    select: { id: true, topicId: true, studentErrorType: true, studentErrorNote: true, studentTaggedAt: true, attemptId: true, difficulty: true, question: { select: { stem: true, subjectId: true } } },
+    select: { id: true, topicId: true, studentErrorType: true, studentErrorNote: true, studentTaggedAt: true, attemptId: true, difficulty: true, question: { select: { stem: true, stemHi: true, subjectId: true } } },
     orderBy: { studentTaggedAt: "desc" },
   });
 }

@@ -3,6 +3,8 @@ import { ArrowRight, CheckCircle2, Clock } from "lucide-react";
 import { requirePageUser } from "@/lib/server/auth";
 import { EXAMS } from "@/lib/exams";
 import { chooseExamAction } from "./actions";
+import { getLang } from "@/lib/server/lang";
+import { tr } from "@/lib/i18n";
 
 export const metadata = { title: "Choose your exam · ExamMentor AI" };
 
@@ -10,13 +12,15 @@ export default async function ChooseExam({ searchParams }: { searchParams: Promi
   const user = await requirePageUser();
   const { welcome } = await searchParams;
   const first = user.name.split(" ")[0];
+  const lang = await getLang();
+  const t = (en: string, hi: string) => tr(lang, en, hi);
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <section className="hero animate-rise">
-        <p className="relative text-xs font-bold uppercase tracking-widest text-accent-300">{welcome ? `Welcome, ${first}` : "My exam"}</p>
-        <h1 className="relative mt-1 text-3xl font-extrabold tracking-tight sm:text-4xl">Which exam are you preparing for?</h1>
+        <p className="relative text-xs font-bold uppercase tracking-widest text-accent-300">{welcome ? t(`Welcome, ${first}`, `स्वागत है, ${first}`) : t("My exam", "मेरी परीक्षा")}</p>
+        <h1 className="relative mt-1 text-3xl font-extrabold tracking-tight sm:text-4xl">{t("Which exam are you preparing for?", "आप किस परीक्षा की तैयारी कर रहे हैं?")}</h1>
         <p className="relative mt-2 max-w-lg text-white/75">
-          Pick your exam. Your mocks, results and study plan will all be made for it. You can change it any time.
+          {t("Pick your exam. Your mocks, results and study plan will all be made for it. You can change it any time.", "अपनी परीक्षा चुनें। आपके मॉक, रिज़ल्ट और स्टडी प्लान उसी के लिए बनेंगे। आप इसे कभी भी बदल सकते हैं।")}
         </p>
       </section>
 
@@ -40,11 +44,11 @@ export default async function ChooseExam({ searchParams }: { searchParams: Promi
                     <span className="min-w-0 flex-1">
                       <span className="block text-lg font-extrabold text-slate-900">{e.name}</span>
                       <span className="mt-1 inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-xs font-bold text-emerald-700 ring-1 ring-emerald-100">
-                        <CheckCircle2 aria-hidden className="h-3.5 w-3.5" /> {mine ? "Your exam" : "Mocks available now"}
+                        <CheckCircle2 aria-hidden className="h-3.5 w-3.5" /> {mine ? t("Your exam", "आपकी परीक्षा") : t("Mocks available now", "मॉक अभी उपलब्ध")}
                       </span>
                     </span>
                     <span className="btn-accent shrink-0 px-3 py-2">
-                      {mine ? "Open" : "Choose"} <ArrowRight aria-hidden className="h-4 w-4" />
+                      {mine ? t("Open", "खोलें") : t("Choose", "चुनें")} <ArrowRight aria-hidden className="h-4 w-4" />
                     </span>
                   </button>
                 </form>
@@ -54,7 +58,7 @@ export default async function ChooseExam({ searchParams }: { searchParams: Promi
                   <span className="min-w-0 flex-1">
                     <span className="block text-lg font-extrabold text-slate-500">{e.name}</span>
                     <span className="mt-1 inline-flex items-center gap-1 rounded-full bg-slate-100 px-2 py-0.5 text-xs font-bold text-slate-500">
-                      <Clock aria-hidden className="h-3.5 w-3.5" /> Coming soon
+                      <Clock aria-hidden className="h-3.5 w-3.5" /> {t("Coming soon", "जल्द आ रहा है")}
                     </span>
                   </span>
                 </div>
@@ -63,7 +67,7 @@ export default async function ChooseExam({ searchParams }: { searchParams: Promi
           );
         })}
       </ul>
-      <p className="muted text-center">More exams are being added. Mocks for an exam open here as soon as its question bank is checked.</p>
+      <p className="muted text-center">{t("More exams are being added. Mocks for an exam open here as soon as its question bank is checked.", "और परीक्षाएँ जोड़ी जा रही हैं। किसी परीक्षा का प्रश्न बैंक जाँचते ही उसके मॉक यहाँ खुल जाएँगे।")}</p>
     </div>
   );
 }

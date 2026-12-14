@@ -19,7 +19,7 @@ export async function startMock(opts: StartMockOptions): Promise<string> {
   return body.attemptId as string;
 }
 
-export function StartMockButton({ label, className, diagnosticIfNew, ...opts }: StartMockOptions & { label: string; className?: string; diagnosticIfNew?: boolean }) {
+export function StartMockButton({ label, className, diagnosticIfNew, lang = "EN", ...opts }: StartMockOptions & { label: string; className?: string; diagnosticIfNew?: boolean; lang?: "EN" | "HI" }) {
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
@@ -36,12 +36,12 @@ export function StartMockButton({ label, className, diagnosticIfNew, ...opts }: 
             const id = await startMock(diagnosticIfNew ? { ...opts, type: "DIAGNOSTIC" } : opts);
             router.push(`/attempt/${id}`);
           } catch (e) {
-            setErr((e as Error).message);
+            setErr(lang === "HI" ? "टेस्ट नहीं बन पाया। इंटरनेट जाँचें और फिर कोशिश करें।" : (e as Error).message);
             setBusy(false);
           }
         }}
       >
-        {busy ? "Building your test…" : label}
+        {busy ? (lang === "HI" ? "आपका टेस्ट बन रहा है…" : "Building your test…") : label}
       </button>
       {err && <p role="alert" className="text-xs text-red-600">{err}</p>}
     </div>

@@ -4,7 +4,10 @@ import clsx from "clsx";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { TutorPanel } from "./TutorPanel";
+import { LanguageToggle } from "./LanguageToggle";
 import { STUDENT_ERROR_INFO, STUDENT_ERROR_TYPES, type StudentErrorTypeT } from "@/lib/engine/student-errors";
+import { MISTAKE_WORDS, inLang } from "@/lib/result-words";
+import type { Lang } from "@/lib/i18n";
 
 export interface ReviewItem {
   responseId: string;
@@ -28,7 +31,7 @@ interface Props {
   title: string;
   items: ReviewItem[];
   completed: boolean;
-  defaultLanguage: "EN" | "HI";
+  lang: Lang;
 }
 
 /**
@@ -42,7 +45,7 @@ export function MistakeReview(props: Props) {
     const first = props.items.findIndex((i) => i.isCorrect === false && !i.errorType);
     return props.completed || first < 0 ? 0 : first;
   });
-  const [lang, setLang] = useState<"EN" | "HI">(props.defaultLanguage);
+  const hi = props.lang === "HI";
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [note, setNote] = useState(items[idx]?.note ?? "");
@@ -80,7 +83,7 @@ export function MistakeReview(props: Props) {
     setBusy(false);
     if (!res?.ok) {
       const body = await res?.json().catch(() => ({}));
-      setError(body?.error ?? "Could not save. Check your connection and try again.");
+      setError(hi ? "सेव नहीं हो पाया। इंटरनेट जाँचें और फिर कोशिश करें।" : body?.error ?? "Could not save. Check your connection and try again.");
       return;
     }
     setItems((list) => list.map((x, i) => (i === idx ? { ...x, errorType: type, note: note.trim() || null } : x)));
@@ -93,33 +96,37 @@ export function MistakeReview(props: Props) {
     if (!res?.ok) {
       setBusy(false);
       const body = await res?.json().catch(() => ({}));
-      setError(body?.error ?? "Could not open the result. Check your connection and try again.");
+      setError(hi ? "रिज़ल्ट नहीं खुल पाया। इंटरनेट जाँचें और फिर कोशिश करें।" : body?.error ?? "Could not open the result. Check your connection and try again.");
       return;
     }
     router.replace(`/results/${props.attemptId}`);
     router.refresh();
   };
 
-  if (!q) return <p className="muted">This test has no questions.</p>;
-  const hi = lang === "HI";
+  if (!q) return <p className="muted">{hi ? "इस टेस्ट में कोई प्रश्न नहीं है।" : "This test has no questions."}</p>;
+  const right = q.options.find((o) => o.key === q.correctOption);
+  const text = (o: { text: string; textHi: string | null } | undefined) => (o ? (hi && o.textHi ? o.textHi : o.text) : "");
+  const advice = q.errorType ? inLang(MISTAKE_WORDS[q.errorType], props.lang) : null;
 
   return (
     <div className="mx-auto max-w-3xl space-y-4">
       <div className="card p-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h1 className="text-lg font-bold text-slate-900">Review: {props.title}</h1>
+            <h1 className="text-lg font-bold text-slate-900">{hi ? "जाँच करें" : "Review"}: {props.title}</h1>
             <p className="muted text-sm">
-              {correct} correct · {wrong.length} wrong · {unanswered} unanswered. Mark why each wrong answer went wrong to unlock your result.
+              {hi
+                ? `${correct} सही · ${wrong.length} गलत · ${unanswered} खाली। हर गलत उत्तर के लिए बताएँ कि गलती क्यों हुई, फिर आपका रिज़ल्ट खुलेगा।`
+                : `${correct} correct · ${wrong.length} wrong · ${unanswered} unanswered. Mark why each wrong answer went wrong to unlock your result.`}
             </p>
           </div>
-          <button type="button" className="btn-secondary px-3 py-1.5 text-sm" onClick={() => setLang(hi ? "EN" : "HI")}>{hi ? "English" : "हिन्दी"}</button>
+          <LanguageToggle lang={props.lang} />
         </div>
-        <div className="mt-3 h-2 w-full rounded-full bg-slate-100" role="progressbar" aria-label="Wrong answers tagged" aria-valuenow={tagged} aria-valuemin={0} aria-valuemax={wrong.length}>
+        <div className="mt-3 h-2 w-full rounded-full bg-slate-100" role="progressbar" aria-label={hi ? "गलत उत्तर जिनका कारण चुना" : "Wrong answers tagged"} aria-valuenow={tagged} aria-valuemin={0} aria-valuemax={wrong.length}>
           <div className="h-2 rounded-full bg-red-500" style={{ width: `${wrong.length ? (tagged / wrong.length) * 100 : 100}%` }} />
         </div>
-        <p className="mt-1 text-xs text-slate-500">Error types marked: {tagged} of {wrong.length}</p>
-        <div className="-mx-1 mt-3 flex gap-1.5 overflow-x-auto px-1 py-1 sm:flex-wrap sm:overflow-visible" aria-label="Questions">
+        <p className="mt-1 text-xs text-slate-500">{hi ? `कारण चुने: ${wrong.length} में से ${tagged}` : `Error types marked: ${tagged} of ${wrong.length}`}</p>
+        <div className="-mx-1 mt-3 flex gap-1.5 overflow-x-auto px-1 py-1 sm:flex-wrap sm:overflow-visible" aria-label={hi ? "प्रश्न" : "Questions"}>
           {items.map((x, i) => (
             <button
               key={x.responseId}
@@ -127,7 +134,7 @@ export function MistakeReview(props: Props) {
               onClick={() => go(i)}
               disabled={i > firstBlocked}
               aria-current={i === idx}
-              title={i > firstBlocked ? "Mark the earlier wrong answers first" : undefined}
+              title={i > firstBlocked ? (hi ? "पहले पिछले गलत उत्तरों का कारण चुनें" : "Mark the earlier wrong answers first") : undefined}
               className={clsx(
                 "h-10 w-10 shrink-0 rounded text-sm font-semibold sm:h-8 sm:w-8 sm:text-xs",
                 x.isCorrect === true && "bg-emerald-100 text-emerald-800",
@@ -147,7 +154,7 @@ export function MistakeReview(props: Props) {
         <div className="flex flex-wrap items-center gap-2 text-sm">
           <span className="font-semibold text-slate-500">Q{q.position}</span>
           <span className={clsx("rounded-full px-2 py-0.5 text-xs font-medium", q.isCorrect ? "bg-emerald-100 text-emerald-800" : q.isCorrect === false ? "bg-red-100 text-red-700" : "bg-slate-100 text-slate-700")}>
-            {q.isCorrect ? "Correct" : q.isCorrect === false ? "Wrong" : "Not answered"}
+            {q.isCorrect ? (hi ? "सही" : "Correct") : q.isCorrect === false ? (hi ? "गलत" : "Wrong") : hi ? "उत्तर नहीं दिया" : "Not answered"}
           </span>
           <span className="text-xs text-slate-500">{q.topic}</span>
         </div>
@@ -164,21 +171,38 @@ export function MistakeReview(props: Props) {
                   isRight ? "border-emerald-400 bg-emerald-50" : isMine ? "border-red-400 bg-red-50" : "border-slate-200",
                 )}
               >
-                <span className="font-semibold">{o.key}.</span> {hi && o.textHi ? o.textHi : o.text}
-                {isRight && <span className="ml-2 text-xs font-semibold text-emerald-700">✓ Correct answer</span>}
-                {isMine && !isRight && <span className="ml-2 text-xs font-semibold text-red-700">Your answer</span>}
-                {isMine && !isRight && o.rationale && <span className="mt-1 block text-xs text-slate-600">Why it is wrong: {o.rationale}</span>}
+                <span className="font-semibold">{o.key}.</span> {text(o)}
+                {isRight && <span className="ml-2 text-xs font-semibold text-emerald-700">✓ {hi ? "सही उत्तर" : "Correct answer"}</span>}
+                {isMine && !isRight && <span className="ml-2 text-xs font-semibold text-red-700">{hi ? "आपका उत्तर" : "Your answer"}</span>}
+                {isMine && !isRight && o.rationale && <span className="mt-1 block text-xs text-slate-600">{hi ? "यह गलत क्यों है:" : "Why it is wrong:"} {o.rationale}</span>}
               </li>
             );
           })}
         </ul>
+        {q.isCorrect !== true && right && (
+          <p className="rounded-lg border border-emerald-200 bg-emerald-50 p-3 text-sm text-emerald-900">
+            <strong>{hi ? "सुधार:" : "Correction:"}</strong>{" "}
+            {q.isCorrect === false
+              ? hi
+                ? `आपने ${q.selectedOption} चुना, पर सही उत्तर ${q.correctOption} (${text(right)}) है।`
+                : `you chose ${q.selectedOption}, but the right answer is ${q.correctOption} (${right.text}).`
+              : hi
+                ? `सही उत्तर ${q.correctOption} (${text(right)}) है। खाली प्रश्न के 0 अंक मिलते हैं, इसलिए अगली बार अंदाज़ा ज़रूर लगाएँ।`
+                : `the right answer is ${q.correctOption} (${right.text}). A blank gets 0 marks, so next time always pick your best guess.`}
+          </p>
+        )}
         {(q.explanation || q.explanationHi) && (
-          <p className="rounded-lg bg-slate-50 p-3 text-sm"><strong>Explanation:</strong> {hi && q.explanationHi ? q.explanationHi : q.explanation ?? q.explanationHi}</p>
+          <p className="whitespace-pre-line rounded-lg bg-slate-50 p-3 text-sm"><strong>{hi ? "इसे कैसे हल करें:" : "How to solve it:"}</strong> {hi && q.explanationHi ? q.explanationHi : q.explanation ?? q.explanationHi}</p>
         )}
 
         {q.isCorrect === false && (
           <fieldset className="rounded-lg border-2 border-red-200 p-3">
-            <legend className="px-1 text-sm font-semibold text-red-800">Why did you get this wrong? {needsTag && <span className="font-normal">(required)</span>}</legend>
+            <legend className="px-1 text-sm font-semibold text-red-800">
+              {hi ? "यह गलत क्यों हुआ?" : "Why did you get this wrong?"} {needsTag && <span className="font-normal">{hi ? "(ज़रूरी)" : "(required)"}</span>}
+            </legend>
+            <p className="mb-2 text-xs text-slate-600">
+              {hi ? "सच-सच चुनें। आपका जवाब ही तय करता है कि ऐप आपको क्या सिखाएगा और अगले टेस्ट में क्या पूछेगा।" : "Choose honestly. Your answer decides what the app teaches you and what your next test asks."}
+            </p>
             <div className="grid gap-2 sm:grid-cols-2">
               {STUDENT_ERROR_TYPES.map((t) => {
                 const info = STUDENT_ERROR_INFO[t];
@@ -193,44 +217,52 @@ export function MistakeReview(props: Props) {
                     className={clsx("min-h-12 rounded-lg border p-2.5 text-left text-sm transition", on ? "border-red-500 bg-red-50 ring-1 ring-red-500" : "border-slate-200 hover:border-slate-400")}
                   >
                     <span className="block font-medium">{hi ? info.labelHi : info.label}</span>
-                    <span className="block text-xs text-slate-500">{info.hint}</span>
+                    <span className="block text-xs text-slate-500">{hi ? info.hintHi : info.hint}</span>
                   </button>
                 );
               })}
             </div>
             <label className="mt-3 block text-xs text-slate-600">
-              Note for yourself (optional)
+              {hi ? "अपने लिए नोट (चाहें तो)" : "Note for yourself (optional)"}
               <input
                 className="mt-1 w-full rounded-md border border-slate-300 px-2 py-1.5 text-base sm:text-sm"
                 maxLength={300}
                 value={note}
                 onChange={(e) => setNote(e.target.value)}
                 onBlur={() => q.errorType && note.trim() !== (q.note ?? "") && tag(q.errorType)}
-                placeholder="e.g. forgot to convert minutes to hours"
+                placeholder={hi ? "जैसे: मिनट को घंटे में बदलना भूल गया" : "e.g. forgot to convert minutes to hours"}
               />
             </label>
+            {advice && (
+              <div className="mt-3 rounded-lg bg-amber-50 p-3 text-sm text-amber-950" data-testid="mistake-advice">
+                <p className="font-semibold">{hi ? "अगली बार यह गलती कैसे न हो:" : "How to avoid this next time:"}</p>
+                <p className="mt-1 text-slate-700">{advice.why}</p>
+                <ol className="mt-1 list-decimal space-y-0.5 pl-5">{advice.fix.map((f) => <li key={f}>{f}</li>)}</ol>
+              </div>
+            )}
           </fieldset>
         )}
 
-        {q.isCorrect !== true && <TutorPanel questionId={q.questionId} selectedOption={q.selectedOption} />}
+        {q.isCorrect !== true && <TutorPanel key={q.questionId} questionId={q.questionId} selectedOption={q.selectedOption} lang={props.lang} />}
 
         {error && <p role="alert" className="rounded bg-red-50 p-2 text-sm text-red-700">{error}</p>}
 
         <div className="flex items-center justify-between gap-2 border-t border-slate-100 bg-white pt-3 max-sm:sticky max-sm:bottom-0 max-sm:-mx-4 max-sm:px-4 max-sm:pb-[max(0.75rem,env(safe-area-inset-bottom))]">
-          <button type="button" className="btn-secondary" onClick={() => go(idx - 1)} disabled={idx === 0 || busy}>Previous</button>
+          <button type="button" className="btn-secondary" onClick={() => go(idx - 1)} disabled={idx === 0 || busy}>{hi ? "पिछला" : "Previous"}</button>
           {isLast ? (
             <button type="button" className="btn-primary" onClick={finish} disabled={busy || firstBlocked < items.length}>
-              {busy ? "Opening…" : "See my result"}
+              {busy ? (hi ? "खुल रहा है…" : "Opening…") : hi ? "मेरा रिज़ल्ट देखें" : "See my result"}
             </button>
           ) : (
             <button type="button" className="btn-primary" onClick={() => go(idx + 1)} disabled={needsTag || busy}>
-              {needsTag ? "Mark the error type to continue" : "Next question"}
+              {needsTag ? (hi ? "आगे बढ़ने के लिए कारण चुनें" : "Mark the error type to continue") : hi ? "अगला प्रश्न" : "Next question"}
             </button>
           )}
         </div>
         {!isLast && firstBlocked >= items.length && !props.completed && (
           <p className="text-right text-xs text-slate-500">
-            All wrong answers are marked. <button type="button" className="underline" onClick={finish} disabled={busy}>See my result now</button>
+            {hi ? "सभी गलत उत्तरों के कारण चुन लिए। " : "All wrong answers are marked. "}
+            <button type="button" className="underline" onClick={finish} disabled={busy}>{hi ? "अभी रिज़ल्ट देखें" : "See my result now"}</button>
           </p>
         )}
       </div>

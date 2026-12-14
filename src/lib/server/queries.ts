@@ -5,15 +5,23 @@ import type { MasteryStateT } from "../engine/mastery";
 export async function topicCatalog() {
   const subjects = await prisma.subject.findMany({ orderBy: { sortOrder: "asc" }, include: { topics: { orderBy: { sortOrder: "asc" }, include: { subtopics: { orderBy: { sortOrder: "asc" } } } } } });
   const topicName = new Map<string, string>();
+  const topicNameHi = new Map<string, string>();
   const topicSubject = new Map<string, string>();
   const subtopicName = new Map<string, string>();
   for (const s of subjects)
     for (const t of s.topics) {
       topicName.set(t.id, t.name);
+      if (t.nameHi) topicNameHi.set(t.id, t.nameHi);
       topicSubject.set(t.id, s.id);
       for (const st of t.subtopics) subtopicName.set(st.id, st.name);
     }
-  return { subjects, topicName, topicSubject, subtopicName };
+  /** Topic name in the chosen language (Hindi when the syllabus has it). */
+  const topicLabel = (id: string, lang: "EN" | "HI") => (lang === "HI" ? topicNameHi.get(id) : undefined) ?? topicName.get(id) ?? id;
+  const subjectLabel = (id: string, lang: "EN" | "HI") => {
+    const s = subjects.find((x) => x.id === id);
+    return (lang === "HI" ? s?.nameHi : undefined) ?? s?.name ?? id;
+  };
+  return { subjects, topicName, topicNameHi, topicSubject, subtopicName, topicLabel, subjectLabel };
 }
 
 export async function getDashboard(userId: string) {

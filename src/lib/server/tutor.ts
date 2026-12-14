@@ -17,6 +17,8 @@ import { HttpError } from "./http";
 import { mulberry32 } from "../rng";
 import { TEMPLATES, generateFromTemplate } from "../questions/templates";
 import type { QuestionOption } from "../questions/types";
+import type { StudentErrorTypeT } from "../engine/student-errors";
+import { MISTAKE_WORDS } from "../result-words";
 
 export interface TutorResult {
   provider: "offline" | "anthropic";
@@ -26,6 +28,8 @@ export interface TutorResult {
   selectedOption: string | null;
   explanation: string;
   whyYourAnswer: string | null;
+  /** Steps to avoid the same mistake next time, from the reason the student marked. */
+  nextTime: string[] | null;
   conceptNote: string | null;
   practice: null | { stem: string; options: Array<{ key: string; text: string }>; correctOption: string; solution: string; note: string };
 }
@@ -41,13 +45,16 @@ type TutorQuestion = {
   generator: string | null;
   topicName: string;
   conceptNote: string | null;
+  /** The reason the student marked for this question after the test, if any. */
+  studentErrorType?: StudentErrorTypeT | null;
 };
 
 /** Loads a question only if this student has a scored response to it (so answers never leak early). */
 export async function loadTutorQuestion(userId: string, questionId: string) {
   const resp = await prisma.response.findFirst({
     where: { userId, questionId, OR: [{ scored: true }, { feedbackShown: true }] },
-    select: { id: true },
+    select: { id: true, studentErrorType: true },
+    orderBy: { createdAt: "desc" },
   });
   if (!resp) throw new HttpError(404, "Question not found");
   const q = await prisma.question.findUnique({
@@ -61,6 +68,7 @@ export async function loadTutorQuestion(userId: string, questionId: string) {
   return {
     id: q.id, stem: q.stem, stemHi: q.stemHi, options: q.options as unknown as QuestionOption[], correctOption: q.correctOption,
     explanation: q.explanation, explanationHi: q.explanationHi, generator: q.generator, topicName: q.topic.name, conceptNote: q.topic.conceptNote,
+    studentErrorType: resp.studentErrorType as StudentErrorTypeT | null,
   } satisfies TutorQuestion;
 }
 
@@ -82,26 +90,32 @@ export function practiceVariant(generator: string | null, seed: number): TutorRe
 }
 
 export function offlineTutor(q: TutorQuestion, selected: string | null, lang: "EN" | "HI", seed: number): TutorResult {
+  const hi = lang === "HI";
   const opt = (k: string | null) => (k ? q.options.find((o) => o.key === k) : undefined);
+  const text = (o: QuestionOption | undefined) => (o ? (hi && o.textHi ? o.textHi : o.text) : "?");
   const chosen = opt(selected);
   const correct = opt(q.correctOption);
   const explanation =
-    (lang === "HI" ? q.explanationHi ?? q.explanation : q.explanation) ??
-    `The correct answer is ${q.correctOption}${correct ? ` (${correct.text})` : ""}.`;
+    (hi ? q.explanationHi ?? q.explanation : q.explanation) ??
+    (hi ? `सही उत्तर ${q.correctOption} है${correct ? ` (${text(correct)})` : ""}।` : `The correct answer is ${q.correctOption}${correct ? ` (${correct.text})` : ""}.`);
   let why: string | null = null;
   if (selected && selected !== q.correctOption) {
-    why = chosen?.rationale
-      ? `You chose ${selected} (${chosen.text}). ${chosen.rationale}`
-      : `You chose ${selected} (${chosen?.text ?? "?"}), which does not match the verified answer ${q.correctOption}.`;
+    // Option rationales are stored in English only.
+    const rationale = chosen?.rationale ? ` ${chosen.rationale}` : "";
+    why = hi
+      ? `आपने ${selected} (${text(chosen)}) चुना, पर सही उत्तर ${q.correctOption} (${text(correct)}) है।${rationale}`
+      : `You chose ${selected} (${chosen?.text ?? "?"}), but the right answer is ${q.correctOption} (${correct?.text ?? "?"}).${rationale}`;
   } else if (!selected) {
-    why = "You left this unanswered. Unanswered questions score 0 under the configured marking scheme.";
+    why = hi ? "आपने यह प्रश्न खाली छोड़ा, इसलिए इसके 0 अंक मिले।" : "You left this question blank, so it got 0 marks.";
   }
+  const words = q.studentErrorType ? MISTAKE_WORDS[q.studentErrorType] : null;
   return {
     provider: "offline",
     correctOption: q.correctOption,
     selectedOption: selected,
     explanation,
     whyYourAnswer: why,
+    nextTime: words ? (hi ? words.fixHi : words.fix) : null,
     conceptNote: q.conceptNote,
     practice: practiceVariant(q.generator, seed),
   };
@@ -117,14 +131,20 @@ function getClient() {
   return client;
 }
 
-const SYSTEM = `You are a patient tutor for students preparing for the MP Police Constable written exam.
+const SYSTEM = `You are a patient tutor for students preparing for government exams in India (first: MP Police Constable).
+Many students are average or below average and find long or technical language hard.
 You explain one multiple-choice question the student has already answered.
 Rules:
 - The verified correct option is given to you. Never dispute it, never say another option is correct.
-- If the student chose a wrong option, explain the likely mistake behind that specific choice.
-- Use short paragraphs and plain language. Show arithmetic step by step where relevant.
+- Write for a student in class 10: short sentences, everyday words, no jargon. Explain any hard word you must use.
+- Use this order, with these short headings:
+  1. What the question asks (one line).
+  2. How to solve it (numbered steps; show every calculation; give a short trick if there is one).
+  3. Why your answer was wrong (only if the student chose a wrong option: the exact slip behind that choice).
+  4. Remember (one line to remember next time).
+- If the student said why they got it wrong, use that, and give advice that fits that reason.
 - Do not invent exam facts (marks, dates, cut-offs) or claim anything about the official exam.
-- Reply in the language requested.`;
+- Reply in the language requested. For Hindi, use simple everyday Hindi in Devanagari; keep numbers as digits.`;
 
 /** Returns true if the text plainly claims an option other than the verified one is correct. */
 export function contradictsAnswer(text: string, correct: string) {
@@ -142,9 +162,9 @@ Verified correct option: ${q.correctOption}
 Stored explanation: ${q.explanation ?? "(none)"}
 Topic: ${q.topicName}
 Student's answer: ${selected ?? "left unanswered"}
-Language for your reply: ${lang === "HI" ? "Hindi" : "English"}
+${q.studentErrorType ? `The student says they got it wrong because: ${MISTAKE_WORDS[q.studentErrorType].name}\n` : ""}Language for your reply: ${lang === "HI" ? "Hindi" : "English"}
 
-Explain why ${q.correctOption} is correct${selected && selected !== q.correctOption ? ` and what probably led to choosing ${selected}` : ""}. Keep it under 200 words.`;
+Explain why ${q.correctOption} is correct${selected && selected !== q.correctOption ? ` and what probably led to choosing ${selected}` : ""}. Keep it under 220 words.`;
 
   const res = await getClient().beta.messages.create({
     model: process.env.ANTHROPIC_MODEL || "claude-opus-5-5",

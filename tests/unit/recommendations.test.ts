@@ -13,7 +13,8 @@ describe("buildRecommendations", () => {
     const r = buildRecommendations([t({ topicId: "a", name: "Percentage", state: "WEAK", masteryScore: 0.3, recentAccuracy: 0.25, topErrors: [{ category: "CONCEPTUAL", count: 3, status: "recurring" }] }), t({ topicId: "b", name: "Speed", slowShare: 0.6 })], { totalAttempts: 40, now, incorrectToRetry: 4 });
     expect(r.length).toBeGreaterThan(0);
     for (const x of r) expect(x.reason.length).toBeGreaterThan(20);
-    expect(r.find((x) => x.nodeId === "a")!.reason).toMatch(/30%|conceptual/i);
+    for (const x of r) { expect(x.titleHi.length).toBeGreaterThan(3); expect(x.reasonHi.length).toBeGreaterThan(20); }
+    expect(r.find((x) => x.nodeId === "a")!.reason).toMatch(/6 of 10 questions right.*3 times/);
     expect(r.some((x) => x.kind === "TIMED_DRILL" && x.nodeId === "b")).toBe(true);
   });
   it("ranks a collapsed mastered topic near the top", () => {

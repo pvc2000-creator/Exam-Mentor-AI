@@ -562,7 +562,9 @@ model Recommendation {
   kind        String // REVIEW_CONCEPT, TARGETED_PRACTICE, TIMED_DRILL, REVISE, MIXED_ASSESSMENT, REASSESS, RETRY_SIMILAR
   nodeId      String?
   title       String
+  titleHi     String? // Hindi version of the title, shown when the student picks हिन्दी
   reason      String
+  reasonHi    String?
   priority    Int
   status      RecommendationStatus @default(ACTIVE)
   attemptId   String?
