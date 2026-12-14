@@ -41,4 +41,7 @@ export const shell: Record<string, string> = {
   "What to study next and why": "आगे क्या पढ़ना है और क्यों",
   "Why your answers went wrong": "आपके उत्तर गलत क्यों हुए",
   "Your personal exam mentor": "आपका अपना परीक्षा गुरु",
+  "Page not found": "पेज नहीं मिला",
+  "This page does not exist or was moved.": "यह पेज मौजूद नहीं है या हटा दिया गया है।",
+  "Go to dashboard": "डैशबोर्ड पर जाएँ",
 };
