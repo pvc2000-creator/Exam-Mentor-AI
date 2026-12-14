@@ -3,7 +3,7 @@ import clsx from "clsx";
 import { AlertTriangle, ArrowRight, BookOpen, CalendarCheck, Check, ChevronRight, CircleCheck, ClipboardList, Flame, Layers, Lightbulb, Megaphone, PlayCircle, RotateCcw, Sparkles, Sun, Target, TrendingDown, TrendingUp, Trophy } from "lucide-react";
 import { redirect } from "next/navigation";
 import { requirePageUser } from "@/lib/server/auth";
-import { examByCode } from "@/lib/exams";
+import { examByCode, examName } from "@/lib/exams";
 import { getDashboard } from "@/lib/server/queries";
 import { prisma } from "@/lib/server/db";
 import { latestNews, NEWS_LABEL, NEWS_LABEL_HI } from "@/lib/server/news";
@@ -98,7 +98,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
                 <Sun aria-hidden className="h-3.5 w-3.5 text-accent-300" /> {greet}, {first}
               </p>
               <Link href="/exams" className="inline-flex items-center gap-1.5 rounded-full bg-accent-500/15 px-3 py-1 text-xs font-bold text-accent-300 ring-1 ring-accent-400/30 hover:bg-accent-500/25">
-                <span aria-hidden>{exam.emoji}</span> {exam.name} <span className="text-white/50">· {t("Change", "बदलें")}</span>
+                <span aria-hidden>{exam.emoji}</span> {examName(exam, lang)} <span className="text-white/50">· {t("Change", "बदलें")}</span>
               </Link>
             </div>
             <h1 className="mt-3 text-[32px] font-extrabold leading-[1.1] tracking-tight sm:text-5xl">
@@ -207,7 +207,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
         <div className="mb-3 flex items-center justify-between gap-3">
           <div>
             <h2 id="updates-h" className="h2 flex items-center gap-2"><Megaphone aria-hidden className="h-5 w-5 text-sky-500" /> {t("Government updates", "सरकारी अपडेट")}</h2>
-            <p className="muted">{t(`Latest notices for ${exam.name}`, `${exam.name} की नई सूचनाएँ`)}</p>
+            <p className="muted">{t(`Latest notices for ${exam.name}`, `${exam.nameHi} की नई सूचनाएँ`)}</p>
           </div>
           <div className="flex shrink-0 items-center gap-2">
             <RefreshButton className="hidden sm:inline-flex" lang={lang} />

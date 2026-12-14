@@ -81,14 +81,14 @@ function useActive(groups: Group[]) {
 
 function Logo({ href, dark = false, lang = "EN" }: { href: string; dark?: boolean; lang?: Lang }) {
   return (
-    <Link href={href} className={clsx("flex shrink-0 items-center gap-2.5 font-extrabold", dark ? "text-white" : "text-night-900")}>
-      <span aria-hidden className="relative grid h-10 w-10 place-items-center rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 text-white shadow-lg shadow-brand-600/30">
+    <Link href={href} className={clsx("flex shrink-0 items-center gap-2.5 font-extrabold max-[359px]:gap-1.5", dark ? "text-white" : "text-night-900")}>
+      <span aria-hidden className="relative grid h-10 w-10 place-items-center rounded-2xl max-[359px]:h-9 max-[359px]:w-9 bg-gradient-to-br from-brand-500 to-brand-700 text-white shadow-lg shadow-brand-600/30">
         <Zap className="h-5 w-5" fill="currentColor" />
         <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full border-2 border-white bg-accent-500" />
       </span>
       <span className="leading-tight">
         ExamMentor <span className={dark ? "text-accent-400" : "text-brand-600"}>AI</span>
-        <span className={clsx("block text-[11px] font-semibold", dark ? "text-white/50" : "text-slate-500")}>{tr(lang, "Your personal exam mentor", "आपका अपना परीक्षा मेंटर")}</span>
+        <span className={clsx("block text-[11px] font-semibold max-[359px]:hidden", dark ? "text-white/50" : "text-slate-500")}>{tr(lang, "Your personal exam mentor", "आपका अपना परीक्षा मेंटर")}</span>
       </span>
     </Link>
   );
@@ -271,11 +271,11 @@ export function AppShell({ user, lang = "EN", children }: { user: { name: string
     return (
       <>
         <header className={clsx("sticky top-0 z-40", landing ? "bg-night-900/85 backdrop-blur-md" : "border-b border-slate-200/70 bg-white/80 backdrop-blur")}>
-          <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
+          <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3 max-[359px]:px-3">
             <Logo href="/" dark={landing} lang={lang} />
-            <div className="flex items-center gap-2 text-sm">
-              <LanguageToggle lang={lang} dark={landing} />
-              <Link href="/login" className={clsx(landing ? "btn-ghost-light" : "btn-secondary", "px-3.5 py-2")}>{t("Sign in", "साइन इन")}</Link>
+            <div className="flex shrink-0 items-center gap-1.5 text-sm max-[359px]:gap-1">
+              <LanguageToggle lang={lang} dark={landing} compact className="px-2.5 max-[359px]:px-2" />
+              <Link href="/login" className={clsx(landing ? "btn-ghost-light" : "btn-secondary", "px-3.5 py-2 max-[359px]:px-2.5")}>{t("Sign in", "साइन इन")}</Link>
               <Link href="/register" className="btn-accent hidden px-3.5 py-2 sm:inline-flex">{t("Create account", "खाता बनाएँ")}</Link>
             </div>
           </div>
@@ -315,7 +315,7 @@ export function AppShell({ user, lang = "EN", children }: { user: { name: string
           <Logo href={home} lang={lang} />
           {!focus && (
             <div className="flex items-center gap-1.5">
-              <LanguageToggle lang={lang} />
+              <LanguageToggle lang={lang} compact className="px-2.5" />
               <Link href="/news" aria-label={t("Government updates", "सरकारी अपडेट")} className="relative grid h-10 w-10 place-items-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-sm active:scale-95">
                 <Bell aria-hidden className="h-5 w-5" />
                 <span aria-hidden className="absolute right-2 top-2 h-2 w-2 rounded-full bg-accent-500 ring-2 ring-white" />

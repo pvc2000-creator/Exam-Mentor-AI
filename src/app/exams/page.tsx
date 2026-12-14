@@ -1,7 +1,7 @@
 import clsx from "clsx";
 import { ArrowRight, CheckCircle2, Clock } from "lucide-react";
 import { requirePageUser } from "@/lib/server/auth";
-import { EXAMS } from "@/lib/exams";
+import { EXAMS, examName } from "@/lib/exams";
 import { chooseExamAction } from "./actions";
 import { getLang } from "@/lib/server/lang";
 import { tr } from "@/lib/i18n";
@@ -42,7 +42,7 @@ export default async function ChooseExam({ searchParams }: { searchParams: Promi
                   >
                     <span aria-hidden className={clsx("grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-gradient-to-br text-2xl shadow-md", e.tint)}>{e.emoji}</span>
                     <span className="min-w-0 flex-1">
-                      <span className="block text-lg font-extrabold text-slate-900">{e.name}</span>
+                      <span className="block text-lg font-extrabold text-slate-900">{examName(e, lang)}</span>
                       <span className="mt-1 inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-xs font-bold text-emerald-700 ring-1 ring-emerald-100">
                         <CheckCircle2 aria-hidden className="h-3.5 w-3.5" /> {mine ? t("Your exam", "आपकी परीक्षा") : t("Mocks available now", "मॉक अभी उपलब्ध")}
                       </span>
@@ -56,7 +56,7 @@ export default async function ChooseExam({ searchParams }: { searchParams: Promi
                 <div className="flex items-center gap-3 rounded-3xl border border-slate-200/70 bg-white/70 p-4" aria-disabled="true">
                   <span aria-hidden className={clsx("grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-gradient-to-br text-2xl opacity-60 grayscale-[40%]", e.tint)}>{e.emoji}</span>
                   <span className="min-w-0 flex-1">
-                    <span className="block text-lg font-extrabold text-slate-500">{e.name}</span>
+                    <span className="block text-lg font-extrabold text-slate-500">{examName(e, lang)}</span>
                     <span className="mt-1 inline-flex items-center gap-1 rounded-full bg-slate-100 px-2 py-0.5 text-xs font-bold text-slate-500">
                       <Clock aria-hidden className="h-3.5 w-3.5" /> {t("Coming soon", "जल्द आ रहा है")}
                     </span>

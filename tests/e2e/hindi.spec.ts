@@ -19,6 +19,7 @@ test("a student can switch to Hindi and use the whole mistake loop in Hindi on a
   await page.locator("[data-testid=language-toggle]:visible").first().click();
   await expect(page.locator("html")).toHaveAttribute("lang", "hi");
   await expect(page.getByRole("button", { name: "शुरुआती टेस्ट दें" })).toBeVisible();
+  await expect(page.getByText("एमपी पुलिस कॉन्स्टेबल").first()).toBeVisible();
   await noSideScroll(page);
   await shot(page, "hi-dashboard");
   await page.goto("/");
@@ -74,7 +75,27 @@ test("a student can switch to Hindi and use the whole mistake loop in Hindi on a
     if (path === "/plan" || path === "/dashboard") await shot(page, `hi-${path.slice(1)}`);
   }
 
+  await page.goto("/account");
+  await expect(page.getByLabel("आपका पासवर्ड")).toBeVisible();
+  await page.goto("/no-such-page");
+  await expect(page.getByRole("heading", { name: "यह पेज नहीं मिला" })).toBeVisible();
+  await page.goto("/dashboard");
+
   // Switching back is one tap too.
   await page.locator("[data-testid=language-toggle]:visible").first().click();
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
+});
+
+test.describe("signed out, smallest phones", () => {
+  test.use({ viewport: { width: 320, height: 700 } });
+  test("the home page header fits at 320px in both languages", async ({ page }) => {
+    await page.goto("/");
+    await noSideScroll(page);
+    await page.locator("[data-testid=language-toggle]:visible").first().click();
+    await expect(page.locator("html")).toHaveAttribute("lang", "hi");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("हर गलती");
+    await noSideScroll(page);
+    await page.goto("/login");
+    await noSideScroll(page);
+  });
 });

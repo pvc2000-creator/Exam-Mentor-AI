@@ -27,7 +27,7 @@
   --color-night-900: #0b1030;
   --color-night-950: #070a20;
   --color-ink: #0d1330;
-  --font-sans: var(--font-jakarta), "Noto Sans Devanagari", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: var(--font-jakarta), var(--font-deva), "Noto Sans Devanagari", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --shadow-soft: 0 1px 2px rgb(13 19 48 / 0.04), 0 6px 20px -6px rgb(13 19 48 / 0.10);
   --shadow-lift: 0 2px 4px rgb(13 19 48 / 0.05), 0 16px 32px -10px rgb(42 64 230 / 0.30);
   --shadow-glow: 0 10px 30px -8px rgb(255 138 0 / 0.55);

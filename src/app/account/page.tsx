@@ -25,7 +25,7 @@ export default async function AccountPage() {
         <a className="btn-secondary mt-3 inline-block" href="/api/account/export" download>{t("Download all my data (JSON)", "मेरा सारा डेटा डाउनलोड करें (JSON)")}</a>
       </Card>
       <Card title={t("Delete account", "खाता हटाएँ")} subtitle={t("This removes your account, tests, answers, progress and to-do lists. It cannot be undone.", "इससे आपका खाता, टेस्ट, उत्तर, प्रगति और सूचियाँ हट जाएँगी। यह वापस नहीं हो सकता।")}>
-        <DeleteAccountForm />
+        <DeleteAccountForm lang={lang} />
       </Card>
     </div>
   );

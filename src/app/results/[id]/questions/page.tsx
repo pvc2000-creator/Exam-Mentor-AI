@@ -61,7 +61,7 @@ export default async function Questions({ params, searchParams }: { params: Prom
             const opts = r.question.options as unknown as QuestionOption[];
             const correctKey = r.mockTestQuestion.correctOptionSnapshot;
             const right = opts.find((o) => o.key === correctKey);
-            const lab = originLabel(r.question.origin, r.question.verificationStatus);
+            const lab = originLabel(r.question.origin, r.question.verificationStatus, lang);
             const mine = r.studentErrorType ? inLang(MISTAKE_WORDS[r.studentErrorType as StudentErrorTypeT], lang) : null;
             const app = r.errorCategory && !r.studentErrorType ? inLang(PATTERN_WORDS[r.errorCategory as ErrorCategoryT], lang) : null;
             const stem = pick(lang, r.question.stem, r.question.stemHi);

@@ -8,7 +8,8 @@ import { setLanguageAction } from "@/app/actions/lang";
 import type { Lang } from "@/lib/i18n";
 
 /** One button that switches every page between English and Hindi. It shows the language you will switch to. */
-export function LanguageToggle({ lang, dark = false, className }: { lang: Lang; dark?: boolean; className?: string }) {
+/** `compact` shows a short label ("हिं" / "EN") on screens under 400px, where the header is tight. */
+export function LanguageToggle({ lang, dark = false, compact = false, className }: { lang: Lang; dark?: boolean; compact?: boolean; className?: string }) {
   const router = useRouter();
   const [busy, start] = useTransition();
   const next: Lang = lang === "HI" ? "EN" : "HI";
@@ -27,7 +28,12 @@ export function LanguageToggle({ lang, dark = false, className }: { lang: Lang; 
       )}
     >
       <Languages aria-hidden className="h-4 w-4" />
-      {next === "HI" ? "हिन्दी" : "English"}
+      {compact ? (
+        <>
+          <span className="min-[400px]:hidden">{next === "HI" ? "हिं" : "EN"}</span>
+          <span className="hidden min-[400px]:inline">{next === "HI" ? "हिन्दी" : "English"}</span>
+        </>
+      ) : next === "HI" ? "हिन्दी" : "English"}
     </button>
   );
 }

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, BarChart3, Bell, Brain, CheckCircle2, Flame, GraduationCap, ListChecks, Sparkles, Target } from "lucide-react";
-import { EXAMS } from "@/lib/exams";
+import { EXAMS, examName } from "@/lib/exams";
 import { latestNews } from "@/lib/server/news";
 import { NewsList } from "@/components/NewsList";
 import { tr } from "@/lib/i18n";
@@ -147,7 +147,7 @@ export default async function Landing() {
                 <li key={e.code} className={`flex items-center gap-3 rounded-2xl border p-3 ${e.open ? "border-accent-300 bg-accent-50/60" : "border-slate-200/70 bg-slate-50/60"}`}>
                   <span aria-hidden className={`grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br text-lg ${e.tint} ${e.open ? "" : "opacity-60"}`}>{e.emoji}</span>
                   <span className="min-w-0">
-                    <span className={`block text-sm font-extrabold ${e.open ? "text-slate-900" : "text-slate-500"}`}>{e.name}</span>
+                    <span className={`block text-sm font-extrabold ${e.open ? "text-slate-900" : "text-slate-500"}`}>{examName(e, lang)}</span>
                     <span className={`block text-[11px] font-bold ${e.open ? "text-emerald-700" : "text-slate-400"}`}>{e.open ? t("Mocks available now", "मॉक अभी उपलब्ध") : t("Coming soon", "जल्द आ रहा है")}</span>
                   </span>
                 </li>
