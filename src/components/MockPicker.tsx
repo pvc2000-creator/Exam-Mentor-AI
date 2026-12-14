@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import clsx from "clsx";
-import { Brain, CheckCircle2, Gauge, Layers, RefreshCcw, Shuffle, Sparkles, Target, Trophy, type LucideIcon } from "lucide-react";
+import { Brain, CheckCircle2, Gauge, Layers, RefreshCcw, RotateCcw, Shuffle, Target, Trophy, type LucideIcon } from "lucide-react";
 import { startMock, type StartMockOptions } from "./StartMockButton";
 import type { Lang } from "@/lib/i18n";
 
@@ -11,28 +11,25 @@ type MockType = StartMockOptions["type"];
 interface Subject { id: string; name: string; topics: Array<{ id: string; name: string }> }
 
 const LOOK: Record<string, { icon: LucideIcon; tint: string }> = {
-  ADAPTIVE_WEAKNESS: { icon: Sparkles, tint: "from-accent-400 to-accent-600" },
+  ADAPTIVE_WEAKNESS: { icon: RotateCcw, tint: "from-amber-400 to-orange-600" },
   FULL_LENGTH: { icon: Trophy, tint: "from-brand-500 to-brand-800" },
   SUBJECT: { icon: Layers, tint: "from-sky-400 to-brand-600" },
   TOPIC_PRACTICE: { icon: Target, tint: "from-pink-400 to-rose-600" },
   SPEED_DRILL: { icon: Gauge, tint: "from-red-400 to-red-600" },
   REVISION: { icon: RefreshCcw, tint: "from-emerald-400 to-teal-600" },
   MIXED: { icon: Shuffle, tint: "from-violet-400 to-violet-700" },
-  DIAGNOSTIC: { icon: Brain, tint: "from-amber-400 to-orange-600" },
+  DIAGNOSTIC: { icon: Brain, tint: "from-accent-400 to-accent-600" },
 };
 
+/** Only three kinds of test for students, plus the one-time starting test. Keep this list short. */
 const TYPES: Array<{ type: MockType; label: string; labelHi: string; help: string; helpHi: string; count: number }> = [
-  { type: "ADAPTIVE_WEAKNESS", label: "Practice test made for you", labelHi: "आपके लिए बना प्रैक्टिस टेस्ट", help: "Made from your own answers: more questions from weak topics and old mistakes, a few from strong topics so you don't forget them.", helpHi: "आपके अपने उत्तरों से बनता है: कमज़ोर टॉपिक और पुरानी गलतियों से ज़्यादा प्रश्न, और मज़बूत टॉपिक से कुछ ताकि आप भूलें नहीं।", count: 30 },
-  { type: "FULL_LENGTH", label: "Full exam practice", labelHi: "पूरी परीक्षा का अभ्यास", help: "Just like the real exam: 100 questions in 120 minutes, subjects in the same order.", helpHi: "बिल्कुल असली परीक्षा जैसा: 120 मिनट में 100 प्रश्न, विषय उसी क्रम में।", count: 100 },
-  { type: "SUBJECT", label: "Subject test", labelHi: "विषय टेस्ट", help: "Questions from one subject only.", helpHi: "केवल एक विषय के प्रश्न।", count: 25 },
-  { type: "TOPIC_PRACTICE", label: "Topic practice", labelHi: "टॉपिक प्रैक्टिस", help: "Questions on one topic. Best with instant feedback.", helpHi: "एक टॉपिक के प्रश्न। हर प्रश्न के बाद उत्तर देखने के साथ सबसे अच्छा।", count: 10 },
-  { type: "SPEED_DRILL", label: "Speed practice", labelHi: "गति अभ्यास", help: "Less time for each question than the real exam, from topics where you are slow or hurry too much.", helpHi: "असली परीक्षा से कम समय प्रति प्रश्न, उन टॉपिक से जहाँ आप धीमे हैं या जल्दबाज़ी करते हैं।", count: 15 },
-  { type: "REVISION", label: "Revision test", labelHi: "रिवीज़न टेस्ट", help: "Topics you have already learned, asked again so you don't forget them.", helpHi: "जो टॉपिक आप सीख चुके हैं, फिर से पूछे जाते हैं ताकि आप भूलें नहीं।", count: 20 },
-  { type: "MIXED", label: "Test on all subjects", labelHi: "सभी विषयों का टेस्ट", help: "A few questions from every part of the syllabus.", helpHi: "सिलेबस के हर भाग से कुछ प्रश्न।", count: 30 },
-  { type: "DIAGNOSTIC", label: "Starting test", labelHi: "शुरुआती टेस्ट", help: "Questions from every topic, to find out what you already know. Take it first, or again later to check your level.", helpHi: "हर टॉपिक से प्रश्न, यह जानने के लिए कि आपको पहले से क्या आता है। पहले यही दें, या बाद में अपना स्तर जाँचने के लिए फिर दें।", count: 50 },
+  { type: "DIAGNOSTIC", label: "Starting test (one time)", labelHi: "शुरुआती टेस्ट (एक बार)", help: "50 questions from every topic to find out where you stand. You take it only once.", helpHi: "हर टॉपिक से 50 प्रश्न, यह जानने के लिए कि आप कहाँ खड़े हैं। यह केवल एक बार दिया जाता है।", count: 50 },
+  { type: "FULL_LENGTH", label: "Full length mock", labelHi: "पूरा मॉक टेस्ट", help: "Just like the real exam: 100 questions in 120 minutes.", helpHi: "बिल्कुल असली परीक्षा जैसा: 120 मिनट में 100 प्रश्न।", count: 100 },
+  { type: "TOPIC_PRACTICE", label: "Topic practice", labelHi: "टॉपिक प्रैक्टिस", help: "Pick one topic and as many questions as you want, from 5 to 60.", helpHi: "एक टॉपिक चुनें और जितने चाहें उतने प्रश्न, 5 से 60 तक।", count: 10 },
+  { type: "ADAPTIVE_WEAKNESS", label: "Practise old mistakes", labelHi: "पुरानी गलतियों का अभ्यास", help: "Questions like the ones you got wrong before, mostly from your weak topics.", helpHi: "वैसे प्रश्न जो पहले गलत हुए थे, ज़्यादातर आपके कमज़ोर टॉपिक से।", count: 20 },
 ];
 
-export function MockPicker({ subjects, initialType = "ADAPTIVE_WEAKNESS", initialTopic, initialFeedback = "END_OF_SET", only, lang = "EN" }: { subjects: Subject[]; initialType?: MockType; initialTopic?: string; initialFeedback?: "IMMEDIATE" | "END_OF_SET"; only?: MockType[]; lang?: Lang }) {
+export function MockPicker({ subjects, initialType = "FULL_LENGTH", initialTopic, initialFeedback = "END_OF_SET", only, lang = "EN" }: { subjects: Subject[]; initialType?: MockType; initialTopic?: string; initialFeedback?: "IMMEDIATE" | "END_OF_SET"; only?: MockType[]; lang?: Lang }) {
   const hi = lang === "HI";
   const t = (en: string, h: string) => (hi ? h : en);
   const router = useRouter();
@@ -44,7 +41,8 @@ export function MockPicker({ subjects, initialType = "ADAPTIVE_WEAKNESS", initia
   const [feedbackMode, setFeedback] = useState<"IMMEDIATE" | "END_OF_SET">(initialFeedback);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
-  const def = TYPES.find((t) => t.type === type)!;
+  const def = TYPES.find((t) => t.type === type) ?? TYPES[1];
+  const fixed = type === "FULL_LENGTH" || type === "DIAGNOSTIC";
 
   return (
     <form
@@ -58,8 +56,8 @@ export function MockPicker({ subjects, initialType = "ADAPTIVE_WEAKNESS", initia
             type,
             subjectId: type === "SUBJECT" ? subjectId : undefined,
             topicId: type === "TOPIC_PRACTICE" ? topicId : undefined,
-            questionCount: type === "FULL_LENGTH" ? undefined : count,
-            feedbackMode: type === "FULL_LENGTH" ? "END_OF_SET" : feedbackMode,
+            questionCount: fixed ? undefined : count,
+            feedbackMode: type === "TOPIC_PRACTICE" ? feedbackMode : "END_OF_SET",
           });
           router.push(`/attempt/${id}`);
         } catch (e2) {
@@ -76,7 +74,7 @@ export function MockPicker({ subjects, initialType = "ADAPTIVE_WEAKNESS", initia
               const on = type === x.type;
               const look = LOOK[x.type] ?? LOOK.MIXED;
               const Icon = look.icon;
-              const n = x.type === "FULL_LENGTH" ? 100 : x.count;
+              const n = x.count;
               return (
                 <label
                   key={x.type}
@@ -92,12 +90,12 @@ export function MockPicker({ subjects, initialType = "ADAPTIVE_WEAKNESS", initia
                   <span className="min-w-0 flex-1">
                     <span className="flex flex-wrap items-center gap-1.5">
                       <span className="font-extrabold text-slate-900">{hi ? x.labelHi : x.label}</span>
-                      {x.type === "ADAPTIVE_WEAKNESS" && <span className="rounded-full bg-accent-100 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-accent-600">{t("Best for you", "आपके लिए सबसे अच्छा")}</span>}
+                      {x.type === "DIAGNOSTIC" && <span className="rounded-full bg-accent-100 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-accent-600">{t("Start here", "यहीं से शुरू करें")}</span>}
                     </span>
-                    <span className={clsx("mt-0.5 block text-slate-600", !on && "max-sm:hidden")}>{hi ? x.helpHi : x.help}</span>
+                    <span className="mt-0.5 block text-slate-600">{hi ? x.helpHi : x.help}</span>
                     <span className="mt-2 inline-flex gap-1.5 text-[11px] font-bold">
-                      <span className="rounded-full bg-slate-100 px-2 py-0.5 text-slate-600">{n} {t("Qs", "प्रश्न")}</span>
-                      <span className="rounded-full bg-slate-100 px-2 py-0.5 text-slate-600">~{Math.round(n * 1.2)} {t("min", "मिनट")}</span>
+                      <span className="rounded-full bg-slate-100 px-2 py-0.5 text-slate-600">{x.type === "FULL_LENGTH" || x.type === "DIAGNOSTIC" ? n : "5–60"} {t("Qs", "प्रश्न")}</span>
+                      {(x.type === "FULL_LENGTH" || x.type === "DIAGNOSTIC") && <span className="rounded-full bg-slate-100 px-2 py-0.5 text-slate-600">~{Math.round(n * 1.2)} {t("min", "मिनट")}</span>}
                     </span>
                   </span>
                   {on && <CheckCircle2 aria-hidden className="absolute right-3 top-3 h-5 w-5 text-brand-600" />}
@@ -109,7 +107,7 @@ export function MockPicker({ subjects, initialType = "ADAPTIVE_WEAKNESS", initia
       )}
       {types.length === 1 && <p className="muted">{hi ? def.helpHi : def.help}</p>}
 
-      {type !== "FULL_LENGTH" && <p className="label mb-0">{t("2. Choose the details", "2. विवरण चुनें")}</p>}
+      {!fixed && <p className="label mb-0">{types.length > 1 ? t("2. Choose the details", "2. विवरण चुनें") : t("Choose the details", "विवरण चुनें")}</p>}
       <div className="grid gap-4 sm:grid-cols-3">
         {type === "SUBJECT" && (
           <div>
@@ -131,13 +129,13 @@ export function MockPicker({ subjects, initialType = "ADAPTIVE_WEAKNESS", initia
             </select>
           </div>
         )}
-        {type !== "FULL_LENGTH" && (
+        {!fixed && (
           <div>
             <label className="label" htmlFor="count">{t("Questions", "प्रश्न")}</label>
             <input id="count" type="number" className="input" min={5} max={60} value={count} onChange={(e) => setCount(Math.max(5, Math.min(60, Number(e.target.value) || 5)))} />
           </div>
         )}
-        {type !== "FULL_LENGTH" && (
+        {type === "TOPIC_PRACTICE" && (
           <div>
             <label className="label" htmlFor="feedback">{t("When to see answers", "उत्तर कब देखें")}</label>
             <select id="feedback" className="input" value={feedbackMode} onChange={(e) => setFeedback(e.target.value as "IMMEDIATE" | "END_OF_SET")}>

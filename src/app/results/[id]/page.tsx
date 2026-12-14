@@ -1,14 +1,10 @@
 import Link from "next/link";
 import clsx from "clsx";
-import { ArrowLeft, ArrowRight, BookOpenCheck, ChevronDown, Lightbulb, ListChecks, PieChart, Rocket, SearchCheck, ThumbsUp, Timer, TrendingDown, TrendingUp, Trophy } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpenCheck, Lightbulb, PieChart, SearchCheck, Timer, TrendingDown, TrendingUp, Trophy } from "lucide-react";
 import { testTitle } from "@/lib/labels";
-import { Badge, Card } from "@/components/ui";
 import { CountUp, Ring } from "@/components/Motion";
-import { StartMockButton } from "@/components/StartMockButton";
-import { Bar, ExplainBox } from "@/components/ResultParts";
-import { latestRecs, loadResult, PERCENTILE_MIN_STUDENTS } from "@/lib/server/result-data";
-import { MISTAKE_WORDS, howSteps, inLang, recText, scoreVerdict, strengthWord } from "@/lib/result-words";
-import type { StudentErrorTypeT } from "@/lib/engine/student-errors";
+import { loadResult, PERCENTILE_MIN_STUDENTS } from "@/lib/server/result-data";
+import { scoreVerdict } from "@/lib/result-words";
 import { getLang } from "@/lib/server/lang";
 import { dateText, tr, type Lang } from "@/lib/i18n";
 import type { Breakdown } from "@/lib/engine/scoring";
@@ -21,7 +17,7 @@ const share = (b: Breakdown) => (total(b) ? b.correct / total(b) : null);
 export default async function Results({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const d = await loadResult(id);
-  const [recs, lang] = await Promise.all([latestRecs(d.user.id, id, 3), getLang()]);
+  const lang = await getLang();
   const t = (en: string, hi: string) => tr(lang, en, hi);
   const { attempt } = d;
   const verdict = scoreVerdict(d.percentage, lang);
@@ -34,11 +30,10 @@ export default async function Results({ params }: { params: Promise<{ id: string
   const prevScore = d.sameType ? d.sameType.score ?? 0 : null;
   const diff = prevScore === null ? null : (attempt.score ?? 0) - prevScore;
 
-  const subjects = Object.entries(d.summary.bySubject ?? {}).map(([sid, b]) => ({ sid, name: d.cat.subjectLabel(sid, lang), b, share: share(b) }));
   const topics = Object.entries(d.summary.byTopic ?? {}).map(([tid, b]) => ({ tid, name: d.cat.topicLabel(tid, lang), b, share: share(b) ?? 0, n: total(b) }));
-  const weak = topics.filter((t) => t.share < 0.5).sort((a, b) => a.share - b.share || b.n - a.n).slice(0, 5);
-  const strong = topics.filter((t) => t.share >= 0.75).sort((a, b) => b.share - a.share || b.n - a.n).slice(0, 5);
-  const maxMistake = Math.max(1, ...d.mistakeOrder.map((t) => d.mistakes[t]));
+  const weak = topics.filter((t) => t.share < 0.5).sort((a, b) => a.share - b.share || b.n - a.n).slice(0, 4);
+  const strong = topics.filter((t) => t.share >= 0.75).sort((a, b) => b.share - a.share || b.n - a.n).slice(0, 4);
+  const perfect = wrong === 0 && blanks === 0;
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
@@ -90,141 +85,37 @@ export default async function Results({ params }: { params: Promise<{ id: string
         )}
       </section>
 
-      {/* 2. Error log for this test */}
-      <Card title={t("Why you lost marks", "आपके अंक क्यों कटे")} subtitle={t("Your error log for this test, from the reasons you marked", "इस टेस्ट की गलतियाँ, उन कारणों से जो आपने चुने")} icon={<SearchCheck className="h-5 w-5" />}>
-        {d.mistakeOrder.length === 0 && blanks === 0 ? (
-          <p className="flex items-center gap-2 font-semibold text-emerald-700"><Trophy aria-hidden className="h-5 w-5" /> {t("No mistakes in this test. Excellent!", "इस टेस्ट में कोई गलती नहीं। बहुत बढ़िया!")}</p>
-        ) : (
-          <div className="space-y-3">
-            {d.mistakeOrder.length > 0 && (
-              <p className="text-sm text-slate-600">
-                {lang === "HI" ? (
-                  <>आपके {wrong} प्रश्न गलत हुए। सबसे बड़ा कारण था <strong className="text-slate-900">&quot;{MISTAKE_WORDS[d.mistakeOrder[0]].nameHi}&quot;</strong>। किसी कारण पर टैप करें और देखें इसका मतलब क्या है और इसे कैसे ठीक करें।</>
-                ) : (
-                  <>You got {wrong} {wrong === 1 ? "question" : "questions"} wrong. Your biggest reason was <strong className="text-slate-900">&quot;{MISTAKE_WORDS[d.mistakeOrder[0]].name.toLowerCase()}&quot;</strong>. Tap a reason to see what it means and how to fix it.</>
-                )}
-              </p>
-            )}
-            <ul className="space-y-2">
-              {d.mistakeOrder.map((k: StudentErrorTypeT, i) => (
-                <li key={k}>
-                  <details className="group rounded-xl border border-slate-200 bg-white open:border-brand-200 open:bg-brand-50/30" open={i === 0}>
-                    <summary className="flex cursor-pointer list-none items-center gap-3 p-3 [&::-webkit-details-marker]:hidden">
-                      <span className="min-w-0 flex-1">
-                        <span className="flex items-baseline justify-between gap-2">
-                          <span className="font-semibold text-slate-900">{inLang(MISTAKE_WORDS[k], lang).name}</span>
-                          <span className="shrink-0 text-sm font-semibold text-red-600">{d.mistakes[k]}</span>
-                        </span>
-                        <span className="mt-1.5 block h-2 rounded-full bg-slate-100">
-                          <span className={clsx("block h-2 rounded-full", i === 0 ? "bg-gradient-to-r from-red-500 to-orange-400" : "bg-red-300")} style={{ width: `${(d.mistakes[k] / maxMistake) * 100}%` }} />
-                        </span>
-                      </span>
-                      <ChevronDown aria-hidden className="h-5 w-5 shrink-0 text-slate-400 transition group-open:rotate-180" />
-                    </summary>
-                    <div className="px-3 pb-3">
-                      <ExplainBox {...inLang(MISTAKE_WORDS[k], lang)} tone="amber" lang={lang} />
-                    </div>
-                  </details>
-                </li>
-              ))}
-            </ul>
-            {blanks > 0 && (
-              <p className="rounded-xl bg-slate-50 p-3 text-sm text-slate-700">
-                <strong>{t(`${blanks} left blank:`, `${blanks} खाली छोड़े:`)}</strong>{" "}
-                {d.negativeMarking
-                  ? t("a blank always gets 0 marks. Answer the ones you are fairly sure about.", "खाली प्रश्न के हमेशा 0 अंक मिलते हैं। जिनके बारे में आप काफ़ी पक्के हैं, उनके उत्तर दें।")
-                  : t("no marks are cut for a wrong answer in this exam, so never leave a question blank. A guess can only help.", "इस परीक्षा में गलत उत्तर पर अंक नहीं कटते, इसलिए कोई प्रश्न खाली न छोड़ें। अंदाज़ा लगाने से फ़ायदा ही होगा।")}
-              </p>
-            )}
-            <Link href={`/results/${id}/mistakes`} className="link text-sm">{t("See every wrong answer", "हर गलत उत्तर देखें")} <ArrowRight aria-hidden className="h-4 w-4" /></Link>
+      {/* 2. Strong areas, then weak areas, in short */}
+      <section aria-label={t("Strong and weak areas", "मज़बूत और कमज़ोर हिस्से")} className="grid gap-3 sm:grid-cols-2">
+        <TopicList lang={lang} title={t("Your strong areas", "आपके मज़बूत हिस्से")} empty={t("No topic was strong enough yet. Keep going!", "अभी कोई टॉपिक पूरी तरह मज़बूत नहीं हुआ। लगे रहिए!")} tone="green" items={strong} />
+        <TopicList lang={lang} title={t("Your weak areas", "आपके कमज़ोर हिस्से")} empty={t("No weak areas in this test. Well done!", "इस टेस्ट में कोई कमज़ोर हिस्सा नहीं। शाबाश!")} tone="red" items={weak} action />
+      </section>
+
+      {/* 3. Two big buttons: the error log, then what to do next. Only when there is something to fix. */}
+      {perfect ? (
+        <section className="rounded-3xl bg-gradient-to-br from-emerald-50 to-white p-5 text-center ring-1 ring-emerald-200 sm:p-6" aria-label={t("Perfect score", "पूरे अंक")}>
+          <Trophy aria-hidden className="mx-auto h-10 w-10 text-emerald-600" />
+          <p className="mt-2 text-lg font-extrabold text-slate-900">{t("No mistakes in this test. Excellent!", "इस टेस्ट में कोई गलती नहीं। बहुत बढ़िया!")}</p>
+          <p className="muted mt-1">{t("Nothing to fix from this test. See how you are doing across all your tests.", "इस टेस्ट से कुछ ठीक नहीं करना है। देखें आप सभी टेस्ट में कैसा कर रहे हैं।")}</p>
+          <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
+            <Link href="/progress" className="btn-primary py-3">{t("See my overall progress", "मेरी कुल प्रगति देखें")}</Link>
+            <Link href="/mocks" className="btn-secondary py-3">{t("Take another mock", "एक और मॉक दें")}</Link>
           </div>
-        )}
-      </Card>
-
-      {/* 3. Recommendations */}
-      <Card title={t("What you should do", "आपको क्या करना चाहिए")} subtitle={t("Your to-do list from this test, most important first", "इस टेस्ट से बनी आपकी करने की सूची, सबसे ज़रूरी पहले")} icon={<Lightbulb className="h-5 w-5" />}>
-        {recs.length ? (
-          <ol className="space-y-2.5">
-            {recs.map((r, i) => {
-              const how = howSteps(r.kind, r.nodeId, lang);
-              const text = recText(r, lang);
-              return (
-                <li key={r.id} className="flex gap-3 rounded-xl border border-slate-200/80 bg-white p-3">
-                  <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-gradient-to-br from-accent-400 to-accent-600 text-sm font-extrabold text-white">{i + 1}</span>
-                  <span className="min-w-0 flex-1">
-                    <span className="block font-semibold text-slate-900">{text.title}</span>
-                    <span className="block text-sm text-slate-600">{text.reason}</span>
-                    {how.length > 0 && (
-                      <details className="mt-1.5 text-sm">
-                        <summary className="cursor-pointer font-semibold text-brand-700">{t("How to do it", "कैसे करें")}</summary>
-                        <ol className="mt-1 list-decimal space-y-0.5 pl-5 text-slate-700">{how.map((h) => <li key={h}>{h}</li>)}</ol>
-                      </details>
-                    )}
-                  </span>
-                </li>
-              );
-            })}
-          </ol>
-        ) : (
-          <p className="text-slate-600">{t("Nothing special to fix from this test. Keep taking personalised mocks.", "इस टेस्ट से कुछ खास ठीक नहीं करना है। अपने लिए बने मॉक देते रहें।")}</p>
-        )}
-      </Card>
-
-      {/* 4. Weak and strong topics */}
-      <Card title={t("Weak and strong topics", "कमज़ोर और मज़बूत टॉपिक")} subtitle={t("From the questions in this test", "इस टेस्ट के प्रश्नों से")} icon={<ListChecks className="h-5 w-5" />}>
-        <div className="grid gap-4 sm:grid-cols-2">
-          <TopicList lang={lang} title={t("Weak topics", "कमज़ोर टॉपिक")} empty={t("No weak topics in this test.", "इस टेस्ट में कोई कमज़ोर टॉपिक नहीं।")} tone="red" items={weak} action />
-          <TopicList lang={lang} title={t("Strong topics", "मज़बूत टॉपिक")} empty={t("No topic was strong enough yet. Keep going!", "अभी कोई टॉपिक पूरी तरह मज़बूत नहीं हुआ। लगे रहिए!")} tone="green" items={strong} />
-        </div>
-      </Card>
-
-      {/* 5. Subjects */}
-      {subjects.length > 0 && (
-        <Card title={t("Marks in each subject", "हर विषय में अंक")} icon={<PieChart className="h-5 w-5" />} action={<Link href={`/results/${id}/subjects`} className="link text-sm">{t("Every topic", "सभी टॉपिक")} <ArrowRight aria-hidden className="h-4 w-4" /></Link>}>
-          <ul className="space-y-4">
-            {subjects.map((x) => {
-              const w = strengthWord(x.share, lang);
-              return (
-                <li key={x.sid} className="space-y-1.5">
-                  <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
-                    <span className="font-semibold text-slate-900">{x.name}</span>
-                    <span className="flex items-center gap-2"><span className="text-slate-600">{x.b.score} / {x.b.maxScore} {t("marks", "अंक")}</span><Badge tone={w.tone}>{w.text}</Badge></span>
-                  </div>
-                  <Bar value={(x.share ?? 0) * 100} tone={w.tone} />
-                </li>
-              );
-            })}
-          </ul>
-        </Card>
+        </section>
+      ) : (
+        <nav aria-label={t("Next steps", "अगले कदम")} className="grid gap-3 sm:grid-cols-2">
+          <BigLink href={`/results/${id}/mistakes`} tone="red" icon={<SearchCheck className="h-6 w-6" />} title={t("Error log", "गलतियों की सूची")} line={t(`Why you lost marks in this test (${wrong + blanks})`, `इस टेस्ट में अंक क्यों कटे (${wrong + blanks})`)} />
+          <BigLink href={`/results/${id}/next`} tone="brand" icon={<Lightbulb className="h-6 w-6" />} title={t("What to do next", "आगे क्या करें")} line={t("Simple steps to get these marks back", "ये अंक वापस पाने के आसान कदम")} />
+        </nav>
       )}
 
-      {/* 6. More detail, one tap away */}
+      {/* 4. Everything else, one tap away */}
       <nav aria-label={t("More about this test", "इस टेस्ट के बारे में और")} className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+        <MoreLink href="/progress" icon={<TrendingUp className="h-5 w-5" />} label={t("My overall progress", "मेरी कुल प्रगति")} />
         <MoreLink href={`/results/${id}/questions`} icon={<BookOpenCheck className="h-5 w-5" />} label={t("All questions & answers", "सभी प्रश्न और उत्तर")} />
+        <MoreLink href={`/results/${id}/subjects`} icon={<PieChart className="h-5 w-5" />} label={t("Marks in each subject", "हर विषय में अंक")} />
         <MoreLink href={`/results/${id}/speed`} icon={<Timer className="h-5 w-5" />} label={t("Am I fast enough?", "क्या मेरी गति ठीक है?")} />
-        <MoreLink href={`/results/${id}/progress`} icon={<TrendingUp className="h-5 w-5" />} label={t("Am I improving?", "क्या मैं सुधार रहा/रही हूँ?")} />
-        <MoreLink href={`/results/${id}/next`} icon={<Lightbulb className="h-5 w-5" />} label={t("How the next test is made", "अगला टेस्ट कैसे बनता है")} />
       </nav>
-
-      {/* 7. Next step: two choices, for everybody */}
-      <section className="rounded-3xl border border-brand-200 bg-gradient-to-br from-white to-brand-50 p-5 shadow-soft sm:p-6" aria-label={t("What next", "आगे क्या")}>
-        <h2 className="h2">{t("What do you want to do now?", "अब आप क्या करना चाहते हैं?")}</h2>
-        <p className="muted mt-1">{t("Your next mock is made from this result: more questions from your weak topics and the mistakes above.", "आपका अगला मॉक इसी रिज़ल्ट से बनता है: कमज़ोर टॉपिक से ज़्यादा प्रश्न और ऊपर वाली गलतियाँ।")}</p>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2">
-          <div className="flex flex-col gap-2 rounded-2xl bg-night-900 p-4 text-white shadow-lift ring-1 ring-accent-400/40">
-            <Rocket aria-hidden className="h-6 w-6 text-accent-400" />
-            <p className="font-semibold">{t("I'm ready", "मैं तैयार हूँ")}</p>
-            <p className="text-sm text-white/85">{t("Start the next personalised mock right now.", "अपने लिए बना अगला मॉक अभी शुरू करें।")}</p>
-            <StartMockButton type="ADAPTIVE_WEAKNESS" label={t("Start personalised mock", "मेरा मॉक शुरू करें")} className="btn-accent mt-auto w-full" lang={lang} />
-          </div>
-          <div className="flex flex-col gap-2 rounded-2xl border border-slate-200 bg-white p-4">
-            <ThumbsUp aria-hidden className="h-6 w-6 text-brand-600" />
-            <p className="font-semibold text-slate-900">{t("I want to prepare first", "मैं पहले तैयारी करना चाहता/चाहती हूँ")}</p>
-            <p className="text-sm text-slate-600">{t("Study your weak topics and to-do list, then take the mock when you feel ready.", "अपने कमज़ोर टॉपिक और करने की सूची पढ़ें, फिर तैयार लगने पर मॉक दें।")}</p>
-            <Link href={weak[0] ? `/practice?topic=${weak[0].tid}` : "/plan"} className="btn-secondary mt-auto w-full">{t("Prepare first", "पहले तैयारी करें")}</Link>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }
@@ -259,6 +150,25 @@ function TopicList({ title, items, empty, tone, action, lang }: { title: string;
         <p className="text-sm text-slate-600">{empty}</p>
       )}
     </div>
+  );
+}
+
+function BigLink({ href, icon, title, line, tone }: { href: string; icon: React.ReactNode; title: string; line: string; tone: "red" | "brand" }) {
+  return (
+    <Link
+      href={href}
+      className={clsx(
+        "group flex items-center gap-4 rounded-3xl p-4 shadow-soft transition hover:-translate-y-0.5 hover:shadow-lift active:scale-[0.99] sm:p-5",
+        tone === "red" ? "bg-white ring-2 ring-red-200" : "bg-night-900 text-white ring-2 ring-accent-400/50",
+      )}
+    >
+      <span aria-hidden className={clsx("grid h-14 w-14 shrink-0 place-items-center rounded-2xl text-white shadow-md", tone === "red" ? "bg-gradient-to-br from-red-400 to-red-600" : "bg-gradient-to-br from-accent-400 to-accent-600")}>{icon}</span>
+      <span className="min-w-0 flex-1">
+        <span className={clsx("block text-lg font-extrabold", tone === "red" ? "text-slate-900" : "text-white")}>{title}</span>
+        <span className={clsx("block text-sm", tone === "red" ? "text-slate-600" : "text-white/75")}>{line}</span>
+      </span>
+      <ArrowRight aria-hidden className={clsx("h-5 w-5 shrink-0 transition group-hover:translate-x-1", tone === "red" ? "text-red-500" : "text-accent-300")} />
+    </Link>
   );
 }
 

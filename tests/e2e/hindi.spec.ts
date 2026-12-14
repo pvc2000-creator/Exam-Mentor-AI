@@ -46,15 +46,23 @@ test("a student can switch to Hindi and use the whole mistake loop in Hindi on a
   await noSideScroll(page);
   let tagged = 0;
   for (let guard = 0; guard < 120; guard++) {
+    // On a phone the reasons pop up from the bottom; the red bar opens them straight away.
+    const bar = page.getByRole("button", { name: /यह गलत क्यों हुआ\? कारण चुनें/ });
+    const nextBtn = page.getByRole("button", { name: /^अगला प्रश्न|मेरा रिज़ल्ट देखें/ }).last();
+    await expect(bar.or(page.getByText("(ज़रूरी)")).or(nextBtn).first()).toBeVisible();
+    if (await bar.isVisible()) await bar.click();
     if (await page.getByText("(ज़रूरी)").isVisible()) {
       await page.locator("fieldset button[aria-pressed]").first().click();
       await expect(page.getByTestId("mistake-advice")).toBeVisible();
       if (tagged === 0) await shot(page, "hi-review");
       tagged++;
     }
-    const finish = page.getByRole("button", { name: /मेरा रिज़ल्ट देखें|अभी रिज़ल्ट देखें/ }).first();
+    const finish = page.getByRole("button", { name: /मेरा रिज़ल्ट देखें|अभी रिज़ल्ट देखें/ }).last();
     if (tagged >= 3 && (await finish.isVisible())) { await finish.click(); break; }
-    await page.getByRole("button", { name: "अगला प्रश्न" }).click();
+    const qLabel = page.locator("main span").filter({ hasText: /^Q\d+$/ }).first();
+    const before = await qLabel.textContent();
+    await page.getByRole("button", { name: /^अगला प्रश्न/ }).last().click();
+    await expect(qLabel).not.toHaveText(before ?? "");
   }
   expect(tagged).toBe(3);
   await page.waitForURL(/\/results\/[^/]+$/, { timeout: 60_000 });

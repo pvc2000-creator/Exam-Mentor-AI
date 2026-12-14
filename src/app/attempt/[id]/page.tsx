@@ -7,11 +7,12 @@ import { ExamRunner, type RunnerQuestion } from "@/components/ExamRunner";
 import type { QuestionOption } from "@/lib/questions/types";
 import { originLabel } from "@/lib/labels";
 import { getLang } from "@/lib/server/lang";
+import { pausedAt } from "@/lib/server/pause";
 
 export const metadata = { title: "Test in progress · ExamMentor AI" };
 
 export default async function AttemptPage({ params }: { params: Promise<{ id: string }> }) {
-  const user = await requirePageUser();
+  const user = await requirePageUser(undefined, { allowOpenTest: true });
   const { id } = await params;
   await expireOverdue(user.id);
   const lang = await getLang();
@@ -53,6 +54,7 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
       attemptId={attempt.id}
       title={testTitle(attempt.mockTest, lang)}
       deadline={attempt.deadlineAt.toISOString()}
+      paused={!!pausedAt(attempt.summary)}
       serverNow={new Date().toISOString()}
       feedbackMode={attempt.mockTest.feedbackMode}
       questions={questions}

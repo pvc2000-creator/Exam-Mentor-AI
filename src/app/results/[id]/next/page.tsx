@@ -20,6 +20,22 @@ export default async function Next({ params }: { params: Promise<{ id: string }>
   const shortages = (d.attempt.mockTest.shortages ?? []) as Array<{ topicId: string; note: string }>;
   const qWord = (v: number) => t(`${v} ${v === 1 ? "question" : "questions"}`, `${v} प्रश्न`);
 
+  const perfect = (d.attempt.incorrectCount ?? 0) === 0 && (d.attempt.unansweredCount ?? 0) === 0;
+  if (perfect) {
+    // No mistakes here: advice from other tests would only confuse, so point to the overall picture instead.
+    return (
+      <ResultSubpage attemptId={id} slug="next" lang={lang}>
+        <Card className="border-emerald-200 bg-emerald-50 text-center">
+          <p className="text-lg font-semibold">{t("Nothing to fix from this test. Excellent!", "इस टेस्ट से कुछ ठीक नहीं करना है। बहुत बढ़िया!")}</p>
+          <div className="mt-4 flex flex-wrap justify-center gap-3">
+            <Link href="/progress" className="btn-primary">{t("See my overall progress", "मेरी कुल प्रगति देखें")}</Link>
+            <Link href="/mocks" className="btn-secondary">{t("Take another mock", "एक और मॉक दें")}</Link>
+          </div>
+        </Card>
+      </ResultSubpage>
+    );
+  }
+
   return (
     <ResultSubpage attemptId={id} slug="next" lang={lang}>
       <Card className="border-brand-200 bg-brand-50">
@@ -30,7 +46,10 @@ export default async function Next({ params }: { params: Promise<{ id: string }>
             "यह इसी टेस्ट से बनता है: कमज़ोर टॉपिक से ज़्यादा प्रश्न, पुरानी गलतियाँ दोबारा, और मज़बूत टॉपिक से कुछ प्रश्न ताकि आप उन्हें भूलें नहीं।",
           )}
         </p>
-        <StartMockButton type="ADAPTIVE_WEAKNESS" label={t("Start my next practice test", "मेरा अगला प्रैक्टिस टेस्ट शुरू करें")} className="btn-primary px-5 py-3 text-base" lang={lang} />
+        <div className="flex flex-wrap gap-3">
+          <StartMockButton type="ADAPTIVE_WEAKNESS" label={t("Start personalised mock", "मेरा मॉक शुरू करें")} className="btn-accent px-5 py-3 text-base" lang={lang} />
+          <Link href="/plan" className="btn-secondary px-5 py-3 text-base">{t("Prepare first", "पहले तैयारी करें")}</Link>
+        </div>
       </Card>
 
       {recs.length > 0 && (

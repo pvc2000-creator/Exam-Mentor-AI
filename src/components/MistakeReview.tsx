@@ -2,7 +2,8 @@
 
 import clsx from "clsx";
 import { useRouter } from "next/navigation";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { ChevronUp, X } from "lucide-react";
 import { TutorPanel } from "./TutorPanel";
 import { LanguageToggle } from "./LanguageToggle";
 import { STUDENT_ERROR_INFO, STUDENT_ERROR_TYPES, type StudentErrorTypeT } from "@/lib/engine/student-errors";
@@ -63,6 +64,24 @@ export function MistakeReview(props: Props) {
   const q = items[idx];
   const needsTag = q?.isCorrect === false && !q.errorType;
   const isLast = idx === items.length - 1;
+  // Phones: on a wrong answer the "why" choices pop up from the bottom as soon as the student scrolls a
+  // little (or after a moment), so nobody has to hunt for them at the bottom of a long question.
+  const [sheet, setSheet] = useState(false);
+  // Runs when the question changes only: after tagging, the sheet stays open to show the advice and "Next".
+  const arrivedNeedingTag = needsTag;
+  useEffect(() => {
+    setSheet(false);
+    if (!arrivedNeedingTag) return;
+    const open = () => setSheet(true);
+    const timer = setTimeout(open, 1800);
+    const onScroll = () => window.scrollY > 40 && open();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("scroll", onScroll);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [idx]);
 
   const go = (i: number) => {
     if (i < 0 || i >= items.length || i > firstBlocked) return;
@@ -108,8 +127,86 @@ export function MistakeReview(props: Props) {
   const text = (o: { text: string; textHi: string | null } | undefined) => (o ? (hi && o.textHi ? o.textHi : o.text) : "");
   const advice = q.errorType ? inLang(MISTAKE_WORDS[q.errorType], props.lang) : null;
 
+
+  const panel = q.isCorrect === false && (
+    <aside
+      aria-label={hi ? "गलती का कारण" : "Reason for the mistake"}
+      className={clsx(
+        "lg:sticky lg:top-20 lg:block lg:self-start",
+        "max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:z-50 max-lg:max-h-[72dvh] max-lg:overflow-y-auto max-lg:rounded-t-[28px] max-lg:bg-white max-lg:p-3 max-lg:pb-[max(0.75rem,env(safe-area-inset-bottom))] max-lg:shadow-[0_-20px_60px_-15px_rgba(13,19,48,0.45)]",
+        sheet ? "max-lg:animate-[slideup_0.28s_cubic-bezier(0.2,0.8,0.2,1)]" : "max-lg:hidden",
+      )}
+    >
+      <span className="mx-auto mb-2 block h-1.5 w-12 rounded-full bg-slate-300 lg:hidden" aria-hidden />
+      <div className="mb-2 flex justify-end lg:hidden">
+        <button type="button" onClick={() => setSheet(false)} className="inline-flex h-9 items-center gap-1 rounded-full bg-slate-100 px-3 text-xs font-semibold text-slate-600">
+          <X aria-hidden className="h-4 w-4" /> {hi ? "प्रश्न देखें" : "See question"}
+        </button>
+      </div>
+          <fieldset className="rounded-2xl border-2 border-red-200 bg-white p-3">
+            <legend className="px-1 text-sm font-semibold text-red-800">
+              {hi ? "यह गलत क्यों हुआ?" : "Why did you get this wrong?"} {needsTag && <span className="font-normal">{hi ? "(ज़रूरी)" : "(required)"}</span>}
+            </legend>
+            <p className="mb-2 text-xs text-slate-600">
+              {hi ? "सच-सच चुनें। आपका जवाब ही तय करता है कि ऐप आपको क्या सिखाएगा और अगले टेस्ट में क्या पूछेगा।" : "Choose honestly. Your answer decides what the app teaches you and what your next test asks."}
+            </p>
+            <div className="grid gap-2 sm:grid-cols-2">
+              {STUDENT_ERROR_TYPES.map((t) => {
+                const info = STUDENT_ERROR_INFO[t];
+                const on = q.errorType === t;
+                return (
+                  <button
+                    key={t}
+                    type="button"
+                    disabled={busy}
+                    onClick={() => tag(t)}
+                    aria-pressed={on}
+                    className={clsx("min-h-12 rounded-lg border p-2.5 text-left text-sm transition", on ? "border-red-500 bg-red-50 ring-1 ring-red-500" : "border-slate-200 hover:border-slate-400")}
+                  >
+                    <span className="block font-medium">{hi ? info.labelHi : info.label}</span>
+                    <span className="block text-xs text-slate-500">{hi ? info.hintHi : info.hint}</span>
+                  </button>
+                );
+              })}
+            </div>
+            <label className="mt-3 block text-xs text-slate-600">
+              {hi ? "अपने लिए नोट (चाहें तो)" : "Note for yourself (optional)"}
+              <input
+                className="mt-1 w-full rounded-md border border-slate-300 px-2 py-1.5 text-base sm:text-sm"
+                maxLength={300}
+                value={note}
+                onChange={(e) => setNote(e.target.value)}
+                onBlur={() => q.errorType && note.trim() !== (q.note ?? "") && tag(q.errorType)}
+                placeholder={hi ? "जैसे: मिनट को घंटे में बदलना भूल गया" : "e.g. forgot to convert minutes to hours"}
+              />
+            </label>
+            {advice && (
+              <div className="mt-3 rounded-lg bg-amber-50 p-3 text-sm text-amber-950" data-testid="mistake-advice">
+                <p className="font-semibold">{hi ? "अगली बार यह गलती कैसे न हो:" : "How to avoid this next time:"}</p>
+                <p className="mt-1 text-slate-700">{advice.why}</p>
+                <ol className="mt-1 list-decimal space-y-0.5 pl-5">{advice.fix.map((f) => <li key={f}>{f}</li>)}</ol>
+              </div>
+            )}
+          </fieldset>
+      {!needsTag && (
+        <div className="mt-3 lg:hidden">
+          {isLast ? (
+            <button type="button" className="btn-accent w-full py-3" onClick={finish} disabled={busy || firstBlocked < items.length}>{hi ? "मेरा रिज़ल्ट देखें" : "See my result"}</button>
+          ) : (
+            <>
+              <button type="button" className="btn-accent w-full py-3" onClick={() => go(idx + 1)} disabled={busy}>{hi ? "अगला प्रश्न →" : "Next question →"}</button>
+              {firstBlocked >= items.length && !props.completed && (
+                <button type="button" className="btn-secondary mt-2 w-full py-3" onClick={finish} disabled={busy}>{hi ? "सभी कारण चुन लिए। अभी रिज़ल्ट देखें" : "All marked. See my result now"}</button>
+              )}
+            </>
+          )}
+        </div>
+      )}
+    </aside>
+  );
+
   return (
-    <div className="mx-auto max-w-3xl space-y-4">
+    <div className="mx-auto max-w-5xl space-y-4 max-lg:pb-20">
       <div className="card p-4">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
@@ -150,6 +247,7 @@ export function MistakeReview(props: Props) {
         </div>
       </div>
 
+      <div className="grid gap-4 lg:grid-cols-[1fr_380px]">
       <div className="card space-y-4">
         <div className="flex flex-wrap items-center gap-2 text-sm">
           <span className="font-semibold text-slate-500">Q{q.position}</span>
@@ -195,59 +293,11 @@ export function MistakeReview(props: Props) {
           <p className="whitespace-pre-line rounded-lg bg-slate-50 p-3 text-sm"><strong>{hi ? "इसे कैसे हल करें:" : "How to solve it:"}</strong> {hi && q.explanationHi ? q.explanationHi : q.explanation ?? q.explanationHi}</p>
         )}
 
-        {q.isCorrect === false && (
-          <fieldset className="rounded-lg border-2 border-red-200 p-3">
-            <legend className="px-1 text-sm font-semibold text-red-800">
-              {hi ? "यह गलत क्यों हुआ?" : "Why did you get this wrong?"} {needsTag && <span className="font-normal">{hi ? "(ज़रूरी)" : "(required)"}</span>}
-            </legend>
-            <p className="mb-2 text-xs text-slate-600">
-              {hi ? "सच-सच चुनें। आपका जवाब ही तय करता है कि ऐप आपको क्या सिखाएगा और अगले टेस्ट में क्या पूछेगा।" : "Choose honestly. Your answer decides what the app teaches you and what your next test asks."}
-            </p>
-            <div className="grid gap-2 sm:grid-cols-2">
-              {STUDENT_ERROR_TYPES.map((t) => {
-                const info = STUDENT_ERROR_INFO[t];
-                const on = q.errorType === t;
-                return (
-                  <button
-                    key={t}
-                    type="button"
-                    disabled={busy}
-                    onClick={() => tag(t)}
-                    aria-pressed={on}
-                    className={clsx("min-h-12 rounded-lg border p-2.5 text-left text-sm transition", on ? "border-red-500 bg-red-50 ring-1 ring-red-500" : "border-slate-200 hover:border-slate-400")}
-                  >
-                    <span className="block font-medium">{hi ? info.labelHi : info.label}</span>
-                    <span className="block text-xs text-slate-500">{hi ? info.hintHi : info.hint}</span>
-                  </button>
-                );
-              })}
-            </div>
-            <label className="mt-3 block text-xs text-slate-600">
-              {hi ? "अपने लिए नोट (चाहें तो)" : "Note for yourself (optional)"}
-              <input
-                className="mt-1 w-full rounded-md border border-slate-300 px-2 py-1.5 text-base sm:text-sm"
-                maxLength={300}
-                value={note}
-                onChange={(e) => setNote(e.target.value)}
-                onBlur={() => q.errorType && note.trim() !== (q.note ?? "") && tag(q.errorType)}
-                placeholder={hi ? "जैसे: मिनट को घंटे में बदलना भूल गया" : "e.g. forgot to convert minutes to hours"}
-              />
-            </label>
-            {advice && (
-              <div className="mt-3 rounded-lg bg-amber-50 p-3 text-sm text-amber-950" data-testid="mistake-advice">
-                <p className="font-semibold">{hi ? "अगली बार यह गलती कैसे न हो:" : "How to avoid this next time:"}</p>
-                <p className="mt-1 text-slate-700">{advice.why}</p>
-                <ol className="mt-1 list-decimal space-y-0.5 pl-5">{advice.fix.map((f) => <li key={f}>{f}</li>)}</ol>
-              </div>
-            )}
-          </fieldset>
-        )}
-
         {q.isCorrect !== true && <TutorPanel key={q.questionId} questionId={q.questionId} selectedOption={q.selectedOption} lang={props.lang} />}
 
         {error && <p role="alert" className="rounded bg-red-50 p-2 text-sm text-red-700">{error}</p>}
 
-        <div className="flex items-center justify-between gap-2 border-t border-slate-100 bg-white pt-3 max-sm:sticky max-sm:bottom-0 max-sm:-mx-4 max-sm:px-4 max-sm:pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+        <div className={clsx("flex items-center justify-between gap-2 border-t border-slate-100 bg-white pt-3 max-sm:sticky max-sm:bottom-0 max-sm:-mx-4 max-sm:px-4 max-sm:pb-[max(0.75rem,env(safe-area-inset-bottom))]", needsTag && "max-lg:hidden")}>
           <button type="button" className="btn-secondary" onClick={() => go(idx - 1)} disabled={idx === 0 || busy}>{hi ? "पिछला" : "Previous"}</button>
           {isLast ? (
             <button type="button" className="btn-primary" onClick={finish} disabled={busy || firstBlocked < items.length}>
@@ -266,6 +316,23 @@ export function MistakeReview(props: Props) {
           </p>
         )}
       </div>
+      {panel}
+      </div>
+
+      {/* Phones: a bar that always shows what to do on a wrong answer, and opens the choices. */}
+      {needsTag && !sheet && (
+        <button
+          type="button"
+          onClick={() => setSheet(true)}
+          className="fixed inset-x-3 bottom-3 z-40 flex animate-pop items-center gap-3 rounded-2xl bg-red-600 px-4 py-3.5 text-left text-white shadow-lift lg:hidden"
+        >
+          <span className="min-w-0 flex-1">
+            <span className="block font-extrabold">{hi ? "यह गलत क्यों हुआ? कारण चुनें" : "Why did you get this wrong? Choose a reason"}</span>
+            <span className="block text-xs text-white/80">{hi ? "कारण चुनने के बाद अगला प्रश्न खुलेगा" : "Then you can go to the next question"}</span>
+          </span>
+          <ChevronUp aria-hidden className="h-6 w-6 shrink-0 animate-bounce" />
+        </button>
+      )}
     </div>
   );
 }

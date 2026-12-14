@@ -21,6 +21,13 @@ export async function register(page: Page, name: string, email: string) {
   await page.waitForURL(/\/dashboard/);
 }
 
+/** Starts a "Practise old mistakes" mock (the personalised one) from the Mocks page. */
+export async function startPersonalised(page: Page) {
+  await page.goto("/mocks?type=ADAPTIVE_WEAKNESS");
+  await page.getByTestId("start-test").click();
+  await page.waitForURL(/\/attempt\//);
+}
+
 export type Decide = (q: { topicId: string; correct: string; position: number }) => { pick: "correct" | "wrong" | "skip"; waitMs?: number };
 
 /** Answers an open attempt through the exam UI, using the database only to know the right option. */

@@ -10,6 +10,9 @@ import type { GateProgress, MasteryStateT } from "@/lib/engine/mastery";
 import { howSteps, recText } from "@/lib/result-words";
 import { getLang } from "@/lib/server/lang";
 import { tr, type Lang } from "@/lib/i18n";
+import { MY_PLAN, myPlan } from "@/lib/server/my-plan";
+import { addPlanItemAction, addSuggestionAction, setPlanItemAction } from "./actions";
+import { Check, Plus, Trash2, Undo2 } from "lucide-react";
 
 export const metadata = { title: "My plan · ExamMentor AI" };
 
@@ -34,8 +37,9 @@ function actionFor(kind: string, topicId: string | null, lang: Lang): (StartMock
 
 export default async function PlanPage() {
   const user = await requirePageUser();
-  const [recs, catalog, states, lang] = await Promise.all([
-    prisma.recommendation.findMany({ where: { userId: user.id, status: "ACTIVE" }, orderBy: { priority: "desc" }, take: 12 }),
+  const [recs, mine, catalog, states, lang] = await Promise.all([
+    prisma.recommendation.findMany({ where: { userId: user.id, status: "ACTIVE", kind: { not: MY_PLAN } }, orderBy: { priority: "desc" }, take: 12 }),
+    myPlan(user.id),
     topicCatalog(),
     prisma.studentSkillState.findMany({ where: { userId: user.id, level: "TOPIC" } }),
     getLang(),
@@ -45,16 +49,52 @@ export default async function PlanPage() {
   return (
     <div className="space-y-6">
       <PageHeader
-        title={t("My study plan", "मेरा स्टडी प्लान")}
+        title={t("My plan", "मेरा प्लान")}
         subtitle={t(
-          "Made from your own answers after every test. Each step says why it is here, how to do it, and what you need to show to turn a weak topic into a strong one.",
-          "हर टेस्ट के बाद आपके अपने उत्तरों से बनता है। हर कदम बताता है कि वह क्यों है, कैसे करना है, और कमज़ोर टॉपिक को मज़बूत बनाने के लिए क्या करके दिखाना है।",
+          "Write your own study plan and tick things off. Add the mentor's suggestions below with one tap if you like.",
+          "अपना पढ़ाई का प्लान खुद लिखें और पूरा होने पर टिक करें। चाहें तो नीचे दिए मेंटर के सुझाव एक टैप में जोड़ें।",
         )}
-        action={<StartMockButton type="ADAPTIVE_WEAKNESS" label={t("Next practice test made for me", "मेरे लिए बना अगला टेस्ट")} lang={lang} />}
       />
+
+      <Card title={t("My own plan", "मेरा अपना प्लान")} subtitle={mine.length ? t(`${mine.filter((m) => m.status === "COMPLETED").length} of ${mine.length} done`, `${mine.length} में से ${mine.filter((m) => m.status === "COMPLETED").length} पूरे`) : t("Nothing here yet. Add your first step.", "अभी कुछ नहीं। अपना पहला कदम जोड़ें।")}>
+        <form action={addPlanItemAction} className="flex gap-2">
+          <label htmlFor="plan-title" className="sr-only">{t("New step for my plan", "मेरे प्लान का नया कदम")}</label>
+          <input id="plan-title" name="title" required maxLength={200} className="input flex-1" placeholder={t("e.g. Revise percentage for 30 minutes", "जैसे: 30 मिनट प्रतिशत दोहराएँ")} />
+          <button type="submit" className="btn-accent shrink-0 px-4"><Plus aria-hidden className="h-4 w-4" /> {t("Add", "जोड़ें")}</button>
+        </form>
+        {mine.length > 0 && (
+          <ul className="mt-3 space-y-2">
+            {mine.map((m) => {
+              const done = m.status === "COMPLETED";
+              return (
+                <li key={m.id} className={done ? "flex items-center gap-2 rounded-2xl bg-emerald-50 p-2.5" : "flex items-center gap-2 rounded-2xl border border-slate-200 bg-white p-2.5"}>
+                  <form action={setPlanItemAction}>
+                    <input type="hidden" name="id" value={m.id} />
+                    <input type="hidden" name="action" value={done ? "undo" : "done"} />
+                    <button type="submit" aria-label={done ? t("Mark as not done", "पूरा नहीं हुआ") : t("Mark as done", "पूरा हुआ")} className={done ? "grid h-9 w-9 place-items-center rounded-xl bg-emerald-500 text-white" : "grid h-9 w-9 place-items-center rounded-xl border-2 border-slate-300 text-transparent hover:border-emerald-400 hover:text-emerald-400"}>
+                      {done ? <Undo2 aria-hidden className="h-4 w-4" /> : <Check aria-hidden className="h-4 w-4" />}
+                    </button>
+                  </form>
+                  <span className={done ? "min-w-0 flex-1 text-sm text-slate-500 line-through" : "min-w-0 flex-1 text-sm font-semibold text-slate-900"}>{m.title}</span>
+                  <form action={setPlanItemAction}>
+                    <input type="hidden" name="id" value={m.id} />
+                    <input type="hidden" name="action" value="remove" />
+                    <button type="submit" aria-label={t("Remove", "हटाएँ")} className="grid h-9 w-9 place-items-center rounded-xl text-slate-400 hover:bg-red-50 hover:text-red-600"><Trash2 aria-hidden className="h-4 w-4" /></button>
+                  </form>
+                </li>
+              );
+            })}
+          </ul>
+        )}
+      </Card>
+
+      <div>
+        <h2 className="h2">{t("Suggestions from your mentor", "आपके मेंटर के सुझाव")}</h2>
+        <p className="muted">{t("Made from your own answers after every test, most important first.", "हर टेस्ट के बाद आपके अपने उत्तरों से बने, सबसे ज़रूरी पहले।")}</p>
+      </div>
       {recs.length === 0 ? (
-        <Empty title={t("No plan yet", "अभी कोई प्लान नहीं")}>
-          {lang === "HI" ? <><Link className="underline" href="/mocks">शुरुआती टेस्ट</Link> दें, फिर आपका प्लान यहाँ दिखेगा।</> : <>Take the <Link className="underline" href="/mocks">starting test</Link> and your plan will appear here.</>}
+        <Empty title={t("No suggestions yet", "अभी कोई सुझाव नहीं")}>
+          {lang === "HI" ? <><Link className="underline" href="/mocks">शुरुआती टेस्ट</Link> दें, फिर सुझाव यहाँ दिखेंगे।</> : <>Take the <Link className="underline" href="/mocks">starting test</Link> and suggestions will appear here.</>}
         </Empty>
       ) : (
         <ol className="space-y-4">
@@ -73,6 +113,11 @@ export default async function PlanPage() {
                   subtitle={topicId ? <><Link className="underline" href={`/syllabus/${topicId}`}>{catalog.topicLabel(topicId, lang)}</Link> <Badge tone={STATE_TONE[state]}>{lang === "HI" ? STATE_LABEL_HI[state] : STATE_LABEL[state]}</Badge></> : undefined}
                   action={act ? <StartMockButton {...act} lang={lang} /> : undefined}
                 >
+                  <form action={addSuggestionAction} className="mb-2">
+                    <input type="hidden" name="id" value={r.id} />
+                    <input type="hidden" name="title" value={text.title} />
+                    <button type="submit" className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-700 ring-1 ring-emerald-200 hover:bg-emerald-100"><Plus aria-hidden className="h-3.5 w-3.5" /> {t("Add to my plan", "मेरे प्लान में जोड़ें")}</button>
+                  </form>
                   <p className="text-sm text-slate-700"><strong>{t("Why:", "क्यों:")}</strong> {text.reason}</p>
                   {how.length > 0 && (
                     <details className="mt-2 text-sm">
