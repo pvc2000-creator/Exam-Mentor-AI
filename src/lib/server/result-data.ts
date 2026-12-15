@@ -4,7 +4,7 @@
  */
 import { cache } from "react";
 import { notFound, redirect } from "next/navigation";
-import { requirePageUser } from "./auth";
+import { requirePageUser, sendToOpenTest } from "./auth";
 import { prisma } from "./db";
 import { topicCatalog } from "./queries";
 import { reviewPending } from "./review";
@@ -14,7 +14,8 @@ import { countByType, STUDENT_ERROR_TYPES, type StudentErrorTypeT } from "../eng
 import type { SpeedKey } from "../result-words";
 
 export const loadResult = cache(async (id: string) => {
-  const user = await requirePageUser();
+  // Someone else's result is "not found" even while a test of one's own is open.
+  const user = await requirePageUser(undefined, { allowOpenTest: true });
   const attempt = await prisma.attempt.findFirst({
     where: { id, userId: user.id },
     include: {
@@ -24,6 +25,7 @@ export const loadResult = cache(async (id: string) => {
   });
   if (!attempt) notFound();
   if (attempt.status === "IN_PROGRESS") redirect(`/attempt/${id}`);
+  await sendToOpenTest(user.id);
   // The result unlocks only after every question is reviewed and each wrong answer is tagged.
   if (reviewPending(attempt)) redirect(`/results/${id}/review`);
 

@@ -3,8 +3,8 @@
 import clsx from "clsx";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState, useTransition } from "react";
-import { ExternalLink, Pin, RefreshCw } from "lucide-react";
+import { useEffect, useState, useTransition } from "react";
+import { ChevronUp, ExternalLink, Megaphone, Pin, RefreshCw, X } from "lucide-react";
 import { GrowBar } from "./Motion";
 import { tr, type Lang } from "@/lib/i18n";
 
@@ -127,5 +127,94 @@ export function PerfTabs({ trend, subjects, lang = "EN" }: { trend: TrendPoint[]
         <p className="muted">{t("Shows after your first test.", "आपके पहले टेस्ट के बाद दिखेगा।")}</p>
       )}
     </div>
+  );
+}
+
+/**
+ * Government updates as a slim bar fixed near the bottom of the screen. Swiping it up (or tapping it)
+ * pops up a panel with every recent notice, so updates are always one gesture away without filling the page.
+ */
+export function UpdatesDrawer({ items, lang = "EN" }: { items: RailNews[]; lang?: Lang }) {
+  const t = (en: string, hi: string) => tr(lang, en, hi);
+  const hi = lang === "HI";
+  const [open, setOpen] = useState(false);
+  const [startY, setStartY] = useState<number | null>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+  const newest = items[0];
+  return (
+    <>
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        onTouchStart={(e) => setStartY(e.touches[0].clientY)}
+        onTouchMove={(e) => startY !== null && startY - e.touches[0].clientY > 25 && (setStartY(null), setOpen(true))}
+        aria-expanded={open}
+        aria-controls="updates-panel"
+        className="fixed inset-x-3 bottom-[5.6rem] z-30 mx-auto flex max-w-md items-center gap-3 rounded-2xl bg-night-900 px-3.5 py-2.5 text-left text-white shadow-lift ring-1 ring-white/10 transition active:scale-[0.98] lg:bottom-5 lg:left-auto lg:right-6 lg:mx-0 lg:w-96"
+      >
+        <span aria-hidden className="relative grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-sky-500">
+          <Megaphone className="h-5 w-5" />
+          {items.length > 0 && <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full bg-accent-500 ring-2 ring-night-900" />}
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-sm font-extrabold">{t("Government updates", "सरकारी अपडेट")}{items.length ? ` · ${items.length}` : ""}</span>
+          <span className="block truncate text-xs text-white/60">{newest ? (hi && newest.titleHi ? newest.titleHi : newest.title) : t("No updates yet", "अभी कोई अपडेट नहीं")}</span>
+        </span>
+        <ChevronUp aria-hidden className="h-5 w-5 shrink-0 animate-bounce text-accent-300" />
+      </button>
+      {open && (
+        <div className="fixed inset-0 z-50">
+          <button type="button" aria-label={t("Close updates", "अपडेट बंद करें")} className="absolute inset-0 cursor-default bg-night-950/50 backdrop-blur-[2px]" onClick={() => setOpen(false)} />
+          <section
+            id="updates-panel"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="updates-title"
+            className="absolute inset-x-0 bottom-0 mx-auto flex max-h-[85dvh] max-w-2xl animate-[slideup_0.28s_cubic-bezier(0.2,0.8,0.2,1)] flex-col rounded-t-[28px] bg-[#f4f6fc] shadow-2xl"
+          >
+            <div className="mx-auto mt-2.5 h-1.5 w-12 rounded-full bg-slate-300" aria-hidden />
+            <div className="flex items-center justify-between gap-2 px-4 pb-2 pt-3">
+              <h2 id="updates-title" className="flex items-center gap-2 text-lg font-extrabold text-slate-900"><Megaphone aria-hidden className="h-5 w-5 text-sky-500" /> {t("Government updates", "सरकारी अपडेट")}</h2>
+              <button type="button" onClick={() => setOpen(false)} className="inline-flex h-10 items-center gap-1.5 rounded-full bg-white px-3.5 text-sm font-semibold text-slate-600 shadow-sm">
+                <X aria-hidden className="h-4 w-4" /> {t("Close", "बंद करें")}
+              </button>
+            </div>
+            <div className="flex-1 overflow-y-auto px-4 pb-4">
+              {items.length ? (
+                <ul className="space-y-2.5">
+                  {items.map((n) => (
+                    <li key={n.id}>
+                      <a href={n.url} target="_blank" rel="noopener noreferrer" className="flex flex-col gap-1.5 rounded-2xl border border-slate-200/70 bg-white p-3.5 shadow-sm">
+                        <span className="flex items-center gap-2">
+                          <span className={clsx("rounded-full bg-gradient-to-r px-2.5 py-0.5 text-[11px] font-bold text-white", NEWS_TINT[n.label] ?? NEWS_TINT.Update)}>{n.labelShown ?? n.label}</span>
+                          <time dateTime={n.dateIso} className="text-xs font-semibold text-slate-500">{n.date}</time>
+                          {n.pinned && <Pin aria-label={hi ? "ज़रूरी" : "Important"} className="h-3.5 w-3.5 text-accent-600" />}
+                        </span>
+                        <span className="font-bold leading-snug text-slate-900">{hi && n.titleHi ? n.titleHi : n.title}</span>
+                        <span className="inline-flex items-center gap-1 text-xs font-semibold text-brand-600">{t("Open notice", "सूचना खोलें")} <ExternalLink aria-hidden className="h-3.5 w-3.5" /></span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="rounded-2xl bg-white p-4 text-slate-600">{t("No updates posted yet. New notices will show here.", "अभी कोई अपडेट नहीं। नई सूचनाएँ यहाँ दिखेंगी।")}</p>
+              )}
+            </div>
+            <div className="border-t border-slate-200 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+              <Link href="/news" className="btn-secondary w-full">{t("See all updates", "सभी अपडेट देखें")}</Link>
+            </div>
+          </section>
+        </div>
+      )}
+    </>
   );
 }

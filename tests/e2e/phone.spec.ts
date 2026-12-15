@@ -19,11 +19,16 @@ test("a student can use the app and take a whole test on a phone", async ({ page
   await register(page, "Phone Student", `phone-${Date.now()}@example.invalid`);
 
   // The menu is one button; the links open in a panel and close after a tap.
-  await expect(page.getByRole("link", { name: "Error log" })).toBeHidden();
-  await page.getByRole("button", { name: "Menu" }).click();
-  await page.getByRole("link", { name: /Take a mock test/ }).click();
+  await expect(page.locator("#menu-panel")).toHaveCount(0);
+  await page.getByRole("button", { name: "More" }).click();
+  await page.locator("#menu-panel").getByRole("link", { name: /Government updates/ }).click();
+  await page.waitForURL(/\/news/);
+  await expect(page.locator("#menu-panel")).toHaveCount(0);
+  // The bottom bar: Home, Mocks, Results, Progress, More.
+  await page.getByRole("navigation", { name: "Quick links" }).getByRole("link", { name: "Progress", exact: true }).click();
+  await page.waitForURL(/\/progress/);
+  await page.getByRole("link", { name: "Mocks", exact: true }).click();
   await page.waitForURL(/\/mocks/);
-  await expect(page.getByRole("link", { name: "Error log" })).toBeHidden();
   await noSideScroll(page);
 
   // Slow mobile data: every answer takes a while to reach the server.
@@ -38,6 +43,19 @@ test("a student can use the app and take a whole test on a phone", async ({ page
   const attemptId = page.url().split("/attempt/")[1].split(/[?#]/)[0];
   const total = await db.mockTestQuestion.count({ where: { mockTest: { attempt: { id: attemptId } } } });
   await noSideScroll(page);
+
+  // Once a test has started, every other page leads back to it.
+  await page.goto("/dashboard");
+  await page.waitForURL(new RegExp(`/attempt/${attemptId}`));
+  // Pause stops the clock; the test opens again (still paused) after leaving, until Continue.
+  await page.getByRole("button", { name: "Pause the test" }).click();
+  await expect(page.getByRole("dialog", { name: "Test paused" })).toBeVisible();
+  await page.goto("/results");
+  await page.waitForURL(new RegExp(`/attempt/${attemptId}`));
+  await expect(page.getByRole("dialog", { name: "Test paused" })).toBeVisible();
+  await expect(page.getByRole("dialog", { name: "Test paused" })).not.toContainText("stopped at 0:00");
+  await page.getByRole("button", { name: "Continue test" }).click();
+  await expect(page.getByRole("dialog", { name: "Test paused" })).toBeHidden();
 
   // The bottom buttons are on screen without scrolling.
   const next = page.getByRole("button", { name: "Save & next →" });
@@ -69,7 +87,7 @@ test("a student can use the app and take a whole test on a phone", async ({ page
   const attempt = await db.attempt.findUniqueOrThrow({ where: { id: attemptId } });
   expect(attempt.unansweredCount).toBe(0);
 
-  for (const path of ["/exams", "/dashboard", "/plan", "/mocks", "/practice", "/syllabus", "/review", "/errors", "/news", "/account", "/results"]) {
+  for (const path of ["/exams", "/dashboard", "/progress", "/plan", "/mocks", "/practice", "/syllabus", "/review", "/errors", "/news", "/account", "/results"]) {
     await page.goto(path);
     await noSideScroll(page);
   }

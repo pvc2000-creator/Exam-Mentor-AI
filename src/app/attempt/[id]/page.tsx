@@ -7,11 +7,12 @@ import { ExamRunner, type RunnerQuestion } from "@/components/ExamRunner";
 import type { QuestionOption } from "@/lib/questions/types";
 import { originLabel } from "@/lib/labels";
 import { getLang } from "@/lib/server/lang";
+import { pausedAt } from "@/lib/server/pause";
 
 export const metadata = { title: "Test in progress · ExamMentor AI" };
 
 export default async function AttemptPage({ params }: { params: Promise<{ id: string }> }) {
-  const user = await requirePageUser();
+  const user = await requirePageUser(undefined, { allowOpenTest: true });
   const { id } = await params;
   await expireOverdue(user.id);
   const lang = await getLang();
@@ -24,6 +25,10 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
   });
   if (!attempt) notFound();
   if (attempt.status !== "IN_PROGRESS") redirect(`/results/${attempt.id}`);
+  // While paused, show the time that was left when the student paused (the deadline as if resumed right now).
+  const since = pausedAt(attempt.summary);
+  const now = new Date();
+  const shownDeadline = since ? new Date(attempt.deadlineAt.getTime() + (now.getTime() - since.getTime())) : attempt.deadlineAt;
   const respByMtq = new Map(attempt.responses.map((r) => [r.mockTestQuestionId, r]));
   // Never send correct answers or explanations to the browser during a test.
   const questions: RunnerQuestion[] = attempt.mockTest.questions.map((mq) => {
@@ -52,8 +57,9 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
     <ExamRunner
       attemptId={attempt.id}
       title={testTitle(attempt.mockTest, lang)}
-      deadline={attempt.deadlineAt.toISOString()}
-      serverNow={new Date().toISOString()}
+      deadline={shownDeadline.toISOString()}
+      paused={!!since}
+      serverNow={now.toISOString()}
       feedbackMode={attempt.mockTest.feedbackMode}
       questions={questions}
       defaultLanguage={lang}

@@ -96,9 +96,16 @@ export async function clientKey() {
 }
 
 /** For server-rendered pages: send signed-out visitors to sign in, and show "not found" for a wrong role. */
-export async function requirePageUser(role?: Role): Promise<SessionUser> {
+export async function requirePageUser(role?: Role, opts: { allowOpenTest?: boolean } = {}): Promise<SessionUser> {
   const user = await getCurrentUser();
   if (!user) redirect("/login");
   if (role && user.role !== role) notFound();
+  if (!role && !opts.allowOpenTest) await sendToOpenTest(user.id);
   return user;
+}
+
+/** A started test must be finished (or quit) first: every student page leads back to it. */
+export async function sendToOpenTest(userId: string) {
+  const open = await prisma.attempt.findFirst({ where: { userId, status: "IN_PROGRESS" }, select: { id: true } });
+  if (open) redirect(`/attempt/${open.id}`);
 }

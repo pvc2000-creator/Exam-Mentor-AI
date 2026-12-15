@@ -7,7 +7,6 @@ import { useEffect, useState, type ReactNode } from "react";
 import {
   AlertTriangle,
   Bell,
-  BookOpen,
   CalendarCheck,
   ClipboardList,
   GraduationCap,
@@ -16,10 +15,10 @@ import {
   LogOut,
   Megaphone,
   PlayCircle,
-  RotateCcw,
   Shield,
   Sparkles,
   Target,
+  TrendingUp,
   UserRound,
   X,
   Zap,
@@ -32,38 +31,35 @@ import { tr, type Lang } from "@/lib/i18n";
 type Item = { href: string; label: string; icon: LucideIcon; hint?: string; tint: string };
 type Group = { title: string; items: Item[] };
 
-/** The one menu for the whole app: a dark sidebar on large screens, a bottom bar plus a sheet on phones. */
+/**
+ * The one menu for the whole app: a dark sidebar on large screens, a bottom bar plus a "More" sheet on phones.
+ * Kept short on purpose: students should find a mock, their results and their mistakes without thinking.
+ */
 function menu(isAdmin: boolean, lang: Lang): Group[] {
   const t = (en: string, hi: string) => tr(lang, en, hi);
   return [
-    { title: t("Home", "होम"), items: [{ href: "/dashboard", label: t("Dashboard", "डैशबोर्ड"), icon: House, tint: "bg-brand-500" }] },
-    { title: t("Updates", "अपडेट"), items: [{ href: "/news", label: t("Government updates", "सरकारी अपडेट"), icon: Megaphone, hint: t("Vacancy, admit card, result and notices", "भर्ती, एडमिट कार्ड, रिज़ल्ट और सूचनाएँ"), tint: "bg-sky-500" }] },
     {
-      title: t("Mock tests", "मॉक टेस्ट"),
+      title: t("Main", "मुख्य"),
       items: [
-        { href: "/mocks", label: t("Take a mock test", "मॉक टेस्ट दें"), icon: PlayCircle, hint: t("Full, subject-wise and topic-wise mocks", "पूरा, विषय-वार और टॉपिक-वार मॉक"), tint: "bg-accent-500" },
-        { href: "/results", label: t("My mock results", "मेरे मॉक रिज़ल्ट"), icon: ClipboardList, hint: t("Every test you took, with details", "आपके सभी टेस्ट, पूरी जानकारी के साथ"), tint: "bg-violet-500" },
+        { href: "/dashboard", label: t("Home", "होम"), icon: House, tint: "bg-brand-500" },
+        { href: "/mocks", label: t("Mocks", "मॉक टेस्ट"), icon: PlayCircle, hint: t("Full mock, topic practice, old mistakes", "पूरा मॉक, टॉपिक प्रैक्टिस, पुरानी गलतियाँ"), tint: "bg-accent-500" },
+        { href: "/results", label: t("Results", "रिज़ल्ट"), icon: ClipboardList, hint: t("Every test you took", "आपके सभी टेस्ट"), tint: "bg-violet-500" },
+        { href: "/news", label: t("Government updates", "सरकारी अपडेट"), icon: Megaphone, hint: t("Vacancy, admit card, result", "भर्ती, एडमिट कार्ड, रिज़ल्ट"), tint: "bg-sky-500" },
+        { href: "/plan", label: t("My plan", "मेरा प्लान"), icon: CalendarCheck, hint: t("Your own study plan", "आपका अपना पढ़ाई का प्लान"), tint: "bg-emerald-500" },
       ],
     },
     {
-      title: t("Study", "पढ़ाई"),
+      title: t("My progress", "मेरी प्रगति"),
       items: [
-        { href: "/plan", label: t("My study plan", "मेरा स्टडी प्लान"), icon: CalendarCheck, hint: t("What to study next and why", "आगे क्या पढ़ें और क्यों"), tint: "bg-emerald-500" },
-        { href: "/practice", label: t("Topic practice", "टॉपिक प्रैक्टिस"), icon: Target, hint: t("Practise one topic with answers shown", "एक टॉपिक का अभ्यास, उत्तर के साथ"), tint: "bg-pink-500" },
-        { href: "/syllabus", label: t("Subjects & syllabus", "विषय और सिलेबस"), icon: BookOpen, hint: t("All subjects and topics", "सभी विषय और टॉपिक"), tint: "bg-teal-500" },
-      ],
-    },
-    {
-      title: t("My mistakes", "मेरी गलतियाँ"),
-      items: [
+        { href: "/progress", label: t("My overall progress", "मेरी कुल प्रगति"), icon: TrendingUp, hint: t("Average marks, time and more", "औसत अंक, समय और बहुत कुछ"), tint: "bg-brand-700" },
+        { href: "/syllabus", label: t("Strong & weak areas", "मज़बूत और कमज़ोर हिस्से"), icon: Target, hint: t("Where you are strong or weak", "आप कहाँ मज़बूत हैं, कहाँ कमज़ोर"), tint: "bg-teal-500" },
         { href: "/errors", label: t("Error log", "गलतियों की सूची"), icon: AlertTriangle, hint: t("Why your answers went wrong", "आपके उत्तर क्यों गलत हुए"), tint: "bg-red-500" },
-        { href: "/review", label: t("Practise old mistakes", "पुरानी गलतियों का अभ्यास"), icon: RotateCcw, hint: t("Questions due for another try", "जिन प्रश्नों को फिर से करना है"), tint: "bg-amber-500" },
       ],
     },
     {
       title: t("Me", "मैं"),
       items: [
-        { href: "/exams", label: t("My exam", "मेरी परीक्षा"), icon: GraduationCap, hint: t("Change the exam you are preparing for", "जिस परीक्षा की तैयारी है, उसे बदलें"), tint: "bg-accent-600" },
+        { href: "/exams", label: t("My exam", "मेरी परीक्षा"), icon: GraduationCap, hint: t("Change your exam", "परीक्षा बदलें"), tint: "bg-accent-600" },
         { href: "/account", label: t("My account", "मेरा खाता"), icon: UserRound, tint: "bg-slate-500" },
         ...(isAdmin ? [{ href: "/admin", label: "Admin", icon: Shield, tint: "bg-night-700" }] : []),
       ],
@@ -134,8 +130,10 @@ function SideList({ groups, active }: { groups: Group[]; active?: string }) {
 }
 
 /** Colourful tiles inside the phone menu sheet, like the home screen of a phone. */
+const IN_BOTTOM_BAR = new Set(["/dashboard", "/mocks", "/results", "/progress"]);
+
 function SheetGrid({ groups, active, onPick }: { groups: Group[]; active?: string; onPick: () => void }) {
-  const items = groups.flatMap((g) => g.items);
+  const items = groups.flatMap((g) => g.items).filter((i) => !IN_BOTTOM_BAR.has(i.href));
   return (
     <ul className="grid grid-cols-3 gap-2.5">
       {items.map((it, i) => {
@@ -200,17 +198,26 @@ function Footer({ withBar, lang }: { withBar: boolean; lang: Lang }) {
   );
 }
 
-/** Phone bottom bar: four tabs and a raised "start a test" button in the middle, where the thumb is. */
+/**
+ * Phone bottom bar: Home, Mocks, Results, Progress and More. Government updates are not here: they have the
+ * bell at the top of every page and the pop-up bar on the dashboard.
+ */
 function BottomBar({ active, onMenu, menuOpen, lang }: { active?: string; onMenu: () => void; menuOpen: boolean; lang: Lang }) {
   const t = (en: string, hi: string) => tr(lang, en, hi);
-  const tab = (href: string, label: string, Icon: LucideIcon) => {
+  const tab = (href: string, label: string, Icon: LucideIcon, accent = false) => {
     const on = active === href;
     return (
       <Link href={href} aria-current={on ? "page" : undefined} className="flex flex-1 flex-col items-center justify-center gap-0.5 py-1.5 text-[11px] font-bold">
-        <span className={clsx("grid h-8 w-12 place-items-center rounded-full transition", on ? "bg-brand-100 text-brand-700" : "text-slate-500")}>
-          <Icon aria-hidden className="h-[22px] w-[22px]" strokeWidth={on ? 2.4 : 2} />
+        <span
+          className={clsx(
+            "grid h-8 w-12 place-items-center rounded-full transition",
+            accent ? "bg-gradient-to-br from-accent-400 to-accent-500 text-night-900 shadow-glow" : on ? "bg-brand-100 text-brand-700" : "text-slate-500",
+            accent && on && "ring-2 ring-accent-200",
+          )}
+        >
+          <Icon aria-hidden className="h-[22px] w-[22px]" strokeWidth={on || accent ? 2.4 : 2} />
         </span>
-        <span className={on ? "text-brand-700" : "text-slate-500"}>{label}</span>
+        <span className={on ? "text-brand-700" : accent ? "text-accent-600" : "text-slate-500"}>{label}</span>
       </Link>
     );
   };
@@ -219,20 +226,9 @@ function BottomBar({ active, onMenu, menuOpen, lang }: { active?: string; onMenu
       <div className="mx-auto max-w-md px-3 pb-[max(0.6rem,env(safe-area-inset-bottom))]">
         <div className="relative flex items-stretch rounded-[26px] border border-slate-200/80 bg-white/95 px-1 shadow-[0_10px_40px_-10px_rgba(13,19,48,0.35)] backdrop-blur">
           {tab("/dashboard", t("Home", "होम"), House)}
+          {tab("/mocks", t("Mocks", "मॉक"), PlayCircle, true)}
           {tab("/results", t("Results", "रिज़ल्ट"), ClipboardList)}
-          <div className="flex flex-1 justify-center">
-            <Link
-              href="/mocks"
-              aria-label={t("Start a test", "टेस्ट शुरू करें")}
-              className={clsx(
-                "-mt-5 grid h-16 w-16 place-items-center rounded-full border-4 border-[#f4f6fc] bg-gradient-to-br from-accent-400 to-accent-500 text-night-900 shadow-glow transition active:scale-95",
-                active === "/mocks" && "ring-4 ring-accent-100",
-              )}
-            >
-              <PlayCircle aria-hidden className="h-8 w-8" strokeWidth={2.2} />
-            </Link>
-          </div>
-          {tab("/news", t("Updates", "अपडेट"), Bell)}
+          {tab("/progress", t("Progress", "प्रगति"), TrendingUp)}
           <button
             type="button"
             onClick={onMenu}
@@ -241,7 +237,7 @@ function BottomBar({ active, onMenu, menuOpen, lang }: { active?: string; onMenu
             className="flex flex-1 flex-col items-center justify-center gap-0.5 py-1.5 text-[11px] font-bold text-slate-500"
           >
             <span className="grid h-8 w-12 place-items-center rounded-full"><LayoutGrid aria-hidden className="h-[22px] w-[22px]" /></span>
-            {t("Menu", "मेनू")}
+            {t("More", "और")}
           </button>
         </div>
       </div>
@@ -325,7 +321,8 @@ export function AppShell({ user, lang = "EN", children }: { user: { name: string
               </Link>
             </div>
           )}
-          {focus && (
+          {/* During a test there is no way out except Pause or Quit inside the test itself. */}
+          {focus && !pathname.startsWith("/attempt/") && (
             <div className="flex items-center gap-1.5">
               {/* The test and review screens have their own language switch inside the page. */}
               <Link href={home} className="btn-secondary px-3 py-2 text-xs">{t("Dashboard", "डैशबोर्ड")}</Link>
@@ -346,7 +343,7 @@ export function AppShell({ user, lang = "EN", children }: { user: { name: string
           >
             <div className="mx-auto mt-2.5 h-1.5 w-12 rounded-full bg-slate-300" aria-hidden />
             <div className="flex items-center justify-between gap-2 px-4 pb-2 pt-3">
-              <span className="text-lg font-extrabold text-slate-900">{t("Everything in one place", "सब कुछ एक जगह")}</span>
+              <span className="text-lg font-extrabold text-slate-900">{t("More", "और")}</span>
               <button type="button" onClick={() => setOpen(false)} className="inline-flex h-10 items-center gap-1.5 rounded-full bg-white px-3.5 text-sm font-semibold text-slate-600 shadow-sm">
                 <X aria-hidden className="h-4 w-4" /> {t("Close", "बंद करें")}
               </button>

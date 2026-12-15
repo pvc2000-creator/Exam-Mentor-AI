@@ -3,7 +3,7 @@
 import clsx from "clsx";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Flag } from "lucide-react";
+import { Flag, Pause, Play } from "lucide-react";
 
 export interface RunnerQuestion {
   mtqId: string;
@@ -36,6 +36,8 @@ interface Props {
   title: string;
   deadline: string;
   serverNow: string;
+  /** True when the student paused the test earlier: the clock stays stopped until they press Continue. */
+  paused?: boolean;
   feedbackMode: "IMMEDIATE" | "END_OF_SET";
   questions: RunnerQuestion[];
   defaultLanguage: "EN" | "HI";
@@ -68,7 +70,9 @@ export function ExamRunner(props: Props) {
   const [feedback, setFeedback] = useState<Record<string, Feedback>>({});
   const [error, setError] = useState<string | null>(null);
   const offset = useMemo(() => new Date(props.serverNow).getTime() - Date.now(), [props.serverNow]);
-  const deadline = new Date(props.deadline).getTime();
+  const [deadline, setDeadline] = useState(() => new Date(props.deadline).getTime());
+  const [paused, setPaused] = useState(!!props.paused);
+  const [pauseBusy, setPauseBusy] = useState(false);
   const [remaining, setRemaining] = useState(deadline - (Date.now() + offset));
   const enteredAt = useRef<number>(Date.now());
   const pending = useRef<Map<string, Record<string, unknown>>>(new Map());
@@ -237,21 +241,45 @@ export function ExamRunner(props: Props) {
     [commitTime, enqueue, flush, idx, props.attemptId, qs, router, storageKey],
   );
 
-  // Countdown and automatic submission.
+  // Pause stops the clock on the server too; Continue moves the deadline later by the paused time.
+  const setPause = async (pause: boolean) => {
+    setPauseBusy(true);
+    setError(null);
+    if (pause) {
+      const { total } = commitTime();
+      enqueue(qs[idx].mtqId, { timeSpentMs: total });
+      await flush();
+    }
+    const res = await fetch(`/api/attempts/${props.attemptId}/pause`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(pause ? {} : { resume: true }) }).catch(() => null);
+    setPauseBusy(false);
+    if (!res?.ok) {
+      if (res?.status === 409) return router.replace(`/results/${props.attemptId}/review`);
+      return setError(ui("Could not reach the server. Check your internet and try again.", "सर्वर तक नहीं पहुँच पाए। इंटरनेट जाँचें और फिर कोशिश करें।"));
+    }
+    const body = (await res.json()) as { deadline: string };
+    const d = new Date(body.deadline).getTime();
+    setDeadline(d);
+    setRemaining(d - (Date.now() + offset));
+    enteredAt.current = Date.now();
+    setPaused(pause);
+  };
+
+  // Countdown and automatic submission (stopped while paused).
   useEffect(() => {
+    if (paused) return;
     const t = setInterval(() => {
       const left = deadline - (Date.now() + offset);
       setRemaining(left);
       if (left <= 0) void submit(true);
     }, 500);
     return () => clearInterval(t);
-  }, [deadline, offset, submit]);
+  }, [deadline, offset, submit, paused]);
 
   // Keyboard shortcuts.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setShowNav(false);
-      if (confirming || showNav || reporting || ["INPUT", "TEXTAREA"].includes((e.target as HTMLElement)?.tagName)) return;
+      if (paused || confirming || showNav || reporting || ["INPUT", "TEXTAREA"].includes((e.target as HTMLElement)?.tagName)) return;
       const k = e.key.toUpperCase();
       const map: Record<string, number> = { "1": 0, "2": 1, "3": 2, "4": 3, A: 0, B: 1, C: 2, D: 3 };
       if (k in map && q.options[map[k]]) select(q.options[map[k]].key);
@@ -335,6 +363,15 @@ export function ExamRunner(props: Props) {
           <div className={clsx("shrink-0 rounded-lg px-2 py-1 font-mono text-base font-bold tabular-nums sm:px-3 sm:py-1.5 sm:text-lg", low ? "animate-pulse bg-red-500 text-white" : "bg-white/10 text-white")} aria-label={ui("Time remaining", "बचा समय")} role="timer">
             {fmtClock(remaining)}
           </div>
+          <button
+            type="button"
+            onClick={() => setPause(true)}
+            disabled={pauseBusy || submitting}
+            aria-label={ui("Pause the test", "टेस्ट रोकें")}
+            className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-white/10 text-white transition hover:bg-white/20 active:scale-95"
+          >
+            <Pause aria-hidden className="h-5 w-5" />
+          </button>
           <button className="btn-accent shrink-0 px-3 sm:px-4" type="button" onClick={() => setConfirming(true)} disabled={submitting}>
             {ui("Submit", "जमा करें")}
           </button>
@@ -469,6 +506,31 @@ export function ExamRunner(props: Props) {
             setTimeout(() => setToast(null), 3500);
           }}
         />
+      )}
+
+      {paused && (
+        <div className="fixed inset-0 z-[60] grid place-items-center bg-night-950/95 p-4 backdrop-blur" role="dialog" aria-modal="true" aria-labelledby="paused-title">
+          <div className="w-full max-w-sm text-center text-white">
+            <span aria-hidden className="mx-auto grid h-20 w-20 place-items-center rounded-full bg-white/10 ring-4 ring-accent-400/40">
+              <Pause className="h-9 w-9 text-accent-300" />
+            </span>
+            <h2 id="paused-title" className="mt-5 text-2xl font-extrabold">{ui("Test paused", "टेस्ट रुका हुआ है")}</h2>
+            <p className="mt-2 text-white/75">
+              {ui(
+                `The clock is stopped at ${fmtClock(remaining)}. Your answers are saved. You can close the app; this test opens again when you come back.`,
+                `घड़ी ${fmtClock(remaining)} पर रुकी है। आपके उत्तर सेव हैं। आप ऐप बंद कर सकते हैं; लौटने पर यही टेस्ट फिर खुलेगा।`,
+              )}
+            </p>
+            <p className="mt-1 text-sm text-white/60">{ui(`${answered} of ${qs.length} answered`, `${qs.length} में से ${answered} हल किए`)}</p>
+            {error && <p role="alert" className="mt-3 rounded-xl bg-red-500/20 p-2 text-sm text-red-100">{error}</p>}
+            <button type="button" className="btn-accent mt-6 w-full py-3.5 text-base" onClick={() => setPause(false)} disabled={pauseBusy} autoFocus>
+              <Play aria-hidden className="h-5 w-5" /> {pauseBusy ? ui("Starting…", "शुरू हो रहा है…") : ui("Continue test", "टेस्ट जारी रखें")}
+            </button>
+            <button type="button" className="mt-3 w-full rounded-2xl px-4 py-3 text-sm font-semibold text-white/70 underline-offset-4 hover:text-white hover:underline" onClick={() => submit(false)} disabled={submitting || pauseBusy}>
+              {submitting ? ui("Submitting…", "जमा हो रहा है…") : ui("Quit and see my result so far", "छोड़ें और अब तक का रिज़ल्ट देखें")}
+            </button>
+          </div>
+        </div>
       )}
 
       {toast && (

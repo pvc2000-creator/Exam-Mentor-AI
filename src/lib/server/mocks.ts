@@ -8,6 +8,7 @@ import { prisma } from "./db";
 import { HttpError } from "./http";
 import { getActiveConfig } from "./syllabus";
 import { recomputeProfile, loadEvents, taggedMistakes } from "./profile";
+import { pausedAt } from "./pause";
 import { allocateMock, type MockTypeT, type TopicProfile } from "../engine/allocation";
 import { selectQuestions, type CandidateQuestion, type Exposure } from "../engine/selection";
 import { DEFAULT_POLICY, type LearningPolicy } from "../engine/policy";
@@ -238,7 +239,7 @@ export async function saveAnswer(userId: string, attemptId: string, raw: unknown
   const input = saveAnswerSchema.parse(raw);
   const attempt = await loadOwnedAttempt(userId, attemptId);
   if (attempt.status !== "IN_PROGRESS") throw new HttpError(409, "This attempt has already been submitted.");
-  if (now.getTime() > attempt.deadlineAt.getTime() + GRACE_MS) {
+  if (!pausedAt(attempt.summary) && now.getTime() > attempt.deadlineAt.getTime() + GRACE_MS) {
     await submitAttempt(userId, attemptId, { auto: true, now });
     throw new HttpError(409, "Time is up. Your answers were submitted automatically.");
   }
@@ -288,7 +289,8 @@ export async function submitAttempt(userId: string, attemptId: string, opts: { a
   const attempt = await prisma.attempt.findFirst({ where: { id: attemptId, userId }, include: { mockTest: true } });
   if (!attempt) throw new HttpError(404, "Attempt not found.");
   if (attempt.status !== "IN_PROGRESS") return { attemptId, alreadySubmitted: true };
-  const pastDeadline = now.getTime() > attempt.deadlineAt.getTime();
+  // A paused test has not run out of time, even if the old deadline has passed.
+  const pastDeadline = !pausedAt(attempt.summary) && now.getTime() > attempt.deadlineAt.getTime();
   const claimed = await prisma.attempt.updateMany({
     where: { id: attemptId, userId, status: "IN_PROGRESS" },
     data: { status: opts.auto || pastDeadline ? "AUTO_SUBMITTED" : "SUBMITTED", submittedAt: pastDeadline ? attempt.deadlineAt : now },
@@ -339,7 +341,10 @@ export async function submitAttempt(userId: string, attemptId: string, opts: { a
   });
   const diagnosed = await prisma.$transaction(updates);
   const patterns = summariseErrorPatterns(diagnosed.filter((d) => d.errorCategory).map((d) => ({ category: d.errorCategory as ErrorCategoryT, confidence: d.errorConfidence ?? 0.3 })));
-  const timeSpentSec = Math.round(Math.min(submittedAt.getTime() - attempt.startedAt.getTime(), attempt.mockTest.durationSec * 1000) / 1000);
+  // Time used = full time minus time left. Paused time does not count (resuming moves the deadline later).
+  const durMs = attempt.mockTest.durationSec * 1000;
+  const endedAt = pausedAt(attempt.summary) ?? submittedAt;
+  const timeSpentSec = Math.round(Math.max(0, Math.min(durMs - (attempt.deadlineAt.getTime() - endedAt.getTime()), durMs, submittedAt.getTime() - attempt.startedAt.getTime())) / 1000);
   await prisma.attempt.update({
     where: { id: attemptId },
     data: {
@@ -359,7 +364,9 @@ export async function submitAttempt(userId: string, attemptId: string, opts: { a
 
 /** Auto-submits this user's attempts whose deadline (plus grace) has passed. Called lazily on page loads. */
 export async function expireOverdue(userId?: string, now = new Date()) {
-  const overdue = await prisma.attempt.findMany({ where: { status: "IN_PROGRESS", deadlineAt: { lt: new Date(now.getTime() - GRACE_MS) }, ...(userId ? { userId } : {}) }, select: { id: true, userId: true }, take: 50 });
+  const rows = await prisma.attempt.findMany({ where: { status: "IN_PROGRESS", deadlineAt: { lt: new Date(now.getTime() - GRACE_MS) }, ...(userId ? { userId } : {}) }, select: { id: true, userId: true, summary: true }, take: 50 });
+  // A paused test keeps its time: it is not overdue until the student resumes it.
+  const overdue = rows.filter((a) => !pausedAt(a.summary));
   for (const a of overdue) await submitAttempt(a.userId, a.id, { auto: true, now });
   return overdue.length;
 }

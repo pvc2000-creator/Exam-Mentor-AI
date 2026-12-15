@@ -32,7 +32,7 @@ export async function getDashboard(userId: string) {
     prisma.attempt.findFirst({ where: { userId, status: "IN_PROGRESS" }, include: { mockTest: { select: { title: true } } }, orderBy: { startedAt: "desc" } }),
     prisma.studentSkillState.findMany({ where: { userId, level: "TOPIC" } }),
     prisma.response.groupBy({ by: ["topicId"], where: { userId, scored: true }, _count: { _all: true, selectedOption: true }, _sum: { timeSpentMs: true } }),
-    prisma.recommendation.findMany({ where: { userId, status: "ACTIVE" }, orderBy: { priority: "desc" }, take: 4 }),
+    prisma.recommendation.findMany({ where: { userId, status: "ACTIVE", kind: { not: "MY_PLAN" } }, orderBy: { priority: "desc" }, take: 4 }),
     prisma.response.findMany({ where: { userId, scored: true, isCorrect: false }, orderBy: { answeredAt: "desc" }, take: 5, select: { id: true, topicId: true, errorCategory: true, errorIsTentative: true, attemptId: true, question: { select: { stem: true } } } }),
     prisma.masteryMilestone.findMany({ where: { userId }, orderBy: { createdAt: "desc" }, take: 5 }),
   ]);
@@ -58,7 +58,7 @@ export async function getDashboard(userId: string) {
   const named = states.map((s) => ({ ...s, name: catalog.topicName.get(s.nodeId) ?? s.nodeId }));
   return {
     catalog,
-    attempts: attempts.map((a) => ({ id: a.id, title: a.mockTest.title, type: a.mockTest.type, submittedAt: a.submittedAt, score: a.score, maxScore: a.maxScore, pct: a.maxScore ? (a.score ?? 0) / a.maxScore : 0, correct: a.correctCount, incorrect: a.incorrectCount, unanswered: a.unansweredCount, status: a.status })),
+    attempts: attempts.map((a) => ({ id: a.id, title: a.mockTest.title, type: a.mockTest.type, submittedAt: a.submittedAt, score: a.score, maxScore: a.maxScore, pct: a.maxScore ? (a.score ?? 0) / a.maxScore : 0, correct: a.correctCount, incorrect: a.incorrectCount, unanswered: a.unansweredCount, status: a.status, timeSpentSec: a.timeSpentSec })),
     inProgress,
     totals: { questions: totalQ, answered, correct, accuracy: answered ? correct / answered : null, avgTimeMs: answered ? timeSum / totalQ : null },
     subjects: catalog.subjects.map((s) => ({ id: s.id, name: s.name, ...(subjects.get(s.id) ?? { attempted: 0, correct: 0, total: 0 }) })),

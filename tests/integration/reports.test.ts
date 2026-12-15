@@ -45,7 +45,7 @@ describe("reporting a question", () => {
     expect((await prisma.question.findUniqueOrThrow({ where: { id: qid } })).verificationStatus).toBe("PROVISIONAL");
     signInAs(first.token);
     const r = await json(await reportRoute(req("POST", { mockTestQuestionId: first.mtq.id, reason: "WRONG_ANSWER" }), params(first.attempt.id)));
-    expect(r.body.held).toBe(true);
+    expect(r.body?.held).toBe(true);
     expect((await prisma.question.findUniqueOrThrow({ where: { id: qid } })).verificationStatus).toBe("PENDING_REVIEW");
     // Leave the shared test bank as it was for the other test files.
     await prisma.question.update({ where: { id: qid }, data: { verificationStatus: before.verificationStatus, reviewNotes: before.reviewNotes } });

@@ -5,7 +5,7 @@
  */
 import { RESULT_SECTIONS } from "../../src/components/ResultParts";
 import { expect, test } from "@playwright/test";
-import { answerAttempt, db, latestMock, register, shot, topicStates } from "./helpers";
+import { answerAttempt, db, latestMock, register, shot, startPersonalised, topicStates } from "./helpers";
 
 const ARITH = (t: string) => t.startsWith("ar-");
 const GK = (t: string) => t.startsWith("gk-");
@@ -38,20 +38,23 @@ test("student A: baseline, results, profile and a personalised mock that targets
   expect(new Set(responses.map((r) => r.timeSpentMs)).size).toBeGreaterThan(3);
   expect(responses.filter((r) => r.timeSpentMs >= 1400).length).toBeGreaterThan(0);
   await shot(page, "04-results");
+  await expect(page.locator("main").getByRole("link", { name: /^Error log/ })).toBeVisible();
+  await expect(page.locator("main").getByRole("link", { name: /^What to do next/ })).toBeVisible();
 
   // 6. The learning profile changed.
   const { user, rows } = await topicStates(emailA);
   expect(rows.length).toBeGreaterThan(10);
   await page.goto("/dashboard");
-  await expect(page.getByRole("heading", { name: "What to do next" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "What do you want to do?" })).toBeVisible();
+  // The starting test is offered only once.
+  await page.goto("/mocks");
+  await expect(page.getByText("Starting test (one time)")).toHaveCount(0);
   await shot(page, "05-dashboard-after-baseline");
   await page.goto("/syllabus");
   await shot(page, "06-syllabus");
 
   // 7–8. The next personalised mock leans on the topics A missed.
-  await page.goto("/dashboard");
-  await page.getByRole("button", { name: "Next personalised mock" }).click();
-  await page.waitForURL(/\/attempt\//);
+  await startPersonalised(page);
   const missed = new Set(base.plan.filter((p) => p.pick !== p.correct).map((p) => p.topicId));
   const m1 = await latestMock(user.id);
   const onMissed = m1.questions.filter((q) => missed.has(q.topicIdSnapshot)).length / m1.questions.length;
@@ -73,13 +76,11 @@ test("student A: improving performance shifts the allocation away from arithmeti
   await page.getByRole("button", { name: /sign in/i }).click();
   await page.waitForURL(/\/dashboard/);
   for (let round = 0; round < 2; round++) {
-    await page.getByRole("button", { name: "Next personalised mock" }).click();
+    await startPersonalised(page);
     await answerAttempt(page, () => ({ pick: "correct" }));
-    await page.goto("/dashboard");
   }
   const { user } = await topicStates(emailA);
-  await page.getByRole("button", { name: "Next personalised mock" }).click();
-  await page.waitForURL(/\/attempt\//);
+  await startPersonalised(page);
   const latest = await latestMock(user.id);
   const arith = latest.questions.filter((q) => ARITH(q.topicIdSnapshot)).length / latest.questions.length;
   // 10. Allocation changes with the profile.
@@ -87,16 +88,16 @@ test("student A: improving performance shifts the allocation away from arithmeti
   await answerAttempt(page, () => ({ pick: "correct" }));
   await page.goto(`/results/${(await db.attempt.findFirstOrThrow({ where: { userId: user.id }, orderBy: { startedAt: "desc" } })).id}`);
   await shot(page, "08-results-improved");
-  // The result page shows marks, accuracy and percentile, then the error log, to-do list and topics, and ends
-  // with the two next-step choices. Detail pages open from links, each with a way back.
+  // The result page shows marks, accuracy and percentile, then strong and weak areas. With no mistakes there is
+  // nothing to fix, so it points to the overall progress page instead. Detail pages open from links, each with a way back.
   await expect(page.getByText("Accuracy").first()).toBeVisible();
   await expect(page.getByText("Percentile").first()).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Why you lost marks" })).toBeVisible();
-  await expect(page.getByRole("button", { name: "Start personalised mock" })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Prepare first" })).toBeVisible();
+  await expect(page.getByText("Your strong areas")).toBeVisible();
+  await expect(page.getByText("No mistakes in this test. Excellent!")).toBeVisible();
+  await expect(page.getByRole("link", { name: "See my overall progress" })).toBeVisible();
   const resultUrl = page.url();
   for (const s of RESULT_SECTIONS) {
-    const link = page.locator(`main a[href$="/${s.slug}"]`).first();
+    const link = page.locator(`main a[href="${new URL(resultUrl).pathname}/${s.slug}"]`).first();
     if (await link.count()) await link.click();
     else await page.goto(`${resultUrl}/${s.slug}`);
     await expect(page.getByRole("heading", { level: 1, name: new RegExp(s.title.replace(/[?]/g, "\\?")) })).toBeVisible();
@@ -119,9 +120,7 @@ test("student B: independent profile, and no access to student A's data", async 
   await register(page, "Synthetic Student B", emailB);
   await page.getByRole("button", { name: "Take the starting test" }).click();
   await answerAttempt(page, ({ topicId }) => ({ pick: GK(topicId) ? "wrong" : "correct" }));
-  await page.goto("/dashboard");
-  await page.getByRole("button", { name: "Next personalised mock" }).click();
-  await page.waitForURL(/\/attempt\//);
+  await startPersonalised(page);
   const { user: b } = await topicStates(emailB);
   const mB = await latestMock(b.id);
   expect(mB.questions.filter((q) => GK(q.topicIdSnapshot)).length / mB.questions.length).toBeGreaterThan(0.4);

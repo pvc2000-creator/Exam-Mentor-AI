@@ -3,6 +3,7 @@
  * Derived tables (StudentSkillState, MasterySnapshot, MasteryMilestone, Recommendation) can always be
  * rebuilt from Response rows, which are never deleted when a topic is mastered.
  */
+import { MY_PLAN } from "./my-plan";
 import type { MasteryState, Prisma } from "@prisma/client";
 import { prisma } from "./db";
 import { computeSkillState, type ResponseEvent, type SkillMetrics } from "../engine/mastery";
@@ -189,7 +190,7 @@ export async function refreshRecommendations(userId: string, now = new Date(), a
   });
   const recs = buildRecommendations(recTopics, { totalAttempts, now, incorrectToRetry: open.length, studentErrors: countByType(tagged), taggedMistakesOpen: open.filter((m) => m.studentErrorType).length });
   await prisma.$transaction([
-    prisma.recommendation.updateMany({ where: { userId, status: "ACTIVE" }, data: { status: "SUPERSEDED" } }),
+    prisma.recommendation.updateMany({ where: { userId, status: "ACTIVE", kind: { not: MY_PLAN } }, data: { status: "SUPERSEDED" } }),
     prisma.recommendation.createMany({ data: recs.map((r) => ({ userId, kind: r.kind, nodeId: r.nodeId, title: r.title, titleHi: r.titleHi, reason: r.reason, reasonHi: r.reasonHi, priority: r.priority, attemptId: attemptId ?? null, createdAt: now })) }),
   ]);
   return recs;
