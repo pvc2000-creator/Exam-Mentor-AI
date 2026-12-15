@@ -631,6 +631,7 @@ model QuestionReport {
 
 // A student's review of the app itself: how happy they are (1-5), whether they would tell a friend, and a comment.
 // One review per student; sending again updates it. recommend: YES | MAYBE | NO
+// comment = what they liked; improve = what they did not like / want better. seenAt = when an admin first saw it (null = new).
 model AppReview {
   id        String   @id @default(cuid())
   userId    String   @unique
@@ -638,8 +639,11 @@ model AppReview {
   rating    Int
   recommend String?
   comment   String?
+  improve   String?
+  seenAt    DateTime?
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
   @@index([createdAt])
+  @@index([seenAt])
 }

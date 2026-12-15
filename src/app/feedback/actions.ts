@@ -18,11 +18,12 @@ export async function sendReviewAction(_: ReviewState, form: FormData): Promise<
     rating: form.get("rating") ?? undefined,
     recommend: form.get("recommend") || undefined,
     comment: form.get("comment") ?? undefined,
+    improve: form.get("improve") ?? undefined,
   });
   if (!parsed.success) {
     const field = parsed.error.issues[0]?.path[0];
     if (field === "rating") return { error: t("Please tap a face to say how happy you are.", "कृपया एक चेहरा चुनें कि आप कितने खुश हैं।") };
-    if (field === "comment") return { error: t("Your message is too long. Please keep it under 1000 letters.", "आपका संदेश बहुत लंबा है। 1000 अक्षरों से कम रखें।") };
+    if (field === "comment" || field === "improve") return { error: t("Your message is too long. Please keep it under 1000 letters.", "आपका संदेश बहुत लंबा है। 1000 अक्षरों से कम रखें।") };
     return { error: t("Something went wrong. Please try again.", "कुछ गलत हुआ। फिर से कोशिश करें।") };
   }
   await saveAppReview(user.id, parsed.data);

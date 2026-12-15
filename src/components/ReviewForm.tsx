@@ -7,7 +7,7 @@ import { sendReviewAction, type ReviewState } from "@/app/feedback/actions";
 import { tr, type Lang } from "@/lib/i18n";
 import { FACES } from "@/lib/review-faces";
 
-type Saved = { rating: number; recommend: string | null; comment: string | null } | null;
+type Saved = { rating: number; recommend: string | null; comment: string | null; improve: string | null } | null;
 
 export function ReviewForm({ lang = "EN", saved }: { lang?: Lang; saved: Saved }) {
   const t = (en: string, hi: string) => tr(lang, en, hi);
@@ -64,10 +64,14 @@ export function ReviewForm({ lang = "EN", saved }: { lang?: Lang; saved: Saved }
         </div>
       </fieldset>
 
+      <p className="-mb-3 text-sm text-slate-600">{t("Questions 3 and 4 are optional. You can write in Hindi or English.", "प्रश्न 3 और 4 ज़रूरी नहीं हैं। हिन्दी या अंग्रेज़ी में लिख सकते हैं।")}</p>
       <div>
-        <label htmlFor="review-comment" className="mb-1 block font-semibold">{t("3. Tell us more (optional)", "3. हमें और बताइए (ज़रूरी नहीं)")}</label>
-        <p className="mb-2 text-sm text-slate-600">{t("What do you like? What should we make better? You can write in Hindi or English.", "आपको क्या अच्छा लगा? हमें क्या बेहतर करना चाहिए? हिन्दी या अंग्रेज़ी में लिख सकते हैं।")}</p>
-        <textarea id="review-comment" name="comment" rows={4} maxLength={1000} defaultValue={saved?.comment ?? ""} className="input" />
+        <label htmlFor="review-comment" className="mb-2 block font-semibold">{t("3. What did you like? 👍", "3. आपको क्या अच्छा लगा? 👍")}</label>
+        <textarea id="review-comment" name="comment" rows={3} maxLength={1000} defaultValue={saved?.comment ?? ""} className="input" />
+      </div>
+      <div>
+        <label htmlFor="review-improve" className="mb-2 block font-semibold">{t("4. What did you not like? What should we make better? 👎", "4. आपको क्या अच्छा नहीं लगा? हमें क्या बेहतर करना चाहिए? 👎")}</label>
+        <textarea id="review-improve" name="improve" rows={3} maxLength={1000} defaultValue={saved?.improve ?? ""} className="input" />
       </div>
 
       {state?.error && <p role="alert" className="text-sm text-red-600">{state.error}</p>}

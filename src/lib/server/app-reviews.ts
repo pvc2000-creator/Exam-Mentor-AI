@@ -7,26 +7,40 @@ export const RECOMMEND = ["YES", "MAYBE", "NO"] as const;
 export type Recommend = (typeof RECOMMEND)[number];
 export const COMMENT_MAX = 1000;
 
-export const reviewSchema = z.object({
-  rating: z.coerce.number().int().min(1).max(5),
-  recommend: z.enum(RECOMMEND).optional(),
-  comment: z
+const text = () =>
+  z
     .string()
     .trim()
     .max(COMMENT_MAX)
     .optional()
-    .transform((s) => (s ? s : undefined)),
+    .transform((s) => (s ? s : undefined));
+
+export const reviewSchema = z.object({
+  rating: z.coerce.number().int().min(1).max(5),
+  recommend: z.enum(RECOMMEND).optional(),
+  comment: text(),
+  improve: text(),
 });
 export type ReviewInput = z.infer<typeof reviewSchema>;
 
-/** One review per student: sending again replaces the old one. */
+/** One review per student: sending again replaces the old one and marks it new again for the admin. */
 export async function saveAppReview(userId: string, input: ReviewInput) {
-  const data = { rating: input.rating, recommend: input.recommend ?? null, comment: input.comment ?? null };
+  const data = { rating: input.rating, recommend: input.recommend ?? null, comment: input.comment ?? null, improve: input.improve ?? null, seenAt: null };
   return prisma.appReview.upsert({ where: { userId }, create: { userId, ...data }, update: data });
 }
 
 export function getAppReview(userId: string) {
   return prisma.appReview.findUnique({ where: { userId } });
+}
+
+/** Reviews (new or changed) that no admin has opened yet. */
+export function newReviewCount() {
+  return prisma.appReview.count({ where: { seenAt: null } });
+}
+
+/** The admin has opened the reviews page: everything on it is no longer new. */
+export function markReviewsSeen(ids: string[]) {
+  return prisma.appReview.updateMany({ where: { id: { in: ids }, seenAt: null }, data: { seenAt: new Date() } });
 }
 
 /** Totals for the admin page: how many reviews, the average, and how many gave each rating. */

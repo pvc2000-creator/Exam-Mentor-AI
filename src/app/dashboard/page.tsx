@@ -31,6 +31,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
     prisma.attempt.count({ where: { userId: user.id, status: { not: "IN_PROGRESS" }, mockTest: { type: "DIAGNOSTIC" } } }),
     prisma.appReview.findUnique({ where: { userId: user.id }, select: { id: true } }),
   ]);
+  const newReviews = user.role === "ADMIN" ? await prisma.appReview.count({ where: { seenAt: null } }) : 0;
   const t = (en: string, hi: string) => tr(lang, en, hi);
   const { welcome } = await searchParams;
   const fresh = d.attempts.length === 0;
@@ -193,6 +194,15 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
           })}
         </ul>
       </section>
+
+      {/* For the admin: new student reviews waiting to be read. */}
+      {newReviews > 0 && (
+        <Link href="/admin/reviews" className="flex items-center gap-3 rounded-3xl border border-pink-200 bg-pink-50 p-4 font-extrabold text-pink-800 transition hover:shadow-soft">
+          <span aria-hidden className="text-2xl">🔔</span>
+          <span className="flex-1">{newReviews} new student {newReviews === 1 ? "review" : "reviews"}</span>
+          <ArrowRight aria-hidden className="h-5 w-5" />
+        </Link>
+      )}
 
       {/* After the first test, ask once for a review until the student has sent one. */}
       {!fresh && !appReview && (

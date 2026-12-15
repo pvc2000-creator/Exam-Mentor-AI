@@ -20,7 +20,7 @@ export default async function FeedbackPage() {
         subtitle={t("Tell us honestly how ExamMentor is working for you. It takes less than a minute.", "सच-सच बताइए कि ExamMentor आपके लिए कैसा है। इसमें एक मिनट से भी कम लगेगा।")}
       />
       <Card>
-        <ReviewForm lang={lang} saved={saved ? { rating: saved.rating, recommend: saved.recommend, comment: saved.comment } : null} />
+        <ReviewForm lang={lang} saved={saved ? { rating: saved.rating, recommend: saved.recommend, comment: saved.comment, improve: saved.improve } : null} />
       </Card>
     </div>
   );
