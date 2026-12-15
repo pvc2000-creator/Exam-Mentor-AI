@@ -23,12 +23,13 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const exam = examByCode(user.targetExam);
   if (!exam?.open) redirect("/exams");
   const d = await getDashboard(user.id);
-  const [pendingReview, news, mistakes, lang, startingDone] = await Promise.all([
+  const [pendingReview, news, mistakes, lang, startingDone, appReview] = await Promise.all([
     prisma.attempt.findFirst({ where: { userId: user.id, status: { not: "IN_PROGRESS" }, reviewCompletedAt: null }, orderBy: { submittedAt: "desc" }, select: { id: true, mockTest: { select: { title: true, type: true } } } }),
     latestNews(10),
     errorLog(user.id),
     getLang(),
     prisma.attempt.count({ where: { userId: user.id, status: { not: "IN_PROGRESS" }, mockTest: { type: "DIAGNOSTIC" } } }),
+    prisma.appReview.findUnique({ where: { userId: user.id }, select: { id: true } }),
   ]);
   const t = (en: string, hi: string) => tr(lang, en, hi);
   const { welcome } = await searchParams;
@@ -192,6 +193,18 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
           })}
         </ul>
       </section>
+
+      {/* After the first test, ask once for a review until the student has sent one. */}
+      {!fresh && !appReview && (
+        <Link href="/feedback" className="flex items-center gap-3 rounded-3xl border border-pink-200 bg-pink-50 p-4 transition hover:shadow-soft active:scale-[0.98]">
+          <span aria-hidden className="text-3xl">⭐</span>
+          <span className="min-w-0 flex-1">
+            <span className="block font-extrabold text-slate-900">{t("How is ExamMentor for you?", "ExamMentor आपके लिए कैसा है?")}</span>
+            <span className="block text-sm text-slate-600">{t("Give your review in less than a minute.", "एक मिनट से कम में अपना रिव्यू दें।")}</span>
+          </span>
+          <ArrowRight aria-hidden className="h-5 w-5 shrink-0 text-pink-600" />
+        </Link>
+      )}
 
       {/* Government updates: a bar at the bottom that pops up the full list. */}
       <UpdatesDrawer items={railNews} lang={lang} />

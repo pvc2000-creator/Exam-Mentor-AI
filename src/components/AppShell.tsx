@@ -13,6 +13,7 @@ import {
   House,
   LayoutGrid,
   LogOut,
+  MessageSquareHeart,
   Megaphone,
   PlayCircle,
   Shield,
@@ -60,6 +61,7 @@ function menu(isAdmin: boolean, lang: Lang): Group[] {
       title: t("Me", "मैं"),
       items: [
         { href: "/exams", label: t("My exam", "मेरी परीक्षा"), icon: GraduationCap, hint: t("Change your exam", "परीक्षा बदलें"), tint: "bg-accent-600" },
+        { href: "/feedback", label: t("Give your review", "अपना रिव्यू दें"), icon: MessageSquareHeart, hint: t("Tell us how the app is for you", "बताइए ऐप आपके लिए कैसा है"), tint: "bg-pink-500" },
         { href: "/account", label: t("My account", "मेरा खाता"), icon: UserRound, tint: "bg-slate-500" },
         ...(isAdmin ? [{ href: "/admin", label: "Admin", icon: Shield, tint: "bg-night-700" }] : []),
       ],
