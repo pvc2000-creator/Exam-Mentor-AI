@@ -130,7 +130,7 @@ function SideList({ groups, active }: { groups: Group[]; active?: string }) {
 }
 
 /** Colourful tiles inside the phone menu sheet, like the home screen of a phone. */
-const IN_BOTTOM_BAR = new Set(["/dashboard", "/mocks", "/results", "/news"]);
+const IN_BOTTOM_BAR = new Set(["/dashboard", "/mocks", "/results", "/progress"]);
 
 function SheetGrid({ groups, active, onPick }: { groups: Group[]; active?: string; onPick: () => void }) {
   const items = groups.flatMap((g) => g.items).filter((i) => !IN_BOTTOM_BAR.has(i.href));
@@ -198,7 +198,10 @@ function Footer({ withBar, lang }: { withBar: boolean; lang: Lang }) {
   );
 }
 
-/** Phone bottom bar: Home, Mocks, Results, Updates and More, in that order. Mocks stands out in saffron. */
+/**
+ * Phone bottom bar: Home, Mocks, Results, Progress and More. Government updates are not here: they have the
+ * bell at the top of every page and the pop-up bar on the dashboard.
+ */
 function BottomBar({ active, onMenu, menuOpen, lang }: { active?: string; onMenu: () => void; menuOpen: boolean; lang: Lang }) {
   const t = (en: string, hi: string) => tr(lang, en, hi);
   const tab = (href: string, label: string, Icon: LucideIcon, accent = false) => {
@@ -225,7 +228,7 @@ function BottomBar({ active, onMenu, menuOpen, lang }: { active?: string; onMenu
           {tab("/dashboard", t("Home", "होम"), House)}
           {tab("/mocks", t("Mocks", "मॉक"), PlayCircle, true)}
           {tab("/results", t("Results", "रिज़ल्ट"), ClipboardList)}
-          {tab("/news", t("Updates", "अपडेट"), Bell)}
+          {tab("/progress", t("Progress", "प्रगति"), TrendingUp)}
           <button
             type="button"
             onClick={onMenu}

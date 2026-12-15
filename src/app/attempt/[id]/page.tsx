@@ -25,6 +25,10 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
   });
   if (!attempt) notFound();
   if (attempt.status !== "IN_PROGRESS") redirect(`/results/${attempt.id}`);
+  // While paused, show the time that was left when the student paused (the deadline as if resumed right now).
+  const since = pausedAt(attempt.summary);
+  const now = new Date();
+  const shownDeadline = since ? new Date(attempt.deadlineAt.getTime() + (now.getTime() - since.getTime())) : attempt.deadlineAt;
   const respByMtq = new Map(attempt.responses.map((r) => [r.mockTestQuestionId, r]));
   // Never send correct answers or explanations to the browser during a test.
   const questions: RunnerQuestion[] = attempt.mockTest.questions.map((mq) => {
@@ -53,9 +57,9 @@ export default async function AttemptPage({ params }: { params: Promise<{ id: st
     <ExamRunner
       attemptId={attempt.id}
       title={testTitle(attempt.mockTest, lang)}
-      deadline={attempt.deadlineAt.toISOString()}
-      paused={!!pausedAt(attempt.summary)}
-      serverNow={new Date().toISOString()}
+      deadline={shownDeadline.toISOString()}
+      paused={!!since}
+      serverNow={now.toISOString()}
       feedbackMode={attempt.mockTest.feedbackMode}
       questions={questions}
       defaultLanguage={lang}

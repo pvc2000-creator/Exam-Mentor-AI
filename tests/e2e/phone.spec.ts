@@ -21,9 +21,12 @@ test("a student can use the app and take a whole test on a phone", async ({ page
   // The menu is one button; the links open in a panel and close after a tap.
   await expect(page.locator("#menu-panel")).toHaveCount(0);
   await page.getByRole("button", { name: "More" }).click();
-  await page.locator("#menu-panel").getByRole("link", { name: /My overall progress/ }).click();
-  await page.waitForURL(/\/progress/);
+  await page.locator("#menu-panel").getByRole("link", { name: /Government updates/ }).click();
+  await page.waitForURL(/\/news/);
   await expect(page.locator("#menu-panel")).toHaveCount(0);
+  // The bottom bar: Home, Mocks, Results, Progress, More.
+  await page.getByRole("navigation", { name: "Quick links" }).getByRole("link", { name: "Progress", exact: true }).click();
+  await page.waitForURL(/\/progress/);
   await page.getByRole("link", { name: "Mocks", exact: true }).click();
   await page.waitForURL(/\/mocks/);
   await noSideScroll(page);
@@ -50,6 +53,7 @@ test("a student can use the app and take a whole test on a phone", async ({ page
   await page.goto("/results");
   await page.waitForURL(new RegExp(`/attempt/${attemptId}`));
   await expect(page.getByRole("dialog", { name: "Test paused" })).toBeVisible();
+  await expect(page.getByRole("dialog", { name: "Test paused" })).not.toContainText("stopped at 0:00");
   await page.getByRole("button", { name: "Continue test" }).click();
   await expect(page.getByRole("dialog", { name: "Test paused" })).toBeHidden();
 
