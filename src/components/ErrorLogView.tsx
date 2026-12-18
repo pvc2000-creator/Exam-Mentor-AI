@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { errorLog } from "@/lib/server/review";
+import { errorLog, isAutoTagged } from "@/lib/server/review";
 import { topicCatalog } from "@/lib/server/queries";
 import { Card, Empty } from "@/components/ui";
 import { STUDENT_ERROR_INFO, STUDENT_ERROR_TYPES, countByType, type StudentErrorTypeT } from "@/lib/engine/student-errors";
@@ -11,7 +11,7 @@ export async function ErrorLogView({ userId, linkResults = true, lang = "EN" }: 
   const label = (k: StudentErrorTypeT) => (lang === "HI" ? STUDENT_ERROR_INFO[k].labelHi : STUDENT_ERROR_INFO[k].label);
   const [rows, cat] = await Promise.all([errorLog(userId), topicCatalog()]);
   if (!rows.length)
-    return <Empty title={t("No mistakes marked yet", "अभी कोई गलती दर्ज नहीं")}>{t("After each test you mark why every wrong answer went wrong. They are collected here.", "हर टेस्ट के बाद आप बताते हैं कि हर गलत उत्तर क्यों गलत हुआ। वे सब यहाँ जमा होते हैं।")}</Empty>;
+    return <Empty title={t("No mistakes marked yet", "अभी कोई गलती दर्ज नहीं")}>{t("After each test, tag why a wrong answer went wrong (or let the app guess). They are collected here.", "हर टेस्ट के बाद गलत उत्तर का कारण चुनें (या ऐप को अनुमान लगाने दें)। वे सब यहाँ जमा होते हैं।")}</Empty>;
   const totals = countByType(rows);
   const types = STUDENT_ERROR_TYPES.filter((t) => totals[t] > 0).sort((a, b) => totals[b] - totals[a]);
   const bySubject = new Map<string, Record<StudentErrorTypeT, number>>();
@@ -75,6 +75,7 @@ export async function ErrorLogView({ userId, linkResults = true, lang = "EN" }: 
               <p className="line-clamp-2">{pick(lang, r.question.stem, r.question.stemHi)}</p>
               <p className="mt-0.5 text-xs text-slate-500">
                 <span className="font-medium text-red-700">{label(r.studentErrorType as StudentErrorTypeT)}</span>
+                {isAutoTagged(r.errorEvidence) && <span className="ml-1 rounded bg-violet-100 px-1 text-[10px] font-semibold text-violet-700">{t("AI guess", "AI अनुमान")}</span>}
                 {" · "}{cat.topicLabel(r.topicId, lang)}{" · "}{dateText(lang, r.studentTaggedAt, { day: "numeric", month: "short" })}
                 {r.studentErrorNote ? ` · "${r.studentErrorNote}"` : ""}
                 {linkResults && <> · <Link className="underline" href={`/results/${r.attemptId}`}>{t("test", "टेस्ट")}</Link></>}

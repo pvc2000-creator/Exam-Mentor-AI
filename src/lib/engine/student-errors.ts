@@ -58,6 +58,44 @@ export const STUDENT_ERROR_ADVICE: Record<StudentErrorTypeT, { en: string; hi: s
 /** Error types that point to a gap in knowledge (re-test with a different question on the same skill). */
 export const KNOWLEDGE_TYPES: ReadonlySet<StudentErrorTypeT> = new Set(["CONCEPT", "UNDERSTANDING", "FORGOT", "GUESSED", "CONFUSED"]);
 
+/**
+ * Error types that mean the idea itself is not clear yet (the student did not know the method, or did not
+ * understand what the question asked). These mistakes are recorded and the next mock brings back
+ * CONCEPT_EXTRA more questions of the same kind, until the student gets one right.
+ */
+export const CONCEPT_TYPES: ReadonlySet<StudentErrorTypeT> = new Set(["CONCEPT", "UNDERSTANDING"]);
+export const CONCEPT_EXTRA = 3;
+
+/**
+ * The app's own guess of why a wrong answer went wrong, used when the student does not pick a reason.
+ * It starts from the automatic diagnosis made on submit (classifyError: the chosen wrong option, time
+ * taken, self-rated confidence, answer changes, past results) and turns it into one of the student's
+ * error types.
+ */
+export function predictErrorType(input: { category: ErrorCategoryT | null | undefined; isNumerical: boolean; previouslyCorrect?: boolean }): StudentErrorTypeT {
+  switch (input.category) {
+    case "CONCEPTUAL":
+      return "CONCEPT";
+    case "RULE_MISAPPLICATION":
+      return "UNDERSTANDING";
+    case "CALCULATION":
+      return "CALCULATION";
+    case "MISREAD":
+      return "READING";
+    case "RUSHED":
+      return "RUSHED";
+    case "GUESSING":
+      return "GUESSED";
+    case "KNOWLEDGE_GAP":
+      return input.previouslyCorrect ? "FORGOT" : input.isNumerical ? "CONCEPT" : "FORGOT";
+    case "TIME_MANAGEMENT":
+      // Spent a long time and still got it wrong: most often the method was not clear.
+      return "CONCEPT";
+    default:
+      return input.isNumerical ? "CONCEPT" : "FORGOT";
+  }
+}
+
 export function countByType(rows: Array<{ studentErrorType: string | null }>) {
   const out = Object.fromEntries(STUDENT_ERROR_TYPES.map((t) => [t, 0])) as Record<StudentErrorTypeT, number>;
   for (const r of rows) if (r.studentErrorType && r.studentErrorType in out) out[r.studentErrorType as StudentErrorTypeT]++;
@@ -68,6 +106,7 @@ export interface MistakeRow {
   questionId: string;
   skillKey: string;
   topicId: string;
+  subtopicId?: string | null;
   studentErrorType: StudentErrorTypeT;
   lastSeenAt: Date;
 }
@@ -76,6 +115,7 @@ export interface RetestCandidate {
   id: string;
   skillKey: string;
   topicId: string;
+  subtopicId?: string | null;
 }
 
 export interface RetestPick {
@@ -92,13 +132,15 @@ const DAY = 86_400_000;
  * mistakes (see openMistakes in profile.ts: a mistake closes once that question, or another question on
  * the same skill, is answered correctly later).
  *
- * - Knowledge-type mistakes (concept, understanding, forgot, guessed, confused) are re-tested with a
+ * - Concept / understanding mistakes (CONCEPT_TYPES) bring back up to CONCEPT_EXTRA new questions of the
+ *   same kind: same skill first, then the same sub-topic, then the same topic.
+ * - Other knowledge-type mistakes (forgot, guessed, confused) are re-tested with a
  *   different question on the same skill, so the student cannot pass from memory of the answer. With no
  *   such question left, the same question comes back once `minGapDays` have passed.
  * - Slip-type mistakes (reading, rushed, calculation) bring back the same question once `minGapDays` have
  *   passed (the student knew the method, so the same question is a fair check). Before that, a different
  *   question on the same skill is used, so the slip is still practised in this mock.
- * Most recent mistakes first; at most one pick per skill.
+ * Most recent mistakes first; one mistake per skill.
  */
 export function pickMistakeRetests(input: {
   mistakes: MistakeRow[];
@@ -107,22 +149,58 @@ export function pickMistakeRetests(input: {
   max: number;
   now: Date;
   minGapDays?: number;
+  /** Only these error types are re-tested (other mock types bring back concept mistakes only). */
+  onlyTypes?: ReadonlySet<StudentErrorTypeT>;
+  /** Questions of the same kind to add for each concept / understanding mistake (default CONCEPT_EXTRA). */
+  conceptExtra?: number;
 }): RetestPick[] {
   const gap = (input.minGapDays ?? 2) * DAY;
+  const extra = input.conceptExtra ?? CONCEPT_EXTRA;
   const poolIds = new Set(input.pool.map((q) => q.id));
-  const bySkill = new Map<string, RetestCandidate[]>();
-  for (const q of input.pool) (bySkill.get(q.skillKey) ?? bySkill.set(q.skillKey, []).get(q.skillKey)!).push(q);
+  const group = (key: (q: RetestCandidate) => string | null | undefined) => {
+    const m = new Map<string, RetestCandidate[]>();
+    for (const q of input.pool) {
+      const k = key(q);
+      if (k) (m.get(k) ?? m.set(k, []).get(k)!).push(q);
+    }
+    return m;
+  };
+  const bySkill = group((q) => q.skillKey);
+  const bySubtopic = group((q) => q.subtopicId);
+  const byTopic = group((q) => q.topicId);
   const picks: RetestPick[] = [];
   const usedSkills = new Set<string>();
   const usedIds = new Set<string>();
-  const ordered = [...input.mistakes].sort((a, b) => b.lastSeenAt.getTime() - a.lastSeenAt.getTime());
+  const fresh = (q: RetestCandidate, m: MistakeRow) => q.id !== m.questionId && !input.seenIds.has(q.id) && !usedIds.has(q.id);
+  const ordered = [...input.mistakes].filter((m) => !input.onlyTypes || input.onlyTypes.has(m.studentErrorType)).sort((a, b) => b.lastSeenAt.getTime() - a.lastSeenAt.getTime());
   for (const m of ordered) {
     if (picks.length >= input.max) break;
     if (usedSkills.has(m.skillKey)) continue;
     const label = STUDENT_ERROR_INFO[m.studentErrorType].label.toLowerCase();
     const when = m.lastSeenAt.toISOString().slice(0, 10);
-    const sibling = () => (bySkill.get(m.skillKey) ?? []).find((q) => q.id !== m.questionId && !input.seenIds.has(q.id) && !usedIds.has(q.id));
     const same = () => poolIds.has(m.questionId) && !usedIds.has(m.questionId) && input.now.getTime() - m.lastSeenAt.getTime() >= gap;
+
+    if (CONCEPT_TYPES.has(m.studentErrorType)) {
+      // The idea is not clear yet: bring back several questions of the same kind (same skill first, then
+      // the same sub-topic, then the same topic), so the student practises it until it sticks.
+      const want = Math.max(1, Math.min(extra, input.max - picks.length));
+      const kind: RetestCandidate[] = [];
+      for (const list of [bySkill.get(m.skillKey), m.subtopicId ? bySubtopic.get(m.subtopicId) : undefined, byTopic.get(m.topicId)]) {
+        for (const q of list ?? []) if (kind.length < want && fresh(q, m) && !kind.includes(q)) kind.push(q);
+      }
+      for (const q of kind) {
+        picks.push({ questionId: q.id, topicId: q.topicId, previouslySeen: false, reason: `Extra practice: a question of the same kind as the one you got wrong on ${when} (marked "${label}").` });
+        usedIds.add(q.id);
+      }
+      if (!kind.length && same()) {
+        picks.push({ questionId: m.questionId, topicId: m.topicId, previouslySeen: true, reason: `Mistake re-test: the question you got wrong on ${when} (marked "${label}"). Get it right this time.` });
+        usedIds.add(m.questionId);
+      }
+      if (kind.length || usedIds.has(m.questionId)) usedSkills.add(m.skillKey);
+      continue;
+    }
+
+    const sibling = () => (bySkill.get(m.skillKey) ?? []).find((q) => fresh(q, m));
     const knowledge = KNOWLEDGE_TYPES.has(m.studentErrorType);
     const order: Array<"sibling" | "same"> = knowledge ? ["sibling", "same"] : ["same", "sibling"];
     for (const way of order) {
@@ -140,7 +218,7 @@ export function pickMistakeRetests(input: {
       break;
     }
   }
-  return picks;
+  return picks.slice(0, input.max);
 }
 
 /** Score-band advice after a mock. Bands are study guidance, not official cut-offs. */
