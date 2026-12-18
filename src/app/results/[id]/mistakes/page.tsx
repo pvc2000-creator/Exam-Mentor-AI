@@ -26,7 +26,7 @@ export default async function Mistakes({ params }: { params: Promise<{ id: strin
       {d.mistakeOrder.length > 1 && (
         <Card
           title={t("Your mistakes", "आपकी गलतियाँ")}
-          subtitle={t("This comes from what you chose when you checked each wrong answer. Biggest problem first.", "यह उन कारणों से बना है जो आपने हर गलत उत्तर की जाँच करते समय चुने। सबसे बड़ी समस्या पहले।")}
+          subtitle={t("This comes from the reasons you tagged (or the app guessed) for each wrong answer. Biggest problem first.", "यह हर गलत उत्तर के लिए आपके चुने (या ऐप के अनुमान वाले) कारणों से बना है। सबसे बड़ी समस्या पहले।")}
         >
           <ul className="space-y-1.5">
             {d.mistakeOrder.map((k) => (

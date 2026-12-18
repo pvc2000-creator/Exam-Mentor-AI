@@ -359,7 +359,6 @@ export function ExamRunner(props: Props) {
               · <span aria-live="polite">{saveState === "saving" ? ui("Saving…", "सेव हो रहा है…") : saveState === "retrying" ? ui("No internet, retrying…", "इंटरनेट नहीं, फिर कोशिश…") : saveState === "saved" ? ui("Saved", "सेव हुआ") : ""}</span>
             </p>
           </div>
-          <div className="hidden sm:block">{langToggle}</div>
           <div className={clsx("shrink-0 rounded-lg px-2 py-1 font-mono text-base font-bold tabular-nums sm:px-3 sm:py-1.5 sm:text-lg", low ? "animate-pulse bg-red-500 text-white" : "bg-white/10 text-white")} aria-label={ui("Time remaining", "बचा समय")} role="timer">
             {fmtClock(remaining)}
           </div>
@@ -391,8 +390,8 @@ export function ExamRunner(props: Props) {
               <span className="hidden sm:inline">{q.subject}</span>
               <span>·</span>
               <span>{q.topic}</span>
-              <span className={clsx("rounded-full px-2 py-0.5 sm:ml-auto", q.sourceTone === "amber" ? "bg-amber-100 text-amber-800" : "bg-slate-100 text-slate-600")}>{q.sourceLabel}</span>
-              <span className="ml-auto sm:hidden">{langToggle}</span>
+              <span className={clsx("rounded-full px-2 py-0.5", q.sourceTone === "amber" ? "bg-amber-100 text-amber-800" : "bg-slate-100 text-slate-600")}>{q.sourceLabel}</span>
+              <span className="ml-auto" data-testid="question-language">{langToggle}</span>
               <button
                 type="button"
                 onClick={() => setReporting(true)}

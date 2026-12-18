@@ -127,6 +127,7 @@ export interface OpenMistake {
   questionId: string;
   skillKey: string;
   topicId: string;
+  subtopicId: string | null;
   studentErrorType: StudentErrorTypeT | null;
   at: Date;
 }
@@ -138,14 +139,14 @@ export interface OpenMistake {
  */
 export async function openMistakes(userId: string, opts: { topicId?: string | null } = {}): Promise<OpenMistake[]> {
   const topic = opts.topicId ?? null;
-  const rows = await prisma.$queryRaw<Array<{ id: string; questionId: string; skillKey: string; topicId: string; studentErrorType: string | null; at: Date }>>`
+  const rows = await prisma.$queryRaw<Array<{ id: string; questionId: string; skillKey: string; topicId: string; subtopicId: string | null; studentErrorType: string | null; at: Date }>>`
     WITH latest AS (
-      SELECT DISTINCT ON ("questionId") id, "questionId", "skillKey", "topicId", "studentErrorType"::text AS "studentErrorType", "isCorrect",
+      SELECT DISTINCT ON ("questionId") id, "questionId", "skillKey", "topicId", "subtopicId", "studentErrorType"::text AS "studentErrorType", "isCorrect",
              COALESCE("answeredAt", "createdAt") AS at
       FROM "Response" WHERE "userId" = ${userId} AND scored = true AND "selectedOption" IS NOT NULL
       ORDER BY "questionId", "answeredAt" DESC NULLS LAST, "createdAt" DESC
     )
-    SELECT l.id, l."questionId", l."skillKey", l."topicId", l."studentErrorType", l.at FROM latest l
+    SELECT l.id, l."questionId", l."skillKey", l."topicId", l."subtopicId", l."studentErrorType", l.at FROM latest l
     WHERE l."isCorrect" = false
       AND (${topic}::text IS NULL OR l."topicId" = ${topic}::text)
       AND NOT EXISTS (
@@ -154,7 +155,7 @@ export async function openMistakes(userId: string, opts: { topicId?: string | nu
           AND COALESCE(r."answeredAt", r."createdAt") > l.at
       )
     ORDER BY l.at DESC`;
-  return rows.map((r) => ({ responseId: r.id, questionId: r.questionId, skillKey: r.skillKey, topicId: r.topicId, studentErrorType: (r.studentErrorType as StudentErrorTypeT | null) ?? null, at: r.at }));
+  return rows.map((r) => ({ responseId: r.id, questionId: r.questionId, skillKey: r.skillKey, topicId: r.topicId, subtopicId: r.subtopicId, studentErrorType: (r.studentErrorType as StudentErrorTypeT | null) ?? null, at: r.at }));
 }
 
 /** How many open mistakes are waiting (see openMistakes). */
@@ -166,7 +167,7 @@ export async function incorrectToRetry(userId: string) {
 export async function taggedMistakes(userId: string): Promise<MistakeRow[]> {
   return (await openMistakes(userId))
     .filter((r) => r.studentErrorType)
-    .map((r) => ({ questionId: r.questionId, skillKey: r.skillKey, topicId: r.topicId, studentErrorType: r.studentErrorType!, lastSeenAt: r.at }));
+    .map((r) => ({ questionId: r.questionId, skillKey: r.skillKey, topicId: r.topicId, subtopicId: r.subtopicId, studentErrorType: r.studentErrorType!, lastSeenAt: r.at }));
 }
 
 export async function refreshRecommendations(userId: string, now = new Date(), attemptId?: string) {

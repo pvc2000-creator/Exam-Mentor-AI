@@ -32,19 +32,21 @@ export type Decide = (q: { topicId: string; correct: string; position: number })
 
 /** Answers an open attempt through the exam UI, using the database only to know the right option. */
 /**
- * Walks the post-mock review: every wrong answer must be tagged before "Next" works; the last step
- * unlocks the result. Picks `errorType` (a button label) for each wrong answer.
+ * Walks the post-mock review: on each wrong answer, opens the one-line "Error log" button next to the
+ * question number and tags `errorType` (a list item label). Tagging is optional, but the test tags every
+ * wrong answer so the student's own reasons drive the result. The last step opens the result.
  */
 export async function completeReview(page: Page, errorType = "Didn't know how to solve it", opts: { shotAtWrong?: string } = {}) {
   await page.waitForURL(/\/results\/[^/]+\/review/, { timeout: 60_000 });
   let shotTaken = false;
   for (let guard = 0; guard < 250; guard++) {
-    const mustTag = page.getByText("(required)");
+    const logBtn = page.getByTestId("error-log-button");
     const finish = page.getByRole("button", { name: "See my result" });
-    if (await mustTag.isVisible()) {
+    if ((await logBtn.isVisible()) && /Error log/.test((await logBtn.textContent()) ?? "")) {
+      await logBtn.click();
       if (opts.shotAtWrong && !shotTaken) { await shot(page, opts.shotAtWrong); shotTaken = true; }
-      await page.getByRole("button", { name: new RegExp(`^${errorType}`) }).click();
-      await expect(mustTag).toBeHidden();
+      await page.getByRole("option").filter({ hasText: new RegExp(`^${errorType.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`) }).getByRole("button").click();
+      await expect(page.getByText(/^✓ Saved/)).toBeVisible();
     }
     if (await finish.isVisible()) {
       await finish.click();

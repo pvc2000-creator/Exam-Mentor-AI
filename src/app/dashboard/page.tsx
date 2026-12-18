@@ -152,7 +152,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
       {pendingReview && (
         <Link href={`/results/${pendingReview.id}/review`} className="card-link flex items-center gap-3 border-red-200 bg-gradient-to-r from-red-50 to-white">
           <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-red-500 text-white"><AlertTriangle className="h-6 w-6" /></span>
-          <span className="min-w-0 flex-1"><span className="block font-bold">{t("Mark your mistakes:", "अपनी गलतियों के कारण चुनें:")} {testTitle(pendingReview.mockTest, lang)}</span><span className="muted block">{t("Your result opens after you mark why each wrong answer went wrong.", "हर गलत उत्तर का कारण चुनने के बाद आपका रिज़ल्ट खुलेगा।")}</span></span>
+          <span className="min-w-0 flex-1"><span className="block font-bold">{t("Check your answers:", "अपने उत्तर जाँचें:")} {testTitle(pendingReview.mockTest, lang)}</span><span className="muted block">{t("See the right answers, tag your mistakes, then open your result.", "सही उत्तर देखें, गलतियों का कारण चुनें, फिर रिज़ल्ट खोलें।")}</span></span>
           <span className="btn-primary shrink-0">{t("Continue", "आगे बढ़ें")}</span>
         </Link>
       )}
