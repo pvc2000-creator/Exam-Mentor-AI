@@ -4,6 +4,9 @@ import { ArrowLeft, ArrowRight, BookOpenCheck, Lightbulb, PieChart, SearchCheck,
 import { testTitle } from "@/lib/labels";
 import { CountUp, Ring } from "@/components/Motion";
 import { loadResult, PERCENTILE_MIN_STUDENTS } from "@/lib/server/result-data";
+import { attemptWins, topPatterns } from "@/lib/server/coach";
+import { NewBadges, PatternCard, WinsList } from "@/components/CoachParts";
+import { topicCatalog } from "@/lib/server/queries";
 import { scoreVerdict } from "@/lib/result-words";
 import { getLang } from "@/lib/server/lang";
 import { dateText, tr, type Lang } from "@/lib/i18n";
@@ -20,6 +23,8 @@ export default async function Results({ params }: { params: Promise<{ id: string
   const lang = await getLang();
   const t = (en: string, hi: string) => tr(lang, en, hi);
   const { attempt } = d;
+  const [wins, pats, cat] = await Promise.all([attemptWins(attempt.userId, attempt.id), topPatterns(attempt.userId, 1), topicCatalog()]);
+  const top = pats.patterns[0];
   const verdict = scoreVerdict(d.percentage, lang);
   const right = attempt.correctCount ?? 0;
   const wrong = attempt.incorrectCount ?? 0;
@@ -46,6 +51,8 @@ export default async function Results({ params }: { params: Promise<{ id: string
           {attempt.status === "AUTO_SUBMITTED" && t(" · Time finished, so the test was submitted for you", " · समय खत्म हो गया, इसलिए टेस्ट अपने-आप जमा हो गया")}
         </p>
       </div>
+
+      <NewBadges badges={wins.newBadges} lang={lang} />
 
       {/* 1. Marks, accuracy, percentile */}
       <section className="hero animate-rise" aria-label={t("Your score", "आपके अंक")}>
@@ -80,10 +87,13 @@ export default async function Results({ params }: { params: Promise<{ id: string
               ? t(`${diff} more marks than your last test like this. Well done!`, `पिछले ऐसे टेस्ट से ${diff} अंक ज़्यादा। शाबाश!`)
               : diff === 0
                 ? t("Same marks as your last test like this.", "पिछले ऐसे टेस्ट जितने ही अंक।")
-                : t(`${-diff} fewer marks than your last test like this. Look at your mistakes below.`, `पिछले ऐसे टेस्ट से ${-diff} अंक कम। नीचे अपनी गलतियाँ देखें।`)}
+                : t(`${-diff} marks below your last test like this. Every topper has days like this. Let's win them back below.`, `पिछले ऐसे टेस्ट से ${-diff} अंक कम। हर टॉपर के ऐसे दिन आते हैं। चलिए नीचे इन्हें वापस पाएँ।`)}
           </p>
         )}
       </section>
+
+      {/* Praise first: what went right in this test */}
+      <WinsList wins={wins.wins} lang={lang} />
 
       {/* 2. Strong areas, then weak areas, in short */}
       <section aria-label={t("Strong and weak areas", "मज़बूत और कमज़ोर हिस्से")} className="grid gap-3 sm:grid-cols-2">
@@ -107,6 +117,16 @@ export default async function Results({ params }: { params: Promise<{ id: string
           <BigLink href={`/results/${id}/mistakes`} tone="red" icon={<SearchCheck className="h-6 w-6" />} title={t("Error log", "गलतियों की सूची")} line={t(`Why you lost marks in this test (${wrong + blanks})`, `इस टेस्ट में अंक क्यों कटे (${wrong + blanks})`)} />
           <BigLink href={`/results/${id}/next`} tone="brand" icon={<Lightbulb className="h-6 w-6" />} title={t("What to do next", "आगे क्या करें")} line={t("Simple steps to get these marks back", "ये अंक वापस पाने के आसान कदम")} />
         </nav>
+      )}
+
+      {top && (
+        <section aria-label={t("Your #1 pattern", "आपका #1 पैटर्न")} className="space-y-2">
+          <div className="flex items-end justify-between gap-2">
+            <h2 className="h2">{t(`Your #1 pattern from the last ${pats.tests} tests`, `पिछले ${pats.tests} टेस्ट से आपका #1 पैटर्न`)}</h2>
+            <Link href="/patterns" className="link shrink-0 text-sm">{t("See the 3-step fix", "3 कदम का हल देखें")} <ArrowRight aria-hidden className="h-4 w-4" /></Link>
+          </div>
+          <PatternCard p={top} rank={1} topicName={cat.topicLabel(top.topicId, lang)} lang={lang} compact />
+        </section>
       )}
 
       {/* 4. Everything else, one tap away */}

@@ -1,8 +1,9 @@
 /**
- * Post-mock review. After submitting, the student steps through every question and can tag each wrong
- * answer with a reason from the one-line "Error log" button. Tagging is optional: when the student opens
- * the result, every wrong answer left without a reason gets the app's own guess (predictErrorType, saved
- * with errorEvidence.autoTagged = true). Tags feed error patterns, the next mocks and recommendations.
+ * Post-mock review. After submitting, the student steps through every question. On a wrong answer, once
+ * they have read the explanation and tap Next, a "What happened here?" sheet asks for the reason with
+ * five one-tap choices; saving it opens the next question. The reason always comes from the student
+ * (Aqua, 2026-12-19): the app never fills in its own guess. The result opens once every wrong answer has
+ * a reason. Tags feed error patterns, the next mocks and recommendations.
  * All functions are scoped to the authenticated userId.
  */
 import { z } from "zod";
@@ -11,12 +12,14 @@ import { prisma } from "./db";
 import { HttpError } from "./http";
 import { refreshRecommendations } from "./profile";
 import { summariseErrorPatterns, type ErrorCategoryT } from "../engine/errors";
-import { STUDENT_ERROR_INFO, STUDENT_ERROR_TYPES, predictErrorType, type StudentErrorTypeT } from "../engine/student-errors";
+import { STUDENT_ERROR_INFO, STUDENT_ERROR_TYPES, type StudentErrorTypeT } from "../engine/student-errors";
 
 export const tagSchema = z.object({
   responseId: z.string().min(1).max(64),
   errorType: z.enum(STUDENT_ERROR_TYPES),
   note: z.string().trim().max(300).optional(),
+  /** Milliseconds the student spent on this question in the review before answering the sheet. */
+  reviewMs: z.number().int().min(0).max(3_600_000).optional(),
 });
 
 /** True when the attempt is finished but its result is still locked behind the review. */
@@ -51,6 +54,7 @@ export async function tagError(userId: string, attemptId: string, raw: unknown, 
       studentErrorType: type,
       studentErrorNote: input.note || null,
       studentTaggedAt: now,
+      ...(input.reviewMs !== undefined ? { reviewTimeMs: input.reviewMs } : {}),
       errorCategory: STUDENT_ERROR_INFO[type].category,
       errorConfidence: 0.8,
       errorIsTentative: false,
@@ -62,13 +66,6 @@ export async function tagError(userId: string, attemptId: string, raw: unknown, 
   return { ok: true };
 }
 
-/** The app's guess for a wrong answer: the one saved on submit, else worked out from the diagnosis. */
-export function guessedType(r: { errorCategory: string | null; errorEvidence: unknown; isNumerical: boolean }): StudentErrorTypeT {
-  const saved = (r.errorEvidence as { predictedType?: string } | null)?.predictedType;
-  if (saved && (STUDENT_ERROR_TYPES as readonly string[]).includes(saved)) return saved as StudentErrorTypeT;
-  return predictErrorType({ category: r.errorCategory as ErrorCategoryT | null, isNumerical: r.isNumerical });
-}
-
 /** True when the reason on this response is the app's guess, not the student's own pick. */
 export function isAutoTagged(errorEvidence: unknown) {
   return !!(errorEvidence as { autoTagged?: boolean } | null)?.autoTagged;
@@ -77,27 +74,12 @@ export function isAutoTagged(errorEvidence: unknown) {
 export async function completeReview(userId: string, attemptId: string, now = new Date()) {
   const attempt = await ownedFinishedAttempt(userId, attemptId);
   if (attempt.reviewCompletedAt) return { ok: true, alreadyCompleted: true };
+  const untagged = await prisma.response.count({ where: { attemptId, userId, isCorrect: false, studentErrorType: null } });
+  if (untagged > 0) throw new HttpError(409, `Tell us what happened on ${untagged} more ${untagged === 1 ? "question" : "questions"} first.`);
   const claimed = await prisma.attempt.updateMany({ where: { id: attemptId, userId, reviewCompletedAt: null }, data: { reviewCompletedAt: now } });
   if (claimed.count === 0) return { ok: true, alreadyCompleted: true };
-  // Wrong answers the student did not tag get the app's own guess, so every mistake still counts.
-  const untagged = await prisma.response.findMany({
-    where: { attemptId, userId, isCorrect: false, studentErrorType: null },
-    select: { id: true, errorCategory: true, errorEvidence: true, question: { select: { isNumerical: true } } },
-  });
-  if (untagged.length) {
-    await prisma.$transaction(
-      untagged.map((r) => {
-        const type = guessedType({ errorCategory: r.errorCategory, errorEvidence: r.errorEvidence, isNumerical: r.question.isNumerical });
-        const evidence = { ...((r.errorEvidence ?? {}) as Record<string, unknown>), predictedType: type, autoTagged: true };
-        return prisma.response.update({
-          where: { id: r.id },
-          data: { studentErrorType: type, studentTaggedAt: now, errorCategory: r.errorCategory ?? STUDENT_ERROR_INFO[type].category, errorEvidence: evidence as Prisma.InputJsonValue },
-        });
-      }),
-    );
-  }
   await rebuildAfterTags(userId, attemptId, (attempt.summary ?? {}) as Record<string, unknown>, now);
-  return { ok: true, alreadyCompleted: false, guessed: untagged.length };
+  return { ok: true, alreadyCompleted: false };
 }
 
 /** Rebuilds this attempt's error patterns from the student's tags, then refreshes the to-do list. */

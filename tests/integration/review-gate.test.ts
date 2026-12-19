@@ -27,33 +27,27 @@ async function submitted(wrong: number, now = new Date()) {
 }
 
 describe("post-mock review gate", () => {
-  it("tagging is optional: untagged wrong answers get the app's guess when the result opens", async () => {
+  it("the reason always comes from the student: the result stays locked until every wrong answer has one", async () => {
     const { token, attempt, wrongResponses } = await submitted(3);
     expect(wrongResponses).toHaveLength(3);
-    // Every wrong answer has a guess saved on submit.
-    for (const r of wrongResponses) expect((r.errorEvidence as Record<string, unknown>).predictedType).toBeTruthy();
     signInAs(token);
-    expect((await tagRoute(req("POST", { responseId: wrongResponses[2].id, errorType: "READING", note: "misread NOT" }), params(attempt.id))).status).toBe(200);
+    expect((await tagRoute(req("POST", { responseId: wrongResponses[2].id, errorType: "READING", note: "misread NOT", reviewMs: 42_000 }), params(attempt.id))).status).toBe(200);
+    // Two mistakes still have no reason: no guessing, the result stays locked.
+    const locked = await json(await completeRoute(req("POST"), params(attempt.id)));
+    expect(locked.status).toBe(409);
+    expect((await prisma.attempt.findUniqueOrThrow({ where: { id: attempt.id } })).reviewCompletedAt).toBeNull();
+    const untouched = await prisma.response.findUniqueOrThrow({ where: { id: wrongResponses[0].id } });
+    expect(untouched.studentErrorType).toBeNull();
+    const tagged = await prisma.response.findUniqueOrThrow({ where: { id: wrongResponses[2].id } });
+    expect(tagged).toMatchObject({ studentErrorType: "READING", studentErrorNote: "misread NOT", errorCategory: "MISREAD", errorIsTentative: false, reviewTimeMs: 42_000 });
+    expect((tagged.errorEvidence as Record<string, unknown>).systemCategory).toBeDefined();
+    for (const r of wrongResponses.slice(0, 2)) expect((await tagRoute(req("POST", { responseId: r.id, errorType: "CONCEPT" }), params(attempt.id))).status).toBe(200);
     const done = await json(await completeRoute(req("POST"), params(attempt.id)));
     expect(done.status).toBe(200);
-    expect(done.body?.guessed).toBe(2);
-    const a = await prisma.attempt.findUniqueOrThrow({ where: { id: attempt.id } });
-    expect(a.reviewCompletedAt).not.toBeNull();
-    const tagged = await prisma.response.findUniqueOrThrow({ where: { id: wrongResponses[2].id } });
-    expect(tagged).toMatchObject({ studentErrorType: "READING", studentErrorNote: "misread NOT", errorCategory: "MISREAD", errorIsTentative: false });
-    expect((tagged.errorEvidence as Record<string, unknown>).systemCategory).toBeDefined();
-    expect((tagged.errorEvidence as Record<string, unknown>).autoTagged).toBeUndefined();
-    for (const r of wrongResponses.slice(0, 2)) {
-      const g = await prisma.response.findUniqueOrThrow({ where: { id: r.id } });
-      const ev = g.errorEvidence as Record<string, unknown>;
-      expect(g.studentErrorType).toBe(ev.predictedType);
-      expect(ev.autoTagged).toBe(true);
-    }
-    // The student can still change a guessed reason later; it then counts as their own.
+    expect((await prisma.attempt.findUniqueOrThrow({ where: { id: attempt.id } })).reviewCompletedAt).not.toBeNull();
+    // The student can still change a reason later.
     expect((await tagRoute(req("POST", { responseId: wrongResponses[0].id, errorType: "CALCULATION" }), params(attempt.id))).status).toBe(200);
-    const changed = await prisma.response.findUniqueOrThrow({ where: { id: wrongResponses[0].id } });
-    expect(changed.studentErrorType).toBe("CALCULATION");
-    expect((changed.errorEvidence as Record<string, unknown>).autoTagged).toBeUndefined();
+    expect((await prisma.response.findUniqueOrThrow({ where: { id: wrongResponses[0].id } })).studentErrorType).toBe("CALCULATION");
     // Completing twice is harmless.
     expect((await completeRoute(req("POST"), params(attempt.id))).status).toBe(200);
   });

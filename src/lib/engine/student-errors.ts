@@ -19,6 +19,42 @@ export const STUDENT_ERROR_INFO: Record<StudentErrorTypeT, { label: string; labe
   GUESSED: { label: "Guessed the answer", labelHi: "अंदाज़े से उत्तर दिया", hint: "I didn't know, so I guessed.", hintHi: "उत्तर नहीं पता था, इसलिए अंदाज़ा लगाया।", category: "GUESSING" },
 };
 
+/**
+ * The five big one-tap answers on the "What happened here?" sheet (Aqua, 2026-12-19). Each maps to one of
+ * the stored error types; "Rushed or calculation slip" is saved as CALCULATION on maths-style questions
+ * and as RUSHED otherwise, so the rest of the engine keeps its finer types.
+ */
+export const REVIEW_CHOICES = [
+  { id: "DIDNT_KNOW", emoji: "📘", label: "I didn't know it", labelHi: "मुझे यह नहीं आता था", hint: "The concept or fact was new to me", hintHi: "यह कॉन्सेप्ट या तथ्य मेरे लिए नया था" },
+  { id: "MISREAD", emoji: "👀", label: "I misread the question", labelHi: "प्रश्न गलत पढ़ लिया", hint: "Missed a word like NOT, ONLY or EXCEPT, or a number", hintHi: "\"नहीं\", \"केवल\", \"को छोड़कर\" जैसा शब्द या कोई संख्या छूट गई" },
+  { id: "TWO_OPTIONS", emoji: "⚖️", label: "Stuck between two options", labelHi: "दो विकल्पों में उलझ गया", hint: "I was close but picked the wrong one", hintHi: "करीब था, पर गलत वाला चुन लिया" },
+  { id: "SLIP", emoji: "⚡", label: "Rushed or calculation slip", labelHi: "जल्दबाज़ी या हिसाब में चूक", hint: "I knew it but went too fast", hintHi: "आता था, पर बहुत जल्दी कर दिया" },
+  { id: "GUESSED", emoji: "🎲", label: "I guessed", labelHi: "अंदाज़ा लगाया", hint: "No idea, so I took a chance", hintHi: "पता नहीं था, इसलिए अंदाज़ा लगाया" },
+] as const;
+export type ReviewChoiceId = (typeof REVIEW_CHOICES)[number]["id"];
+
+export function choiceToType(id: ReviewChoiceId, isNumerical: boolean): StudentErrorTypeT {
+  switch (id) {
+    case "DIDNT_KNOW": return "CONCEPT";
+    case "MISREAD": return "READING";
+    case "TWO_OPTIONS": return "CONFUSED";
+    case "SLIP": return isNumerical ? "CALCULATION" : "RUSHED";
+    case "GUESSED": return "GUESSED";
+  }
+}
+
+/** Which big button shows as chosen for a stored type (older tags used eight finer types). */
+export function typeToChoice(t: StudentErrorTypeT | null): ReviewChoiceId | null {
+  switch (t) {
+    case "CONCEPT": case "UNDERSTANDING": case "FORGOT": return "DIDNT_KNOW";
+    case "READING": return "MISREAD";
+    case "CONFUSED": return "TWO_OPTIONS";
+    case "RUSHED": case "CALCULATION": return "SLIP";
+    case "GUESSED": return "GUESSED";
+    default: return null;
+  }
+}
+
 /** Short advice per error type, used in the to-do list once the type keeps coming back. */
 export const STUDENT_ERROR_ADVICE: Record<StudentErrorTypeT, { en: string; hi: string }> = {
   CONCEPT: {

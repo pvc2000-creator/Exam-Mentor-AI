@@ -300,7 +300,7 @@ export async function revealFeedback(userId: string, attemptId: string, mockTest
 /**
  * Submit (manual or automatic). Idempotent: concurrent or repeated submissions resolve to the same result.
  */
-export async function submitAttempt(userId: string, attemptId: string, opts: { auto?: boolean; now?: Date; policy?: LearningPolicy } = {}) {
+export async function submitAttempt(userId: string, attemptId: string, opts: { auto?: boolean; now?: Date; policy?: LearningPolicy; selfCheck?: boolean } = {}) {
   const now = opts.now ?? new Date();
   const attempt = await prisma.attempt.findFirst({ where: { id: attemptId, userId }, include: { mockTest: true } });
   if (!attempt) throw new HttpError(404, "Attempt not found.");
@@ -369,11 +369,11 @@ export async function submitAttempt(userId: string, attemptId: string, opts: { a
     where: { id: attemptId },
     data: {
       score: result.score, maxScore: result.maxScore, correctCount: result.correct, incorrectCount: result.incorrect, unansweredCount: result.unanswered, timeSpentSec,
-      summary: { percentage: result.percentage, bySubject: result.bySubject, byTopic: result.byTopic, errorPatterns: patterns, profileUpdated: false } as unknown as Prisma.InputJsonValue,
+      summary: { percentage: result.percentage, bySubject: result.bySubject, byTopic: result.byTopic, errorPatterns: patterns, profileUpdated: false, selfCheck: !!opts.selfCheck } as unknown as Prisma.InputJsonValue,
     },
   });
   await recomputeProfile(userId, { topicIds, attemptId, now: submittedAt, policy: opts.policy });
-  await prisma.attempt.update({ where: { id: attemptId }, data: { summary: { percentage: result.percentage, bySubject: result.bySubject, byTopic: result.byTopic, errorPatterns: patterns, profileUpdated: true } as unknown as Prisma.InputJsonValue } });
+  await prisma.attempt.update({ where: { id: attemptId }, data: { summary: { percentage: result.percentage, bySubject: result.bySubject, byTopic: result.byTopic, errorPatterns: patterns, profileUpdated: true, selfCheck: !!opts.selfCheck } as unknown as Prisma.InputJsonValue } });
   // Feed observed difficulty back into the bank (calibration signal for admins; never changes answers).
   await prisma.$executeRaw`
     UPDATE "Question" q SET "observedAttempts" = s.n, "observedPValue" = s.p

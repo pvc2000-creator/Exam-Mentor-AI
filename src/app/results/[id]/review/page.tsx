@@ -7,7 +7,7 @@ import { MistakeReview, type ReviewItem } from "@/components/MistakeReview";
 import type { QuestionOption } from "@/lib/questions/types";
 import type { StudentErrorTypeT } from "@/lib/engine/student-errors";
 import { getLang } from "@/lib/server/lang";
-import { guessedType, isAutoTagged } from "@/lib/server/review";
+import { hasCarefulWord } from "@/lib/coach";
 
 export const metadata = { title: "Review your answers · ExamMentor AI" };
 
@@ -40,9 +40,11 @@ export default async function ReviewAttempt({ params }: { params: Promise<{ id: 
       explanation: r.question.explanation,
       explanationHi: r.question.explanationHi,
       errorType: (r.studentErrorType as StudentErrorTypeT | null) ?? null,
-      guess: r.isCorrect === false ? guessedType({ errorCategory: r.errorCategory, errorEvidence: r.errorEvidence, isNumerical: r.question.isNumerical }) : null,
-      autoTagged: isAutoTagged(r.errorEvidence),
       note: r.studentErrorNote,
+      isNumerical: r.question.isNumerical,
+      timeSpentMs: r.timeSpentMs,
+      answerChanges: r.answerChanges,
+      notSure: r.markedForReview,
     }));
   return (
     <MistakeReview
@@ -51,6 +53,7 @@ export default async function ReviewAttempt({ params }: { params: Promise<{ id: 
       items={items}
       completed={!!attempt.reviewCompletedAt}
       lang={lang}
+      carefulRight={attempt.responses.filter((r) => r.isCorrect === true && hasCarefulWord(r.question.stem, r.question.stemHi)).length}
     />
   );
 }

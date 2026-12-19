@@ -1,6 +1,8 @@
 import Link from "next/link";
 import clsx from "clsx";
-import { AlertTriangle, ArrowRight, CalendarCheck, ClipboardList, Clock, Gauge, Lightbulb, RotateCcw, Target, TrendingUp, Trophy, type LucideIcon } from "lucide-react";
+import { AlertTriangle, ArrowRight, Award, CalendarCheck, ClipboardList, Clock, Compass, Gauge, Lightbulb, RotateCcw, SearchCheck, Target, TrendingUp, Trophy, type LucideIcon } from "lucide-react";
+import { badgeBoard } from "@/lib/server/coach";
+import { BadgeGrid } from "@/components/CoachParts";
 import { requirePageUser } from "@/lib/server/auth";
 import { getDashboard } from "@/lib/server/queries";
 import { PerfTabs, type SubjectRow, type TrendPoint } from "@/components/DashboardParts";
@@ -15,7 +17,7 @@ export const metadata = { title: "My overall progress · ExamMentor AI" };
 /** One page with the student's whole picture: averages from every test, and a button for everything else. */
 export default async function ProgressPage() {
   const user = await requirePageUser();
-  const [d, lang] = await Promise.all([getDashboard(user.id), getLang()]);
+  const [d, lang, board] = await Promise.all([getDashboard(user.id), getLang(), badgeBoard(user.id)]);
   const t = (en: string, hi: string) => tr(lang, en, hi);
   const n = d.attempts.length;
   const avgPct = n ? Math.round((d.attempts.reduce((s, a) => s + a.pct, 0) / n) * 100) : 0;
@@ -34,7 +36,9 @@ export default async function ProgressPage() {
     { href: "/syllabus", label: t("Strong & weak areas", "मज़बूत और कमज़ोर हिस्से"), line: t("By the exam syllabus", "परीक्षा के सिलेबस के हिसाब से"), icon: Target, tint: "from-teal-400 to-teal-600" },
     { href: "/practice", label: t("Practise a topic", "टॉपिक का अभ्यास"), line: t("Choose 5 to 60 questions", "5 से 60 प्रश्न चुनें"), icon: Gauge, tint: "from-pink-400 to-rose-600" },
     { href: "/mocks?type=ADAPTIVE_WEAKNESS", label: t("Practise old mistakes", "पुरानी गलतियों का अभ्यास"), line: t("Questions like your wrong ones", "आपके गलत प्रश्नों जैसे प्रश्न"), icon: RotateCcw, tint: "from-amber-400 to-orange-600" },
-    { href: "/plan", label: t("My plan", "मेरा प्लान"), line: t("Make your own study plan", "अपना पढ़ाई का प्लान बनाएँ"), icon: CalendarCheck, tint: "from-emerald-400 to-emerald-600" },
+    { href: "/patterns", label: t("Where my marks go", "मेरे अंक कहाँ जाते हैं"), line: t("Your #1 pattern and a 3-step fix", "आपका #1 पैटर्न और 3 कदम का हल"), icon: SearchCheck, tint: "from-fuchsia-400 to-fuchsia-600" },
+    { href: "/plan", label: t("My plan", "मेरा प्लान"), line: t("Day by day to your exam", "परीक्षा तक दिन-ब-दिन"), icon: CalendarCheck, tint: "from-emerald-400 to-emerald-600" },
+    { href: "/strategy", label: t("Exam strategy", "परीक्षा रणनीति"), line: t("Time plan and when to skip", "समय का प्लान और कब छोड़ें"), icon: Compass, tint: "from-sky-400 to-cyan-600" },
   ];
 
   return (
@@ -83,6 +87,10 @@ export default async function ProgressPage() {
           <PerfTabs trend={trend} subjects={subjects} lang={lang} />
         </Card>
       )}
+
+      <Card id="badges" title={t(`My badges · ${board.badges.filter((b) => b.earned).length} of ${board.badges.length}`, `मेरे बैज · ${board.badges.length} में से ${board.badges.filter((b) => b.earned).length}`)} subtitle={board.streak > 0 ? t(`🔥 ${board.streak}-day streak. Keep it going!`, `🔥 ${board.streak} दिन लगातार। जारी रखें!`) : t("Every badge celebrates a step forward.", "हर बैज आगे बढ़े एक कदम का जश्न है।")} icon={<Award className="h-5 w-5" />}>
+        <BadgeGrid badges={board.badges} lang={lang} />
+      </Card>
 
       {(d.strong.length > 0 || d.weak.length > 0) && (
         <div className="grid gap-3 sm:grid-cols-2">
