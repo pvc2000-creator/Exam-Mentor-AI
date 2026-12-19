@@ -148,6 +148,9 @@ model User {
   role         Role      @default(STUDENT)
   preferredLanguage Language @default(EN)
   targetExam   String?   // exam the student is preparing for (code from src/lib/exams.ts); null = not chosen yet
+  examDate     DateTime? // the student's exam date, used by My plan
+  dailyHours   Int?      // hours a day the student can study, used by My plan
+  planStartedAt DateTime? // when the student set up My plan (phases are counted from here)
   createdAt    DateTime  @default(now())
   updatedAt    DateTime  @updatedAt
 
@@ -477,6 +480,7 @@ model Response {
   studentErrorType   StudentErrorType? // the student's own reason, required for wrong answers before the result unlocks
   studentErrorNote   String?
   studentTaggedAt    DateTime?
+  reviewTimeMs       Int              @default(0) // time the student spent on this question in the post-mock review
   scored             Boolean          @default(false)
   feedbackShown      Boolean          @default(false) // immediate-feedback mode locks the answer once revealed
   createdAt          DateTime         @default(now())

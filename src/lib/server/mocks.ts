@@ -16,7 +16,7 @@ import { scoreItems, clampTime } from "../engine/scoring";
 import { classifyError, summariseErrorPatterns, type ErrorCategoryT } from "../engine/errors";
 import { quantile, type MasteryStateT } from "../engine/mastery";
 import { hashString } from "../rng";
-import { pickMistakeRetests } from "../engine/student-errors";
+import { pickMistakeRetests, predictErrorType, CONCEPT_TYPES, CONCEPT_EXTRA } from "../engine/student-errors";
 import type { QuestionOption } from "../questions/types";
 import type { ExamConfig } from "../exam-config";
 
@@ -53,6 +53,12 @@ export function allowProvisional() {
 function eligibleStatuses(): Prisma.QuestionWhereInput["verificationStatus"] {
   return allowProvisional() ? { in: ["VERIFIED", "PROVISIONAL"] } : "VERIFIED";
 }
+
+/**
+ * Every question in a mock must read in both English and Hindi, so the student can switch at any time.
+ * A question written only in Hindi (no English text yet) is kept out of mocks until it is translated.
+ */
+export const BILINGUAL_ONLY: Prisma.QuestionWhereInput = { NOT: [{ language: "HI", stemHi: null }] };
 
 /** Resolve duration so that question count, time and marking stay consistent with the exam pattern. */
 export function resolveTiming(cfg: ExamConfig, type: MockTypeT, count: number, durationMinutes?: number) {
@@ -96,6 +102,8 @@ async function exposureFor(userId: string) {
 
 /** Share of a personalised mock reserved for re-testing the student's own tagged mistakes. */
 export const MISTAKE_RETEST_SHARE = 0.25;
+/** Most of any other mock that extra questions for concept / understanding mistakes may take. */
+export const CONCEPT_RETEST_SHARE = 0.15;
 
 export async function createMock(userId: string, input: CreateMockInput, opts: { now?: Date; policy?: LearningPolicy } = {}) {
   const now = opts.now ?? new Date();
@@ -127,7 +135,7 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
     topicProfiles(userId),
     exposureFor(userId),
     prisma.question.findMany({
-      where: { verificationStatus: eligibleStatuses(), topicId: { in: topics.map((t) => t.id) } },
+      where: { verificationStatus: eligibleStatuses(), topicId: { in: topics.map((t) => t.id) }, ...BILINGUAL_ONLY },
       select: { id: true, topicId: true, subtopicId: true, subjectId: true, skillKey: true, difficulty: true },
       orderBy: { id: "asc" },
     }),
@@ -135,17 +143,25 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
   const pool: CandidateQuestion[] = poolRows;
   if (pool.length === 0) throw new HttpError(409, "The question bank has no eligible questions for this selection yet.");
 
-  // Personalised mocks start with re-tests of the student's own tagged mistakes (see pickMistakeRetests).
-  const retests = type === "ADAPTIVE_WEAKNESS"
-    ? pickMistakeRetests({ mistakes: await taggedMistakes(userId), pool, seenIds: new Set(exposure.keys()), max: Math.round(count * MISTAKE_RETEST_SHARE), now })
+  // Personalised mocks start with re-tests of all the student's open mistakes. Every other mock (not the
+  // starting test) brings back extra questions of the same kind for concept / understanding mistakes, so a
+  // method the student has not understood yet keeps coming back until they get it right (see pickMistakeRetests).
+  const retestMax = type === "ADAPTIVE_WEAKNESS" ? Math.round(count * MISTAKE_RETEST_SHARE) : type === "DIAGNOSTIC" ? 0 : Math.min(count - 1, Math.max(CONCEPT_EXTRA, Math.round(count * CONCEPT_RETEST_SHARE)));
+  const retests = retestMax > 0
+    ? pickMistakeRetests({ mistakes: await taggedMistakes(userId), pool, seenIds: new Set(exposure.keys()), max: retestMax, now, onlyTypes: type === "ADAPTIVE_WEAKNESS" ? undefined : CONCEPT_TYPES })
     : [];
   const retestIds = new Set(retests.map((r) => r.questionId));
-  const slots = allocateMock({ type, totalQuestions: count - retests.length, topics, profiles, policy, now, sections: type === "FULL_LENGTH" ? cfg.sections.map((s) => ({ subjectId: s.subjectId, questions: s.questions })) : undefined });
+  const topicSubject = new Map(cfg.syllabus.flatMap((s) => s.topics.map((t) => [t.id, s.id] as [string, string])));
+  // A full-length mock keeps the paper's section sizes: extra questions take seats in their own section.
+  const sections = type === "FULL_LENGTH"
+    ? cfg.sections.map((s) => ({ subjectId: s.subjectId, questions: Math.max(0, s.questions - retests.filter((r) => topicSubject.get(r.topicId) === s.subjectId).length) }))
+    : undefined;
+  const slots = allocateMock({ type, totalQuestions: count - retests.length, topics, profiles, policy, now, sections });
   const picked = selectQuestions({
     slots, pool: retestIds.size ? pool.filter((q) => !retestIds.has(q.id)) : pool, exposure, wrongSkills, policy, seed, now,
     topicStates: new Map([...profiles.entries()].map(([k, v]) => [k, v.state])),
     diagnostic: type === "DIAGNOSTIC",
-    topicSubject: new Map(cfg.syllabus.flatMap((s) => s.topics.map((t) => [t.id, s.id] as [string, string]))),
+    topicSubject,
   });
   const shortages = picked.shortages;
   const selected = [
@@ -284,7 +300,7 @@ export async function revealFeedback(userId: string, attemptId: string, mockTest
 /**
  * Submit (manual or automatic). Idempotent: concurrent or repeated submissions resolve to the same result.
  */
-export async function submitAttempt(userId: string, attemptId: string, opts: { auto?: boolean; now?: Date; policy?: LearningPolicy } = {}) {
+export async function submitAttempt(userId: string, attemptId: string, opts: { auto?: boolean; now?: Date; policy?: LearningPolicy; selfCheck?: boolean } = {}) {
   const now = opts.now ?? new Date();
   const attempt = await prisma.attempt.findFirst({ where: { id: attemptId, userId }, include: { mockTest: true } });
   if (!attempt) throw new HttpError(404, "Attempt not found.");
@@ -330,12 +346,16 @@ export async function submitAttempt(userId: string, attemptId: string, opts: { a
       previouslyCorrectSameSkill: hist.some((h) => h.skillKey === r.skillKey && h.isCorrect),
       selfConfidence: r.selfConfidence, answerChanges: r.answerChanges,
     });
+    // The app's own guess of the reason, shown in the review and used when the student picks none.
+    const predictedType = isCorrect === false
+      ? predictErrorType({ category: diag?.category, isNumerical: r.question.isNumerical, previouslyCorrect: hist.some((h) => h.skillKey === r.skillKey && h.isCorrect) })
+      : undefined;
     return prisma.response.update({
       where: { id: r.id },
       data: {
         isCorrect, scored: true, answeredAt: r.answeredAt ?? submittedAt,
         errorCategory: diag?.category ?? null, errorConfidence: diag?.confidence ?? null, errorIsTentative: diag?.tentative ?? null,
-        errorEvidence: diag ? ({ evidence: diag.evidence, alternatives: diag.alternatives } as Prisma.InputJsonValue) : undefined,
+        errorEvidence: diag ? ({ evidence: diag.evidence, alternatives: diag.alternatives, ...(predictedType ? { predictedType } : {}) } as Prisma.InputJsonValue) : undefined,
       },
     });
   });
@@ -349,11 +369,11 @@ export async function submitAttempt(userId: string, attemptId: string, opts: { a
     where: { id: attemptId },
     data: {
       score: result.score, maxScore: result.maxScore, correctCount: result.correct, incorrectCount: result.incorrect, unansweredCount: result.unanswered, timeSpentSec,
-      summary: { percentage: result.percentage, bySubject: result.bySubject, byTopic: result.byTopic, errorPatterns: patterns, profileUpdated: false } as unknown as Prisma.InputJsonValue,
+      summary: { percentage: result.percentage, bySubject: result.bySubject, byTopic: result.byTopic, errorPatterns: patterns, profileUpdated: false, selfCheck: !!opts.selfCheck } as unknown as Prisma.InputJsonValue,
     },
   });
   await recomputeProfile(userId, { topicIds, attemptId, now: submittedAt, policy: opts.policy });
-  await prisma.attempt.update({ where: { id: attemptId }, data: { summary: { percentage: result.percentage, bySubject: result.bySubject, byTopic: result.byTopic, errorPatterns: patterns, profileUpdated: true } as unknown as Prisma.InputJsonValue } });
+  await prisma.attempt.update({ where: { id: attemptId }, data: { summary: { percentage: result.percentage, bySubject: result.bySubject, byTopic: result.byTopic, errorPatterns: patterns, profileUpdated: true, selfCheck: !!opts.selfCheck } as unknown as Prisma.InputJsonValue } });
   // Feed observed difficulty back into the bank (calibration signal for admins; never changes answers).
   await prisma.$executeRaw`
     UPDATE "Question" q SET "observedAttempts" = s.n, "observedPValue" = s.p

@@ -26,7 +26,7 @@ test("student A: baseline, results, profile and a personalised mock that targets
 
   // 2–4. Baseline: arithmetic answered wrong, every 7th question skipped, varied response times.
   await page.getByRole("button", { name: "Take the starting test" }).click();
-  const base = await answerAttempt(page, ({ topicId, position }) => ({ pick: position % 7 === 0 ? "skip" : ARITH(topicId) ? "wrong" : "correct", waitMs: position % 5 === 0 ? 1500 : 0 }), { screenshotAt: 4, name: "03-exam-interface", errorType: "Didn't know how to solve it", reviewShot: "03b-review-tag-mistake" });
+  const base = await answerAttempt(page, ({ topicId, position }) => ({ pick: position % 7 === 0 ? "skip" : ARITH(topicId) ? "wrong" : "correct", waitMs: position % 5 === 0 ? 1500 : 0 }), { screenshotAt: 4, name: "03-exam-interface", errorType: "DIDNT_KNOW", reviewShot: "03b-review-tag-mistake" });
   attemptA = base.attemptId;
 
   // 5. Results match the configured rules (+1 / 0 / 0).

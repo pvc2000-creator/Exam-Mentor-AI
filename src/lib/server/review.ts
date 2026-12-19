@@ -1,7 +1,10 @@
 /**
- * Post-mock review gate. After submitting, the student steps through every question; each wrong answer
- * must be tagged with the student's own error type before the result unlocks. Tags feed error patterns,
- * personalised mocks and recommendations. All functions are scoped to the authenticated userId.
+ * Post-mock review. After submitting, the student steps through every question. On a wrong answer, once
+ * they have read the explanation and tap Next, a "What happened here?" sheet asks for the reason with
+ * five one-tap choices; saving it opens the next question. The reason always comes from the student
+ * (Aqua, 2026-12-19): the app never fills in its own guess. The result opens once every wrong answer has
+ * a reason. Tags feed error patterns, the next mocks and recommendations.
+ * All functions are scoped to the authenticated userId.
  */
 import { z } from "zod";
 import type { Prisma } from "@prisma/client";
@@ -15,6 +18,8 @@ export const tagSchema = z.object({
   responseId: z.string().min(1).max(64),
   errorType: z.enum(STUDENT_ERROR_TYPES),
   note: z.string().trim().max(300).optional(),
+  /** Milliseconds the student spent on this question in the review before answering the sheet. */
+  reviewMs: z.number().int().min(0).max(3_600_000).optional(),
 });
 
 /** True when the attempt is finished but its result is still locked behind the review. */
@@ -42,12 +47,14 @@ export async function tagError(userId: string, attemptId: string, raw: unknown, 
     evidence.systemCategory = resp.errorCategory;
     evidence.systemConfidence = resp.errorConfidence;
   }
+  delete evidence.autoTagged;
   await prisma.response.update({
     where: { id: resp.id },
     data: {
       studentErrorType: type,
       studentErrorNote: input.note || null,
       studentTaggedAt: now,
+      ...(input.reviewMs !== undefined ? { reviewTimeMs: input.reviewMs } : {}),
       errorCategory: STUDENT_ERROR_INFO[type].category,
       errorConfidence: 0.8,
       errorIsTentative: false,
@@ -59,11 +66,16 @@ export async function tagError(userId: string, attemptId: string, raw: unknown, 
   return { ok: true };
 }
 
+/** True when the reason on this response is the app's guess, not the student's own pick. */
+export function isAutoTagged(errorEvidence: unknown) {
+  return !!(errorEvidence as { autoTagged?: boolean } | null)?.autoTagged;
+}
+
 export async function completeReview(userId: string, attemptId: string, now = new Date()) {
   const attempt = await ownedFinishedAttempt(userId, attemptId);
   if (attempt.reviewCompletedAt) return { ok: true, alreadyCompleted: true };
-  const missing = await prisma.response.count({ where: { attemptId, userId, isCorrect: false, studentErrorType: null } });
-  if (missing > 0) throw new HttpError(409, `Mark the error type for ${missing} more wrong answer(s) first.`);
+  const untagged = await prisma.response.count({ where: { attemptId, userId, isCorrect: false, studentErrorType: null } });
+  if (untagged > 0) throw new HttpError(409, `Tell us what happened on ${untagged} more ${untagged === 1 ? "question" : "questions"} first.`);
   const claimed = await prisma.attempt.updateMany({ where: { id: attemptId, userId, reviewCompletedAt: null }, data: { reviewCompletedAt: now } });
   if (claimed.count === 0) return { ok: true, alreadyCompleted: true };
   await rebuildAfterTags(userId, attemptId, (attempt.summary ?? {}) as Record<string, unknown>, now);
@@ -82,7 +94,7 @@ async function rebuildAfterTags(userId: string, attemptId: string, summary: Reco
 export async function errorLog(userId: string, opts: { since?: Date } = {}) {
   return prisma.response.findMany({
     where: { userId, isCorrect: false, studentErrorType: { not: null }, ...(opts.since ? { studentTaggedAt: { gte: opts.since } } : {}) },
-    select: { id: true, topicId: true, studentErrorType: true, studentErrorNote: true, studentTaggedAt: true, attemptId: true, difficulty: true, question: { select: { stem: true, stemHi: true, subjectId: true } } },
+    select: { id: true, topicId: true, studentErrorType: true, studentErrorNote: true, studentTaggedAt: true, attemptId: true, difficulty: true, errorEvidence: true, question: { select: { stem: true, stemHi: true, subjectId: true } } },
     orderBy: { studentTaggedAt: "desc" },
   });
 }

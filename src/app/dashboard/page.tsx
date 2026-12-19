@@ -1,6 +1,9 @@
 import Link from "next/link";
 import clsx from "clsx";
-import { AlertTriangle, ArrowRight, Check, CircleCheck, ClipboardList, Flame, Lightbulb, RotateCcw, Sparkles, Sun, Target, Trophy } from "lucide-react";
+import { AlertTriangle, ArrowRight, CalendarCheck, Check, CircleCheck, ClipboardList, Compass, Flame, Lightbulb, RotateCcw, Sparkles, Sun, Target, Trophy } from "lucide-react";
+import { badgeBoard, performanceCards } from "@/lib/server/coach";
+import { planOverview } from "@/lib/server/my-plan";
+import { BadgeGrid } from "@/components/CoachParts";
 import { redirect } from "next/navigation";
 import { requirePageUser } from "@/lib/server/auth";
 import { examByCode, examName } from "@/lib/exams";
@@ -23,12 +26,15 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const exam = examByCode(user.targetExam);
   if (!exam?.open) redirect("/exams");
   const d = await getDashboard(user.id);
-  const [pendingReview, news, mistakes, lang, startingDone] = await Promise.all([
+  const [pendingReview, news, mistakes, lang, startingDone, perf, board, plan] = await Promise.all([
     prisma.attempt.findFirst({ where: { userId: user.id, status: { not: "IN_PROGRESS" }, reviewCompletedAt: null }, orderBy: { submittedAt: "desc" }, select: { id: true, mockTest: { select: { title: true, type: true } } } }),
     latestNews(10),
     errorLog(user.id),
     getLang(),
     prisma.attempt.count({ where: { userId: user.id, status: { not: "IN_PROGRESS" }, mockTest: { type: "DIAGNOSTIC" } } }),
+    performanceCards(user.id),
+    badgeBoard(user.id),
+    planOverview(user.id),
   ]);
   const t = (en: string, hi: string) => tr(lang, en, hi);
   const { welcome } = await searchParams;
@@ -73,6 +79,8 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
     { href: "/results", label: t("My results", "मेरे रिज़ल्ट"), sub: fresh ? t("After your first test", "पहले टेस्ट के बाद") : t(`${d.attempts.length} ${d.attempts.length === 1 ? "test" : "tests"}`, `${d.attempts.length} टेस्ट`), icon: ClipboardList, tint: "from-violet-400 to-violet-700" },
     { href: "/errors", label: t("Error log", "गलतियों की सूची"), sub: mistakes.length ? t(`${mistakes.length} mistakes marked`, `${mistakes.length} गलतियाँ`) : t("Why answers went wrong", "उत्तर क्यों गलत हुए"), icon: AlertTriangle, tint: "from-red-400 to-red-600" },
     { href: last ? `/results/${last.id}/next` : "/plan", label: t("What to do next", "आगे क्या करें"), sub: t("Simple next steps", "आसान अगले कदम"), icon: Lightbulb, tint: "from-brand-400 to-brand-700" },
+    { href: "/plan", label: t("My plan", "मेरा प्लान"), sub: plan ? t(`Day ${plan.day} of ${plan.totalDays}`, `दिन ${plan.day} / ${plan.totalDays}`) : t("Day by day to your exam", "परीक्षा तक दिन-ब-दिन"), icon: CalendarCheck, tint: "from-emerald-400 to-teal-600" },
+    { href: "/strategy", label: t("Exam strategy", "परीक्षा रणनीति"), sub: t("Time plan and when to skip", "समय का प्लान और कब छोड़ें"), icon: Compass, tint: "from-sky-400 to-cyan-600" },
   ];
 
   return (
@@ -108,7 +116,9 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
                 ? welcome
                   ? t("Smart students first find their level. Check your strength with a 50-question test, and every mock after it is made just for you.", "समझदार छात्र पहले अपना स्तर जानते हैं। 50 प्रश्नों के टेस्ट से अपनी ताकत जाँचें, उसके बाद हर मॉक केवल आपके लिए बनेगा।")
                   : t("Smart students first find their level. Check your strength with the 50-question starting test, and every mock after it is made just for you.", "समझदार छात्र पहले अपना स्तर जानते हैं। 50 प्रश्नों के शुरुआती टेस्ट से अपनी ताकत जाँचें, उसके बाद हर मॉक केवल आपके लिए बनेगा।")
-                : t(`${d.attempts.length} ${d.attempts.length === 1 ? "test" : "tests"} done. You are getting sharper. Turn today's mistakes into tomorrow's marks.`, `${d.attempts.length} टेस्ट पूरे। आप बेहतर हो रहे हैं। आज की गलतियों को कल के अंकों में बदलें।`)}
+                : perf.accuracyChange !== null && perf.accuracyChange > 0
+                  ? t(`${d.attempts.length} tests done, and your accuracy is up ${perf.accuracyChange}%. That's real progress, keep it going!`, `${d.attempts.length} टेस्ट पूरे, और आपकी सटीकता ${perf.accuracyChange}% बढ़ी। यह असली प्रगति है, जारी रखें!`)
+                  : t(`${d.attempts.length} ${d.attempts.length === 1 ? "test" : "tests"} done. That's real effort, and it shows. Turn today's mistakes into tomorrow's marks.`, `${d.attempts.length} टेस्ट पूरे। यह असली मेहनत है। आज की गलतियों को कल के अंकों में बदलें।`)}
             </p>
             <div className="mt-5 flex flex-wrap gap-2.5">
               {!startingDone ? (
@@ -152,9 +162,45 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
       {pendingReview && (
         <Link href={`/results/${pendingReview.id}/review`} className="card-link flex items-center gap-3 border-red-200 bg-gradient-to-r from-red-50 to-white">
           <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-red-500 text-white"><AlertTriangle className="h-6 w-6" /></span>
-          <span className="min-w-0 flex-1"><span className="block font-bold">{t("Mark your mistakes:", "अपनी गलतियों के कारण चुनें:")} {testTitle(pendingReview.mockTest, lang)}</span><span className="muted block">{t("Your result opens after you mark why each wrong answer went wrong.", "हर गलत उत्तर का कारण चुनने के बाद आपका रिज़ल्ट खुलेगा।")}</span></span>
+          <span className="min-w-0 flex-1"><span className="block font-bold">{t("Check your answers:", "अपने उत्तर जाँचें:")} {testTitle(pendingReview.mockTest, lang)}</span><span className="muted block">{t("See the right answers, tell us what happened on each mistake, then open your result.", "सही उत्तर देखें, हर गलती पर बताएँ कि क्या हुआ, फिर रिज़ल्ट खोलें।")}</span></span>
           <span className="btn-primary shrink-0">{t("Continue", "आगे बढ़ें")}</span>
         </Link>
+      )}
+
+      {/* Performance cards: last 3 tests against the 3 before them. */}
+      {!fresh && (
+        <section aria-labelledby="perf-h" className="animate-rise space-y-3">
+          <div className="flex items-end justify-between gap-2">
+            <h2 id="perf-h" className="h2">{t("Your performance", "आपका प्रदर्शन")}</h2>
+            <Link href="/progress" className="link text-sm">{t("See all", "सब देखें")}</Link>
+          </div>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <PerfCard label={t("Accuracy", "सटीकता")} value={perf.accuracy === null ? "–" : `${perf.accuracy}%`} change={perf.accuracyChange === null ? null : perf.accuracyChange >= 0 ? { good: true, text: t(`▲ ${perf.accuracyChange}% vs before`, `▲ पहले से ${perf.accuracyChange}%`) } : { good: false, text: t(`${perf.accuracyChange}% vs before`, `पहले से ${perf.accuracyChange}%`) }} />
+            <PerfCard label={t("Time per question", "प्रति प्रश्न समय")} value={perf.avgSec === null ? "–" : `${perf.avgSec}s`} change={perf.avgSecChange === null || perf.avgSecChange === 0 ? null : perf.avgSecChange < 0 ? { good: true, text: t(`▼ ${-perf.avgSecChange}s faster`, `▼ ${-perf.avgSecChange} सेकंड तेज़`) } : { good: false, text: t(`${perf.avgSecChange}s slower`, `${perf.avgSecChange} सेकंड धीमे`) }} />
+            <PerfCard label={t("Careless slips", "जल्दबाज़ी की चूक")} value={perf.slips === null ? "–" : String(perf.slips)} change={perf.slips === null || perf.slipsBefore === null ? null : perf.slips <= perf.slipsBefore ? { good: true, text: perf.slips < perf.slipsBefore ? t(`Down from ${perf.slipsBefore}`, `${perf.slipsBefore} से कम`) : t("Steady", "स्थिर") } : { good: false, text: t(`Up from ${perf.slipsBefore}`, `${perf.slipsBefore} से ज़्यादा`) }} />
+            <PerfCard href="/plan" label={t("My plan", "मेरा प्लान")} value={plan ? t(`Day ${plan.day}`, `दिन ${plan.day}`) : t("Set up", "बनाएँ")} change={plan ? { good: plan.status !== "BEHIND", text: plan.status === "BEHIND" ? t("Let's catch up", "चलिए पकड़ें") : plan.status === "AHEAD" ? t("Ahead of plan", "प्लान से आगे") : t("On track", "सही रास्ते पर") } : { good: true, text: t("2 quick questions", "2 छोटे सवाल") }} />
+          </div>
+          {perf.scores.length >= 2 && (
+            <div className="card">
+              <div className="flex items-center justify-between"><h3 className="text-sm font-bold text-slate-900">{t(`Marks in your last ${perf.scores.length} tests`, `पिछले ${perf.scores.length} टेस्ट के अंक`)}</h3><span className="text-xs text-slate-500">%</span></div>
+              <ol className="mt-3 flex h-28 items-end gap-3">
+                {perf.scores.map((x, i) => (
+                  <li key={x.id} className="flex h-full flex-1 flex-col items-center justify-end gap-1">
+                    <Link href={`/results/${x.id}`} aria-label={t(`Test ${i + 1}: ${x.pct}%`, `टेस्ट ${i + 1}: ${x.pct}%`)} className={clsx("w-full rounded-lg transition hover:opacity-80", i === perf.scores.length - 1 ? "bg-gradient-to-b from-brand-500 to-brand-700" : "bg-brand-100")} style={{ height: `${Math.max(6, x.pct)}%` }} />
+                    <span className={clsx("text-xs", i === perf.scores.length - 1 ? "font-extrabold text-slate-900" : "text-slate-500")}>{x.pct}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          )}
+          <div className="card">
+            <div className="mb-3 flex items-center justify-between gap-2">
+              <h3 className="text-sm font-bold text-slate-900">{t(`Your badges · ${board.badges.filter((b) => b.earned).length} of ${board.badges.length}`, `आपके बैज · ${board.badges.length} में से ${board.badges.filter((b) => b.earned).length}`)}</h3>
+              <Link href="/progress#badges" className="link text-xs">{t("All badges", "सभी बैज")}</Link>
+            </div>
+            <BadgeGrid badges={board.badges} lang={lang} compact />
+          </div>
+        </section>
       )}
 
       {/* 2. The exam the student is preparing for: one tap to its mocks. */}
@@ -197,6 +243,17 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
       <UpdatesDrawer items={railNews} lang={lang} />
     </div>
   );
+}
+
+function PerfCard({ label, value, change, href }: { label: string; value: string; change: { good: boolean; text: string } | null; href?: string }) {
+  const body = (
+    <>
+      <span className="block text-xs font-semibold text-slate-500">{label}</span>
+      <span className="mt-0.5 block text-2xl font-extrabold tracking-tight text-slate-900">{value}</span>
+      {change && <span className={clsx("mt-1 inline-block rounded-full px-2 py-0.5 text-[11px] font-bold", change.good ? "bg-emerald-50 text-emerald-700" : "bg-accent-50 text-accent-600")}>{change.text}</span>}
+    </>
+  );
+  return href ? <Link href={href} className="card-link p-3.5">{body}</Link> : <div className="card p-3.5">{body}</div>;
 }
 
 function HeroStat({ icon, value, label }: { icon: React.ReactNode; value: number; label: string }) {

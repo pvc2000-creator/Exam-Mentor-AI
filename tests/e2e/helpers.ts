@@ -32,25 +32,28 @@ export type Decide = (q: { topicId: string; correct: string; position: number })
 
 /** Answers an open attempt through the exam UI, using the database only to know the right option. */
 /**
- * Walks the post-mock review: every wrong answer must be tagged before "Next" works; the last step
- * unlocks the result. Picks `errorType` (a button label) for each wrong answer.
+ * Walks the post-mock review: reads each question and taps Next. On a wrong answer, Next opens the
+ * "What happened here?" sheet; the test picks `choice` (a REVIEW_CHOICES id) and saves, which opens the
+ * next question. After the last question the result opens.
  */
-export async function completeReview(page: Page, errorType = "Didn't know how to solve it", opts: { shotAtWrong?: string } = {}) {
+export async function completeReview(page: Page, choice = "DIDNT_KNOW", opts: { shotAtWrong?: string } = {}) {
   await page.waitForURL(/\/results\/[^/]+\/review/, { timeout: 60_000 });
   let shotTaken = false;
   for (let guard = 0; guard < 250; guard++) {
-    const mustTag = page.getByText("(required)");
-    const finish = page.getByRole("button", { name: "See my result" });
-    if (await mustTag.isVisible()) {
+    if (/\/results\/[^/]+$/.test(new URL(page.url()).pathname)) break;
+    const next = page.getByTestId("review-next");
+    await expect(next).toBeVisible();
+    const label = (await next.textContent()) ?? "";
+    await next.click();
+    const sheet = page.getByRole("dialog");
+    if (await sheet.isVisible().catch(() => false)) {
+      await expect(sheet.getByRole("heading", { name: "What happened here?" })).toBeVisible();
+      await sheet.getByTestId(`choice-${choice}`).click();
       if (opts.shotAtWrong && !shotTaken) { await shot(page, opts.shotAtWrong); shotTaken = true; }
-      await page.getByRole("button", { name: new RegExp(`^${errorType}`) }).click();
-      await expect(mustTag).toBeHidden();
-    }
-    if (await finish.isVisible()) {
-      await finish.click();
-      break;
-    }
-    await page.getByRole("button", { name: "Next question" }).click();
+      await sheet.getByTestId("save-reason").click();
+      await expect(sheet).toBeHidden();
+    } else if (/See my result/.test(label)) break;
+    await page.waitForTimeout(150);
   }
   await page.waitForURL(/\/results\/[^/]+$/, { timeout: 60_000 });
 }
@@ -73,7 +76,7 @@ export async function answerAttempt(page: Page, decide: Decide, opts: { screensh
       plan.push({ topicId: m.topicIdSnapshot, pick: key, correct: m.correctOptionSnapshot });
     } else plan.push({ topicId: m.topicIdSnapshot, pick: "", correct: m.correctOptionSnapshot });
     if (opts.screenshotAt === i && opts.name) {
-      await page.getByRole("button", { name: /mark for review/i }).click();
+      await page.getByTestId("not-sure").click();
       await shot(page, opts.name);
     }
     if (i < mtqs.length - 1) await page.getByRole("button", { name: /save & next/i }).click();

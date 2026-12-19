@@ -23,6 +23,8 @@ import {
   X,
   Zap,
   type LucideIcon,
+  Compass,
+  SearchCheck,
 } from "lucide-react";
 import { logoutAction } from "@/app/actions/auth";
 import { LanguageToggle } from "./LanguageToggle";
@@ -45,7 +47,8 @@ function menu(isAdmin: boolean, lang: Lang): Group[] {
         { href: "/mocks", label: t("Mocks", "मॉक टेस्ट"), icon: PlayCircle, hint: t("Full mock, topic practice, old mistakes", "पूरा मॉक, टॉपिक प्रैक्टिस, पुरानी गलतियाँ"), tint: "bg-accent-500" },
         { href: "/results", label: t("Results", "रिज़ल्ट"), icon: ClipboardList, hint: t("Every test you took", "आपके सभी टेस्ट"), tint: "bg-violet-500" },
         { href: "/news", label: t("Government updates", "सरकारी अपडेट"), icon: Megaphone, hint: t("Vacancy, admit card, result", "भर्ती, एडमिट कार्ड, रिज़ल्ट"), tint: "bg-sky-500" },
-        { href: "/plan", label: t("My plan", "मेरा प्लान"), icon: CalendarCheck, hint: t("Your own study plan", "आपका अपना पढ़ाई का प्लान"), tint: "bg-emerald-500" },
+        { href: "/plan", label: t("My plan", "मेरा प्लान"), icon: CalendarCheck, hint: t("Day by day to your exam", "परीक्षा तक दिन-ब-दिन"), tint: "bg-emerald-500" },
+        { href: "/strategy", label: t("Exam strategy", "परीक्षा रणनीति"), icon: Compass, hint: t("Time plan and when to skip", "समय का प्लान और कब छोड़ें"), tint: "bg-cyan-500" },
       ],
     },
     {
@@ -54,6 +57,7 @@ function menu(isAdmin: boolean, lang: Lang): Group[] {
         { href: "/progress", label: t("My overall progress", "मेरी कुल प्रगति"), icon: TrendingUp, hint: t("Average marks, time and more", "औसत अंक, समय और बहुत कुछ"), tint: "bg-brand-700" },
         { href: "/syllabus", label: t("Strong & weak areas", "मज़बूत और कमज़ोर हिस्से"), icon: Target, hint: t("Where you are strong or weak", "आप कहाँ मज़बूत हैं, कहाँ कमज़ोर"), tint: "bg-teal-500" },
         { href: "/errors", label: t("Error log", "गलतियों की सूची"), icon: AlertTriangle, hint: t("Why your answers went wrong", "आपके उत्तर क्यों गलत हुए"), tint: "bg-red-500" },
+        { href: "/patterns", label: t("Where my marks go", "मेरे अंक कहाँ जाते हैं"), icon: SearchCheck, hint: t("Your #1 pattern and how to fix it", "आपका #1 पैटर्न और उसका हल"), tint: "bg-fuchsia-500" },
       ],
     },
     {

@@ -7,6 +7,7 @@ import { MistakeReview, type ReviewItem } from "@/components/MistakeReview";
 import type { QuestionOption } from "@/lib/questions/types";
 import type { StudentErrorTypeT } from "@/lib/engine/student-errors";
 import { getLang } from "@/lib/server/lang";
+import { hasCarefulWord } from "@/lib/coach";
 
 export const metadata = { title: "Review your answers · ExamMentor AI" };
 
@@ -17,7 +18,7 @@ export default async function ReviewAttempt({ params }: { params: Promise<{ id: 
     where: { id, userId: user.id },
     include: {
       mockTest: { select: { title: true, type: true } },
-      responses: { include: { question: { select: { stem: true, stemHi: true, options: true, explanation: true, explanationHi: true } }, mockTestQuestion: { select: { position: true, correctOptionSnapshot: true } } } },
+      responses: { include: { question: { select: { stem: true, stemHi: true, options: true, explanation: true, explanationHi: true, isNumerical: true } }, mockTestQuestion: { select: { position: true, correctOptionSnapshot: true } } } },
     },
   });
   if (!attempt) notFound();
@@ -40,6 +41,10 @@ export default async function ReviewAttempt({ params }: { params: Promise<{ id: 
       explanationHi: r.question.explanationHi,
       errorType: (r.studentErrorType as StudentErrorTypeT | null) ?? null,
       note: r.studentErrorNote,
+      isNumerical: r.question.isNumerical,
+      timeSpentMs: r.timeSpentMs,
+      answerChanges: r.answerChanges,
+      notSure: r.markedForReview,
     }));
   return (
     <MistakeReview
@@ -48,6 +53,7 @@ export default async function ReviewAttempt({ params }: { params: Promise<{ id: 
       items={items}
       completed={!!attempt.reviewCompletedAt}
       lang={lang}
+      carefulRight={attempt.responses.filter((r) => r.isCorrect === true && hasCarefulWord(r.question.stem, r.question.stemHi)).length}
     />
   );
 }

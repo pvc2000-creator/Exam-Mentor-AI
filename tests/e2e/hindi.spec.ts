@@ -41,28 +41,28 @@ test("a student can switch to Hindi and use the whole mistake loop in Hindi on a
   }
   await page.getByRole("button", { name: "अभी जमा करें" }).click();
 
-  // Review in Hindi: each wrong answer shows the correction, the reason must be picked, then advice appears.
+  // Review in Hindi: each wrong answer shows the correction; tapping Next opens "What happened here?"
+  // (यहाँ क्या हुआ?) and saving one reason opens the next question.
   await page.waitForURL(/\/results\/[^/]+\/review/, { timeout: 60_000 });
   await noSideScroll(page);
   let tagged = 0;
   for (let guard = 0; guard < 120; guard++) {
-    // On a phone the reasons pop up from the bottom; the red bar opens them straight away.
-    const bar = page.getByRole("button", { name: /यह गलत क्यों हुआ\? कारण चुनें/ });
-    const nextBtn = page.getByRole("button", { name: /^अगला प्रश्न|मेरा रिज़ल्ट देखें/ }).last();
-    await expect(bar.or(page.getByText("(ज़रूरी)")).or(nextBtn).first()).toBeVisible();
-    if (await bar.isVisible()) await bar.click();
-    if (await page.getByText("(ज़रूरी)").isVisible()) {
-      await page.locator("fieldset button[aria-pressed]").first().click();
-      await expect(page.getByTestId("mistake-advice")).toBeVisible();
-      if (tagged === 0) await shot(page, "hi-review");
+    if (/\/results\/[^/]+$/.test(new URL(page.url()).pathname)) break;
+    const next = page.getByTestId("review-next");
+    await expect(next).toBeVisible();
+    const label = (await next.textContent()) ?? "";
+    await next.click();
+    const sheet = page.getByRole("dialog");
+    if (await sheet.isVisible().catch(() => false)) {
+      await expect(sheet.getByRole("heading", { name: "यहाँ क्या हुआ?" })).toBeVisible();
+      await expect(page.getByText("AI अनुमान")).toHaveCount(0);
+      await sheet.getByTestId("choice-MISREAD").click();
+      if (tagged === 0) { await noSideScroll(page); await shot(page, "hi-review"); }
+      await sheet.getByTestId("save-reason").click();
+      await expect(sheet).toBeHidden();
       tagged++;
-    }
-    const finish = page.getByRole("button", { name: /मेरा रिज़ल्ट देखें|अभी रिज़ल्ट देखें/ }).last();
-    if (tagged >= 3 && (await finish.isVisible())) { await finish.click(); break; }
-    const qLabel = page.locator("main span").filter({ hasText: /^Q\d+$/ }).first();
-    const before = await qLabel.textContent();
-    await page.getByRole("button", { name: /^अगला प्रश्न/ }).last().click();
-    await expect(qLabel).not.toHaveText(before ?? "");
+    } else if (/रिज़ल्ट देखें/.test(label)) break;
+    await page.waitForTimeout(150);
   }
   expect(tagged).toBe(3);
   await page.waitForURL(/\/results\/[^/]+$/, { timeout: 60_000 });

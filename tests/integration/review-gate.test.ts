@@ -27,24 +27,70 @@ async function submitted(wrong: number, now = new Date()) {
 }
 
 describe("post-mock review gate", () => {
-  it("locks the result until every wrong answer is tagged", async () => {
+  it("the reason always comes from the student: the result stays locked until every wrong answer has one", async () => {
     const { token, attempt, wrongResponses } = await submitted(3);
     expect(wrongResponses).toHaveLength(3);
     signInAs(token);
-    const early = await json(await completeRoute(req("POST"), params(attempt.id)));
-    expect(early.status).toBe(409);
-    expect(String(early.body?.error)).toMatch(/3 more/);
-    for (const r of wrongResponses.slice(0, 2)) expect((await tagRoute(req("POST", { responseId: r.id, errorType: "CONCEPT" }), params(attempt.id))).status).toBe(200);
-    expect((await completeRoute(req("POST"), params(attempt.id))).status).toBe(409);
-    expect((await tagRoute(req("POST", { responseId: wrongResponses[2].id, errorType: "READING", note: "misread NOT" }), params(attempt.id))).status).toBe(200);
-    expect((await completeRoute(req("POST"), params(attempt.id))).status).toBe(200);
-    const a = await prisma.attempt.findUniqueOrThrow({ where: { id: attempt.id } });
-    expect(a.reviewCompletedAt).not.toBeNull();
+    expect((await tagRoute(req("POST", { responseId: wrongResponses[2].id, errorType: "READING", note: "misread NOT", reviewMs: 42_000 }), params(attempt.id))).status).toBe(200);
+    // Two mistakes still have no reason: no guessing, the result stays locked.
+    const locked = await json(await completeRoute(req("POST"), params(attempt.id)));
+    expect(locked.status).toBe(409);
+    expect((await prisma.attempt.findUniqueOrThrow({ where: { id: attempt.id } })).reviewCompletedAt).toBeNull();
+    const untouched = await prisma.response.findUniqueOrThrow({ where: { id: wrongResponses[0].id } });
+    expect(untouched.studentErrorType).toBeNull();
     const tagged = await prisma.response.findUniqueOrThrow({ where: { id: wrongResponses[2].id } });
-    expect(tagged).toMatchObject({ studentErrorType: "READING", studentErrorNote: "misread NOT", errorCategory: "MISREAD", errorIsTentative: false });
+    expect(tagged).toMatchObject({ studentErrorType: "READING", studentErrorNote: "misread NOT", errorCategory: "MISREAD", errorIsTentative: false, reviewTimeMs: 42_000 });
     expect((tagged.errorEvidence as Record<string, unknown>).systemCategory).toBeDefined();
+    for (const r of wrongResponses.slice(0, 2)) expect((await tagRoute(req("POST", { responseId: r.id, errorType: "CONCEPT" }), params(attempt.id))).status).toBe(200);
+    const done = await json(await completeRoute(req("POST"), params(attempt.id)));
+    expect(done.status).toBe(200);
+    expect((await prisma.attempt.findUniqueOrThrow({ where: { id: attempt.id } })).reviewCompletedAt).not.toBeNull();
+    // The student can still change a reason later.
+    expect((await tagRoute(req("POST", { responseId: wrongResponses[0].id, errorType: "CALCULATION" }), params(attempt.id))).status).toBe(200);
+    expect((await prisma.response.findUniqueOrThrow({ where: { id: wrongResponses[0].id } })).studentErrorType).toBe("CALCULATION");
     // Completing twice is harmless.
     expect((await completeRoute(req("POST"), params(attempt.id))).status).toBe(200);
+  });
+
+  it("a concept or understanding mistake brings more questions of the same kind into the next mock of any type", async () => {
+    const t0 = new Date(Date.now() - 1 * DAY);
+    const { user, token, attempt, wrongResponses } = await submitted(1, t0);
+    signInAs(token);
+    await tagRoute(req("POST", { responseId: wrongResponses[0].id, errorType: "UNDERSTANDING" }), params(attempt.id));
+    await completeRoute(req("POST"), params(attempt.id));
+    const w = wrongResponses[0];
+    const mock = await createMock(user.id, { type: "TOPIC_PRACTICE", topicId: w.topicId, questionCount: 10 } as never);
+    const qs = await prisma.mockTestQuestion.findMany({ where: { mockTestId: mock.id }, include: { question: { select: { skillKey: true, subtopicId: true, topicId: true } } } });
+    const extra = qs.filter((q) => q.slotCategory === "MISTAKE_RETEST");
+    expect(extra.length).toBeGreaterThanOrEqual(2);
+    expect(extra.length).toBeLessThanOrEqual(3);
+    expect(extra.every((q) => q.question.topicId === w.topicId && q.questionId !== w.questionId)).toBe(true);
+    expect(extra.every((q) => /same kind/.test(q.reason ?? ""))).toBe(true);
+    expect(qs).toHaveLength(10);
+    // A full-length mock keeps the paper's size while carrying the extra questions.
+    const full = await createMock(user.id, { type: "FULL_LENGTH" } as never);
+    const fq = await prisma.mockTestQuestion.findMany({ where: { mockTestId: full.id } });
+    expect(fq.filter((q) => q.slotCategory === "MISTAKE_RETEST").length).toBeGreaterThanOrEqual(2);
+    expect(fq.length).toBe(full.questionCount);
+  });
+
+  it("never puts a Hindi-only question (no English text) into a mock", async () => {
+    const { user } = await makeUser();
+    const sample = await prisma.question.findFirstOrThrow({ where: { verificationStatus: "VERIFIED" } });
+    const hiOnly = await prisma.question.create({
+      data: {
+        id: "q_hindi_only_test", fingerprint: "hindi-only-test", language: "HI", stem: "यह केवल हिन्दी प्रश्न है?", stemHi: null,
+        options: sample.options as never, correctOption: sample.correctOption, subjectId: sample.subjectId, topicId: sample.topicId, subtopicId: sample.subtopicId,
+        skillKey: "hindi-only-test", difficulty: sample.difficulty, difficultyBasis: "test", expectedTimeSec: 60, origin: sample.origin,
+        verificationStatus: "VERIFIED", verificationMethod: sample.verificationMethod,
+      },
+    });
+    for (let i = 0; i < 3; i++) {
+      const mock = await createMock(user.id, { type: "TOPIC_PRACTICE", topicId: hiOnly.topicId, questionCount: 60 } as never);
+      const ids = (await prisma.mockTestQuestion.findMany({ where: { mockTestId: mock.id } })).map((q) => q.questionId);
+      expect(ids).not.toContain(hiOnly.id);
+    }
+    await prisma.question.delete({ where: { id: hiOnly.id } });
   });
 
   it("unlocks immediately when nothing was wrong, and rejects tagging a correct answer", async () => {

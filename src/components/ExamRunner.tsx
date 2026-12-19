@@ -3,7 +3,8 @@
 import clsx from "clsx";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Flag, Pause, Play } from "lucide-react";
+import { Flag, HelpCircle, ListChecks, Pause, Play } from "lucide-react";
+import { hasCarefulWord } from "@/lib/coach";
 
 export interface RunnerQuestion {
   mtqId: string;
@@ -78,6 +79,8 @@ export function ExamRunner(props: Props) {
   const pending = useRef<Map<string, Record<string, unknown>>>(new Map());
   const flushing = useRef(false);
   const submitted = useRef(false);
+  /** Set when the student used the check-your-work coach before submitting (earns praise and a badge). */
+  const checked = useRef(false);
 
   const q = qs[idx];
 
@@ -186,14 +189,11 @@ export function ExamRunner(props: Props) {
     enqueue(q.mtqId, { selectedOption: next, timeSpentMs: total });
   };
 
+  /** "Not sure": a flag to come back to before submitting. It also tells the review how sure the student was. */
   const toggleMark = () => {
-    setQs((list) => list.map((x, i) => (i === idx ? { ...x, markedForReview: !x.markedForReview } : x)));
-    enqueue(q.mtqId, { markedForReview: !q.markedForReview, timeSpentMs: q.timeSpentMs + (Date.now() - enteredAt.current) });
-  };
-
-  const setConfidence = (c: number) => {
-    setQs((list) => list.map((x, i) => (i === idx ? { ...x, selfConfidence: x.selfConfidence === c ? null : c } : x)));
-    enqueue(q.mtqId, { selfConfidence: q.selfConfidence === c ? null : c, timeSpentMs: q.timeSpentMs + (Date.now() - enteredAt.current) });
+    const on = !q.markedForReview;
+    setQs((list) => list.map((x, i) => (i === idx ? { ...x, markedForReview: on, selfConfidence: on ? 2 : null } : x)));
+    enqueue(q.mtqId, { markedForReview: on, selfConfidence: on ? 2 : null, timeSpentMs: q.timeSpentMs + (Date.now() - enteredAt.current) });
   };
 
   const checkAnswer = async () => {
@@ -224,7 +224,7 @@ export function ExamRunner(props: Props) {
         setError(ui("Your last answers could not be saved. Check your internet and press Submit again.", "आपके पिछले उत्तर सेव नहीं हो पाए। इंटरनेट जाँचें और फिर से जमा करें दबाएँ।"));
         return;
       }
-      const res = await fetch(`/api/attempts/${props.attemptId}/submit`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ auto }) });
+      const res = await fetch(`/api/attempts/${props.attemptId}/submit`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ auto, selfCheck: checked.current }) });
       if (!res.ok && res.status !== 409) {
         submitted.current = false;
         setSubmitting(false);
@@ -321,7 +321,7 @@ export function ExamRunner(props: Props) {
               go(i);
               setShowNav(false);
             }}
-            aria-label={ui(`Question ${x.position}${x.selectedOption ? ", answered" : ", not answered"}${x.markedForReview ? ", marked for review" : ""}`, `प्रश्न ${x.position}${x.selectedOption ? ", हल किया" : ", हल नहीं किया"}${x.markedForReview ? ", मार्क किया" : ""}`)}
+            aria-label={ui(`Question ${x.position}${x.selectedOption ? ", answered" : ", not answered"}${x.markedForReview ? ", not sure" : ""}`, `प्रश्न ${x.position}${x.selectedOption ? ", हल किया" : ", हल नहीं किया"}${x.markedForReview ? ", पक्का नहीं" : ""}`)}
             aria-current={i === idx}
             className={clsx(
               "relative h-10 rounded-xl text-sm font-bold sm:h-9 sm:text-xs",
@@ -330,7 +330,7 @@ export function ExamRunner(props: Props) {
             )}
           >
             {x.position}
-            {x.markedForReview && <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full bg-violet-500" aria-hidden />}
+            {x.markedForReview && <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full bg-accent-500" aria-hidden />}
           </button>
         ))}
       </div>
@@ -338,7 +338,7 @@ export function ExamRunner(props: Props) {
         <li><span className="mr-2 inline-block h-3 w-3 rounded bg-emerald-500 align-middle" />{ui("Answered", "हल किए")} ({answered})</li>
         <li><span className="mr-2 inline-block h-3 w-3 rounded border-2 border-red-400 align-middle" />{ui("Seen, not answered", "देखा, हल नहीं किया")}</li>
         <li><span className="mr-2 inline-block h-3 w-3 rounded bg-slate-100 align-middle" />{ui("Not visited", "नहीं देखा")}</li>
-        <li><span className="mr-2 inline-block h-3 w-3 rounded-full bg-violet-500 align-middle" />{ui("Marked for review", "दोबारा देखने के लिए मार्क")} ({marked})</li>
+        <li><span className="mr-2 inline-block h-3 w-3 rounded-full bg-accent-500 align-middle" />{ui("Not sure", "पक्का नहीं")} ({marked})</li>
       </ul>
     </>
   );
@@ -359,7 +359,6 @@ export function ExamRunner(props: Props) {
               · <span aria-live="polite">{saveState === "saving" ? ui("Saving…", "सेव हो रहा है…") : saveState === "retrying" ? ui("No internet, retrying…", "इंटरनेट नहीं, फिर कोशिश…") : saveState === "saved" ? ui("Saved", "सेव हुआ") : ""}</span>
             </p>
           </div>
-          <div className="hidden sm:block">{langToggle}</div>
           <div className={clsx("shrink-0 rounded-lg px-2 py-1 font-mono text-base font-bold tabular-nums sm:px-3 sm:py-1.5 sm:text-lg", low ? "animate-pulse bg-red-500 text-white" : "bg-white/10 text-white")} aria-label={ui("Time remaining", "बचा समय")} role="timer">
             {fmtClock(remaining)}
           </div>
@@ -391,8 +390,8 @@ export function ExamRunner(props: Props) {
               <span className="hidden sm:inline">{q.subject}</span>
               <span>·</span>
               <span>{q.topic}</span>
-              <span className={clsx("rounded-full px-2 py-0.5 sm:ml-auto", q.sourceTone === "amber" ? "bg-amber-100 text-amber-800" : "bg-slate-100 text-slate-600")}>{q.sourceLabel}</span>
-              <span className="ml-auto sm:hidden">{langToggle}</span>
+              <span className={clsx("rounded-full px-2 py-0.5", q.sourceTone === "amber" ? "bg-amber-100 text-amber-800" : "bg-slate-100 text-slate-600")}>{q.sourceLabel}</span>
+              <span className="ml-auto" data-testid="question-language">{langToggle}</span>
               <button
                 type="button"
                 onClick={() => setReporting(true)}
@@ -429,13 +428,11 @@ export function ExamRunner(props: Props) {
               </div>
             )}
 
-            <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-4">
-              <span className="w-full text-xs text-slate-500 sm:w-auto">{ui("How sure are you? (optional)", "आप कितने पक्के हैं? (चाहें तो)")}</span>
-              {[[3, ui("Sure", "पक्का")], [2, ui("Unsure", "पक्का नहीं")], [1, ui("Guessing", "अंदाज़ा")]].map(([v, l]) => (
-                <button key={v} type="button" onClick={() => setConfidence(v as number)} aria-pressed={q.selfConfidence === v} className={clsx("rounded-full border px-3 py-1.5 text-sm sm:px-2.5 sm:py-0.5 sm:text-xs", q.selfConfidence === v ? "border-slate-800 bg-slate-800 text-white" : "border-slate-300")}>
-                  {l}
-                </button>
-              ))}
+            <div className="mt-4 flex items-center gap-2 border-t border-slate-100 pt-4">
+              <button type="button" data-testid="not-sure" onClick={toggleMark} aria-pressed={q.markedForReview} className={clsx("inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-2xl border-2 px-3.5 py-2 text-sm font-bold transition active:scale-95", q.markedForReview ? "border-accent-400 bg-accent-50 text-accent-600" : "border-slate-200 bg-white text-slate-700 hover:border-accent-300")}>
+                <HelpCircle aria-hidden className="h-4 w-4" /> {q.markedForReview ? ui("Not sure · flagged", "पक्का नहीं · चिह्नित") : ui("Not sure", "पक्का नहीं")}
+              </button>
+              <span className="min-w-0 text-xs text-slate-500">{ui("It doesn't change your score. You can come back to it before you submit.", "इससे अंक नहीं बदलते। जमा करने से पहले आप इसे दोबारा देख सकते हैं।")}</span>
             </div>
 
             {props.feedbackMode === "IMMEDIATE" && !fb && !q.feedbackShown && (
@@ -444,9 +441,6 @@ export function ExamRunner(props: Props) {
 
             <div className="mt-4 hidden flex-wrap gap-2 sm:flex">
               <button type="button" className="btn-secondary" onClick={() => go(idx - 1)} disabled={idx === 0}>← {ui("Previous", "पिछला")}</button>
-              <button type="button" className={clsx("btn-secondary", q.markedForReview && "border-violet-400 bg-violet-50")} onClick={toggleMark} aria-pressed={q.markedForReview}>
-                {q.markedForReview ? ui("Marked for review", "मार्क किया") : ui("Mark for review", "दोबारा देखने के लिए मार्क करें")}
-              </button>
               {props.feedbackMode === "IMMEDIATE" && !fb && !q.feedbackShown && (
                 <button type="button" className="btn-secondary" onClick={checkAnswer} disabled={!q.selectedOption}>{ui("Check answer", "उत्तर जाँचें")}</button>
               )}
@@ -454,7 +448,7 @@ export function ExamRunner(props: Props) {
                 {idx === qs.length - 1 ? ui("Finish", "समाप्त करें") : ui("Save & next →", "सेव करें, आगे →")}
               </button>
             </div>
-            <p className="mt-3 hidden text-xs text-slate-400 sm:block">{ui("Shortcuts: A–D or 1–4 to answer, N / P to move, M to mark.", "शॉर्टकट: उत्तर के लिए A–D या 1–4, आगे-पीछे के लिए N / P, मार्क के लिए M।")}</p>
+            <p className="mt-3 hidden text-xs text-slate-400 sm:block">{ui("Shortcuts: A–D or 1–4 to answer, N / P to move, M for not sure.", "शॉर्टकट: उत्तर के लिए A–D या 1–4, आगे-पीछे के लिए N / P, पक्का नहीं के लिए M।")}</p>
           </article>
 
           <aside className="card hidden h-fit sm:block" aria-label={ui("Question navigator", "प्रश्न सूची")}>
@@ -471,9 +465,6 @@ export function ExamRunner(props: Props) {
           <button type="button" className="btn-secondary min-h-12 flex-col gap-0 px-2 text-xs leading-tight" onClick={() => setShowNav(true)} aria-haspopup="dialog">
             <span className="text-sm">{q.position}/{qs.length}</span>
             <span className="font-normal text-slate-500">{ui("All Qs", "सभी")}</span>
-          </button>
-          <button type="button" className={clsx("btn-secondary min-h-12 px-2 text-xs", q.markedForReview && "border-violet-400 bg-violet-50 text-violet-800")} onClick={toggleMark} aria-pressed={q.markedForReview}>
-            {q.markedForReview ? ui("Marked ✓", "मार्क ✓") : ui("Mark", "मार्क")}
           </button>
           <button type="button" className="btn-primary min-h-12 flex-1 text-base" onClick={() => (idx === qs.length - 1 ? setConfirming(true) : go(idx + 1))}>
             {idx === qs.length - 1 ? ui("Finish", "समाप्त करें") : ui("Save & next →", "सेव करें, आगे →")}
@@ -539,24 +530,74 @@ export function ExamRunner(props: Props) {
         </div>
       )}
 
-      {confirming && (
-        <div className="fixed inset-0 z-50 grid place-items-center bg-slate-900/40 p-4" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
-          <div className="card w-full max-w-md">
-            <h2 id="confirm-title" className="h2">{ui("Submit this test?", "यह टेस्ट जमा करें?")}</h2>
-            <ul className="mt-3 space-y-1 text-sm">
-              <li>{ui("Answered:", "हल किए:")} <strong>{answered}</strong></li>
-              <li className={unanswered ? "text-red-700" : ""}>{ui("Unanswered:", "खाली:")} <strong>{unanswered}</strong></li>
-              <li>{ui("Marked for review:", "मार्क किए:")} <strong>{marked}</strong></li>
-              <li>{ui("Time left:", "बचा समय:")} <strong>{fmtClock(remaining)}</strong></li>
-            </ul>
-            {unanswered > 0 && props.marking.incorrect === 0 && <p className="mt-3 rounded bg-amber-50 p-2 text-xs text-amber-800">{ui("There is no negative marking in this exam pattern, so leaving a question blank can only cost you marks. Make your best guess.", "इस परीक्षा में नेगेटिव मार्किंग नहीं है, इसलिए खाली छोड़ने से केवल नुकसान है। अपना सबसे अच्छा अंदाज़ा लगाएँ।")}</p>}
-            <div className="mt-5 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
-              <button type="button" className="btn-secondary" onClick={() => setConfirming(false)} autoFocus>{ui("Keep working", "जारी रखें")}</button>
-              <button type="button" className="btn-primary" onClick={() => submit(false)} disabled={submitting}>{submitting ? ui("Submitting…", "जमा हो रहा है…") : ui("Submit now", "अभी जमा करें")}</button>
+      {confirming && (() => {
+        const notSure = qs.filter((x) => x.markedForReview);
+        const careful = qs.filter((x) => x.selectedOption && hasCarefulWord(x.stem, x.stemHi));
+        const quick = qs.filter((x) => x.selectedOption && x.timeSpentMs < 10_000);
+        const blank = qs.filter((x) => !x.selectedOption);
+        const timeLeft = remaining > 60_000;
+        const groups: Array<{ key: string; tone: string; icon: string; title: string; hint: string; list: RunnerQuestion[] }> = [
+          { key: "notsure", tone: "bg-accent-50 text-accent-600", icon: "?", title: ui(`${notSure.length} marked "Not sure"`, `${notSure.length} "पक्का नहीं" चिह्नित`), hint: ui("Re-read these first.", "पहले इन्हें दोबारा पढ़ें।"), list: notSure },
+          { key: "careful", tone: "bg-red-50 text-red-600", icon: "!", title: ui(`${careful.length} have NOT / EXCEPT / ONLY`, `${careful.length} में "नहीं / को छोड़कर / केवल"`), hint: ui("Did you answer what was asked?", "क्या आपने वही उत्तर दिया जो पूछा गया?"), list: careful },
+          { key: "quick", tone: "bg-brand-50 text-brand-600", icon: "⏱", title: ui(`${quick.length} answered in under 10 seconds`, `${quick.length} का उत्तर 10 सेकंड से कम में`), hint: ui("Quick ones are easy to slip on.", "जल्दी वाले उत्तरों में चूक आसान है।"), list: quick },
+          {
+            key: "blank", tone: "bg-slate-100 text-slate-600", icon: "○", title: ui(`${blank.length} left blank`, `${blank.length} खाली`),
+            hint: props.marking.incorrect === 0 ? ui("No negative marking here, so make your best guess.", "यहाँ नेगेटिव मार्किंग नहीं है, इसलिए अपना सबसे अच्छा अंदाज़ा लगाएँ।") : ui("Guess only if you can cut it down to two options.", "अंदाज़ा तभी लगाएँ जब दो विकल्प तक पहुँच जाएँ।"),
+            list: blank,
+          },
+        ].filter((g) => g.list.length > 0);
+        const queue = [...new Set(groups.flatMap((g) => g.list.map((x) => x.position)))].sort((a, b) => a - b);
+        const jump = (pos: number) => {
+          checked.current = true;
+          setConfirming(false);
+          go(qs.findIndex((x) => x.position === pos));
+        };
+        return (
+          <div className="fixed inset-0 z-50 flex items-end justify-center bg-night-900/50 sm:items-center sm:p-4" role="dialog" aria-modal="true" aria-labelledby="confirm-title" onClick={() => setConfirming(false)}>
+            <div className="max-h-[92dvh] w-full max-w-md animate-[slideup_0.25s_ease-out] overflow-y-auto rounded-t-[28px] bg-white p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-lift sm:rounded-[28px]" onClick={(e) => e.stopPropagation()}>
+              <div className="flex items-center gap-3">
+                <span aria-hidden className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-brand-500 to-violet-500 text-white"><ListChecks className="h-5 w-5" /></span>
+                <div className="min-w-0">
+                  <h2 id="confirm-title" className="text-lg font-extrabold text-slate-900">{timeLeft && queue.length ? ui("Check your work", "अपना काम जाँचें") : ui("Submit this test?", "यह टेस्ट जमा करें?")}</h2>
+                  <p className="text-sm text-slate-500">{ui(`${fmtClock(remaining)} left · ${answered} of ${qs.length} answered. Great effort!`, `${fmtClock(remaining)} बचा · ${qs.length} में से ${answered} हल किए। बढ़िया मेहनत!`)}</p>
+                </div>
+              </div>
+              {timeLeft && queue.length > 0 && (
+                <>
+                  <p className="mt-3 text-sm text-slate-700">{ui("Toppers spend the last few minutes on a quick re-check. Here is where to look first:", "टॉपर्स आखिरी कुछ मिनट जल्दी से दोबारा जाँचने में लगाते हैं। पहले यहाँ देखें:")}</p>
+                  <ul className="mt-3 space-y-2">
+                    {groups.map((g) => (
+                      <li key={g.key} className="rounded-2xl border border-slate-200 p-3">
+                        <div className="flex items-start gap-3">
+                          <span aria-hidden className={clsx("grid h-9 w-9 shrink-0 place-items-center rounded-xl text-sm font-extrabold", g.tone)}>{g.icon}</span>
+                          <div className="min-w-0 flex-1">
+                            <p className="text-sm font-bold text-slate-900">{g.title}</p>
+                            <p className="text-xs text-slate-500">{g.hint}</p>
+                            <div className="mt-1.5 flex flex-wrap gap-1">
+                              {g.list.slice(0, 12).map((x) => (
+                                <button key={x.mtqId} type="button" onClick={() => jump(x.position)} className="min-h-8 min-w-8 rounded-lg bg-slate-100 px-2 text-xs font-bold text-slate-700 hover:bg-brand-50 hover:text-brand-700">{x.position}</button>
+                              ))}
+                              {g.list.length > 12 && <span className="self-center text-xs text-slate-400">+{g.list.length - 12}</span>}
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                  <button type="button" className="btn-accent mt-4 w-full py-3 text-base" onClick={() => jump(queue[0])} autoFocus>{ui("Start my quick check", "जल्दी जाँच शुरू करें")}</button>
+                </>
+              )}
+              {(!timeLeft || queue.length === 0) && (
+                <p className="mt-3 rounded-2xl bg-emerald-50 p-3 text-sm text-emerald-800">{ui("Everything looks answered and checked. Well done!", "सब हल और जाँचा हुआ लगता है। शाबाश!")}</p>
+              )}
+              <div className="mt-3 flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+                <button type="button" className="btn-secondary" onClick={() => setConfirming(false)}>{ui("Keep working", "जारी रखें")}</button>
+                <button type="button" className="btn-primary" onClick={() => submit(false)} disabled={submitting}>{submitting ? ui("Submitting…", "जमा हो रहा है…") : ui("Submit now", "अभी जमा करें")}</button>
+              </div>
             </div>
           </div>
-        </div>
-      )}
+        );
+      })()}
     </div>
   );
 }

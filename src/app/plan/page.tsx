@@ -10,8 +10,10 @@ import type { GateProgress, MasteryStateT } from "@/lib/engine/mastery";
 import { howSteps, recText } from "@/lib/result-words";
 import { getLang } from "@/lib/server/lang";
 import { tr, type Lang } from "@/lib/i18n";
-import { MY_PLAN, myPlan } from "@/lib/server/my-plan";
-import { addPlanItemAction, addSuggestionAction, setPlanItemAction } from "./actions";
+import { MY_PLAN, myPlan, planOverview } from "@/lib/server/my-plan";
+import { addPlanItemAction, addSuggestionAction, savePlanSetupAction, setPlanItemAction } from "./actions";
+import { PlanOverviewCard, PlanSetupForm } from "@/components/PlanOverviewCard";
+import { topPatterns } from "@/lib/server/coach";
 import { Check, Plus, Trash2, Undo2 } from "lucide-react";
 
 export const metadata = { title: "My plan · ExamMentor AI" };
@@ -35,26 +37,44 @@ function actionFor(kind: string, topicId: string | null, lang: Lang): (StartMock
   }
 }
 
-export default async function PlanPage() {
+export default async function PlanPage({ searchParams }: { searchParams: Promise<{ edit?: string }> }) {
   const user = await requirePageUser();
-  const [recs, mine, catalog, states, lang] = await Promise.all([
+  const sp = await searchParams;
+  const [recs, mine, catalog, states, lang, overview, pats, me] = await Promise.all([
     prisma.recommendation.findMany({ where: { userId: user.id, status: "ACTIVE", kind: { not: MY_PLAN } }, orderBy: { priority: "desc" }, take: 12 }),
     myPlan(user.id),
     topicCatalog(),
     prisma.studentSkillState.findMany({ where: { userId: user.id, level: "TOPIC" } }),
     getLang(),
+    planOverview(user.id),
+    topPatterns(user.id, 1),
+    prisma.user.findUnique({ where: { id: user.id }, select: { examDate: true, dailyHours: true } }),
   ]);
   const t = (en: string, hi: string) => tr(lang, en, hi);
   const sMap = new Map(states.map((s) => [s.nodeId, s]));
+  // The topic today's tasks are about: the #1 mistake pattern, else the weakest topic so far.
+  const weakId = pats.patterns[0]?.topicId ?? [...states].filter((x) => x.state === "WEAK" || x.state === "NEEDS_REVIEW").sort((a, b) => a.masteryScore - b.masteryScore)[0]?.nodeId ?? null;
+  const weakTopic = weakId && catalog.topicName.has(weakId) ? { id: weakId, name: catalog.topicLabel(weakId, lang) } : null;
+  const editing = !overview || sp.edit === "1";
+  const isoDate = me?.examDate ? new Date(me.examDate.getTime() + 330 * 60_000).toISOString().slice(0, 10) : undefined;
   return (
     <div className="space-y-6">
       <PageHeader
         title={t("My plan", "मेरा प्लान")}
         subtitle={t(
-          "Write your own study plan and tick things off. Add the mentor's suggestions below with one tap if you like.",
-          "अपना पढ़ाई का प्लान खुद लिखें और पूरा होने पर टिक करें। चाहें तो नीचे दिए मेंटर के सुझाव एक टैप में जोड़ें।",
+          "Your day-by-day plan to the exam, your own to-do list, and your mentor's suggestions.",
+          "परीक्षा तक का आपका दिन-ब-दिन प्लान, आपकी अपनी सूची और मेंटर के सुझाव।",
         )}
       />
+
+      {editing ? (
+        <PlanSetupForm action={savePlanSetupAction} lang={lang} examDate={isoDate} dailyHours={me?.dailyHours ?? undefined} />
+      ) : (
+        <>
+          <PlanOverviewCard o={overview} lang={lang} weakTopic={weakTopic} />
+          <p className="-mt-2 text-right text-sm"><Link className="link" href="/plan?edit=1">{t("Change exam date or hours", "परीक्षा की तारीख या घंटे बदलें")}</Link></p>
+        </>
+      )}
 
       <Card title={t("My own plan", "मेरा अपना प्लान")} subtitle={mine.length ? t(`${mine.filter((m) => m.status === "COMPLETED").length} of ${mine.length} done`, `${mine.length} में से ${mine.filter((m) => m.status === "COMPLETED").length} पूरे`) : t("Nothing here yet. Add your first step.", "अभी कुछ नहीं। अपना पहला कदम जोड़ें।")}>
         <form action={addPlanItemAction} className="flex gap-2">
