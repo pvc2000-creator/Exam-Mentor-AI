@@ -345,6 +345,28 @@ model Question {
   @@index([skillKey])
   @@index([verificationStatus])
   reports            QuestionReport[]
+  tutorExplanations  TutorExplanation[]
+}
+
+/// AI tutor explanations saved for reuse, so the same explanation is only paid for once.
+/// One row per question + chosen option + the student's mistake reason + language + model.
+/// questionHash changes when the question's text, options, answer or stored explanation is edited,
+/// so an edited question gets a fresh explanation instead of an outdated one.
+model TutorExplanation {
+  id               String   @id @default(cuid())
+  questionId       String
+  question         Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  questionHash     String
+  selectedOption   String // "" when the student left it blank
+  studentErrorType String // "" when the student gave no reason
+  language         Language
+  model            String
+  promptVersion    Int
+  text             String
+  hits             Int      @default(0) // times this saved explanation was reused
+  createdAt        DateTime @default(now())
+
+  @@unique([questionId, questionHash, selectedOption, studentErrorType, language, model, promptVersion], name: "lookup", map: "TutorExplanation_lookup_key")
 }
 
 model ReviewEvent {

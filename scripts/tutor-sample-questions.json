@@ -1,0 +1,264 @@
+[
+ {
+  "topicName": "Time and work",
+  "language": "EN",
+  "selected": "B",
+  "studentErrorType": "CALCULATION",
+  "stem": "19 men can build a wall in 39 days. How many days will 13 men take to build the same wall?",
+  "options": [
+   {
+    "key": "A",
+    "text": "57 days",
+    "textHi": "57 दिन",
+    "rationale": "Correct."
+   },
+   {
+    "key": "B",
+    "text": "58 days",
+    "textHi": "58 दिन",
+    "rationale": "Close value from a calculation slip.",
+    "misconception": "NEAR_MISS"
+   },
+   {
+    "key": "C",
+    "text": "26.68 days",
+    "textHi": "26.68 दिन",
+    "rationale": "More men means fewer days (inverse).",
+    "misconception": "DIRECT_NOT_INVERSE"
+   },
+   {
+    "key": "D",
+    "text": "45 days",
+    "textHi": "45 दिन",
+    "rationale": "Added/subtracted instead of multiplying.",
+    "misconception": "ADDED"
+   }
+  ],
+  "correctOption": "A",
+  "explanation": "M1 × D1 = M2 × D2 → 19 × 39 = 13 × D2 → D2 = 57. Short trick: M1D1 = M2D2 (men × days stays the same)."
+ },
+ {
+  "topicName": "Profit and loss",
+  "language": "HI",
+  "selected": "A",
+  "studentErrorType": "CONCEPT",
+  "stem": "An article bought for ₹320 is sold for ₹480. What is the profit percentage?",
+  "options": [
+   {
+    "key": "A",
+    "text": "33.33 %",
+    "rationale": "Profit % is calculated on the cost price, not the selling price.",
+    "misconception": "WRONG_BASE"
+   },
+   {
+    "key": "B",
+    "text": "160 %",
+    "rationale": "This is the profit in rupees.",
+    "misconception": "ABSOLUTE_NOT_PERCENT"
+   },
+   {
+    "key": "C",
+    "text": "50 %",
+    "rationale": "Correct."
+   },
+   {
+    "key": "D",
+    "text": "150 %",
+    "rationale": "This is SP as a percentage of CP, not the profit %.",
+    "misconception": "RATIO_NOT_PERCENT"
+   }
+  ],
+  "correctOption": "C",
+  "explanation": "Profit = 480 − 320 = 160. Profit % = 160 / 320 × 100 = 50%. Short trick: Profit % = profit ÷ CP × 100 (always on cost price)."
+ },
+ {
+  "topicName": "Blood relations",
+  "language": "EN",
+  "selected": "A",
+  "studentErrorType": "CONFUSED",
+  "stem": "'A + B' means A is the mother of B; 'A − B' means A is the sister of B; 'A ÷ B' means A is the son of B; 'A × B' means A is the wife of B. If M − R − P, how is M related to P?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Son",
+    "textHi": "पुत्र",
+    "rationale": "Re-trace the chain one link at a time.",
+    "misconception": "RELATION_CHAIN"
+   },
+   {
+    "key": "B",
+    "text": "Sister",
+    "textHi": "बहन",
+    "rationale": "Correct."
+   },
+   {
+    "key": "C",
+    "text": "Uncle (mother's brother)",
+    "textHi": "मामा",
+    "rationale": "Re-trace the chain one link at a time.",
+    "misconception": "RELATION_CHAIN"
+   },
+   {
+    "key": "D",
+    "text": "Father",
+    "textHi": "पिता",
+    "rationale": "Re-trace the chain one link at a time.",
+    "misconception": "RELATION_CHAIN"
+   }
+  ],
+  "correctOption": "B",
+  "explanation": "M is the sister of R; R is the sister of P. So M is P's sister. Short trick: Decode one symbol at a time and draw a small family tree (male +, female −)."
+ },
+ {
+  "topicName": "Syllogism",
+  "language": "HI",
+  "selected": "A",
+  "studentErrorType": "READING",
+  "stem": "Statements: All rings are trees. Some trees are tables. Conclusions: I. All tables are trees. II. All rings are trees. Which conclusion(s) follow?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Both I and II follow",
+    "textHi": "I और II दोनों अनुसरण करते हैं"
+   },
+   {
+    "key": "B",
+    "text": "Neither I nor II follows",
+    "textHi": "न I और न II अनुसरण करता है"
+   },
+   {
+    "key": "C",
+    "text": "Only II follows",
+    "textHi": "केवल II अनुसरण करता है",
+    "rationale": "Correct."
+   },
+   {
+    "key": "D",
+    "text": "Only I follows",
+    "textHi": "केवल I अनुसरण करता है"
+   }
+  ],
+  "correctOption": "C",
+  "explanation": "Draw every possible Venn diagram that fits both statements. I fails in at least one; II is true in all of them. Short trick: All + All = All; All + No = No; Some + All = Some; Some + No = Some-not. \"Some\" can be reversed; \"All A are B\" gives \"Some B are A\"."
+ },
+ {
+  "topicName": "Speed, time and distance",
+  "language": "EN",
+  "selected": "A",
+  "studentErrorType": "CALCULATION",
+  "stem": "A train 175 m long, running at a speed of 63 km/h, will pass a man in:",
+  "options": [
+   {
+    "key": "A",
+    "text": "8 sec",
+    "textHi": "8 सेकंड"
+   },
+   {
+    "key": "B",
+    "text": "10 sec",
+    "textHi": "10 से."
+   },
+   {
+    "key": "C",
+    "text": "6 sec",
+    "textHi": "6 से."
+   },
+   {
+    "key": "D",
+    "text": "12 sec",
+    "textHi": "12 सेकंड"
+   }
+  ],
+  "correctOption": "B",
+  "explanation": "63 km/h = 17.5 m/s. 175 ÷ 17.5 = 10 s."
+ },
+ {
+  "topicName": "Madhya Pradesh GK",
+  "language": "HI",
+  "selected": "A",
+  "studentErrorType": "FORGOT",
+  "stem": "Which instruments typically accompany Dewari songs in Madhya Pradesh?",
+  "options": [
+   {
+    "key": "A",
+    "text": "Ektara and Chinkara",
+    "textHi": "एकतारा और चिंकारा"
+   },
+   {
+    "key": "B",
+    "text": "Dholak, Nagara, and Flute",
+    "textHi": "ढोलक, नगाड़ा और बांसुरी"
+   },
+   {
+    "key": "C",
+    "text": "Harmonium and Tabla",
+    "textHi": "हारमोनियम और तबला"
+   },
+   {
+    "key": "D",
+    "text": "Mridang and Veena",
+    "textHi": "मृदंग और वीणा"
+   }
+  ],
+  "correctOption": "B",
+  "explanation": "Dewari (Bundelkhand) songs use dholak, nagara and flute."
+ },
+ {
+  "topicName": "Physics",
+  "language": "EN",
+  "selected": "A",
+  "studentErrorType": "CONCEPT",
+  "stem": "In a straight wire, doubling the current and halving the distance makes field strength:",
+  "options": [
+   {
+    "key": "A",
+    "text": "Double",
+    "textHi": "दोगुनी"
+   },
+   {
+    "key": "B",
+    "text": "Four times",
+    "textHi": "चार गुना"
+   },
+   {
+    "key": "C",
+    "text": "Same",
+    "textHi": "समान"
+   },
+   {
+    "key": "D",
+    "text": "Half",
+    "textHi": "आधी"
+   }
+  ],
+  "correctOption": "B",
+  "explanation": "B ∝ I/d: (2) ÷ (½) = 4 times."
+ },
+ {
+  "topicName": "Coding-decoding",
+  "language": "EN",
+  "selected": "A",
+  "studentErrorType": "RUSHED",
+  "stem": "If INSERT is coded JQXLAE, then how is WINDOW coded?",
+  "options": [
+   {
+    "key": "A",
+    "text": "XLTKYH"
+   },
+   {
+    "key": "B",
+    "text": "XLSKXH"
+   },
+   {
+    "key": "C",
+    "text": "XLSKYH"
+   },
+   {
+    "key": "D",
+    "text": "XMSKYG"
+   }
+  ],
+  "correctOption": "B",
+  "explanation": "Move each letter forward by 1, 3, 5, 7, 9, 11: W+1 = X, I+3 = L, N+5 = S, D+7 = K, O+9 = X, W+11 = H → XLSKXH."
+ }
+]

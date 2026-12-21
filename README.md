@@ -136,7 +136,7 @@ Copy `.env.example` to `.env`. **Never commit `.env`**; it is in `.gitignore`.
 | `SECURE_COOKIES` | Production | `true` behind HTTPS so the session cookie gets the `Secure` flag |
 | `AI_PROVIDER` | No | `none` (default, offline tutor) or `anthropic` |
 | `ANTHROPIC_API_KEY` | Only with `anthropic` | Server-side only; never sent to the browser |
-| `ANTHROPIC_MODEL` | No | Defaults to `claude-opus-5-5` |
+| `ANTHROPIC_MODEL` | No | Defaults to `claude-haiku-5-5` (low cost). Good AI explanations are saved and reused, so each one is paid for once |
 | `ALLOW_PROVISIONAL_QUESTIONS` | No | `true` (default) lets automatically checked, not yet human-reviewed questions appear in mocks, always labelled |
 | `MAX_UPLOAD_BYTES` | No | Admin import size limit, default 5 MB |
 | `CRON_SECRET` | Production | Bearer token for `POST /api/cron/expire`, which closes overdue attempts |
@@ -253,7 +253,7 @@ To enable Claude-powered explanations, set this in `.env`:
 ```
 AI_PROVIDER="anthropic"
 ANTHROPIC_API_KEY="sk-ant-..."
-# ANTHROPIC_MODEL="claude-opus-5-5"   (default)
+# ANTHROPIC_MODEL="claude-haiku-5-5"   (default)
 ```
 
 - The key is read only on the server, in [`src/lib/server/tutor.ts`](src/lib/server/tutor.ts).
