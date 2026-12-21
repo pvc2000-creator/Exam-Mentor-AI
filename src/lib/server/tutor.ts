@@ -24,6 +24,7 @@ import { TEMPLATES, generateFromTemplate } from "../questions/templates";
 import type { QuestionOption } from "../questions/types";
 import type { StudentErrorTypeT } from "../engine/student-errors";
 import { MISTAKE_WORDS } from "../result-words";
+import { TUTOR_SYSTEM as SYSTEM, tutorPrompt } from "../tutor-prompt";
 
 export interface TutorResult {
   provider: "offline" | "anthropic";
@@ -137,8 +138,8 @@ export const DEFAULT_TUTOR_MODEL = "claude-haiku-5-5";
 export function tutorModel() {
   return process.env.ANTHROPIC_MODEL || DEFAULT_TUTOR_MODEL;
 }
-/** Bump when SYSTEM or the request prompt changes, so saved explanations are made again. */
-export const TUTOR_PROMPT_VERSION = 1;
+export { TUTOR_PROMPT_VERSION } from "../tutor-prompt";
+import { TUTOR_PROMPT_VERSION } from "../tutor-prompt";
 
 let client: Anthropic | null = null;
 function getClient() {
@@ -146,20 +147,7 @@ function getClient() {
   return client;
 }
 
-const SYSTEM = `You are a patient tutor for students preparing for government exams in India (first: MP Police Constable).
-Many students are average or below average and find long or technical language hard.
-You explain one multiple-choice question the student has already answered.
-Rules:
-- The verified correct option is given to you. Never dispute it, never say another option is correct.
-- Write for a student in class 10: short sentences, everyday words, no jargon. Explain any hard word you must use.
-- Use this order, with these short headings:
-  1. What the question asks (one line).
-  2. How to solve it (numbered steps; show every calculation; give a short trick if there is one).
-  3. Why your answer was wrong (only if the student chose a wrong option: the exact slip behind that choice).
-  4. Remember (one line to remember next time).
-- If the student said why they got it wrong, use that, and give advice that fits that reason.
-- Do not invent exam facts (marks, dates, cut-offs) or claim anything about the official exam.
-- Reply in the language requested. For Hindi, use simple everyday Hindi in Devanagari; keep numbers as digits.`;
+
 
 /** Returns true if the text plainly claims an option other than the verified one is correct. */
 export function contradictsAnswer(text: string, correct: string) {
@@ -207,18 +195,7 @@ async function saveExplanation(key: ReturnType<typeof cacheKey>, text: string) {
 }
 
 async function anthropicTutor(q: TutorQuestion, selected: string | null, lang: "EN" | "HI", base: TutorResult): Promise<TutorResult> {
-  const optionLines = q.options.map((o) => `${o.key}. ${o.text}${o.rationale ? ` [stored rationale: ${o.rationale}]` : ""}`).join("\n");
-  const prompt = `Question: ${q.stem}
-Options:
-${optionLines}
-Verified correct option: ${q.correctOption}
-Stored explanation: ${q.explanation ?? "(none)"}
-Topic: ${q.topicName}
-Student's answer: ${selected ?? "left unanswered"}
-${q.studentErrorType ? `The student says they got it wrong because: ${MISTAKE_WORDS[q.studentErrorType].name}\n` : ""}Language for your reply: ${lang === "HI" ? "Hindi" : "English"}
-
-Explain why ${q.correctOption} is correct${selected && selected !== q.correctOption ? ` and what probably led to choosing ${selected}` : ""}. Keep it under 220 words.`;
-
+  const prompt = tutorPrompt(q, selected, lang);
   // Low effort keeps hidden thinking short; max_tokens is only a ceiling (thinking + a ~220-word reply).
   const res = await getClient().messages.create({
     model: tutorModel(),

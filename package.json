@@ -22,6 +22,7 @@
     "report:quality": "tsx scripts/data-quality-report.ts",
     "simulate:learners": "tsx scripts/simulate-learners.ts",
     "loadtest": "tsx scripts/load-test.ts",
+    "tutor:sample": "tsx scripts/tutor-sample.ts",
     "test": "npm run test:unit && npm run test:integration",
     "test:unit": "vitest run",
     "test:integration": "vitest run --config vitest.integration.config.ts",
