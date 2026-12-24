@@ -1,0 +1,2588 @@
+{
+ "meta": {
+  "examCode": "UPSC_CSE",
+  "description": "Original practice questions written for ExamMentor AI for the UPSC Civil Services Prelims GS Paper I. They are NOT official previous-year questions: the pattern, topic weights and question styles were studied from published papers and coaching-site analyses, and every stem here is newly written. Computed maths and reasoning items come from generators whose answers are calculated. None has had independent human review yet, so they import as PROVISIONAL.",
+  "origin": "AI_AUTHORED",
+  "author": "ExamMentor AI build (AI-authored, 2026-12-25)",
+  "license": "Project-owned synthetic content (CC BY 4.0 intended; confirm before public release)",
+  "fields": "t=topic, st=subtopic, k=skill, d=difficulty, q/qh=stem EN/HI, o/oh=options EN/HI, a=index of correct option, e/eh=explanation EN/HI"
+ },
+ "items": [
+  {
+   "t": "up-hist-ancient",
+   "st": "up-hist-ancient-core",
+   "k": "history.harappan",
+   "d": "MEDIUM",
+   "q": "With reference to the Harappan civilisation, consider the following statements: 1. Dholavira had an elaborate system of water reservoirs. 2. Lothal has yielded evidence of a dockyard. 3. Iron tools were widely used in Harappan cities. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "Dholavira's reservoirs and Lothal's dockyard are well attested. The Harappans used copper and bronze; iron came much later in India (around 1200-1000 BCE).",
+   "qh": "हड़प्पा सभ्यता के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. धोलावीरा में जलाशयों की एक विस्तृत व्यवस्था थी। 2. लोथल से एक गोदीबाड़े (डॉकयार्ड) के साक्ष्य मिले हैं। 3. हड़प्पा नगरों में लोहे के औज़ारों का व्यापक प्रयोग होता था। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "धोलावीरा के जलाशय और लोथल का गोदीबाड़ा प्रमाणित हैं। हड़प्पावासी ताँबे और काँसे का उपयोग करते थे; भारत में लोहा बहुत बाद में (लगभग 1200-1000 ई.पू.) आया।"
+  },
+  {
+   "t": "up-hist-ancient",
+   "st": "up-hist-ancient-core",
+   "k": "history.buddhism",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The First Buddhist Council was held at Rajagriha soon after the Buddha's death. 2. The Fourth Buddhist Council was held in Kashmir under the patronage of Kanishka. 3. The Third Buddhist Council was presided over by Ashvaghosha. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "The Third Council at Pataliputra under Ashoka was presided over by Moggaliputta Tissa. Vasumitra presided over the Fourth, with Ashvaghosha as vice-president.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. प्रथम बौद्ध संगीति बुद्ध की मृत्यु के शीघ्र बाद राजगृह में हुई थी। 2. चतुर्थ बौद्ध संगीति कनिष्क के संरक्षण में कश्मीर में हुई थी। 3. तृतीय बौद्ध संगीति की अध्यक्षता अश्वघोष ने की थी। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "अशोक के समय पाटलिपुत्र में हुई तृतीय संगीति की अध्यक्षता मोग्गलिपुत्त तिस्स ने की थी। चतुर्थ संगीति के अध्यक्ष वसुमित्र और उपाध्यक्ष अश्वघोष थे।"
+  },
+  {
+   "t": "up-hist-ancient",
+   "st": "up-hist-ancient-core",
+   "k": "history.mauryan-sources",
+   "d": "MEDIUM",
+   "q": "Which one of the following rock edicts of Ashoka refers to the Kalinga war and Ashoka's remorse?",
+   "o": [
+    "Major Rock Edict II",
+    "Minor Rock Edict at Maski",
+    "Major Rock Edict XIII",
+    "Rummindei pillar inscription"
+   ],
+   "a": 2,
+   "e": "Major Rock Edict XIII describes the Kalinga war, its casualties and Ashoka's turn to dhamma. Maski is notable for naming Ashoka; Rummindei marks Lumbini.",
+   "qh": "अशोक के निम्नलिखित शिलालेखों में से कौन-सा कलिंग युद्ध और अशोक के पश्चाताप का उल्लेख करता है?",
+   "oh": [
+    "बृहद् शिलालेख II",
+    "मास्की का लघु शिलालेख",
+    "बृहद् शिलालेख XIII",
+    "रुम्मिनदेई स्तंभ लेख"
+   ],
+   "eh": "बृहद् शिलालेख XIII में कलिंग युद्ध, उसमें हुई जनहानि और अशोक के धम्म की ओर मुड़ने का वर्णन है। मास्की लेख में अशोक का नाम मिलता है; रुम्मिनदेई लुंबिनी को चिह्नित करता है।"
+  },
+  {
+   "t": "up-hist-ancient",
+   "st": "up-hist-ancient-core",
+   "k": "history.gupta",
+   "d": "HARD",
+   "q": "With reference to the Gupta period, consider the following: 1. Aryabhata wrote the Aryabhatiya in this period. 2. Kalidasa is traditionally associated with the court of Chandragupta II. 3. The Allahabad pillar inscription praising Samudragupta was composed by Harisena. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 2,
+   "e": "All three are correct: Aryabhatiya dates to 499 CE; Kalidasa is linked with Chandragupta II (Vikramaditya); Harisena composed the Prayag prashasti.",
+   "qh": "गुप्त काल के संदर्भ में निम्नलिखित पर विचार कीजिए: 1. आर्यभट ने इस काल में आर्यभटीय की रचना की। 2. कालिदास को परंपरागत रूप से चंद्रगुप्त द्वितीय के दरबार से जोड़ा जाता है। 3. समुद्रगुप्त की प्रशंसा वाला प्रयाग स्तंभ लेख हरिषेण ने रचा था। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "तीनों सही हैं: आर्यभटीय 499 ई. का है; कालिदास चंद्रगुप्त द्वितीय (विक्रमादित्य) से जुड़े हैं; हरिषेण ने प्रयाग प्रशस्ति रची।"
+  },
+  {
+   "t": "up-hist-ancient",
+   "st": "up-hist-ancient-core",
+   "k": "history.sangam",
+   "d": "MEDIUM",
+   "q": "The term 'Tinai' in Sangam literature refers to",
+   "o": [
+    "a tax on trade goods",
+    "a class of temple dancers",
+    "eco-zones of landscape associated with particular themes of poetry",
+    "the assembly of village elders"
+   ],
+   "a": 2,
+   "e": "Sangam poetry classifies landscapes into five tinais (kurinji, mullai, marutam, neytal, palai), each tied to a mood or theme.",
+   "qh": "संगम साहित्य में 'तिणै' शब्द किसे दर्शाता है?",
+   "oh": [
+    "व्यापारिक वस्तुओं पर एक कर",
+    "मंदिर नर्तकियों का एक वर्ग",
+    "काव्य के विशेष विषयों से जुड़े भू-दृश्य के पारिस्थितिक क्षेत्र",
+    "ग्राम वृद्धों की सभा"
+   ],
+   "eh": "संगम काव्य भू-दृश्यों को पाँच तिणै (कुरिंजि, मुल्लै, मरुतम, नेयतल, पालै) में बाँटता है, जिनमें प्रत्येक एक भाव या विषय से जुड़ा है।"
+  },
+  {
+   "t": "up-hist-medieval",
+   "st": "up-hist-medieval-core",
+   "k": "history.sultanate",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Alauddin Khalji introduced market control measures in Delhi. 2. Muhammad bin Tughlaq issued token currency in copper/brass. 3. Iltutmish introduced the silver tanka and copper jital. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 3,
+   "e": "All three are standard: Alauddin's market regulations, Muhammad bin Tughlaq's token currency (1329-30), and Iltutmish's tanka and jital.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. अलाउद्दीन खिलजी ने दिल्ली में बाज़ार नियंत्रण उपाय लागू किए। 2. मुहम्मद बिन तुगलक ने ताँबे/पीतल की सांकेतिक मुद्रा चलाई। 3. इल्तुतमिश ने चाँदी का टंका और ताँबे का जीतल चलाया। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "तीनों सही हैं: अलाउद्दीन के बाज़ार नियम, मुहम्मद बिन तुगलक की सांकेतिक मुद्रा (1329-30) और इल्तुतमिश के टंका व जीतल।"
+  },
+  {
+   "t": "up-hist-medieval",
+   "st": "up-hist-medieval-core",
+   "k": "history.vijayanagara",
+   "d": "MEDIUM",
+   "q": "The 'Amara-nayaka' system was a feature of the administration of",
+   "o": [
+    "the Mughal empire",
+    "the Vijayanagara empire",
+    "the Delhi Sultanate",
+    "the Maratha state"
+   ],
+   "a": 1,
+   "e": "Under Vijayanagara, amara-nayakas were military chiefs given territories to govern, maintaining troops for the king.",
+   "qh": "'अमर-नायक' प्रणाली किसके प्रशासन की विशेषता थी?",
+   "oh": [
+    "मुगल साम्राज्य",
+    "विजयनगर साम्राज्य",
+    "दिल्ली सल्तनत",
+    "मराठा राज्य"
+   ],
+   "eh": "विजयनगर में अमर-नायक सैन्य प्रमुख थे जिन्हें शासन हेतु क्षेत्र दिए जाते थे और वे राजा के लिए सेना रखते थे।"
+  },
+  {
+   "t": "up-hist-medieval",
+   "st": "up-hist-medieval-core",
+   "k": "history.mughal-admin",
+   "d": "HARD",
+   "q": "With reference to Mughal administration, consider the following statements: 1. In the mansabdari system, 'zat' indicated personal rank and salary. 2. 'Sawar' indicated the number of cavalrymen a mansabdar had to maintain. 3. The zabt system of revenue was devised under Raja Todar Mal. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 2,
+   "e": "All three are correct. Todar Mal, Akbar's finance minister, developed the zabt (dahsala) system based on measured land and average yields.",
+   "qh": "मुगल प्रशासन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. मनसबदारी प्रणाली में 'ज़ात' व्यक्तिगत पद और वेतन को दर्शाता था। 2. 'सवार' उन घुड़सवारों की संख्या दर्शाता था जिन्हें मनसबदार को रखना होता था। 3. राजस्व की ज़ब्त प्रणाली राजा टोडरमल के अधीन विकसित की गई थी। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "तीनों सही हैं। अकबर के वित्त मंत्री टोडरमल ने मापी गई भूमि और औसत उपज पर आधारित ज़ब्त (दहसाला) प्रणाली विकसित की।"
+  },
+  {
+   "t": "up-hist-medieval",
+   "st": "up-hist-medieval-core",
+   "k": "history.bhakti",
+   "d": "EASY",
+   "q": "Which Bhakti saint composed the 'Bijak'?",
+   "o": [
+    "Kabir",
+    "Surdas",
+    "Tulsidas",
+    "Namdev"
+   ],
+   "a": 0,
+   "e": "The Bijak is the principal collection of Kabir's verses, compiled by the Kabirpanth.",
+   "qh": "'बीजक' की रचना किस भक्ति संत से जुड़ी है?",
+   "oh": [
+    "कबीर",
+    "सूरदास",
+    "तुलसीदास",
+    "नामदेव"
+   ],
+   "eh": "बीजक कबीर की वाणियों का प्रमुख संग्रह है, जिसे कबीरपंथ ने संकलित किया।"
+  },
+  {
+   "t": "up-hist-modern",
+   "st": "up-hist-modern-core",
+   "k": "history.acts",
+   "d": "MEDIUM",
+   "q": "With reference to British constitutional development in India, consider the following: 1. The Government of India Act, 1919 introduced dyarchy in the provinces. 2. The Indian Councils Act, 1909 introduced separate electorates for Muslims. 3. The Government of India Act, 1935 introduced dyarchy at the provincial level. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "The 1935 Act abolished provincial dyarchy, gave provincial autonomy and proposed dyarchy at the Centre instead.",
+   "qh": "भारत में ब्रिटिश संवैधानिक विकास के संदर्भ में निम्नलिखित पर विचार कीजिए: 1. भारत शासन अधिनियम, 1919 ने प्रांतों में द्वैध शासन लागू किया। 2. भारतीय परिषद अधिनियम, 1909 ने मुसलमानों के लिए पृथक निर्वाचक मंडल शुरू किया। 3. भारत शासन अधिनियम, 1935 ने प्रांतीय स्तर पर द्वैध शासन लागू किया। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "1935 के अधिनियम ने प्रांतीय द्वैध शासन समाप्त कर प्रांतीय स्वायत्तता दी और केंद्र में द्वैध शासन का प्रस्ताव रखा।"
+  },
+  {
+   "t": "up-hist-modern",
+   "st": "up-hist-modern-core",
+   "k": "history.congress-sessions",
+   "d": "HARD",
+   "q": "Consider the following statements: 1. The Lucknow session of 1916 saw the Congress and the Muslim League agree on a joint scheme of reforms. 2. The Lahore session of 1929 was presided over by Jawaharlal Nehru. 3. The Karachi session of 1931 adopted the resolution on Fundamental Rights and Economic Policy. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 3,
+   "e": "All three are correct: the Lucknow Pact (1916), Nehru at Lahore (Purna Swaraj, 1929) and the Karachi resolution under Vallabhbhai Patel (1931).",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. 1916 के लखनऊ अधिवेशन में कांग्रेस और मुस्लिम लीग ने सुधारों की संयुक्त योजना पर सहमति दी। 2. 1929 के लाहौर अधिवेशन की अध्यक्षता जवाहरलाल नेहरू ने की थी। 3. 1931 के कराची अधिवेशन ने मौलिक अधिकार और आर्थिक नीति पर प्रस्ताव पारित किया। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "तीनों सही हैं: लखनऊ समझौता (1916), लाहौर में नेहरू (पूर्ण स्वराज, 1929) और वल्लभभाई पटेल की अध्यक्षता में कराची प्रस्ताव (1931)।"
+  },
+  {
+   "t": "up-hist-modern",
+   "st": "up-hist-modern-core",
+   "k": "history.gandhian",
+   "d": "MEDIUM",
+   "q": "Consider the following events: 1. Champaran Satyagraha 2. Kheda Satyagraha 3. Ahmedabad mill strike 4. Rowlatt Satyagraha. What is the correct chronological order?",
+   "o": [
+    "1-2-3-4",
+    "1-3-2-4",
+    "3-1-2-4",
+    "1-2-4-3"
+   ],
+   "a": 1,
+   "e": "Champaran (1917), Ahmedabad mill strike (February-March 1918), Kheda (March 1918 onwards), Rowlatt Satyagraha (1919).",
+   "qh": "निम्नलिखित घटनाओं पर विचार कीजिए: 1. चंपारण सत्याग्रह 2. खेड़ा सत्याग्रह 3. अहमदाबाद मिल हड़ताल 4. रॉलेट सत्याग्रह। सही कालानुक्रम क्या है?",
+   "oh": [
+    "1-2-3-4",
+    "1-3-2-4",
+    "3-1-2-4",
+    "1-2-4-3"
+   ],
+   "eh": "चंपारण (1917), अहमदाबाद मिल हड़ताल (फरवरी-मार्च 1918), खेड़ा (मार्च 1918 से), रॉलेट सत्याग्रह (1919)।"
+  },
+  {
+   "t": "up-hist-modern",
+   "st": "up-hist-modern-core",
+   "k": "history.reform-movements",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: The Brahmo Samaj opposed idol worship. Statement-II: Raja Rammohan Roy believed in the unity of God as taught in the Upanishads. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 0,
+   "e": "Both are correct, and Rammohan Roy's monotheism drawn from the Upanishads was the basis of the Samaj's rejection of idol worship.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: ब्रह्म समाज मूर्तिपूजा का विरोध करता था। कथन-II: राजा राममोहन राय उपनिषदों में वर्णित एकेश्वरवाद में विश्वास करते थे। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं, और उपनिषदों पर आधारित राममोहन राय का एकेश्वरवाद ही ब्रह्म समाज के मूर्तिपूजा-विरोध का आधार था।"
+  },
+  {
+   "t": "up-hist-modern",
+   "st": "up-hist-modern-core",
+   "k": "history.personalities",
+   "d": "MEDIUM",
+   "q": "Who among the following founded the 'Servants of India Society' in 1905?",
+   "o": [
+    "M. G. Ranade",
+    "Dadabhai Naoroji",
+    "Gopal Krishna Gokhale",
+    "Bal Gangadhar Tilak"
+   ],
+   "a": 2,
+   "e": "Gokhale founded the Servants of India Society in Pune in 1905 to train workers for public service.",
+   "qh": "1905 में 'सर्वेंट्स ऑफ इंडिया सोसाइटी' की स्थापना निम्नलिखित में से किसने की?",
+   "oh": [
+    "एम. जी. रानाडे",
+    "दादाभाई नौरोजी",
+    "गोपाल कृष्ण गोखले",
+    "बाल गंगाधर तिलक"
+   ],
+   "eh": "गोखले ने 1905 में पुणे में जनसेवा हेतु कार्यकर्ता तैयार करने के लिए सर्वेंट्स ऑफ इंडिया सोसाइटी की स्थापना की।"
+  },
+  {
+   "t": "up-hist-modern",
+   "st": "up-hist-modern-core",
+   "k": "history.1940s",
+   "d": "HARD",
+   "q": "With reference to the 1940s, consider the following: 1. The August Offer was made by Viceroy Linlithgow in 1940. 2. The Cripps Mission proposed dominion status after the war. 3. The Cabinet Mission of 1946 recommended the partition of India into two sovereign states. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "The Cabinet Mission rejected a full Pakistan and proposed a loose three-tier union with groupings of provinces.",
+   "qh": "1940 के दशक के संदर्भ में निम्नलिखित पर विचार कीजिए: 1. अगस्त प्रस्ताव वायसराय लिनलिथगो ने 1940 में दिया था। 2. क्रिप्स मिशन ने युद्ध के बाद डोमिनियन दर्जे का प्रस्ताव दिया। 3. 1946 के कैबिनेट मिशन ने भारत को दो संप्रभु राज्यों में बाँटने की सिफ़ारिश की। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "कैबिनेट मिशन ने पूर्ण पाकिस्तान की माँग अस्वीकार की और प्रांतों के समूहों वाले एक शिथिल त्रिस्तरीय संघ का प्रस्ताव दिया।"
+  },
+  {
+   "t": "up-art-culture",
+   "st": "up-art-culture-core",
+   "k": "culture.temple-styles",
+   "d": "MEDIUM",
+   "q": "Match List-I (temple) with List-II (style). List-I: A. Brihadeeswara, Thanjavur; B. Kandariya Mahadeva, Khajuraho; C. Hoysaleswara, Halebidu; D. Sun Temple, Konark. List-II: 1. Dravida; 2. Nagara (Chandela); 3. Vesara (Hoysala); 4. Kalinga (Nagara variant). Select the correct code.",
+   "o": [
+    "A-2, B-1, C-3, D-4",
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-2, C-4, D-3",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "a": 1,
+   "e": "Thanjavur is Chola Dravida; Khajuraho is Chandela Nagara; Halebidu is Hoysala (Vesara); Konark is the Kalinga style of Odisha.",
+   "qh": "सूची-I (मंदिर) को सूची-II (शैली) से सुमेलित कीजिए। सूची-I: A. बृहदेश्वर, तंजावुर; B. कंदरिया महादेव, खजुराहो; C. होयसलेश्वर, हलेबिडु; D. सूर्य मंदिर, कोणार्क। सूची-II: 1. द्रविड़; 2. नागर (चंदेल); 3. वेसर (होयसल); 4. कलिंग (नागर का उपप्रकार)। सही कूट चुनिए।",
+   "oh": [
+    "A-2, B-1, C-3, D-4",
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-2, C-4, D-3",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "eh": "तंजावुर चोल द्रविड़ शैली; खजुराहो चंदेल नागर; हलेबिडु होयसल (वेसर); कोणार्क ओडिशा की कलिंग शैली।"
+  },
+  {
+   "t": "up-art-culture",
+   "st": "up-art-culture-core",
+   "k": "culture.dance",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Sattriya was given the status of a classical dance by the Sangeet Natak Akademi in 2000. 2. Mohiniyattam is a classical dance of Kerala. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct. Sattriya from Assam's Vaishnava monasteries was recognised in 2000.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. संगीत नाटक अकादमी ने सत्रीया को 2000 में शास्त्रीय नृत्य का दर्जा दिया। 2. मोहिनीअट्टम केरल का शास्त्रीय नृत्य है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं। असम के वैष्णव सत्रों से उपजे सत्रीया को 2000 में मान्यता मिली।"
+  },
+  {
+   "t": "up-art-culture",
+   "st": "up-art-culture-core",
+   "k": "culture.painting",
+   "d": "MEDIUM",
+   "q": "The Pahari school of painting includes which of the following?",
+   "o": [
+    "Tanjore and Mysore",
+    "Kangra and Basohli",
+    "Kishangarh and Bundi",
+    "Madhubani and Patachitra"
+   ],
+   "a": 1,
+   "e": "Kangra and Basohli belong to the Pahari school; Kishangarh and Bundi are Rajasthani; Madhubani and Patachitra are folk; Tanjore and Mysore are south Indian.",
+   "qh": "पहाड़ी चित्रकला शैली में निम्नलिखित में से कौन-सी शामिल है?",
+   "oh": [
+    "तंजौर और मैसूर",
+    "कांगड़ा और बसोहली",
+    "किशनगढ़ और बूंदी",
+    "मधुबनी और पटचित्र"
+   ],
+   "eh": "कांगड़ा और बसोहली पहाड़ी शैली हैं; किशनगढ़ और बूंदी राजस्थानी; मधुबनी और पटचित्र लोक; तंजौर और मैसूर दक्षिण भारतीय।"
+  },
+  {
+   "t": "up-art-culture",
+   "st": "up-art-culture-core",
+   "k": "culture.unesco",
+   "d": "HARD",
+   "q": "Which of the following are inscribed as UNESCO World Heritage Sites in India? 1. Rani-ki-Vav, Patan 2. Hoysala temples (Belur, Halebidu, Somanathapura) 3. Santiniketan 4. Charminar, Hyderabad How many of the above are inscribed?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Rani-ki-Vav (2014), Santiniketan (2023) and the Sacred Ensembles of the Hoysalas (2023) are inscribed. Charminar is not a World Heritage Site.",
+   "qh": "निम्नलिखित में से कौन-से भारत में यूनेस्को विश्व धरोहर स्थल के रूप में अंकित हैं? 1. रानी की वाव, पाटन 2. होयसल मंदिर (बेलूर, हलेबिडु, सोमनाथपुर) 3. शांतिनिकेतन 4. चारमीनार, हैदराबाद उपर्युक्त में से कितने अंकित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "रानी की वाव (2014), शांतिनिकेतन (2023) और होयसलों के पवित्र समूह (2023) अंकित हैं। चारमीनार विश्व धरोहर स्थल नहीं है।"
+  },
+  {
+   "t": "up-geo-physical",
+   "st": "up-geo-physical-core",
+   "k": "geo.atmosphere",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Temperature generally decreases with height in the troposphere. 2. The ozone layer lies mainly in the stratosphere. 3. The troposphere is thickest over the poles. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "The troposphere is thickest over the equator (about 16-18 km) because strong heating lifts air higher; it is thinnest over the poles (about 8 km).",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. क्षोभमंडल में ऊँचाई के साथ तापमान सामान्यतः घटता है। 2. ओज़ोन परत मुख्यतः समतापमंडल में स्थित है। 3. क्षोभमंडल ध्रुवों पर सबसे मोटा होता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "क्षोभमंडल विषुवत रेखा पर सबसे मोटा (लगभग 16-18 किमी) होता है क्योंकि तीव्र तापन हवा को ऊपर उठाता है; ध्रुवों पर यह सबसे पतला (लगभग 8 किमी) होता है।"
+  },
+  {
+   "t": "up-geo-physical",
+   "st": "up-geo-physical-core",
+   "k": "geo.winds",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: Winds are deflected to the right in the Northern Hemisphere. Statement-II: The Coriolis force is maximum at the equator. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 2,
+   "e": "Statement-I is correct. The Coriolis force is zero at the equator and maximum at the poles, so Statement-II is wrong.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: उत्तरी गोलार्ध में पवनें दाईं ओर विक्षेपित होती हैं। कथन-II: कोरिओलिस बल विषुवत रेखा पर अधिकतम होता है। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "कथन-I सही है। कोरिओलिस बल विषुवत रेखा पर शून्य और ध्रुवों पर अधिकतम होता है, अतः कथन-II गलत है।"
+  },
+  {
+   "t": "up-geo-physical",
+   "st": "up-geo-physical-core",
+   "k": "geo.ocean",
+   "d": "MEDIUM",
+   "q": "Which one of the following is a warm ocean current?",
+   "o": [
+    "Humboldt (Peru) Current",
+    "Benguela Current",
+    "Kuroshio Current",
+    "Labrador Current"
+   ],
+   "a": 2,
+   "e": "The Kuroshio is a warm current off Japan. Humboldt, Benguela and Labrador are cold currents.",
+   "qh": "निम्नलिखित में से कौन-सी एक गर्म महासागरीय धारा है?",
+   "oh": [
+    "हम्बोल्ट (पेरू) धारा",
+    "बेंगुएला धारा",
+    "क्यूरोशियो धारा",
+    "लैब्राडोर धारा"
+   ],
+   "eh": "क्यूरोशियो जापान के पास गर्म धारा है। हम्बोल्ट, बेंगुएला और लैब्राडोर ठंडी धाराएँ हैं।"
+  },
+  {
+   "t": "up-geo-physical",
+   "st": "up-geo-physical-core",
+   "k": "geo.landforms",
+   "d": "MEDIUM",
+   "q": "Which of the following landforms are formed by glaciers? 1. Cirque 2. Moraine 3. Barchan 4. Drumlin How many of the above are glacial landforms?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Cirques, moraines and drumlins are glacial. Barchans are crescent-shaped sand dunes formed by wind.",
+   "qh": "निम्नलिखित में से कौन-से स्थलरूप हिमनदों द्वारा बनते हैं? 1. सर्क 2. हिमोढ़ (मोरेन) 3. बरखान 4. ड्रमलिन उपर्युक्त में से कितने हिमनदीय स्थलरूप हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "सर्क, हिमोढ़ और ड्रमलिन हिमनदीय हैं। बरखान पवन द्वारा बने अर्धचंद्राकार बालू के टीले हैं।"
+  },
+  {
+   "t": "up-geo-physical",
+   "st": "up-geo-physical-core",
+   "k": "geo.earthquake",
+   "d": "MEDIUM",
+   "q": "Which seismic waves cannot travel through the liquid outer core of the Earth?",
+   "o": [
+    "S-waves",
+    "P-waves",
+    "Both P and S waves",
+    "Surface waves only"
+   ],
+   "a": 0,
+   "e": "S-waves are shear waves and cannot pass through liquids, which creates the S-wave shadow zone and shows the outer core is liquid.",
+   "qh": "कौन-सी भूकंपीय तरंगें पृथ्वी के तरल बाहरी कोर से होकर नहीं गुज़र सकतीं?",
+   "oh": [
+    "S-तरंगें",
+    "P-तरंगें",
+    "P और S दोनों तरंगें",
+    "केवल सतही तरंगें"
+   ],
+   "eh": "S-तरंगें अनुप्रस्थ तरंगें हैं जो तरल से नहीं गुज़रतीं; इसी से S-तरंग छाया क्षेत्र बनता है और पता चलता है कि बाहरी कोर तरल है।"
+  },
+  {
+   "t": "up-geo-india",
+   "st": "up-geo-india-core",
+   "k": "geo.rivers",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Narmada and the Tapi flow westward through rift valleys. 2. The Mahanadi rises in Chhattisgarh. 3. The Godavari is the longest river flowing entirely within peninsular India. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 3,
+   "e": "All three are correct. The Mahanadi rises near Sihawa in Dhamtari district of Chhattisgarh; the Godavari (about 1,465 km) is the longest peninsular river.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. नर्मदा और तापी भ्रंश घाटियों से होकर पश्चिम की ओर बहती हैं। 2. महानदी का उद्गम छत्तीसगढ़ में है। 3. गोदावरी पूर्णतः प्रायद्वीपीय भारत में बहने वाली सबसे लंबी नदी है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "तीनों सही हैं। महानदी छत्तीसगढ़ के धमतरी ज़िले में सिहावा के पास से निकलती है; गोदावरी (लगभग 1,465 किमी) सबसे लंबी प्रायद्वीपीय नदी है।"
+  },
+  {
+   "t": "up-geo-india",
+   "st": "up-geo-india-core",
+   "k": "geo.soils",
+   "d": "EASY",
+   "q": "Black soil (regur) of the Deccan is especially suitable for which crop?",
+   "o": [
+    "Cotton",
+    "Rubber",
+    "Jute",
+    "Tea"
+   ],
+   "a": 0,
+   "e": "Black soil retains moisture and is rich in lime and magnesium, which suits cotton; hence it is also called black cotton soil.",
+   "qh": "दक्कन की काली मिट्टी (रेगुर) विशेष रूप से किस फसल के लिए उपयुक्त है?",
+   "oh": [
+    "कपास",
+    "रबर",
+    "जूट",
+    "चाय"
+   ],
+   "eh": "काली मिट्टी नमी धारण करती है और चूने व मैग्नीशियम से भरपूर होती है, जो कपास के लिए उपयुक्त है; इसलिए इसे काली कपास मिट्टी भी कहते हैं।"
+  },
+  {
+   "t": "up-geo-india",
+   "st": "up-geo-india-core",
+   "k": "geo.passes",
+   "d": "HARD",
+   "q": "Consider the following pairs (pass : state/UT): 1. Shipki La : Himachal Pradesh 2. Nathu La : Sikkim 3. Zoji La : Arunachal Pradesh How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "Zoji La connects Kashmir valley with Ladakh. Shipki La is in Himachal Pradesh and Nathu La in Sikkim.",
+   "qh": "निम्नलिखित युग्मों (दर्रा : राज्य/केंद्रशासित प्रदेश) पर विचार कीजिए: 1. शिपकी ला : हिमाचल प्रदेश 2. नाथू ला : सिक्किम 3. ज़ोजी ला : अरुणाचल प्रदेश उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "ज़ोजी ला कश्मीर घाटी को लद्दाख से जोड़ता है। शिपकी ला हिमाचल प्रदेश और नाथू ला सिक्किम में है।"
+  },
+  {
+   "t": "up-geo-india",
+   "st": "up-geo-india-core",
+   "k": "geo.monsoon",
+   "d": "HARD",
+   "q": "The 'October heat' in parts of India is mainly due to",
+   "o": [
+    "loo winds from Rajasthan",
+    "the El Nino effect",
+    "high temperature combined with high humidity after the monsoon retreats",
+    "western disturbances"
+   ],
+   "a": 2,
+   "e": "As the monsoon retreats, skies clear while the ground is still moist, so high temperature and humidity make the weather oppressive.",
+   "qh": "भारत के कुछ भागों में 'अक्टूबर हीट' मुख्यतः किस कारण होती है?",
+   "oh": [
+    "राजस्थान से आने वाली लू",
+    "अल नीनो प्रभाव",
+    "मानसून के लौटने के बाद उच्च तापमान और उच्च आर्द्रता का मेल",
+    "पश्चिमी विक्षोभ"
+   ],
+   "eh": "मानसून लौटते समय आकाश साफ़ होता है पर भूमि नम रहती है, अतः उच्च तापमान और आर्द्रता से मौसम कष्टदायक हो जाता है।"
+  },
+  {
+   "t": "up-geo-india",
+   "st": "up-geo-india-core",
+   "k": "geo.minerals",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Odisha is the leading producer of bauxite in India. 2. Jharia coalfield is located in West Bengal. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Odisha leads bauxite production. Jharia coalfield is in Dhanbad district of Jharkhand.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. ओडिशा भारत में बॉक्साइट का अग्रणी उत्पादक है। 2. झरिया कोयला क्षेत्र पश्चिम बंगाल में स्थित है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "ओडिशा बॉक्साइट उत्पादन में अग्रणी है। झरिया कोयला क्षेत्र झारखंड के धनबाद ज़िले में है।"
+  },
+  {
+   "t": "up-geo-india",
+   "st": "up-geo-india-core",
+   "k": "geo.protected-areas",
+   "d": "MEDIUM",
+   "q": "Keibul Lamjao, the only floating national park in the world, is located in",
+   "o": [
+    "Manipur",
+    "Meghalaya",
+    "Assam",
+    "Tripura"
+   ],
+   "a": 0,
+   "e": "Keibul Lamjao lies on Loktak Lake in Manipur and protects the sangai (brow-antlered deer) on floating phumdis.",
+   "qh": "विश्व का एकमात्र तैरता राष्ट्रीय उद्यान केबुल लामजाओ कहाँ स्थित है?",
+   "oh": [
+    "मणिपुर",
+    "मेघालय",
+    "असम",
+    "त्रिपुरा"
+   ],
+   "eh": "केबुल लामजाओ मणिपुर की लोकटक झील पर स्थित है और तैरते फुमदियों पर संगाई हिरण की रक्षा करता है।"
+  },
+  {
+   "t": "up-geo-india",
+   "st": "up-geo-india-core",
+   "k": "geo.agriculture",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: Rice in India is mainly a kharif crop. Statement-II: Kharif crops are sown with the onset of the south-west monsoon. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 0,
+   "e": "Both are correct, and the monsoon rain that marks the kharif season is what rice cultivation depends on.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: भारत में चावल मुख्यतः खरीफ फसल है। कथन-II: खरीफ फसलें दक्षिण-पश्चिम मानसून के आगमन के साथ बोई जाती हैं। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं, और खरीफ मौसम को चिह्नित करने वाली मानसूनी वर्षा पर ही धान की खेती निर्भर है।"
+  },
+  {
+   "t": "up-geo-world",
+   "st": "up-geo-world-core",
+   "k": "geo.straits",
+   "d": "MEDIUM",
+   "q": "The Strait of Hormuz connects",
+   "o": [
+    "the Black Sea and the Sea of Marmara",
+    "the Andaman Sea and the South China Sea",
+    "the Persian Gulf and the Gulf of Oman",
+    "the Red Sea and the Gulf of Aden"
+   ],
+   "a": 2,
+   "e": "Hormuz joins the Persian Gulf to the Gulf of Oman. Bab-el-Mandeb joins the Red Sea and the Gulf of Aden; the Bosporus joins the Black Sea and Marmara.",
+   "qh": "होर्मुज़ जलडमरूमध्य किन्हें जोड़ता है?",
+   "oh": [
+    "काला सागर और मारमारा सागर",
+    "अंडमान सागर और दक्षिण चीन सागर",
+    "फ़ारस की खाड़ी और ओमान की खाड़ी",
+    "लाल सागर और अदन की खाड़ी"
+   ],
+   "eh": "होर्मुज़ फ़ारस की खाड़ी को ओमान की खाड़ी से जोड़ता है। बाब-अल-मंदेब लाल सागर व अदन की खाड़ी को; बोस्पोरस काला सागर व मारमारा को जोड़ता है।"
+  },
+  {
+   "t": "up-geo-world",
+   "st": "up-geo-world-core",
+   "k": "geo.countries",
+   "d": "HARD",
+   "q": "Which of the following countries border the Caspian Sea? 1. Azerbaijan 2. Turkmenistan 3. Uzbekistan 4. Iran How many of the above countries border it?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan border the Caspian. Uzbekistan is doubly landlocked.",
+   "qh": "निम्नलिखित में से कौन-से देश कैस्पियन सागर की सीमा से लगते हैं? 1. अज़रबैजान 2. तुर्कमेनिस्तान 3. उज़्बेकिस्तान 4. ईरान उपर्युक्त में से कितने देश इससे लगते हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "रूस, कज़ाखस्तान, तुर्कमेनिस्तान, ईरान और अज़रबैजान कैस्पियन से लगते हैं। उज़्बेकिस्तान दोहरा भू-आबद्ध है।"
+  },
+  {
+   "t": "up-geo-world",
+   "st": "up-geo-world-core",
+   "k": "geo.grasslands",
+   "d": "EASY",
+   "q": "The temperate grasslands of South America are known as",
+   "o": [
+    "Steppes",
+    "Prairies",
+    "Downs",
+    "Pampas"
+   ],
+   "a": 3,
+   "e": "Pampas are in Argentina and Uruguay; Steppes are in Eurasia, Prairies in North America, Downs in Australia.",
+   "qh": "दक्षिण अमेरिका के शीतोष्ण घास के मैदान किस नाम से जाने जाते हैं?",
+   "oh": [
+    "स्टेपीज़",
+    "प्रेयरी",
+    "डाउन्स",
+    "पम्पास"
+   ],
+   "eh": "पम्पास अर्जेंटीना और उरुग्वे में हैं; स्टेपीज़ यूरेशिया, प्रेयरी उत्तरी अमेरिका और डाउन्स ऑस्ट्रेलिया में।"
+  },
+  {
+   "t": "up-geo-world",
+   "st": "up-geo-world-core",
+   "k": "geo.lakes",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Lake Baikal is the deepest lake in the world. 2. Lake Victoria is the source of the White Nile. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct. Baikal (Russia) is about 1,640 m deep; the White Nile flows out of Lake Victoria.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. बैकाल झील विश्व की सबसे गहरी झील है। 2. विक्टोरिया झील श्वेत नील का स्रोत है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं। बैकाल (रूस) लगभग 1,640 मीटर गहरी है; श्वेत नील विक्टोरिया झील से निकलती है।"
+  },
+  {
+   "t": "up-pol-constitution",
+   "st": "up-pol-constitution-core",
+   "k": "polity.fundamental-rights",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Article 21A provides free and compulsory education to children aged 6 to 14 years. 2. The right to property is a Fundamental Right under Article 31. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Article 21A was added by the 86th Amendment (2002). The 44th Amendment (1978) removed the right to property from Part III; it is now a legal right under Article 300A.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. अनुच्छेद 21A 6 से 14 वर्ष के बच्चों को निःशुल्क और अनिवार्य शिक्षा प्रदान करता है। 2. संपत्ति का अधिकार अनुच्छेद 31 के अंतर्गत एक मौलिक अधिकार है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "अनुच्छेद 21A 86वें संशोधन (2002) से जोड़ा गया। 44वें संशोधन (1978) ने संपत्ति के अधिकार को भाग III से हटाया; अब यह अनुच्छेद 300A के तहत विधिक अधिकार है।"
+  },
+  {
+   "t": "up-pol-constitution",
+   "st": "up-pol-constitution-core",
+   "k": "polity.dpsp",
+   "d": "HARD",
+   "q": "Which of the following are Directive Principles of State Policy? 1. Uniform civil code for citizens 2. Organisation of village panchayats 3. Protection of monuments of national importance 4. Abolition of untouchability How many of the above are Directive Principles?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Articles 44, 40 and 49 are DPSPs. Abolition of untouchability is a Fundamental Right under Article 17.",
+   "qh": "निम्नलिखित में से कौन-से राज्य के नीति निदेशक तत्व हैं? 1. नागरिकों के लिए समान नागरिक संहिता 2. ग्राम पंचायतों का संगठन 3. राष्ट्रीय महत्व के स्मारकों का संरक्षण 4. अस्पृश्यता का उन्मूलन उपर्युक्त में से कितने नीति निदेशक तत्व हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "अनुच्छेद 44, 40 और 49 नीति निदेशक तत्व हैं। अस्पृश्यता उन्मूलन अनुच्छेद 17 के तहत मौलिक अधिकार है।"
+  },
+  {
+   "t": "up-pol-constitution",
+   "st": "up-pol-constitution-core",
+   "k": "polity.basic-structure",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: Parliament cannot amend the basic structure of the Constitution. Statement-II: The basic structure doctrine was laid down by the Supreme Court in the Kesavananda Bharati case (1973). Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 0,
+   "e": "Both are correct, and the limit on Parliament's amending power comes from the doctrine laid down in Kesavananda Bharati.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: संसद संविधान के मूल ढाँचे में संशोधन नहीं कर सकती। कथन-II: मूल ढाँचे का सिद्धांत सर्वोच्च न्यायालय ने केशवानंद भारती मामले (1973) में प्रतिपादित किया। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं, और संसद की संशोधन शक्ति पर यह सीमा केशवानंद भारती में प्रतिपादित सिद्धांत से ही आती है।"
+  },
+  {
+   "t": "up-pol-constitution",
+   "st": "up-pol-constitution-core",
+   "k": "polity.preamble",
+   "d": "MEDIUM",
+   "q": "Which words were added to the Preamble by the 42nd Amendment Act, 1976?",
+   "o": [
+    "Sovereign, Democratic and Republic",
+    "Justice, Liberty and Equality",
+    "Socialist, Secular and Integrity",
+    "Fraternity, Dignity and Unity"
+   ],
+   "a": 2,
+   "e": "The 42nd Amendment inserted 'Socialist' and 'Secular' and changed 'unity of the Nation' to 'unity and integrity of the Nation'.",
+   "qh": "42वें संशोधन अधिनियम, 1976 द्वारा प्रस्तावना में कौन-से शब्द जोड़े गए?",
+   "oh": [
+    "संप्रभु, लोकतांत्रिक और गणराज्य",
+    "न्याय, स्वतंत्रता और समता",
+    "समाजवादी, पंथनिरपेक्ष और अखंडता",
+    "बंधुत्व, गरिमा और एकता"
+   ],
+   "eh": "42वें संशोधन ने 'समाजवादी' और 'पंथनिरपेक्ष' जोड़े तथा 'राष्ट्र की एकता' को 'राष्ट्र की एकता और अखंडता' किया।"
+  },
+  {
+   "t": "up-pol-constitution",
+   "st": "up-pol-constitution-core",
+   "k": "polity.schedules",
+   "d": "MEDIUM",
+   "q": "Consider the following pairs (Schedule : subject): 1. Seventh Schedule : Union, State and Concurrent Lists 2. Tenth Schedule : Anti-defection 3. Eighth Schedule : Panchayats How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "The Eighth Schedule lists the 22 recognised languages. Panchayats are in the Eleventh Schedule.",
+   "qh": "निम्नलिखित युग्मों (अनुसूची : विषय) पर विचार कीजिए: 1. सातवीं अनुसूची : संघ, राज्य और समवर्ती सूचियाँ 2. दसवीं अनुसूची : दल-बदल विरोधी 3. आठवीं अनुसूची : पंचायतें उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "आठवीं अनुसूची में 22 मान्यता प्राप्त भाषाएँ हैं। पंचायतें ग्यारहवीं अनुसूची में हैं।"
+  },
+  {
+   "t": "up-pol-constitution",
+   "st": "up-pol-constitution-core",
+   "k": "polity.writs",
+   "d": "MEDIUM",
+   "q": "Which writ is issued to an authority to produce a person detained, before the court?",
+   "o": [
+    "Habeas corpus",
+    "Quo warranto",
+    "Certiorari",
+    "Mandamus"
+   ],
+   "a": 0,
+   "e": "Habeas corpus ('to have the body') requires the detaining authority to produce the person and justify detention.",
+   "qh": "किसी हिरासत में लिए गए व्यक्ति को न्यायालय के समक्ष प्रस्तुत करने हेतु कौन-सी रिट जारी की जाती है?",
+   "oh": [
+    "बंदी प्रत्यक्षीकरण",
+    "अधिकार पृच्छा",
+    "उत्प्रेषण",
+    "परमादेश"
+   ],
+   "eh": "बंदी प्रत्यक्षीकरण में हिरासत लेने वाले प्राधिकारी को व्यक्ति को प्रस्तुत कर हिरासत का औचित्य बताना होता है।"
+  },
+  {
+   "t": "up-pol-institutions",
+   "st": "up-pol-institutions-core",
+   "k": "polity.parliament",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. A Money Bill can be introduced only in the Lok Sabha. 2. The Rajya Sabha can delay a Money Bill for a maximum of 14 days. 3. The Speaker's decision on whether a Bill is a Money Bill is final. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 3,
+   "e": "All three follow Articles 109 and 110 of the Constitution.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. धन विधेयक केवल लोकसभा में पेश किया जा सकता है। 2. राज्यसभा धन विधेयक को अधिकतम 14 दिनों तक रोक सकती है। 3. कोई विधेयक धन विधेयक है या नहीं, इस पर अध्यक्ष का निर्णय अंतिम होता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "तीनों संविधान के अनुच्छेद 109 और 110 के अनुसार हैं।"
+  },
+  {
+   "t": "up-pol-institutions",
+   "st": "up-pol-institutions-core",
+   "k": "polity.president",
+   "d": "HARD",
+   "q": "With reference to the President of India, consider the following statements: 1. Elected members of State Legislative Assemblies take part in the election of the President. 2. Nominated members of Parliament take part in the election of the President. 3. The President can be removed by impeachment for violation of the Constitution. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "Only elected members of both Houses and of State Assemblies (including Delhi and Puducherry) vote. Impeachment under Article 61 is for 'violation of the Constitution'.",
+   "qh": "भारत के राष्ट्रपति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. राज्य विधानसभाओं के निर्वाचित सदस्य राष्ट्रपति के निर्वाचन में भाग लेते हैं। 2. संसद के मनोनीत सदस्य राष्ट्रपति के निर्वाचन में भाग लेते हैं। 3. संविधान के उल्लंघन पर राष्ट्रपति को महाभियोग द्वारा हटाया जा सकता है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "केवल दोनों सदनों और राज्य विधानसभाओं (दिल्ली और पुडुचेरी सहित) के निर्वाचित सदस्य मतदान करते हैं। अनुच्छेद 61 के तहत महाभियोग 'संविधान के उल्लंघन' पर होता है।"
+  },
+  {
+   "t": "up-pol-institutions",
+   "st": "up-pol-institutions-core",
+   "k": "polity.cag",
+   "d": "MEDIUM",
+   "q": "The Comptroller and Auditor General of India submits audit reports relating to the accounts of the Union to",
+   "o": [
+    "the President",
+    "the Speaker of the Lok Sabha",
+    "the Prime Minister",
+    "the Public Accounts Committee directly"
+   ],
+   "a": 0,
+   "e": "Under Article 151 the CAG reports to the President, who causes them to be laid before Parliament; the PAC then examines them.",
+   "qh": "भारत के नियंत्रक एवं महालेखा परीक्षक संघ के लेखाओं से संबंधित लेखापरीक्षा प्रतिवेदन किसे प्रस्तुत करते हैं?",
+   "oh": [
+    "राष्ट्रपति",
+    "लोकसभा अध्यक्ष",
+    "प्रधानमंत्री",
+    "सीधे लोक लेखा समिति"
+   ],
+   "eh": "अनुच्छेद 151 के तहत CAG राष्ट्रपति को प्रतिवेदन देते हैं, जो उन्हें संसद के समक्ष रखवाते हैं; फिर लोक लेखा समिति उनकी जाँच करती है।"
+  },
+  {
+   "t": "up-pol-institutions",
+   "st": "up-pol-institutions-core",
+   "k": "polity.judiciary",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: The Supreme Court of India has original jurisdiction in disputes between the Centre and one or more States. Statement-II: The Supreme Court can issue writs only for the enforcement of Fundamental Rights. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 1,
+   "e": "Both are correct (Articles 131 and 32), but the writ power does not explain original jurisdiction in federal disputes.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: केंद्र और एक या अधिक राज्यों के बीच विवादों में सर्वोच्च न्यायालय का मूल क्षेत्राधिकार है। कथन-II: सर्वोच्च न्यायालय केवल मौलिक अधिकारों के प्रवर्तन के लिए रिट जारी कर सकता है। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं (अनुच्छेद 131 और 32), पर रिट शक्ति संघीय विवादों में मूल क्षेत्राधिकार की व्याख्या नहीं करती।"
+  },
+  {
+   "t": "up-pol-institutions",
+   "st": "up-pol-institutions-core",
+   "k": "polity.bodies",
+   "d": "MEDIUM",
+   "q": "Which of the following is a constitutional body?",
+   "o": [
+    "Central Vigilance Commission",
+    "Finance Commission",
+    "National Human Rights Commission",
+    "NITI Aayog"
+   ],
+   "a": 1,
+   "e": "The Finance Commission is under Article 280. NITI Aayog is executive; NHRC and CVC are statutory.",
+   "qh": "निम्नलिखित में से कौन-सा संवैधानिक निकाय है?",
+   "oh": [
+    "केंद्रीय सतर्कता आयोग",
+    "वित्त आयोग",
+    "राष्ट्रीय मानवाधिकार आयोग",
+    "नीति आयोग"
+   ],
+   "eh": "वित्त आयोग अनुच्छेद 280 के तहत है। नीति आयोग कार्यकारी निकाय है; NHRC और CVC वैधानिक हैं।"
+  },
+  {
+   "t": "up-pol-institutions",
+   "st": "up-pol-institutions-core",
+   "k": "polity.speaker",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Speaker of the Lok Sabha does not vote in the first instance but exercises a casting vote in case of a tie. 2. The Speaker presides over a joint sitting of the two Houses. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct (Articles 100 and 118).",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. लोकसभा अध्यक्ष पहली बार में मत नहीं देते, परंतु बराबरी की स्थिति में निर्णायक मत देते हैं। 2. दोनों सदनों की संयुक्त बैठक की अध्यक्षता अध्यक्ष करते हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं (अनुच्छेद 100 और 118)।"
+  },
+  {
+   "t": "up-pol-institutions",
+   "st": "up-pol-institutions-core",
+   "k": "polity.ordinance",
+   "d": "HARD",
+   "q": "An ordinance promulgated by the President ceases to operate, unless approved earlier, at the expiry of",
+   "o": [
+    "three months from its promulgation",
+    "six months from its promulgation",
+    "six weeks from the reassembly of Parliament",
+    "thirty days from the reassembly of Parliament"
+   ],
+   "a": 2,
+   "e": "Under Article 123 an ordinance lapses six weeks after Parliament reassembles, unless disapproved earlier.",
+   "qh": "राष्ट्रपति द्वारा जारी अध्यादेश, यदि पहले अनुमोदित न हो, तो किस अवधि की समाप्ति पर निष्प्रभावी हो जाता है?",
+   "oh": [
+    "जारी होने से तीन माह",
+    "जारी होने से छह माह",
+    "संसद के पुनः समवेत होने से छह सप्ताह",
+    "संसद के पुनः समवेत होने से तीस दिन"
+   ],
+   "eh": "अनुच्छेद 123 के तहत अध्यादेश संसद के पुनः समवेत होने के छह सप्ताह बाद समाप्त हो जाता है, यदि पहले अस्वीकृत न हो।"
+  },
+  {
+   "t": "up-pol-federal",
+   "st": "up-pol-federal-core",
+   "k": "polity.panchayati-raj",
+   "d": "MEDIUM",
+   "q": "With reference to the 73rd Constitutional Amendment, consider the following: 1. It provides for a State Election Commission to conduct panchayat elections. 2. It reserves not less than one-third of seats for women. 3. It makes the Gram Sabha optional. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "The Gram Sabha is mandatory under Article 243A. Articles 243D and 243K provide for women's reservation and the State Election Commission.",
+   "qh": "73वें संविधान संशोधन के संदर्भ में निम्नलिखित पर विचार कीजिए: 1. यह पंचायत चुनाव कराने के लिए राज्य निर्वाचन आयोग का प्रावधान करता है। 2. यह महिलाओं के लिए कम से कम एक-तिहाई सीटें आरक्षित करता है। 3. यह ग्राम सभा को वैकल्पिक बनाता है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "अनुच्छेद 243A के तहत ग्राम सभा अनिवार्य है। अनुच्छेद 243D और 243K महिला आरक्षण और राज्य निर्वाचन आयोग का प्रावधान करते हैं।"
+  },
+  {
+   "t": "up-pol-federal",
+   "st": "up-pol-federal-core",
+   "k": "polity.emergency",
+   "d": "HARD",
+   "q": "Under which Article can the President's Rule be imposed in a State?",
+   "o": [
+    "Article 365 only",
+    "Article 356",
+    "Article 360",
+    "Article 352"
+   ],
+   "a": 1,
+   "e": "Article 356 covers failure of constitutional machinery in a State. Article 352 is national emergency and 360 financial emergency.",
+   "qh": "किस अनुच्छेद के तहत किसी राज्य में राष्ट्रपति शासन लगाया जा सकता है?",
+   "oh": [
+    "केवल अनुच्छेद 365",
+    "अनुच्छेद 356",
+    "अनुच्छेद 360",
+    "अनुच्छेद 352"
+   ],
+   "eh": "अनुच्छेद 356 राज्य में संवैधानिक तंत्र की विफलता से संबंधित है। अनुच्छेद 352 राष्ट्रीय आपातकाल और 360 वित्तीय आपातकाल है।"
+  },
+  {
+   "t": "up-pol-federal",
+   "st": "up-pol-federal-core",
+   "k": "polity.governor",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Governor can reserve a State Bill for the consideration of the President. 2. The Governor is appointed by the President and holds office during the President's pleasure. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct (Articles 200, 155 and 156).",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. राज्यपाल किसी राज्य विधेयक को राष्ट्रपति के विचारार्थ आरक्षित कर सकते हैं। 2. राज्यपाल की नियुक्ति राष्ट्रपति करते हैं और वे राष्ट्रपति के प्रसादपर्यंत पद धारण करते हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं (अनुच्छेद 200, 155 और 156)।"
+  },
+  {
+   "t": "up-pol-federal",
+   "st": "up-pol-federal-core",
+   "k": "polity.interstate",
+   "d": "MEDIUM",
+   "q": "The Inter-State Council is established under",
+   "o": [
+    "Article 263",
+    "Article 249",
+    "Article 262",
+    "Article 280"
+   ],
+   "a": 0,
+   "e": "Article 263 allows the President to set up an Inter-State Council; one was set up in 1990 on the Sarkaria Commission's advice. Article 262 is about water disputes.",
+   "qh": "अंतर्राज्यीय परिषद किसके अंतर्गत स्थापित है?",
+   "oh": [
+    "अनुच्छेद 263",
+    "अनुच्छेद 249",
+    "अनुच्छेद 262",
+    "अनुच्छेद 280"
+   ],
+   "eh": "अनुच्छेद 263 राष्ट्रपति को अंतर्राज्यीय परिषद गठित करने की अनुमति देता है; सरकारिया आयोग की सलाह पर 1990 में यह गठित हुई। अनुच्छेद 262 जल विवादों से संबंधित है।"
+  },
+  {
+   "t": "up-eco-macro",
+   "st": "up-eco-macro-core",
+   "k": "eco.monetary-tools",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. An increase in the Cash Reserve Ratio reduces the lending capacity of banks. 2. The repo rate is the rate at which the RBI borrows money from commercial banks. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Higher CRR locks more deposits with the RBI. The repo rate is the rate at which the RBI lends to banks; the reverse repo rate is the rate at which it absorbs funds.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. नकद आरक्षित अनुपात में वृद्धि बैंकों की ऋण देने की क्षमता को घटाती है। 2. रेपो दर वह दर है जिस पर RBI वाणिज्यिक बैंकों से धन उधार लेता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "अधिक CRR से अधिक जमा RBI के पास रुक जाती है। रेपो दर वह दर है जिस पर RBI बैंकों को उधार देता है; रिवर्स रेपो पर वह धन अवशोषित करता है।"
+  },
+  {
+   "t": "up-eco-macro",
+   "st": "up-eco-macro-core",
+   "k": "eco.inflation",
+   "d": "HARD",
+   "q": "With reference to inflation in India, consider the following statements: 1. The RBI's inflation target is defined in terms of CPI (Combined). 2. The target is 4% with a tolerance band of plus or minus 2%. 3. The Wholesale Price Index includes services. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "Flexible inflation targeting uses CPI-Combined at 4% ± 2%. WPI covers goods only, not services.",
+   "qh": "भारत में मुद्रास्फीति के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. RBI का मुद्रास्फीति लक्ष्य CPI (संयुक्त) के रूप में परिभाषित है। 2. लक्ष्य 2% की सहनशीलता सीमा के साथ 4% है। 3. थोक मूल्य सूचकांक में सेवाएँ शामिल हैं। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "लचीला मुद्रास्फीति लक्ष्यीकरण CPI-संयुक्त पर 4% ± 2% है। WPI में केवल वस्तुएँ हैं, सेवाएँ नहीं।"
+  },
+  {
+   "t": "up-eco-macro",
+   "st": "up-eco-macro-core",
+   "k": "eco.mpc",
+   "d": "MEDIUM",
+   "q": "The Monetary Policy Committee of India consists of how many members?",
+   "o": [
+    "Five",
+    "Seven",
+    "Nine",
+    "Six"
+   ],
+   "a": 3,
+   "e": "The MPC has six members: three from the RBI (including the Governor, who chairs it) and three external members appointed by the Government.",
+   "qh": "भारत की मौद्रिक नीति समिति में कितने सदस्य होते हैं?",
+   "oh": [
+    "Five",
+    "Seven",
+    "Nine",
+    "Six"
+   ],
+   "eh": "MPC में छह सदस्य होते हैं: RBI के तीन (अध्यक्ष गवर्नर सहित) और सरकार द्वारा नियुक्त तीन बाहरी सदस्य।"
+  },
+  {
+   "t": "up-eco-macro",
+   "st": "up-eco-macro-core",
+   "k": "eco.money-supply",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: Broad money (M3) is larger than narrow money (M1). Statement-II: M3 includes time deposits of the public with banks in addition to M1. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 0,
+   "e": "M3 = M1 + time deposits, so it is larger precisely because of the time deposits.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: व्यापक मुद्रा (M3) संकीर्ण मुद्रा (M1) से बड़ी होती है। कथन-II: M3 में M1 के अतिरिक्त बैंकों के पास जनता की सावधि जमाएँ शामिल हैं। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "M3 = M1 + सावधि जमाएँ, इसलिए यह इन्हीं सावधि जमाओं के कारण बड़ी है।"
+  },
+  {
+   "t": "up-eco-macro",
+   "st": "up-eco-macro-core",
+   "k": "eco.banking",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Small Finance Banks must lend a large share of their credit to the priority sector. 2. Payments Banks can issue credit cards. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Small Finance Banks must lend 75% of adjusted net bank credit to the priority sector. Payments Banks cannot lend and cannot issue credit cards.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. लघु वित्त बैंकों को अपने ऋण का बड़ा हिस्सा प्राथमिकता क्षेत्र को देना होता है। 2. भुगतान बैंक क्रेडिट कार्ड जारी कर सकते हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "लघु वित्त बैंकों को समायोजित निवल बैंक ऋण का 75% प्राथमिकता क्षेत्र को देना होता है। भुगतान बैंक ऋण नहीं दे सकते और क्रेडिट कार्ड जारी नहीं कर सकते।"
+  },
+  {
+   "t": "up-eco-macro",
+   "st": "up-eco-macro-core",
+   "k": "eco.npa",
+   "d": "MEDIUM",
+   "q": "A loan account is classified as a Non-Performing Asset when interest or principal remains overdue for more than",
+   "o": [
+    "30 days",
+    "90 days",
+    "180 days",
+    "60 days"
+   ],
+   "a": 1,
+   "e": "Under RBI norms, a term loan becomes an NPA when interest or instalment is overdue for more than 90 days.",
+   "qh": "किसी ऋण खाते को गैर-निष्पादित परिसंपत्ति कब माना जाता है, जब ब्याज या मूलधन कितने दिनों से अधिक बकाया रहे?",
+   "oh": [
+    "30 दिन",
+    "90 दिन",
+    "180 दिन",
+    "60 दिन"
+   ],
+   "eh": "RBI मानदंडों के अनुसार, ब्याज या किस्त 90 दिन से अधिक बकाया रहने पर सावधि ऋण NPA हो जाता है।"
+  },
+  {
+   "t": "up-eco-macro",
+   "st": "up-eco-macro-core",
+   "k": "eco.markets",
+   "d": "HARD",
+   "q": "Which of the following are instruments of the money market? 1. Treasury bills 2. Commercial paper 3. Certificate of deposit 4. Equity shares How many of the above are money market instruments?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "T-bills, commercial paper and certificates of deposit are short-term (up to one year) money market instruments. Equity belongs to the capital market.",
+   "qh": "निम्नलिखित में से कौन-से मुद्रा बाज़ार के साधन हैं? 1. ट्रेज़री बिल 2. वाणिज्यिक पत्र 3. जमा प्रमाणपत्र 4. इक्विटी शेयर उपर्युक्त में से कितने मुद्रा बाज़ार के साधन हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "ट्रेज़री बिल, वाणिज्यिक पत्र और जमा प्रमाणपत्र अल्पकालिक (एक वर्ष तक) मुद्रा बाज़ार साधन हैं। इक्विटी पूंजी बाज़ार का हिस्सा है।"
+  },
+  {
+   "t": "up-eco-fiscal",
+   "st": "up-eco-fiscal-core",
+   "k": "eco.deficits",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Primary deficit is fiscal deficit minus interest payments. 2. Revenue deficit is the excess of total expenditure over total receipts. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Revenue deficit is revenue expenditure minus revenue receipts. Fiscal deficit is total expenditure minus total receipts excluding borrowings.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. प्राथमिक घाटा राजकोषीय घाटे में से ब्याज भुगतान घटाकर प्राप्त होता है। 2. राजस्व घाटा कुल व्यय का कुल प्राप्तियों से आधिक्य है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "राजस्व घाटा = राजस्व व्यय − राजस्व प्राप्तियाँ। राजकोषीय घाटा = कुल व्यय − उधार को छोड़कर कुल प्राप्तियाँ।"
+  },
+  {
+   "t": "up-eco-fiscal",
+   "st": "up-eco-fiscal-core",
+   "k": "eco.gst",
+   "d": "MEDIUM",
+   "q": "With reference to the Goods and Services Tax (GST), consider the following statements: 1. GST was introduced by the 101st Constitutional Amendment. 2. The GST Council is chaired by the Union Finance Minister. 3. Alcoholic liquor for human consumption is outside GST. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 2,
+   "e": "All three are correct. Article 279A creates the GST Council chaired by the Union Finance Minister; alcohol for human consumption is excluded by Article 366(12A).",
+   "qh": "वस्तु एवं सेवा कर (GST) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. GST 101वें संविधान संशोधन द्वारा लाया गया। 2. GST परिषद की अध्यक्षता केंद्रीय वित्त मंत्री करते हैं। 3. मानव उपभोग हेतु मादक शराब GST के बाहर है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "तीनों सही हैं। अनुच्छेद 279A के तहत GST परिषद की अध्यक्षता केंद्रीय वित्त मंत्री करते हैं; मानव उपभोग की शराब अनुच्छेद 366(12A) से बाहर है।"
+  },
+  {
+   "t": "up-eco-fiscal",
+   "st": "up-eco-fiscal-core",
+   "k": "eco.bop",
+   "d": "MEDIUM",
+   "q": "Which one of the following is recorded in the capital account of India's balance of payments?",
+   "o": [
+    "Remittances from workers abroad",
+    "Foreign direct investment",
+    "Interest earned on foreign reserves",
+    "Export of software services"
+   ],
+   "a": 1,
+   "e": "FDI is a capital account flow. Services exports, remittances (transfers) and investment income are current account items.",
+   "qh": "भारत के भुगतान संतुलन के पूंजी खाते में निम्नलिखित में से क्या दर्ज होता है?",
+   "oh": [
+    "विदेश में कार्यरत श्रमिकों से प्रेषण",
+    "प्रत्यक्ष विदेशी निवेश",
+    "विदेशी भंडार पर अर्जित ब्याज",
+    "सॉफ़्टवेयर सेवाओं का निर्यात"
+   ],
+   "eh": "FDI पूंजी खाते का प्रवाह है। सेवा निर्यात, प्रेषण (अंतरण) और निवेश आय चालू खाते की मदें हैं।"
+  },
+  {
+   "t": "up-eco-fiscal",
+   "st": "up-eco-fiscal-core",
+   "k": "eco.exchange-rate",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: A depreciation of the rupee tends to make Indian exports cheaper abroad. Statement-II: A depreciation of the rupee always reduces India's current account deficit immediately. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 2,
+   "e": "Statement-I is correct. Statement-II is wrong: the effect takes time and can first worsen the deficit (the J-curve), especially with costly oil imports.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: रुपये के अवमूल्यन से भारतीय निर्यात विदेशों में सस्ते हो जाते हैं। कथन-II: रुपये का अवमूल्यन भारत के चालू खाता घाटे को हमेशा तुरंत कम करता है। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "कथन-I सही है। कथन-II गलत है: प्रभाव में समय लगता है और पहले घाटा बढ़ भी सकता है (J-वक्र), विशेषकर महंगे तेल आयात के साथ।"
+  },
+  {
+   "t": "up-eco-fiscal",
+   "st": "up-eco-fiscal-core",
+   "k": "eco.fiscal-terms",
+   "d": "HARD",
+   "q": "Consider the following statements: 1. The FRBM Act deals with fiscal discipline of the Union Government. 2. Corporation tax is a direct tax. 3. Disinvestment receipts are revenue receipts. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "Disinvestment proceeds reduce government assets, so they are non-debt capital receipts, not revenue receipts.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. FRBM अधिनियम केंद्र सरकार के राजकोषीय अनुशासन से संबंधित है। 2. निगम कर एक प्रत्यक्ष कर है। 3. विनिवेश प्राप्तियाँ राजस्व प्राप्तियाँ हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "विनिवेश से सरकार की परिसंपत्तियाँ घटती हैं, इसलिए ये गैर-ऋण पूंजी प्राप्तियाँ हैं, राजस्व प्राप्तियाँ नहीं।"
+  },
+  {
+   "t": "up-eco-fiscal",
+   "st": "up-eco-fiscal-core",
+   "k": "eco.international",
+   "d": "MEDIUM",
+   "q": "'Special Drawing Rights' (SDR) are created by",
+   "o": [
+    "the World Trade Organization",
+    "the Bank for International Settlements",
+    "the World Bank",
+    "the International Monetary Fund"
+   ],
+   "a": 3,
+   "e": "The SDR is an international reserve asset created by the IMF in 1969, valued on a basket of five currencies including the Chinese renminbi.",
+   "qh": "'विशेष आहरण अधिकार' (SDR) किसके द्वारा सृजित किए जाते हैं?",
+   "oh": [
+    "विश्व व्यापार संगठन",
+    "अंतरराष्ट्रीय निपटान बैंक",
+    "विश्व बैंक",
+    "अंतरराष्ट्रीय मुद्रा कोष"
+   ],
+   "eh": "SDR 1969 में IMF द्वारा सृजित अंतरराष्ट्रीय आरक्षित परिसंपत्ति है, जिसका मूल्य चीनी रॅन्मिन्बी सहित पाँच मुद्राओं की टोकरी पर आधारित है।"
+  },
+  {
+   "t": "up-eco-sectors",
+   "st": "up-eco-sectors-core",
+   "k": "eco.msp",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Minimum Support Prices are announced on the recommendation of the Commission for Agricultural Costs and Prices. 2. MSP is announced for sugarcane in the same way as for wheat. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "For sugarcane the Centre fixes a Fair and Remunerative Price (FRP), not an MSP.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. न्यूनतम समर्थन मूल्य कृषि लागत एवं मूल्य आयोग की सिफ़ारिश पर घोषित किए जाते हैं। 2. गन्ने के लिए MSP गेहूँ की तरह ही घोषित किया जाता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "गन्ने के लिए केंद्र MSP नहीं, बल्कि उचित एवं लाभकारी मूल्य (FRP) तय करता है।"
+  },
+  {
+   "t": "up-eco-sectors",
+   "st": "up-eco-sectors-core",
+   "k": "eco.indices",
+   "d": "HARD",
+   "q": "Consider the following pairs (index : publisher): 1. Human Development Index : UNDP 2. Global Gender Gap Index : World Economic Forum 3. World Happiness Report : IMF How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "The World Happiness Report is published by a partnership led by the Wellbeing Research Centre (Oxford) with Gallup and the UN SDSN, not by the IMF.",
+   "qh": "निम्नलिखित युग्मों (सूचकांक : प्रकाशक) पर विचार कीजिए: 1. मानव विकास सूचकांक : UNDP 2. वैश्विक लैंगिक अंतराल सूचकांक : विश्व आर्थिक मंच 3. विश्व खुशहाली रिपोर्ट : IMF उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "विश्व खुशहाली रिपोर्ट गैलप और UN SDSN के साथ ऑक्सफ़ोर्ड के वेलबीइंग रिसर्च सेंटर के नेतृत्व वाली साझेदारी प्रकाशित करती है, IMF नहीं।"
+  },
+  {
+   "t": "up-eco-sectors",
+   "st": "up-eco-sectors-core",
+   "k": "eco.schemes",
+   "d": "MEDIUM",
+   "q": "Under the National Food Security Act, 2013, how much foodgrain per person per month is given to priority households?",
+   "o": [
+    "2 kg",
+    "35 kg",
+    "5 kg",
+    "10 kg"
+   ],
+   "a": 2,
+   "e": "Priority households get 5 kg per person per month; Antyodaya households get 35 kg per household per month.",
+   "qh": "राष्ट्रीय खाद्य सुरक्षा अधिनियम, 2013 के तहत प्राथमिकता वाले परिवारों को प्रति व्यक्ति प्रति माह कितना खाद्यान्न दिया जाता है?",
+   "oh": [
+    "2 किग्रा",
+    "35 किग्रा",
+    "5 किग्रा",
+    "10 किग्रा"
+   ],
+   "eh": "प्राथमिकता वाले परिवारों को प्रति व्यक्ति प्रति माह 5 किग्रा; अंत्योदय परिवारों को प्रति परिवार प्रति माह 35 किग्रा मिलता है।"
+  },
+  {
+   "t": "up-eco-sectors",
+   "st": "up-eco-sectors-core",
+   "k": "eco.industry",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: The Index of Eight Core Industries has a combined weight of about 40% in the Index of Industrial Production. Statement-II: Refinery products have the highest weight among the eight core industries. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 1,
+   "e": "Both are correct (core weight 40.27%; refinery products about 28%), but the second does not explain the first.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: आठ प्रमुख उद्योगों के सूचकांक का औद्योगिक उत्पादन सूचकांक में संयुक्त भार लगभग 40% है। कथन-II: आठ प्रमुख उद्योगों में रिफ़ाइनरी उत्पादों का भार सबसे अधिक है। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं (कोर भार 40.27%; रिफ़ाइनरी उत्पाद लगभग 28%), पर दूसरा पहले की व्याख्या नहीं करता।"
+  },
+  {
+   "t": "up-eco-sectors",
+   "st": "up-eco-sectors-core",
+   "k": "eco.poverty",
+   "d": "MEDIUM",
+   "q": "The Multidimensional Poverty Index (MPI) measures deprivation in which three dimensions?",
+   "o": [
+    "Health, education and standard of living",
+    "Education, income and life expectancy",
+    "Nutrition, sanitation and income",
+    "Income, employment and housing"
+   ],
+   "a": 0,
+   "e": "The global MPI (UNDP and OPHI) uses health, education and living standards with ten indicators.",
+   "qh": "बहुआयामी गरीबी सूचकांक (MPI) किन तीन आयामों में अभाव मापता है?",
+   "oh": [
+    "स्वास्थ्य, शिक्षा और जीवन स्तर",
+    "शिक्षा, आय और जीवन प्रत्याशा",
+    "पोषण, स्वच्छता और आय",
+    "आय, रोज़गार और आवास"
+   ],
+   "eh": "वैश्विक MPI (UNDP और OPHI) दस संकेतकों के साथ स्वास्थ्य, शिक्षा और जीवन स्तर का उपयोग करता है।"
+  },
+  {
+   "t": "up-env-ecology",
+   "st": "up-env-ecology-core",
+   "k": "env.food-chain",
+   "d": "MEDIUM",
+   "q": "With reference to ecosystems, consider the following statements: 1. Energy flow in an ecosystem is unidirectional. 2. Only about 10% of energy passes from one trophic level to the next. 3. The pyramid of energy can be inverted. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "The pyramid of energy is always upright because energy is lost at each level. Pyramids of biomass or numbers can be inverted.",
+   "qh": "पारिस्थितिकी तंत्र के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. पारिस्थितिकी तंत्र में ऊर्जा प्रवाह एकदिशीय होता है। 2. एक पोषी स्तर से अगले स्तर तक केवल लगभग 10% ऊर्जा पहुँचती है। 3. ऊर्जा का पिरामिड उल्टा हो सकता है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "ऊर्जा का पिरामिड हमेशा सीधा होता है क्योंकि प्रत्येक स्तर पर ऊर्जा घटती है। जैवभार या संख्या के पिरामिड उल्टे हो सकते हैं।"
+  },
+  {
+   "t": "up-env-ecology",
+   "st": "up-env-ecology-core",
+   "k": "env.protected-areas",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. In a national park, no human activity such as grazing is permitted. 2. Biosphere reserves are notified under the Wild Life (Protection) Act, 1972. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "National parks under the WPA prohibit grazing. Biosphere reserves are designated by the Centre under UNESCO's Man and the Biosphere programme, not the WPA.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. राष्ट्रीय उद्यान में चराई जैसी कोई मानव गतिविधि अनुमत नहीं है। 2. जैवमंडल आरक्षित क्षेत्र वन्यजीव (संरक्षण) अधिनियम, 1972 के तहत अधिसूचित होते हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "वन्यजीव अधिनियम के तहत राष्ट्रीय उद्यानों में चराई निषिद्ध है। जैवमंडल आरक्षित क्षेत्र यूनेस्को के मानव और जैवमंडल कार्यक्रम के तहत केंद्र द्वारा नामित होते हैं, WPA के तहत नहीं।"
+  },
+  {
+   "t": "up-env-ecology",
+   "st": "up-env-ecology-core",
+   "k": "env.species",
+   "d": "MEDIUM",
+   "q": "The Great Indian Bustard is found mainly in",
+   "o": [
+    "the shola forests of the Nilgiris",
+    "the mangroves of the Sundarbans",
+    "the cold deserts of Ladakh",
+    "the grasslands of Rajasthan"
+   ],
+   "a": 3,
+   "e": "The Critically Endangered Great Indian Bustard survives mainly in the Thar grasslands of Rajasthan (Desert National Park), with small numbers in Gujarat.",
+   "qh": "ग्रेट इंडियन बस्टर्ड मुख्य रूप से कहाँ पाया जाता है?",
+   "oh": [
+    "नीलगिरि के शोला वन",
+    "सुंदरबन के मैंग्रोव",
+    "लद्दाख के शीत मरुस्थल",
+    "राजस्थान के घास के मैदान"
+   ],
+   "eh": "गंभीर रूप से संकटग्रस्त ग्रेट इंडियन बस्टर्ड मुख्यतः राजस्थान के थार घास मैदानों (मरु राष्ट्रीय उद्यान) में बचा है; कुछ गुजरात में भी हैं।"
+  },
+  {
+   "t": "up-env-ecology",
+   "st": "up-env-ecology-core",
+   "k": "env.hotspots",
+   "d": "HARD",
+   "q": "Which of the following are biodiversity hotspots that include parts of India? 1. Western Ghats and Sri Lanka 2. Himalaya 3. Indo-Burma 4. Sundaland How many of the above include parts of India?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 3,
+   "e": "All four: Sundaland includes the Nicobar Islands. Western Ghats-Sri Lanka, Himalaya and Indo-Burma cover the rest.",
+   "qh": "निम्नलिखित में से कौन-से जैव विविधता हॉटस्पॉट भारत के भागों को शामिल करते हैं? 1. पश्चिमी घाट और श्रीलंका 2. हिमालय 3. इंडो-बर्मा 4. सुंडालैंड उपर्युक्त में से कितने भारत के भाग शामिल करते हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "चारों: सुंडालैंड में निकोबार द्वीप शामिल हैं। पश्चिमी घाट-श्रीलंका, हिमालय और इंडो-बर्मा शेष भाग शामिल करते हैं।"
+  },
+  {
+   "t": "up-env-ecology",
+   "st": "up-env-ecology-core",
+   "k": "env.wetlands",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: Mangroves protect coastlines from storm surges. Statement-II: Mangroves have stilt and prop roots that dissipate wave energy and trap sediment. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 0,
+   "e": "Both are correct, and the dense root systems are exactly why mangroves buffer storm surges.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: मैंग्रोव तटों को तूफ़ानी लहरों से बचाते हैं। कथन-II: मैंग्रोव की अवस्तंभ जड़ें तरंग ऊर्जा को क्षीण करती हैं और अवसाद रोकती हैं। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं, और घनी जड़ प्रणाली ही मैंग्रोव द्वारा तूफ़ानी लहरों को रोकने का कारण है।"
+  },
+  {
+   "t": "up-env-ecology",
+   "st": "up-env-ecology-core",
+   "k": "env.iucn",
+   "d": "MEDIUM",
+   "q": "In the IUCN Red List, which category comes immediately after 'Endangered' in increasing order of risk?",
+   "o": [
+    "Vulnerable",
+    "Critically Endangered",
+    "Near Threatened",
+    "Extinct in the Wild"
+   ],
+   "a": 1,
+   "e": "Order of increasing risk: Least Concern, Near Threatened, Vulnerable, Endangered, Critically Endangered, Extinct in the Wild, Extinct.",
+   "qh": "IUCN रेड लिस्ट में जोखिम के बढ़ते क्रम में 'संकटग्रस्त' के ठीक बाद कौन-सी श्रेणी आती है?",
+   "oh": [
+    "सुभेद्य",
+    "गंभीर रूप से संकटग्रस्त",
+    "निकट संकटग्रस्त",
+    "वन में विलुप्त"
+   ],
+   "eh": "जोखिम का बढ़ता क्रम: कम चिंताजनक, निकट संकटग्रस्त, सुभेद्य, संकटग्रस्त, गंभीर रूप से संकटग्रस्त, वन में विलुप्त, विलुप्त।"
+  },
+  {
+   "t": "up-env-ecology",
+   "st": "up-env-ecology-core",
+   "k": "env.invasive",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Lantana camara is an invasive species in Indian forests. 2. Water hyacinth (Eichhornia) is native to India. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Lantana (from tropical America) and water hyacinth (from the Amazon basin) are both invasive aliens in India.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. लैंटाना कैमारा भारतीय वनों में एक आक्रामक प्रजाति है। 2. जलकुंभी (आइकॉर्निया) भारत की मूल प्रजाति है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "लैंटाना (उष्णकटिबंधीय अमेरिका से) और जलकुंभी (अमेज़न बेसिन से) दोनों भारत में आक्रामक विदेशी प्रजातियाँ हैं।"
+  },
+  {
+   "t": "up-env-ecology",
+   "st": "up-env-ecology-core",
+   "k": "env.tiger",
+   "d": "MEDIUM",
+   "q": "Which State has the largest number of tigers according to the All India Tiger Estimation 2022?",
+   "o": [
+    "Uttarakhand",
+    "Maharashtra",
+    "Madhya Pradesh",
+    "Karnataka"
+   ],
+   "a": 2,
+   "e": "Madhya Pradesh recorded 785 tigers in the 2022 estimation, followed by Karnataka (563) and Uttarakhand (560).",
+   "qh": "अखिल भारतीय बाघ आकलन 2022 के अनुसार किस राज्य में बाघों की संख्या सबसे अधिक है?",
+   "oh": [
+    "उत्तराखंड",
+    "महाराष्ट्र",
+    "मध्यप्रदेश",
+    "कर्नाटक"
+   ],
+   "eh": "2022 के आकलन में मध्यप्रदेश में 785 बाघ दर्ज हुए, इसके बाद कर्नाटक (563) और उत्तराखंड (560)।"
+  },
+  {
+   "t": "up-env-ecology",
+   "st": "up-env-ecology-core",
+   "k": "env.coral",
+   "d": "HARD",
+   "q": "With reference to coral reefs, consider the following statements: 1. Corals live in symbiosis with algae called zooxanthellae. 2. Coral bleaching is caused mainly by a rise in sea temperature. 3. Reef-building corals grow best in deep, cold waters. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "Reef-building corals need warm (about 20-29°C), shallow, clear water for their algae to photosynthesise.",
+   "qh": "प्रवाल भित्तियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. प्रवाल ज़ूज़ैंथेली नामक शैवाल के साथ सहजीवन में रहते हैं। 2. प्रवाल विरंजन मुख्यतः समुद्री तापमान बढ़ने से होता है। 3. भित्ति बनाने वाले प्रवाल गहरे, ठंडे जल में सबसे अच्छे बढ़ते हैं। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "भित्ति बनाने वाले प्रवालों को उनके शैवाल के प्रकाश-संश्लेषण हेतु गर्म (लगभग 20-29°C), उथला, साफ़ जल चाहिए।"
+  },
+  {
+   "t": "up-env-climate",
+   "st": "up-env-climate-core",
+   "k": "env.conventions",
+   "d": "MEDIUM",
+   "q": "Match List-I (convention) with List-II (subject). List-I: A. Ramsar Convention; B. Montreal Protocol; C. CITES; D. Basel Convention. List-II: 1. Trade in endangered species; 2. Wetlands; 3. Hazardous wastes; 4. Ozone-depleting substances. Select the correct code.",
+   "o": [
+    "A-4, B-1, C-2, D-3",
+    "A-2, B-3, C-1, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "a": 3,
+   "e": "Ramsar 1971 (wetlands), Montreal 1987 (ozone), CITES 1973 (wildlife trade), Basel 1989 (transboundary hazardous waste).",
+   "qh": "सूची-I (अभिसमय) को सूची-II (विषय) से सुमेलित कीजिए। सूची-I: A. रामसर अभिसमय; B. मॉन्ट्रियल प्रोटोकॉल; C. CITES; D. बेसल अभिसमय। सूची-II: 1. संकटग्रस्त प्रजातियों का व्यापार; 2. आर्द्रभूमि; 3. खतरनाक अपशिष्ट; 4. ओज़ोन क्षयकारी पदार्थ। सही कूट चुनिए।",
+   "oh": [
+    "A-4, B-1, C-2, D-3",
+    "A-2, B-3, C-1, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "eh": "रामसर 1971 (आर्द्रभूमि), मॉन्ट्रियल 1987 (ओज़ोन), CITES 1973 (वन्यजीव व्यापार), बेसल 1989 (खतरनाक अपशिष्ट)।"
+  },
+  {
+   "t": "up-env-climate",
+   "st": "up-env-climate-core",
+   "k": "env.paris",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Paris Agreement aims to keep global warming well below 2°C above pre-industrial levels. 2. Under the Paris Agreement, countries submit Nationally Determined Contributions. 3. The Paris Agreement sets legally binding emission targets only for developed countries, like the Kyoto Protocol. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "Paris uses bottom-up NDCs from all parties; it does not set Kyoto-style binding targets only for developed countries.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. पेरिस समझौते का लक्ष्य वैश्विक तापन को पूर्व-औद्योगिक स्तर से 2°C से काफ़ी नीचे रखना है। 2. पेरिस समझौते के तहत देश राष्ट्रीय स्तर पर निर्धारित योगदान प्रस्तुत करते हैं। 3. पेरिस समझौता क्योटो प्रोटोकॉल की तरह केवल विकसित देशों के लिए बाध्यकारी उत्सर्जन लक्ष्य तय करता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "पेरिस सभी पक्षों से नीचे से ऊपर NDC लेता है; यह क्योटो की तरह केवल विकसित देशों हेतु बाध्यकारी लक्ष्य नहीं रखता।"
+  },
+  {
+   "t": "up-env-climate",
+   "st": "up-env-climate-core",
+   "k": "env.ghg",
+   "d": "MEDIUM",
+   "q": "Which greenhouse gas has the highest global warming potential among the following?",
+   "o": [
+    "Sulphur hexafluoride",
+    "Methane",
+    "Carbon dioxide",
+    "Nitrous oxide"
+   ],
+   "a": 0,
+   "e": "SF6 has a 100-year GWP of over 20,000 times CO2; nitrous oxide is about 270 and methane about 28-30.",
+   "qh": "निम्नलिखित में से किस ग्रीनहाउस गैस की वैश्विक तापन क्षमता सबसे अधिक है?",
+   "oh": [
+    "सल्फ़र हेक्साफ़्लोराइड",
+    "मीथेन",
+    "कार्बन डाइऑक्साइड",
+    "नाइट्रस ऑक्साइड"
+   ],
+   "eh": "SF6 की 100-वर्षीय GWP CO2 की 20,000 गुना से अधिक है; नाइट्रस ऑक्साइड लगभग 270 और मीथेन लगभग 28-30।"
+  },
+  {
+   "t": "up-env-climate",
+   "st": "up-env-climate-core",
+   "k": "env.ozone",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: The Kigali Amendment to the Montreal Protocol aims to phase down hydrofluorocarbons (HFCs). Statement-II: HFCs are major ozone-depleting substances. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 2,
+   "e": "Statement-I is correct. HFCs do not deplete ozone; they are controlled because they are potent greenhouse gases.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: मॉन्ट्रियल प्रोटोकॉल का किगाली संशोधन हाइड्रोफ़्लोरोकार्बन (HFC) को चरणबद्ध रूप से कम करने का लक्ष्य रखता है। कथन-II: HFC प्रमुख ओज़ोन क्षयकारी पदार्थ हैं। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "कथन-I सही है। HFC ओज़ोन का क्षय नहीं करते; इन्हें इसलिए नियंत्रित किया जाता है क्योंकि ये शक्तिशाली ग्रीनहाउस गैसें हैं।"
+  },
+  {
+   "t": "up-env-climate",
+   "st": "up-env-climate-core",
+   "k": "env.pollution",
+   "d": "MEDIUM",
+   "q": "Which of the following are included in India's National Air Quality Index? 1. PM2.5 2. Ozone 3. Carbon dioxide 4. Ammonia How many of the above are included?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "The AQI covers PM10, PM2.5, NO2, SO2, CO, O3, NH3 and Pb. Carbon dioxide is not one of them.",
+   "qh": "भारत के राष्ट्रीय वायु गुणवत्ता सूचकांक में निम्नलिखित में से कौन-से शामिल हैं? 1. PM2.5 2. ओज़ोन 3. कार्बन डाइऑक्साइड 4. अमोनिया उपर्युक्त में से कितने शामिल हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "AQI में PM10, PM2.5, NO2, SO2, CO, O3, NH3 और Pb शामिल हैं। कार्बन डाइऑक्साइड इनमें नहीं है।"
+  },
+  {
+   "t": "up-env-climate",
+   "st": "up-env-climate-core",
+   "k": "env.carbon",
+   "d": "MEDIUM",
+   "q": "'Blue carbon' refers to carbon captured by",
+   "o": [
+    "coastal and marine ecosystems",
+    "permafrost",
+    "coal deposits",
+    "tropical rainforests"
+   ],
+   "a": 0,
+   "e": "Blue carbon is stored by mangroves, salt marshes and seagrass meadows.",
+   "qh": "'ब्लू कार्बन' से तात्पर्य किसके द्वारा संग्रहीत कार्बन से है?",
+   "oh": [
+    "तटीय और समुद्री पारिस्थितिकी तंत्र",
+    "स्थायी तुषार भूमि",
+    "कोयला भंडार",
+    "उष्णकटिबंधीय वर्षावन"
+   ],
+   "eh": "ब्लू कार्बन मैंग्रोव, लवणीय दलदल और समुद्री घास के मैदानों द्वारा संग्रहीत होता है।"
+  },
+  {
+   "t": "up-env-climate",
+   "st": "up-env-climate-core",
+   "k": "env.laws",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The National Green Tribunal was set up under an Act of Parliament in 2010. 2. The Environment (Protection) Act was enacted in 1986 after the Bhopal gas tragedy. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. राष्ट्रीय हरित अधिकरण संसद के अधिनियम के तहत 2010 में स्थापित हुआ। 2. पर्यावरण (संरक्षण) अधिनियम भोपाल गैस त्रासदी के बाद 1986 में बना। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं।"
+  },
+  {
+   "t": "up-env-climate",
+   "st": "up-env-climate-core",
+   "k": "env.el-nino",
+   "d": "HARD",
+   "q": "El Niño is associated with",
+   "o": [
+    "abnormal warming of the central and eastern equatorial Pacific",
+    "cooling of the Arabian Sea",
+    "a strengthening of the Indian monsoon in most years",
+    "cold currents off Japan"
+   ],
+   "a": 0,
+   "e": "El Niño is unusual warming of the central and eastern equatorial Pacific; it often weakens the Indian monsoon.",
+   "qh": "अल नीनो किससे संबंधित है?",
+   "oh": [
+    "मध्य और पूर्वी विषुवतीय प्रशांत का असामान्य रूप से गर्म होना",
+    "अरब सागर का ठंडा होना",
+    "अधिकांश वर्षों में भारतीय मानसून का प्रबल होना",
+    "जापान के पास ठंडी धाराएँ"
+   ],
+   "eh": "अल नीनो मध्य और पूर्वी विषुवतीय प्रशांत का असामान्य तापन है; यह प्रायः भारतीय मानसून को कमज़ोर करता है।"
+  },
+  {
+   "t": "up-sci-tech",
+   "st": "up-sci-tech-core",
+   "k": "sci.space",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Aditya-L1 studies the Sun from near the first Lagrange point of the Sun-Earth system. 2. Chandrayaan-3's lander touched down near the lunar south pole region in 2023. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct. Aditya-L1 reached its halo orbit around L1 in January 2024; Chandrayaan-3 landed on 23 August 2023.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. आदित्य-L1 सूर्य-पृथ्वी प्रणाली के प्रथम लैग्रेंज बिंदु के पास से सूर्य का अध्ययन करता है। 2. चंद्रयान-3 का लैंडर 2023 में चंद्र दक्षिणी ध्रुव क्षेत्र के पास उतरा। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं। आदित्य-L1 जनवरी 2024 में L1 की हेलो कक्षा में पहुँचा; चंद्रयान-3 23 अगस्त 2023 को उतरा।"
+  },
+  {
+   "t": "up-sci-tech",
+   "st": "up-sci-tech-core",
+   "k": "sci.biotech",
+   "d": "HARD",
+   "q": "With reference to CRISPR-Cas9, consider the following statements: 1. It is a genome-editing tool adapted from a bacterial immune system. 2. Cas9 is an enzyme that cuts DNA at a site guided by RNA. 3. It can be used only in plants. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "CRISPR-Cas9 works in animals, plants and microbes. Its developers received the 2020 Nobel Prize in Chemistry.",
+   "qh": "CRISPR-Cas9 के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. यह जीवाणु प्रतिरक्षा प्रणाली से लिया गया जीनोम संपादन उपकरण है। 2. Cas9 एक एंजाइम है जो RNA द्वारा निर्देशित स्थान पर DNA को काटता है। 3. इसका उपयोग केवल पौधों में किया जा सकता है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "CRISPR-Cas9 जंतुओं, पौधों और सूक्ष्मजीवों में काम करता है। इसके विकासकर्ताओं को 2020 का रसायन नोबेल मिला।"
+  },
+  {
+   "t": "up-sci-tech",
+   "st": "up-sci-tech-core",
+   "k": "sci.it",
+   "d": "MEDIUM",
+   "q": "In the context of digital technology, what is a 'blockchain'?",
+   "o": [
+    "A type of computer virus",
+    "A chip used in mobile phones",
+    "A central database controlled by one bank",
+    "A distributed ledger in which records are linked using cryptography"
+   ],
+   "a": 3,
+   "e": "A blockchain is a shared, append-only ledger where each block carries a cryptographic hash of the previous one.",
+   "qh": "डिजिटल प्रौद्योगिकी के संदर्भ में 'ब्लॉकचेन' क्या है?",
+   "oh": [
+    "एक प्रकार का कंप्यूटर वायरस",
+    "मोबाइल फ़ोन में प्रयुक्त चिप",
+    "एक बैंक द्वारा नियंत्रित केंद्रीय डेटाबेस",
+    "एक वितरित खाता-बही जिसमें अभिलेख क्रिप्टोग्राफ़ी द्वारा जुड़े होते हैं"
+   ],
+   "eh": "ब्लॉकचेन एक साझा, केवल-जोड़ने वाली खाता-बही है जिसमें प्रत्येक ब्लॉक पिछले ब्लॉक का क्रिप्टोग्राफ़िक हैश रखता है।"
+  },
+  {
+   "t": "up-sci-tech",
+   "st": "up-sci-tech-core",
+   "k": "sci.vaccines",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: mRNA vaccines do not alter the DNA of the person vaccinated. Statement-II: mRNA from these vaccines does not enter the cell nucleus, where DNA is kept. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 0,
+   "e": "Both are correct, and the fact that mRNA stays in the cytoplasm and is broken down is why it does not change DNA.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: mRNA टीके टीका लगवाने वाले व्यक्ति के DNA को नहीं बदलते। कथन-II: इन टीकों का mRNA कोशिका के नाभिक में प्रवेश नहीं करता, जहाँ DNA रहता है। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं, और mRNA का कोशिकाद्रव्य में रहकर विघटित होना ही इसका कारण है कि यह DNA नहीं बदलता।"
+  },
+  {
+   "t": "up-sci-tech",
+   "st": "up-sci-tech-core",
+   "k": "sci.defence",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. BrahMos is a supersonic cruise missile developed jointly by India and Russia. 2. Agni-V is a surface-to-air missile. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Agni-V is a surface-to-surface intercontinental-range ballistic missile.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. ब्रह्मोस भारत और रूस द्वारा संयुक्त रूप से विकसित सुपरसोनिक क्रूज़ मिसाइल है। 2. अग्नि-V सतह से हवा में मार करने वाली मिसाइल है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "अग्नि-V सतह से सतह पर मार करने वाली अंतरमहाद्वीपीय दूरी की बैलिस्टिक मिसाइल है।"
+  },
+  {
+   "t": "up-sci-tech",
+   "st": "up-sci-tech-core",
+   "k": "sci.quantum",
+   "d": "HARD",
+   "q": "A 'qubit' differs from a classical bit in that it",
+   "o": [
+    "can exist in a superposition of 0 and 1",
+    "can store only the value 1",
+    "cannot be entangled",
+    "works only at room temperature"
+   ],
+   "a": 0,
+   "e": "Qubits can be in superposition and can be entangled; most current qubits need very low temperatures.",
+   "qh": "'क्यूबिट' शास्त्रीय बिट से इस प्रकार भिन्न है कि यह",
+   "oh": [
+    "0 और 1 की अध्यारोपण अवस्था में रह सकता है",
+    "केवल मान 1 संग्रहीत कर सकता है",
+    "उलझाया (एंटैंगल) नहीं जा सकता",
+    "केवल कमरे के तापमान पर काम करता है"
+   ],
+   "eh": "क्यूबिट अध्यारोपण में रह सकते हैं और एंटैंगल हो सकते हैं; अधिकांश वर्तमान क्यूबिट को बहुत कम तापमान चाहिए।"
+  },
+  {
+   "t": "up-sci-tech",
+   "st": "up-sci-tech-core",
+   "k": "sci.satellites",
+   "d": "HARD",
+   "q": "Consider the following pairs (system : purpose): 1. NavIC : regional navigation 2. GAGAN : satellite-based augmentation for aviation 3. INSAT : remote sensing only How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "INSAT is a multipurpose system for communication, broadcasting and meteorology; remote sensing is done mainly by IRS satellites.",
+   "qh": "निम्नलिखित युग्मों (प्रणाली : उद्देश्य) पर विचार कीजिए: 1. नाविक (NavIC) : क्षेत्रीय नेविगेशन 2. गगन (GAGAN) : विमानन हेतु उपग्रह-आधारित संवर्धन 3. इनसैट (INSAT) : केवल सुदूर संवेदन उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "इनसैट संचार, प्रसारण और मौसम विज्ञान की बहुउद्देशीय प्रणाली है; सुदूर संवेदन मुख्यतः IRS उपग्रह करते हैं।"
+  },
+  {
+   "t": "up-sci-tech",
+   "st": "up-sci-tech-core",
+   "k": "sci.ai",
+   "d": "MEDIUM",
+   "q": "A 'large language model' is trained mainly to",
+   "o": [
+    "mine cryptocurrency",
+    "compress images",
+    "control industrial robots only",
+    "predict the next piece of text from large amounts of text data"
+   ],
+   "a": 3,
+   "e": "LLMs learn to predict the next token from very large text corpora, which lets them generate and summarise language.",
+   "qh": "'लार्ज लैंग्वेज मॉडल' को मुख्य रूप से किसलिए प्रशिक्षित किया जाता है?",
+   "oh": [
+    "क्रिप्टोकरेंसी खनन के लिए",
+    "चित्रों को संपीड़ित करने के लिए",
+    "केवल औद्योगिक रोबोट नियंत्रित करने के लिए",
+    "बड़ी मात्रा में पाठ डेटा से अगले पाठ-अंश का पूर्वानुमान लगाने के लिए"
+   ],
+   "eh": "LLM बहुत बड़े पाठ संग्रह से अगले टोकन का पूर्वानुमान सीखते हैं, जिससे वे भाषा उत्पन्न और सारांशित कर पाते हैं।"
+  },
+  {
+   "t": "up-sci-basic",
+   "st": "up-sci-basic-core",
+   "k": "sci.light",
+   "d": "EASY",
+   "q": "The blue colour of the clear sky is due to",
+   "o": [
+    "absorption of red light by ozone",
+    "reflection of light from the oceans",
+    "refraction of light",
+    "scattering of light"
+   ],
+   "a": 3,
+   "e": "Air molecules scatter shorter (blue) wavelengths much more than longer ones (Rayleigh scattering).",
+   "qh": "साफ़ आकाश का नीला रंग किस कारण होता है?",
+   "oh": [
+    "ओज़ोन द्वारा लाल प्रकाश का अवशोषण",
+    "महासागरों से प्रकाश का परावर्तन",
+    "प्रकाश का अपवर्तन",
+    "प्रकाश का प्रकीर्णन"
+   ],
+   "eh": "वायु के अणु छोटी (नीली) तरंगदैर्घ्य को लंबी तरंगों से कहीं अधिक प्रकीर्णित करते हैं (रेले प्रकीर्णन)।"
+  },
+  {
+   "t": "up-sci-basic",
+   "st": "up-sci-basic-core",
+   "k": "sci.health",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Antibiotics are effective against viral infections such as the common cold. 2. Overuse of antibiotics contributes to antimicrobial resistance. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "e": "Antibiotics act on bacteria, not viruses. Misuse speeds up antimicrobial resistance.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. एंटीबायोटिक सामान्य सर्दी जैसे वायरल संक्रमणों के विरुद्ध प्रभावी हैं। 2. एंटीबायोटिक का अति-उपयोग रोगाणुरोधी प्रतिरोध में योगदान देता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "एंटीबायोटिक जीवाणुओं पर काम करते हैं, वायरस पर नहीं। दुरुपयोग रोगाणुरोधी प्रतिरोध को तेज़ करता है।"
+  },
+  {
+   "t": "up-sci-basic",
+   "st": "up-sci-basic-core",
+   "k": "sci.chemistry",
+   "d": "MEDIUM",
+   "q": "Which gas is mainly responsible for the smell of rotten eggs?",
+   "o": [
+    "Sulphur dioxide",
+    "Ammonia",
+    "Methane",
+    "Hydrogen sulphide"
+   ],
+   "a": 3,
+   "e": "Hydrogen sulphide (H2S) has the characteristic rotten-egg smell.",
+   "qh": "सड़े अंडे की गंध के लिए मुख्य रूप से कौन-सी गैस उत्तरदायी है?",
+   "oh": [
+    "सल्फ़र डाइऑक्साइड",
+    "अमोनिया",
+    "मीथेन",
+    "हाइड्रोजन सल्फ़ाइड"
+   ],
+   "eh": "हाइड्रोजन सल्फ़ाइड (H2S) की विशिष्ट सड़े अंडे जैसी गंध होती है।"
+  },
+  {
+   "t": "up-sci-basic",
+   "st": "up-sci-basic-core",
+   "k": "sci.nutrition",
+   "d": "MEDIUM",
+   "q": "Consider the following pairs (vitamin : deficiency disease): 1. Vitamin C : Scurvy 2. Vitamin D : Rickets 3. Vitamin B1 : Night blindness How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "Night blindness is due to vitamin A deficiency. Vitamin B1 (thiamine) deficiency causes beriberi.",
+   "qh": "निम्नलिखित युग्मों (विटामिन : अल्पता रोग) पर विचार कीजिए: 1. विटामिन C : स्कर्वी 2. विटामिन D : रिकेट्स 3. विटामिन B1 : रतौंधी उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "रतौंधी विटामिन A की कमी से होती है। विटामिन B1 (थायमिन) की कमी से बेरीबेरी होती है।"
+  },
+  {
+   "t": "up-sci-basic",
+   "st": "up-sci-basic-core",
+   "k": "sci.physics",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: A person feels lighter in a lift that is accelerating downwards. Statement-II: In a lift accelerating downwards, the normal reaction from the floor is less than the person's weight. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 0,
+   "e": "Both are correct: apparent weight is the normal reaction, N = m(g − a), which is less than mg.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: नीचे की ओर त्वरित हो रही लिफ़्ट में व्यक्ति हल्का महसूस करता है। कथन-II: नीचे की ओर त्वरित लिफ़्ट में फ़र्श की अभिलंब प्रतिक्रिया व्यक्ति के भार से कम होती है। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं: आभासी भार अभिलंब प्रतिक्रिया है, N = m(g − a), जो mg से कम है।"
+  },
+  {
+   "t": "up-cur-ir",
+   "st": "up-cur-ir-core",
+   "k": "ir.brics",
+   "d": "MEDIUM",
+   "q": "Which of the following countries are founding members of BRICS (as BRIC in 2009, with South Africa joining in 2010)? 1. Brazil 2. Russia 3. Indonesia 4. China How many of the above are founding members?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "BRIC was Brazil, Russia, India and China; South Africa joined in 2010. Indonesia joined much later as a member in 2025.",
+   "qh": "निम्नलिखित में से कौन-से देश BRICS के संस्थापक सदस्य हैं (2009 में BRIC, 2010 में दक्षिण अफ़्रीका शामिल)? 1. ब्राज़ील 2. रूस 3. इंडोनेशिया 4. चीन उपर्युक्त में से कितने संस्थापक सदस्य हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "BRIC में ब्राज़ील, रूस, भारत और चीन थे; दक्षिण अफ़्रीका 2010 में जुड़ा। इंडोनेशिया बहुत बाद में 2025 में सदस्य बना।"
+  },
+  {
+   "t": "up-cur-ir",
+   "st": "up-cur-ir-core",
+   "k": "ir.un",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The UN Security Council has five permanent and ten non-permanent members. 2. Non-permanent members are elected for a term of two years. 3. India has never been a non-permanent member of the Security Council. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "India has been a non-permanent member eight times, most recently in 2021-22.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. संयुक्त राष्ट्र सुरक्षा परिषद में पाँच स्थायी और दस अस्थायी सदस्य हैं। 2. अस्थायी सदस्य दो वर्ष के कार्यकाल के लिए चुने जाते हैं। 3. भारत कभी भी सुरक्षा परिषद का अस्थायी सदस्य नहीं रहा। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "भारत आठ बार अस्थायी सदस्य रहा है, सबसे हाल में 2021-22 में।"
+  },
+  {
+   "t": "up-cur-ir",
+   "st": "up-cur-ir-core",
+   "k": "ir.g20",
+   "d": "MEDIUM",
+   "q": "Which body became a permanent member of the G20 at the New Delhi Summit in 2023?",
+   "o": [
+    "ASEAN",
+    "European Union",
+    "Gulf Cooperation Council",
+    "African Union"
+   ],
+   "a": 3,
+   "e": "The African Union joined as a permanent member under India's presidency in September 2023. The EU was already a member.",
+   "qh": "2023 में नई दिल्ली शिखर सम्मेलन में कौन-सा निकाय G20 का स्थायी सदस्य बना?",
+   "oh": [
+    "आसियान",
+    "यूरोपीय संघ",
+    "खाड़ी सहयोग परिषद",
+    "अफ़्रीकी संघ"
+   ],
+   "eh": "भारत की अध्यक्षता में सितंबर 2023 में अफ़्रीकी संघ स्थायी सदस्य बना। EU पहले से सदस्य था।"
+  },
+  {
+   "t": "up-cur-ir",
+   "st": "up-cur-ir-core",
+   "k": "ir.headquarters",
+   "d": "MEDIUM",
+   "q": "Match List-I (organisation) with List-II (headquarters). List-I: A. International Atomic Energy Agency; B. World Trade Organization; C. UNESCO; D. International Solar Alliance. List-II: 1. Gurugram; 2. Paris; 3. Vienna; 4. Geneva. Select the correct code.",
+   "o": [
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-4, C-2, D-3",
+    "A-2, B-3, C-4, D-1",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "a": 0,
+   "e": "IAEA is in Vienna, WTO in Geneva, UNESCO in Paris and the International Solar Alliance in Gurugram (Haryana).",
+   "qh": "सूची-I (संगठन) को सूची-II (मुख्यालय) से सुमेलित कीजिए। सूची-I: A. अंतरराष्ट्रीय परमाणु ऊर्जा एजेंसी; B. विश्व व्यापार संगठन; C. यूनेस्को; D. अंतरराष्ट्रीय सौर गठबंधन। सूची-II: 1. गुरुग्राम; 2. पेरिस; 3. वियना; 4. जिनेवा। सही कूट चुनिए।",
+   "oh": [
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-4, C-2, D-3",
+    "A-2, B-3, C-4, D-1",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "eh": "IAEA वियना में, WTO जिनेवा में, यूनेस्को पेरिस में और अंतरराष्ट्रीय सौर गठबंधन गुरुग्राम (हरियाणा) में है।"
+  },
+  {
+   "t": "up-cur-ir",
+   "st": "up-cur-ir-core",
+   "k": "ir.quad",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Quad comprises India, the USA, Japan and Australia. 2. The Quad is a military alliance with a mutual defence clause. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "The Quad is a diplomatic partnership on Indo-Pacific issues; it has no treaty or mutual defence clause.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. क्वाड में भारत, अमेरिका, जापान और ऑस्ट्रेलिया शामिल हैं। 2. क्वाड पारस्परिक रक्षा प्रावधान वाला एक सैन्य गठबंधन है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "क्वाड हिंद-प्रशांत मुद्दों पर एक कूटनीतिक साझेदारी है; इसकी कोई संधि या पारस्परिक रक्षा प्रावधान नहीं है।"
+  },
+  {
+   "t": "up-cur-ir",
+   "st": "up-cur-ir-core",
+   "k": "ir.sco",
+   "d": "MEDIUM",
+   "q": "India became a full member of the Shanghai Cooperation Organisation in",
+   "o": [
+    "2001",
+    "2023",
+    "2017",
+    "2011"
+   ],
+   "a": 2,
+   "e": "India and Pakistan became full members at the Astana summit in 2017.",
+   "qh": "भारत शंघाई सहयोग संगठन का पूर्ण सदस्य कब बना?",
+   "oh": [
+    "2001",
+    "2023",
+    "2017",
+    "2011"
+   ],
+   "eh": "भारत और पाकिस्तान 2017 के अस्ताना शिखर सम्मेलन में पूर्ण सदस्य बने।"
+  },
+  {
+   "t": "up-cur-ir",
+   "st": "up-cur-ir-core",
+   "k": "ir.groupings",
+   "d": "HARD",
+   "q": "Which of the following are members of BIMSTEC? 1. Bhutan 2. Myanmar 3. Maldives 4. Thailand How many of the above are members?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "BIMSTEC has seven members: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand. Maldives is not a member.",
+   "qh": "निम्नलिखित में से कौन-से BIMSTEC के सदस्य हैं? 1. भूटान 2. म्यांमार 3. मालदीव 4. थाईलैंड उपर्युक्त में से कितने सदस्य हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "BIMSTEC के सात सदस्य हैं: बांग्लादेश, भूटान, भारत, म्यांमार, नेपाल, श्रीलंका और थाईलैंड। मालदीव सदस्य नहीं है।"
+  },
+  {
+   "t": "up-cur-ir",
+   "st": "up-cur-ir-core",
+   "k": "ir.imo",
+   "d": "MEDIUM",
+   "q": "The 'Bonn Challenge' is a global effort related to",
+   "o": [
+    "protecting migratory birds",
+    "eliminating single-use plastic in oceans",
+    "phasing out coal power",
+    "restoring degraded and deforested land"
+   ],
+   "a": 3,
+   "e": "Launched in 2011, the Bonn Challenge aims to restore 350 million hectares of degraded land by 2030; India pledged 26 million hectares.",
+   "qh": "'बॉन चैलेंज' एक वैश्विक प्रयास है जो किससे संबंधित है?",
+   "oh": [
+    "प्रवासी पक्षियों की सुरक्षा",
+    "महासागरों में एकल-उपयोग प्लास्टिक का उन्मूलन",
+    "कोयला बिजली को चरणबद्ध रूप से समाप्त करना",
+    "क्षीण और वनविहीन भूमि की पुनर्बहाली"
+   ],
+   "eh": "2011 में शुरू बॉन चैलेंज का लक्ष्य 2030 तक 35 करोड़ हेक्टेयर क्षीण भूमि की पुनर्बहाली है; भारत ने 2.6 करोड़ हेक्टेयर का संकल्प लिया।"
+  },
+  {
+   "t": "up-cur-ir",
+   "st": "up-cur-ir-core",
+   "k": "ir.wto",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: The WTO's dispute settlement Appellate Body has been unable to hear appeals since December 2019. Statement-II: New members of the Appellate Body have not been appointed because appointments require consensus. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 0,
+   "e": "Both are correct: one member (the USA) has blocked consensus on appointments, so the body lost its quorum in December 2019.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: WTO का विवाद निपटान अपीलीय निकाय दिसंबर 2019 से अपीलें नहीं सुन पा रहा है। कथन-II: अपीलीय निकाय के नए सदस्य नियुक्त नहीं हुए क्योंकि नियुक्तियों के लिए सर्वसम्मति आवश्यक है। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं: एक सदस्य (अमेरिका) ने नियुक्तियों पर सर्वसम्मति रोकी, इसलिए दिसंबर 2019 में निकाय का कोरम समाप्त हो गया।"
+  },
+  {
+   "t": "up-cur-ir",
+   "st": "up-cur-ir-core",
+   "k": "ir.imf-wb",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The International Development Association (IDA) is the concessional lending arm of the World Bank Group. 2. The World Economic Outlook is published by the World Bank. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "IDA gives low-interest loans and grants to the poorest countries. The World Economic Outlook is an IMF publication.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. अंतरराष्ट्रीय विकास संघ (IDA) विश्व बैंक समूह की रियायती ऋण शाखा है। 2. वर्ल्ड इकोनॉमिक आउटलुक विश्व बैंक द्वारा प्रकाशित किया जाता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "IDA सबसे गरीब देशों को कम ब्याज ऋण और अनुदान देता है। वर्ल्ड इकोनॉमिक आउटलुक IMF का प्रकाशन है।"
+  },
+  {
+   "t": "up-cur-ir",
+   "st": "up-cur-ir-core",
+   "k": "ir.indian-ocean",
+   "d": "MEDIUM",
+   "q": "Which of the following groupings brings together countries bordering the Indian Ocean?",
+   "o": [
+    "Mekong-Ganga Cooperation",
+    "Arctic Council",
+    "Asia-Pacific Economic Cooperation (APEC)",
+    "Indian Ocean Rim Association (IORA)"
+   ],
+   "a": 3,
+   "e": "IORA, founded in 1997, brings together littoral states of the Indian Ocean. India is not a member of APEC.",
+   "qh": "निम्नलिखित में से कौन-सा समूह हिंद महासागर से लगे देशों को एक साथ लाता है?",
+   "oh": [
+    "मेकांग-गंगा सहयोग",
+    "आर्कटिक परिषद",
+    "एशिया-प्रशांत आर्थिक सहयोग (APEC)",
+    "हिंद महासागर रिम एसोसिएशन (IORA)"
+   ],
+   "eh": "1997 में स्थापित IORA हिंद महासागर के तटीय देशों को जोड़ता है। भारत APEC का सदस्य नहीं है।"
+  },
+  {
+   "t": "up-cur-ir",
+   "st": "up-cur-ir-core",
+   "k": "ir.nuclear",
+   "d": "HARD",
+   "q": "With reference to India and nuclear regimes, consider the following statements: 1. India is not a signatory to the Nuclear Non-Proliferation Treaty (NPT). 2. India is a member of the Missile Technology Control Regime (MTCR). 3. India is a member of the Nuclear Suppliers Group (NSG). How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "India joined the MTCR (2016), the Wassenaar Arrangement (2017) and the Australia Group (2018), but its NSG membership is still pending.",
+   "qh": "भारत और परमाणु व्यवस्थाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. भारत परमाणु अप्रसार संधि (NPT) का हस्ताक्षरकर्ता नहीं है। 2. भारत मिसाइल प्रौद्योगिकी नियंत्रण व्यवस्था (MTCR) का सदस्य है। 3. भारत परमाणु आपूर्तिकर्ता समूह (NSG) का सदस्य है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "भारत MTCR (2016), वासेनार व्यवस्था (2017) और ऑस्ट्रेलिया समूह (2018) में शामिल हुआ, पर NSG सदस्यता अभी लंबित है।"
+  }
+ ]
+}

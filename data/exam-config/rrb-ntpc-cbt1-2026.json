@@ -1,0 +1,268 @@
+{
+  "examCode": "RAILWAYS",
+  "examName": "RRB NTPC (Graduate and Undergraduate) CBT 1",
+  "examNameHi": "आरआरबी एनटीपीसी (स्नातक एवं स्नातक-पूर्व) सीबीटी 1",
+  "version": "2026.1",
+  "cycle": "NTPC 2026",
+  "conductingBody": "Railway Recruitment Boards (RRB)",
+  "verification": "SECONDARY_CONSISTENT",
+  "verificationNote": "RRB does not publish past papers publicly (candidates see their own response sheet). Pattern (100 questions, 90 minutes, -1/3) is from the CEN notice as summarised by several sources; topic counts are from shift-wise reviews of the 2025 CBT 1. Other railway exams (Group D, ALP, JE) are not covered yet.",
+  "pattern": {
+    "mode": "Computer-based test, objective MCQ",
+    "totalQuestions": 100,
+    "totalMarks": 100,
+    "durationMinutes": 90,
+    "optionsPerQuestion": 4,
+    "marking": {
+      "correct": 1,
+      "incorrect": -0.3333333333333333,
+      "unanswered": 0
+    },
+    "negativeMarking": true,
+    "level": "Easy to moderate; Class 10 to 12 level maths, school science.",
+    "languages": [
+      "HI",
+      "EN"
+    ]
+  },
+  "sections": [
+    {
+      "subjectId": "ntpc-ga",
+      "name": "General Awareness",
+      "nameHi": "सामान्य जागरूकता",
+      "questions": 40,
+      "marks": 40
+    },
+    {
+      "subjectId": "ntpc-maths",
+      "name": "Mathematics",
+      "nameHi": "गणित",
+      "questions": 30,
+      "marks": 30
+    },
+    {
+      "subjectId": "ntpc-reasoning",
+      "name": "General Intelligence and Reasoning",
+      "nameHi": "सामान्य बुद्धि एवं तर्क",
+      "questions": 30,
+      "marks": 30
+    }
+  ],
+  "topicWeightsNote": "Average questions per topic in 2025 CBT 1 shift reviews (current affairs 9-10, science 6-7, history 4-5; maths: simplification, number system, ratio, profit, mensuration 2-4 each; reasoning: series, coding, seating 2-4 each).",
+  "syllabus": [
+    {
+      "id": "ntpc-ga",
+      "name": "General Awareness",
+      "nameHi": "सामान्य जागरूकता",
+      "topics": [
+        {
+          "id": "ntpc-ga-science",
+          "name": "General Science",
+          "nameHi": "सामान्य विज्ञान",
+          "weight": 7,
+          "conceptNote": "Class 10 physics, chemistry, biology.",
+          "subtopics": [
+            {
+              "id": "ntpc-ga-science-core",
+              "name": "Science",
+              "nameHi": "विज्ञान"
+            }
+          ]
+        },
+        {
+          "id": "ntpc-ga-history",
+          "name": "History and Culture",
+          "nameHi": "इतिहास एवं संस्कृति",
+          "weight": 5,
+          "conceptNote": "Indian history, freedom movement, art and culture.",
+          "subtopics": [
+            {
+              "id": "ntpc-ga-history-core",
+              "name": "History",
+              "nameHi": "इतिहास"
+            }
+          ]
+        },
+        {
+          "id": "ntpc-ga-geography",
+          "name": "Geography",
+          "nameHi": "भूगोल",
+          "weight": 4,
+          "conceptNote": "India and world geography.",
+          "subtopics": [
+            {
+              "id": "ntpc-ga-geography-core",
+              "name": "Geography",
+              "nameHi": "भूगोल"
+            }
+          ]
+        },
+        {
+          "id": "ntpc-ga-polity",
+          "name": "Polity and Economy",
+          "nameHi": "राजव्यवस्था एवं अर्थव्यवस्था",
+          "weight": 5,
+          "conceptNote": "Constitution, government, basic economy.",
+          "subtopics": [
+            {
+              "id": "ntpc-ga-polity-core",
+              "name": "Polity and economy",
+              "nameHi": "राजव्यवस्था और अर्थव्यवस्था"
+            }
+          ]
+        },
+        {
+          "id": "ntpc-ga-static",
+          "name": "Static GK, Sports, Books and Awards",
+          "nameHi": "स्थैतिक सामान्य ज्ञान, खेल, पुस्तकें एवं पुरस्कार",
+          "weight": 6,
+          "conceptNote": "Firsts, days, organisations, sports, computers.",
+          "subtopics": [
+            {
+              "id": "ntpc-ga-static-core",
+              "name": "Static GK",
+              "nameHi": "स्थैतिक जीके"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ntpc-maths",
+      "name": "Mathematics",
+      "nameHi": "गणित",
+      "topics": [
+        {
+          "id": "ntpc-math-number",
+          "name": "Number System, Simplification, LCM and HCF",
+          "nameHi": "संख्या पद्धति, सरलीकरण, लघुत्तम एवं महत्तम",
+          "weight": 7,
+          "conceptNote": "Divisibility, remainders, BODMAS.",
+          "subtopics": [
+            {
+              "id": "ntpc-math-number-core",
+              "name": "Numbers",
+              "nameHi": "संख्याएँ"
+            }
+          ]
+        },
+        {
+          "id": "ntpc-math-arith",
+          "name": "Percentage, Profit, Ratio, Average, Interest",
+          "nameHi": "प्रतिशत, लाभ, अनुपात, औसत, ब्याज",
+          "weight": 11,
+          "conceptNote": "Core arithmetic.",
+          "subtopics": [
+            {
+              "id": "ntpc-math-arith-core",
+              "name": "Arithmetic",
+              "nameHi": "अंकगणित"
+            }
+          ]
+        },
+        {
+          "id": "ntpc-math-tsd",
+          "name": "Time and Work, Speed and Distance",
+          "nameHi": "समय एवं कार्य, चाल एवं दूरी",
+          "weight": 4,
+          "conceptNote": "Work rates, trains, relative speed.",
+          "subtopics": [
+            {
+              "id": "ntpc-math-tsd-core",
+              "name": "Time, speed, work",
+              "nameHi": "समय, चाल, कार्य"
+            }
+          ]
+        },
+        {
+          "id": "ntpc-math-geo",
+          "name": "Mensuration, Geometry and Trigonometry",
+          "nameHi": "क्षेत्रमिति, ज्यामिति एवं त्रिकोणमिति",
+          "weight": 6,
+          "conceptNote": "Areas, volumes, basic trigonometric values.",
+          "subtopics": [
+            {
+              "id": "ntpc-math-geo-core",
+              "name": "Geometry",
+              "nameHi": "ज्यामिति"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ntpc-reasoning",
+      "name": "General Intelligence and Reasoning",
+      "nameHi": "सामान्य बुद्धि एवं तर्क",
+      "topics": [
+        {
+          "id": "ntpc-rsn-verbal",
+          "name": "Series, Analogy, Coding and Odd One Out",
+          "nameHi": "श्रृंखला, सादृश्यता, कोडिंग एवं विषम",
+          "weight": 10,
+          "conceptNote": "Number and letter patterns.",
+          "subtopics": [
+            {
+              "id": "ntpc-rsn-verbal-core",
+              "name": "Patterns",
+              "nameHi": "पैटर्न"
+            }
+          ]
+        },
+        {
+          "id": "ntpc-rsn-logic",
+          "name": "Blood Relations, Direction, Ranking, Calendar",
+          "nameHi": "रक्त संबंध, दिशा, क्रम, कैलेंडर",
+          "weight": 10,
+          "conceptNote": "Short logic puzzles.",
+          "subtopics": [
+            {
+              "id": "ntpc-rsn-logic-core",
+              "name": "Logic",
+              "nameHi": "तर्क"
+            }
+          ]
+        },
+        {
+          "id": "ntpc-rsn-statement",
+          "name": "Syllogism, Statements and Venn Diagrams",
+          "nameHi": "न्याय निगमन, कथन एवं वेन आरेख",
+          "weight": 5,
+          "conceptNote": "Deductive reasoning.",
+          "subtopics": [
+            {
+              "id": "ntpc-rsn-statement-core",
+              "name": "Deduction",
+              "nameHi": "निगमन"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rrb-ntpc-review-pm",
+      "title": "RRB NTPC exam analysis 2025 (shift-wise topics)",
+      "url": "https://www.practicemock.com/blog/rrb-ntpc-exam-analysis-2025/",
+      "organization": "PracticeMock (secondary)",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25",
+      "cycle": "2025",
+      "verification": "SECONDARY",
+      "notes": ""
+    },
+    {
+      "id": "rrb-ntpc-review-adda",
+      "title": "RRB NTPC exam analysis 2025",
+      "url": "https://www.adda247.com/exams/railway/rrb-ntpc-exam-analysis-2025",
+      "organization": "Adda247 (secondary)",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25",
+      "cycle": "2025",
+      "verification": "SECONDARY",
+      "notes": ""
+    }
+  ],
+  "conflicts": []
+}

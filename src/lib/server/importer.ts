@@ -22,7 +22,7 @@ export interface ImportReport {
 export async function importQuestions(
   parsed: ParsedImport,
   lookup: SyllabusLookup,
-  meta: { fileName: string; format: string; importedBy?: string | null; expectedOptions?: number },
+  meta: { fileName: string; format: string; importedBy?: string | null; expectedOptions?: number; examCode?: string },
 ): Promise<ImportReport & { batchId: string }> {
   if (parsed.source) {
     const s = parsed.source;
@@ -82,6 +82,7 @@ export async function importQuestions(
       data: toCreate.slice(i, i + 500).map((q) => ({
         id: q.id,
         fingerprint: q.fingerprint,
+        ...(meta.examCode ? { examCode: meta.examCode } : {}),
         subjectId: q.subjectId,
         topicId: q.topicId,
         subtopicId: q.subtopicId ?? null,

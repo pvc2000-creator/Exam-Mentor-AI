@@ -1,3 +1,4 @@
+import { activeExamCode } from "@/lib/exams";
 import Link from "next/link";
 import { requirePageUser } from "@/lib/server/auth";
 import { prisma } from "@/lib/server/db";
@@ -43,7 +44,7 @@ export default async function PlanPage({ searchParams }: { searchParams: Promise
   const [recs, mine, catalog, states, lang, overview, pats, me] = await Promise.all([
     prisma.recommendation.findMany({ where: { userId: user.id, status: "ACTIVE", kind: { not: MY_PLAN } }, orderBy: { priority: "desc" }, take: 12 }),
     myPlan(user.id),
-    topicCatalog(),
+    topicCatalog(activeExamCode(user.targetExam)),
     prisma.studentSkillState.findMany({ where: { userId: user.id, level: "TOPIC" } }),
     getLang(),
     planOverview(user.id),

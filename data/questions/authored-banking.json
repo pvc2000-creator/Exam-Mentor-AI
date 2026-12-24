@@ -1,0 +1,4222 @@
+{
+ "meta": {
+  "examCode": "BANKING",
+  "description": "Original practice questions written for ExamMentor AI for the IBPS PO Prelims. They are NOT official previous-year questions: the pattern, topic weights and question styles were studied from published papers and coaching-site analyses, and every stem here is newly written. Computed maths and reasoning items come from generators whose answers are calculated. None has had independent human review yet, so they import as PROVISIONAL.",
+  "origin": "AI_AUTHORED",
+  "author": "ExamMentor AI build (AI-authored, 2026-12-25)",
+  "license": "Project-owned synthetic content (CC BY 4.0 intended; confirm before public release)",
+  "fields": "t=topic, st=subtopic, k=skill, d=difficulty, q/qh=stem EN/HI, o/oh=options EN/HI, a=index of correct option, e/eh=explanation EN/HI"
+ },
+ "items": [
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-avg",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 180, 410, 170; B: 120, 320, 370; C: 230, 370, 230; D: 340, 230, 290; E: 300, 160, 330. What is the average sales of the five companies in 2023 (in thousands)?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 180, 410, 170; B: 120, 320, 370; C: 230, 370, 230; D: 340, 230, 290; E: 300, 160, 330। 2023 में पाँचों कंपनियों की औसत बिक्री (हज़ार में) कितनी है?",
+   "o": [
+    "265",
+    "272",
+    "304",
+    "292",
+    "278"
+   ],
+   "oh": [
+    "265",
+    "272",
+    "304",
+    "292",
+    "278"
+   ],
+   "a": 4,
+   "e": "Sum = 1390; average = 1390 ÷ 5 = 278.",
+   "eh": "योग = 1390; औसत = 1390 ÷ 5 = 278।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-pct",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 320, 190, 240; B: 150, 320, 420; C: 280, 450, 180; D: 290, 380, 360; E: 170, 230, 290. What is the percentage change in A's sales from 2021 to 2023?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 320, 190, 240; B: 150, 320, 420; C: 280, 450, 180; D: 290, 380, 360; E: 170, 230, 290। 2021 से 2023 तक A की बिक्री में प्रतिशत परिवर्तन कितना है?",
+   "o": [
+    "-24%",
+    "-21%",
+    "-23%",
+    "-25%",
+    "-22%"
+   ],
+   "oh": [
+    "-24%",
+    "-21%",
+    "-23%",
+    "-25%",
+    "-22%"
+   ],
+   "a": 3,
+   "e": "(240 − 320) / 320 × 100 = -25%.",
+   "eh": "(240 − 320) / 320 × 100 = -25%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-ratio",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 330, 450, 290; B: 470, 320, 120; C: 190, 220, 440; D: 230, 310, 290; E: 420, 460, 280. What is the ratio of A's total sales to D's total sales over the three years?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 330, 450, 290; B: 470, 320, 120; C: 190, 220, 440; D: 230, 310, 290; E: 420, 460, 280। तीन वर्षों में A की कुल बिक्री और D की कुल बिक्री का अनुपात क्या है?",
+   "o": [
+    "108 : 85",
+    "104 : 80",
+    "106 : 80",
+    "108 : 84",
+    "107 : 83"
+   ],
+   "oh": [
+    "108 : 85",
+    "104 : 80",
+    "106 : 80",
+    "108 : 84",
+    "107 : 83"
+   ],
+   "a": 4,
+   "e": "A total = 1070, D total = 830; ratio = 107 : 83.",
+   "eh": "A कुल = 1070, D कुल = 830; अनुपात = 107 : 83।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-pct",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 200, 250, 430; B: 430, 140, 160; C: 130, 190, 290; D: 390, 440, 350; E: 150, 310, 280. What is the percentage change in E's sales from 2021 to 2023?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 200, 250, 430; B: 430, 140, 160; C: 130, 190, 290; D: 390, 440, 350; E: 150, 310, 280। 2021 से 2023 तक E की बिक्री में प्रतिशत परिवर्तन कितना है?",
+   "o": [
+    "62.97%",
+    "93.09%",
+    "75.73%",
+    "86.67%",
+    "106.15%"
+   ],
+   "oh": [
+    "62.97%",
+    "93.09%",
+    "75.73%",
+    "86.67%",
+    "106.15%"
+   ],
+   "a": 3,
+   "e": "(280 − 150) / 150 × 100 = 86.67%.",
+   "eh": "(280 − 150) / 150 × 100 = 86.67%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-ratio",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 370, 210, 420; B: 240, 400, 420; C: 380, 290, 450; D: 320, 210, 470; E: 400, 320, 230. What is the ratio of C's total sales to E's total sales over the three years?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 370, 210, 420; B: 240, 400, 420; C: 380, 290, 450; D: 320, 210, 470; E: 400, 320, 230। तीन वर्षों में C की कुल बिक्री और E की कुल बिक्री का अनुपात क्या है?",
+   "o": [
+    "112 : 94",
+    "114 : 92",
+    "113 : 98",
+    "112 : 95",
+    "114 : 94"
+   ],
+   "oh": [
+    "112 : 94",
+    "114 : 92",
+    "113 : 98",
+    "112 : 95",
+    "114 : 94"
+   ],
+   "a": 3,
+   "e": "C total = 1120, E total = 950; ratio = 112 : 95.",
+   "eh": "C कुल = 1120, E कुल = 950; अनुपात = 112 : 95।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-pct",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 280, 370, 160; B: 180, 280, 300; C: 470, 330, 230; D: 350, 460, 420; E: 470, 400, 420. What is the percentage change in D's sales from 2021 to 2023?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 280, 370, 160; B: 180, 280, 300; C: 470, 330, 230; D: 350, 460, 420; E: 470, 400, 420। 2021 से 2023 तक D की बिक्री में प्रतिशत परिवर्तन कितना है?",
+   "o": [
+    "27%",
+    "13%",
+    "17%",
+    "20%",
+    "14%"
+   ],
+   "oh": [
+    "27%",
+    "13%",
+    "17%",
+    "20%",
+    "14%"
+   ],
+   "a": 3,
+   "e": "(420 − 350) / 350 × 100 = 20%.",
+   "eh": "(420 − 350) / 350 × 100 = 20%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-pct",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 190, 190, 170; B: 190, 450, 390; C: 230, 420, 270; D: 380, 190, 280; E: 290, 360, 290. What is the percentage change in C's sales from 2021 to 2023?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 190, 190, 170; B: 190, 450, 390; C: 230, 420, 270; D: 380, 190, 280; E: 290, 360, 290। 2021 से 2023 तक C की बिक्री में प्रतिशत परिवर्तन कितना है?",
+   "o": [
+    "23.09%",
+    "24.58%",
+    "11.29%",
+    "17.39%",
+    "12.84%"
+   ],
+   "oh": [
+    "23.09%",
+    "24.58%",
+    "11.29%",
+    "17.39%",
+    "12.84%"
+   ],
+   "a": 3,
+   "e": "(270 − 230) / 230 × 100 = 17.39%.",
+   "eh": "(270 − 230) / 230 × 100 = 17.39%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-pct",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 430, 250, 430; B: 320, 380, 330; C: 180, 130, 130; D: 220, 130, 210; E: 290, 230, 470. What is the percentage change in A's sales from 2021 to 2023?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 430, 250, 430; B: 320, 380, 330; C: 180, 130, 130; D: 220, 130, 210; E: 290, 230, 470। 2021 से 2023 तक A की बिक्री में प्रतिशत परिवर्तन कितना है?",
+   "o": [
+    "7%",
+    "4%",
+    "6%",
+    "0%",
+    "3%"
+   ],
+   "oh": [
+    "7%",
+    "4%",
+    "6%",
+    "0%",
+    "3%"
+   ],
+   "a": 3,
+   "e": "(430 − 430) / 430 × 100 = 0%.",
+   "eh": "(430 − 430) / 430 × 100 = 0%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-share",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 150, 470, 160; B: 270, 460, 210; C: 310, 180, 260; D: 200, 240, 240; E: 350, 150, 410. In 2021, D's sales were what percent of the total sales of all five companies?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 150, 470, 160; B: 270, 460, 210; C: 310, 180, 260; D: 200, 240, 240; E: 350, 150, 410। 2021 में D की बिक्री पाँचों कंपनियों की कुल बिक्री का कितना प्रतिशत थी?",
+   "o": [
+    "20.36%",
+    "14.48%",
+    "14.52%",
+    "15.62%",
+    "14.92%"
+   ],
+   "oh": [
+    "20.36%",
+    "14.48%",
+    "14.52%",
+    "15.62%",
+    "14.92%"
+   ],
+   "a": 3,
+   "e": "200 / 1280 × 100 = 15.62%.",
+   "eh": "200 / 1280 × 100 = 15.62%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-avg",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 350, 240, 460; B: 410, 410, 220; C: 300, 320, 390; D: 410, 300, 240; E: 120, 390, 470. What is the average sales of the five companies in 2021 (in thousands)?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 350, 240, 460; B: 410, 410, 220; C: 300, 320, 390; D: 410, 300, 240; E: 120, 390, 470। 2021 में पाँचों कंपनियों की औसत बिक्री (हज़ार में) कितनी है?",
+   "o": [
+    "318",
+    "311",
+    "294",
+    "309",
+    "334"
+   ],
+   "oh": [
+    "318",
+    "311",
+    "294",
+    "309",
+    "334"
+   ],
+   "a": 0,
+   "e": "Sum = 1590; average = 1590 ÷ 5 = 318.",
+   "eh": "योग = 1590; औसत = 1590 ÷ 5 = 318।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-share",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 460, 250, 390; B: 120, 170, 370; C: 400, 120, 150; D: 420, 200, 200; E: 450, 290, 220. In 2022, D's sales were what percent of the total sales of all five companies?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 460, 250, 390; B: 120, 170, 370; C: 400, 120, 150; D: 420, 200, 200; E: 450, 290, 220। 2022 में D की बिक्री पाँचों कंपनियों की कुल बिक्री का कितना प्रतिशत थी?",
+   "o": [
+    "26.37%",
+    "19.42%",
+    "12.52%",
+    "22.99%",
+    "22.87%"
+   ],
+   "oh": [
+    "26.37%",
+    "19.42%",
+    "12.52%",
+    "22.99%",
+    "22.87%"
+   ],
+   "a": 1,
+   "e": "200 / 1030 × 100 = 19.42%.",
+   "eh": "200 / 1030 × 100 = 19.42%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-avg",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 340, 200, 340; B: 330, 200, 140; C: 350, 410, 210; D: 430, 150, 330; E: 370, 280, 460. What is the average sales of the five companies in 2022 (in thousands)?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 340, 200, 340; B: 330, 200, 140; C: 350, 410, 210; D: 430, 150, 330; E: 370, 280, 460। 2022 में पाँचों कंपनियों की औसत बिक्री (हज़ार में) कितनी है?",
+   "o": [
+    "252",
+    "257",
+    "248",
+    "265",
+    "237"
+   ],
+   "oh": [
+    "252",
+    "257",
+    "248",
+    "265",
+    "237"
+   ],
+   "a": 2,
+   "e": "Sum = 1240; average = 1240 ÷ 5 = 248.",
+   "eh": "योग = 1240; औसत = 1240 ÷ 5 = 248।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-share",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 290, 150, 290; B: 170, 460, 250; C: 170, 300, 380; D: 270, 230, 260; E: 280, 290, 250. In 2022, C's sales were what percent of the total sales of all five companies?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 290, 150, 290; B: 170, 460, 250; C: 170, 300, 380; D: 270, 230, 260; E: 280, 290, 250। 2022 में C की बिक्री पाँचों कंपनियों की कुल बिक्री का कितना प्रतिशत थी?",
+   "o": [
+    "15.16%",
+    "20.98%",
+    "21.55%",
+    "19.65%",
+    "15.92%"
+   ],
+   "oh": [
+    "15.16%",
+    "20.98%",
+    "21.55%",
+    "19.65%",
+    "15.92%"
+   ],
+   "a": 1,
+   "e": "300 / 1430 × 100 = 20.98%.",
+   "eh": "300 / 1430 × 100 = 20.98%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-share",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 150, 340, 400; B: 380, 120, 140; C: 240, 170, 190; D: 470, 320, 310; E: 320, 400, 130. In 2021, B's sales were what percent of the total sales of all five companies?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 150, 340, 400; B: 380, 120, 140; C: 240, 170, 190; D: 470, 320, 310; E: 320, 400, 130। 2021 में B की बिक्री पाँचों कंपनियों की कुल बिक्री का कितना प्रतिशत थी?",
+   "o": [
+    "19.61%",
+    "24.36%",
+    "20.72%",
+    "31.41%",
+    "29.76%"
+   ],
+   "oh": [
+    "19.61%",
+    "24.36%",
+    "20.72%",
+    "31.41%",
+    "29.76%"
+   ],
+   "a": 1,
+   "e": "380 / 1560 × 100 = 24.36%.",
+   "eh": "380 / 1560 × 100 = 24.36%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-share",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 400, 200, 230; B: 380, 340, 440; C: 270, 330, 270; D: 280, 270, 280; E: 370, 130, 170. In 2022, B's sales were what percent of the total sales of all five companies?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 400, 200, 230; B: 380, 340, 440; C: 270, 330, 270; D: 280, 270, 280; E: 370, 130, 170। 2022 में B की बिक्री पाँचों कंपनियों की कुल बिक्री का कितना प्रतिशत थी?",
+   "o": [
+    "27.22%",
+    "32.02%",
+    "22.52%",
+    "26.77%",
+    "31.81%"
+   ],
+   "oh": [
+    "27.22%",
+    "32.02%",
+    "22.52%",
+    "26.77%",
+    "31.81%"
+   ],
+   "a": 3,
+   "e": "340 / 1270 × 100 = 26.77%.",
+   "eh": "340 / 1270 × 100 = 26.77%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-pct",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 370, 230, 170; B: 170, 210, 340; C: 290, 470, 140; D: 270, 210, 140; E: 240, 460, 220. What is the percentage change in A's sales from 2021 to 2023?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 370, 230, 170; B: 170, 210, 340; C: 290, 470, 140; D: 270, 210, 140; E: 240, 460, 220। 2021 से 2023 तक A की बिक्री में प्रतिशत परिवर्तन कितना है?",
+   "o": [
+    "-50.05%",
+    "-53.05%",
+    "-52.05%",
+    "-51.05%",
+    "-54.05%"
+   ],
+   "oh": [
+    "-50.05%",
+    "-53.05%",
+    "-52.05%",
+    "-51.05%",
+    "-54.05%"
+   ],
+   "a": 4,
+   "e": "(170 − 370) / 370 × 100 = -54.05%.",
+   "eh": "(170 − 370) / 370 × 100 = -54.05%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-share",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 270, 310, 170; B: 310, 270, 310; C: 290, 300, 430; D: 290, 130, 440; E: 290, 220, 240. In 2023, E's sales were what percent of the total sales of all five companies?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 270, 310, 170; B: 310, 270, 310; C: 290, 300, 430; D: 290, 130, 440; E: 290, 220, 240। 2023 में E की बिक्री पाँचों कंपनियों की कुल बिक्री का कितना प्रतिशत थी?",
+   "o": [
+    "12.79%",
+    "15.74%",
+    "16.97%",
+    "15.09%",
+    "20.91%"
+   ],
+   "oh": [
+    "12.79%",
+    "15.74%",
+    "16.97%",
+    "15.09%",
+    "20.91%"
+   ],
+   "a": 3,
+   "e": "240 / 1590 × 100 = 15.09%.",
+   "eh": "240 / 1590 × 100 = 15.09%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-pct",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 260, 170, 250; B: 190, 450, 470; C: 410, 350, 150; D: 360, 360, 270; E: 160, 340, 290. What is the percentage change in A's sales from 2021 to 2023?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 260, 170, 250; B: 190, 450, 470; C: 410, 350, 150; D: 360, 360, 270; E: 160, 340, 290। 2021 से 2023 तक A की बिक्री में प्रतिशत परिवर्तन कितना है?",
+   "o": [
+    "3.01%",
+    "-3.85%",
+    "2.93%",
+    "3.43%",
+    "1.87%"
+   ],
+   "oh": [
+    "3.01%",
+    "-3.85%",
+    "2.93%",
+    "3.43%",
+    "1.87%"
+   ],
+   "a": 1,
+   "e": "(250 − 260) / 260 × 100 = -3.85%.",
+   "eh": "(250 − 260) / 260 × 100 = -3.85%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-pct",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 150, 180, 150; B: 280, 260, 330; C: 200, 200, 210; D: 300, 320, 380; E: 310, 320, 430. What is the percentage change in B's sales from 2021 to 2023?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 150, 180, 150; B: 280, 260, 330; C: 200, 200, 210; D: 300, 320, 380; E: 310, 320, 430। 2021 से 2023 तक B की बिक्री में प्रतिशत परिवर्तन कितना है?",
+   "o": [
+    "16.21%",
+    "17.86%",
+    "20.34%",
+    "19.03%",
+    "24.37%"
+   ],
+   "oh": [
+    "16.21%",
+    "17.86%",
+    "20.34%",
+    "19.03%",
+    "24.37%"
+   ],
+   "a": 1,
+   "e": "(330 − 280) / 280 × 100 = 17.86%.",
+   "eh": "(330 − 280) / 280 × 100 = 17.86%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-ratio",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 230, 260, 220; B: 240, 270, 270; C: 290, 460, 350; D: 370, 210, 140; E: 300, 450, 390. What is the ratio of B's total sales to A's total sales over the three years?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 230, 260, 220; B: 240, 270, 270; C: 290, 460, 350; D: 370, 210, 140; E: 300, 450, 390। तीन वर्षों में B की कुल बिक्री और A की कुल बिक्री का अनुपात क्या है?",
+   "o": [
+    "75 : 70",
+    "77 : 71",
+    "78 : 73",
+    "78 : 71",
+    "80 : 68"
+   ],
+   "oh": [
+    "75 : 70",
+    "77 : 71",
+    "78 : 73",
+    "78 : 71",
+    "80 : 68"
+   ],
+   "a": 3,
+   "e": "B total = 780, A total = 710; ratio = 78 : 71.",
+   "eh": "B कुल = 780, A कुल = 710; अनुपात = 78 : 71।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-avg",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 190, 280, 210; B: 200, 210, 440; C: 250, 240, 160; D: 440, 120, 170; E: 200, 160, 210. What is the average sales of the five companies in 2022 (in thousands)?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 190, 280, 210; B: 200, 210, 440; C: 250, 240, 160; D: 440, 120, 170; E: 200, 160, 210। 2022 में पाँचों कंपनियों की औसत बिक्री (हज़ार में) कितनी है?",
+   "o": [
+    "179",
+    "176",
+    "202",
+    "205",
+    "222"
+   ],
+   "oh": [
+    "179",
+    "176",
+    "202",
+    "205",
+    "222"
+   ],
+   "a": 2,
+   "e": "Sum = 1010; average = 1010 ÷ 5 = 202.",
+   "eh": "योग = 1010; औसत = 1010 ÷ 5 = 202।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-pct",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 240, 150, 190; B: 220, 380, 360; C: 180, 200, 130; D: 390, 200, 130; E: 320, 280, 380. What is the percentage change in B's sales from 2021 to 2023?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 240, 150, 190; B: 220, 380, 360; C: 180, 200, 130; D: 390, 200, 130; E: 320, 280, 380। 2021 से 2023 तक B की बिक्री में प्रतिशत परिवर्तन कितना है?",
+   "o": [
+    "52.7%",
+    "37%",
+    "86.68%",
+    "36.93%",
+    "63.64%"
+   ],
+   "oh": [
+    "52.7%",
+    "37%",
+    "86.68%",
+    "36.93%",
+    "63.64%"
+   ],
+   "a": 4,
+   "e": "(360 − 220) / 220 × 100 = 63.64%.",
+   "eh": "(360 − 220) / 220 × 100 = 63.64%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-avg",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 240, 350, 250; B: 230, 340, 220; C: 330, 320, 390; D: 400, 460, 180; E: 380, 210, 120. What is the average sales of the five companies in 2021 (in thousands)?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 240, 350, 250; B: 230, 340, 220; C: 330, 320, 390; D: 400, 460, 180; E: 380, 210, 120। 2021 में पाँचों कंपनियों की औसत बिक्री (हज़ार में) कितनी है?",
+   "o": [
+    "336",
+    "293",
+    "335",
+    "334",
+    "316"
+   ],
+   "oh": [
+    "336",
+    "293",
+    "335",
+    "334",
+    "316"
+   ],
+   "a": 4,
+   "e": "Sum = 1580; average = 1580 ÷ 5 = 316.",
+   "eh": "योग = 1580; औसत = 1580 ÷ 5 = 316।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di-pct",
+   "d": "MEDIUM",
+   "q": "Units sold (in thousands) by five companies in 2021, 2022, 2023: A: 240, 170, 460; B: 310, 460, 340; C: 150, 470, 440; D: 300, 460, 180; E: 280, 320, 280. What is the percentage change in D's sales from 2021 to 2023?",
+   "qh": "पाँच कंपनियों द्वारा 2021, 2022, 2023 में बेची गई इकाइयाँ (हज़ार में): A: 240, 170, 460; B: 310, 460, 340; C: 150, 470, 440; D: 300, 460, 180; E: 280, 320, 280। 2021 से 2023 तक D की बिक्री में प्रतिशत परिवर्तन कितना है?",
+   "o": [
+    "-37%",
+    "-39%",
+    "-40%",
+    "-36%",
+    "-38%"
+   ],
+   "oh": [
+    "-37%",
+    "-39%",
+    "-40%",
+    "-36%",
+    "-38%"
+   ],
+   "a": 2,
+   "e": "(180 − 300) / 300 × 100 = -40%.",
+   "eh": "(180 − 300) / 300 × 100 = -40%.",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.partnership",
+   "d": "MEDIUM",
+   "q": "Anita starts a business with ₹12000. After 3 months Suresh joins with ₹25000. Out of a year-end profit of ₹15400, what is Suresh's share (nearest rupee)?",
+   "qh": "अनीता ₹12000 से व्यापार शुरू करता है। 3 महीने बाद सुरेश ₹25000 लगाकर जुड़ता है। वर्ष के अंत में ₹15400 के लाभ में सुरेश का हिस्सा (निकटतम रुपये में) कितना है?",
+   "o": [
+    "₹7301",
+    "₹10520",
+    "₹12346",
+    "₹9390",
+    "₹11963"
+   ],
+   "oh": [
+    "₹7301",
+    "₹10520",
+    "₹12346",
+    "₹9390",
+    "₹11963"
+   ],
+   "a": 3,
+   "e": "Ratio = 12000×12 : 25000×9 = 16 : 25. Suresh's share = 15400 × 25/41 ≈ ₹9390.",
+   "eh": "अनुपात = 12000×12 : 25000×9 = 16 : 25। हिस्सा = 15400 × 25/41 ≈ ₹9390।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.partnership",
+   "d": "MEDIUM",
+   "q": "Kiran starts a business with ₹12000. After 2 months Neha joins with ₹30000. Out of a year-end profit of ₹13600, what is Neha's share (nearest rupee)?",
+   "qh": "किरण ₹12000 से व्यापार शुरू करता है। 2 महीने बाद नेहा ₹30000 लगाकर जुड़ता है। वर्ष के अंत में ₹13600 के लाभ में नेहा का हिस्सा (निकटतम रुपये में) कितना है?",
+   "o": [
+    "₹12268",
+    "₹7480",
+    "₹6367",
+    "₹8377",
+    "₹9189"
+   ],
+   "oh": [
+    "₹12268",
+    "₹7480",
+    "₹6367",
+    "₹8377",
+    "₹9189"
+   ],
+   "a": 4,
+   "e": "Ratio = 12000×12 : 30000×10 = 12 : 25. Neha's share = 13600 × 25/37 ≈ ₹9189.",
+   "eh": "अनुपात = 12000×12 : 30000×10 = 12 : 25। हिस्सा = 13600 × 25/37 ≈ ₹9189।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.partnership",
+   "d": "MEDIUM",
+   "q": "Anita starts a business with ₹15000. After 6 months Amit joins with ₹16000. Out of a year-end profit of ₹18900, what is Amit's share (nearest rupee)?",
+   "qh": "अनीता ₹15000 से व्यापार शुरू करता है। 6 महीने बाद अमित ₹16000 लगाकर जुड़ता है। वर्ष के अंत में ₹18900 के लाभ में अमित का हिस्सा (निकटतम रुपये में) कितना है?",
+   "o": [
+    "₹4869",
+    "₹6179",
+    "₹6574",
+    "₹7103",
+    "₹8947"
+   ],
+   "oh": [
+    "₹4869",
+    "₹6179",
+    "₹6574",
+    "₹7103",
+    "₹8947"
+   ],
+   "a": 2,
+   "e": "Ratio = 15000×12 : 16000×6 = 15 : 8. Amit's share = 18900 × 8/23 ≈ ₹6574.",
+   "eh": "अनुपात = 15000×12 : 16000×6 = 15 : 8। हिस्सा = 18900 × 8/23 ≈ ₹6574।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.partnership",
+   "d": "MEDIUM",
+   "q": "Anita starts a business with ₹15000. After 2 months Rahul joins with ₹16000. Out of a year-end profit of ₹26100, what is Rahul's share (nearest rupee)?",
+   "qh": "अनीता ₹15000 से व्यापार शुरू करता है। 2 महीने बाद राहुल ₹16000 लगाकर जुड़ता है। वर्ष के अंत में ₹26100 के लाभ में राहुल का हिस्सा (निकटतम रुपये में) कितना है?",
+   "o": [
+    "₹7842",
+    "₹11712",
+    "₹12681",
+    "₹12282",
+    "₹16448"
+   ],
+   "oh": [
+    "₹7842",
+    "₹11712",
+    "₹12681",
+    "₹12282",
+    "₹16448"
+   ],
+   "a": 3,
+   "e": "Ratio = 15000×12 : 16000×10 = 9 : 8. Rahul's share = 26100 × 8/17 ≈ ₹12282.",
+   "eh": "अनुपात = 15000×12 : 16000×10 = 9 : 8। हिस्सा = 26100 × 8/17 ≈ ₹12282।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.partnership",
+   "d": "MEDIUM",
+   "q": "Vikas starts a business with ₹18000. After 2 months Arjun joins with ₹25000. Out of a year-end profit of ₹15400, what is Arjun's share (nearest rupee)?",
+   "qh": "विकास ₹18000 से व्यापार शुरू करता है। 2 महीने बाद अर्जुन ₹25000 लगाकर जुड़ता है। वर्ष के अंत में ₹15400 के लाभ में अर्जुन का हिस्सा (निकटतम रुपये में) कितना है?",
+   "o": [
+    "₹5898",
+    "₹9952",
+    "₹5260",
+    "₹8262",
+    "₹5309"
+   ],
+   "oh": [
+    "₹5898",
+    "₹9952",
+    "₹5260",
+    "₹8262",
+    "₹5309"
+   ],
+   "a": 3,
+   "e": "Ratio = 18000×12 : 25000×10 = 108 : 125. Arjun's share = 15400 × 125/233 ≈ ₹8262.",
+   "eh": "अनुपात = 18000×12 : 25000×10 = 108 : 125। हिस्सा = 15400 × 125/233 ≈ ₹8262।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.ages",
+   "d": "MEDIUM",
+   "q": "The ratio of the present ages of Anita and Suresh is 2 : 6. After 4 years the ratio will be 5 : 11. What is Anita's present age?",
+   "qh": "अनीता और सुरेश की वर्तमान आयु का अनुपात 2 : 6 है। 4 वर्ष बाद यह अनुपात 5 : 11 होगा। अनीता की वर्तमान आयु क्या है?",
+   "o": [
+    "6 years",
+    "8 years",
+    "9 years",
+    "14 years",
+    "5 years"
+   ],
+   "oh": [
+    "6 वर्ष",
+    "8 वर्ष",
+    "9 वर्ष",
+    "14 वर्ष",
+    "5 वर्ष"
+   ],
+   "a": 0,
+   "e": "Let ages be 2k and 6k. (2k + 4) / (6k + 4) = 5/11 gives k = 3. Anita = 2 × 3 = 6 years.",
+   "eh": "आयु 2k और 6k मानें। (2k + 4) / (6k + 4) = 5/11 से k = 3। आयु = 2 × 3 = 6 वर्ष।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.ages",
+   "d": "MEDIUM",
+   "q": "The ratio of the present ages of Suresh and Kiran is 5 : 2. After 4 years the ratio will be 17 : 8. What is Suresh's present age?",
+   "qh": "सुरेश और किरण की वर्तमान आयु का अनुपात 5 : 2 है। 4 वर्ष बाद यह अनुपात 17 : 8 होगा। सुरेश की वर्तमान आयु क्या है?",
+   "o": [
+    "27 years",
+    "30 years",
+    "23 years",
+    "28 years",
+    "24 years"
+   ],
+   "oh": [
+    "27 वर्ष",
+    "30 वर्ष",
+    "23 वर्ष",
+    "28 वर्ष",
+    "24 वर्ष"
+   ],
+   "a": 1,
+   "e": "Let ages be 5k and 2k. (5k + 4) / (2k + 4) = 17/8 gives k = 6. Suresh = 5 × 6 = 30 years.",
+   "eh": "आयु 5k और 2k मानें। (5k + 4) / (2k + 4) = 17/8 से k = 6। आयु = 5 × 6 = 30 वर्ष।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.ages",
+   "d": "MEDIUM",
+   "q": "The ratio of the present ages of Meena and Arjun is 8 : 2. After 6 years the ratio will be 19 : 7. What is Meena's present age?",
+   "qh": "मीना और अर्जुन की वर्तमान आयु का अनुपात 8 : 2 है। 6 वर्ष बाद यह अनुपात 19 : 7 होगा। मीना की वर्तमान आयु क्या है?",
+   "o": [
+    "32 years",
+    "39 years",
+    "35 years",
+    "37 years",
+    "28 years"
+   ],
+   "oh": [
+    "32 वर्ष",
+    "39 वर्ष",
+    "35 वर्ष",
+    "37 वर्ष",
+    "28 वर्ष"
+   ],
+   "a": 0,
+   "e": "Let ages be 8k and 2k. (8k + 6) / (2k + 6) = 19/7 gives k = 4. Meena = 8 × 4 = 32 years.",
+   "eh": "आयु 8k और 2k मानें। (8k + 6) / (2k + 6) = 19/7 से k = 4। आयु = 8 × 4 = 32 वर्ष।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.ages",
+   "d": "MEDIUM",
+   "q": "The ratio of the present ages of Vikas and Meena is 2 : 7. After 4 years the ratio will be 3 : 8. What is Vikas's present age?",
+   "qh": "विकास और मीना की वर्तमान आयु का अनुपात 2 : 7 है। 4 वर्ष बाद यह अनुपात 3 : 8 होगा। विकास की वर्तमान आयु क्या है?",
+   "o": [
+    "10 years",
+    "5 years",
+    "16 years",
+    "8 years",
+    "2 years"
+   ],
+   "oh": [
+    "10 वर्ष",
+    "5 वर्ष",
+    "16 वर्ष",
+    "8 वर्ष",
+    "2 वर्ष"
+   ],
+   "a": 3,
+   "e": "Let ages be 2k and 7k. (2k + 4) / (7k + 4) = 3/8 gives k = 4. Vikas = 2 × 4 = 8 years.",
+   "eh": "आयु 2k और 7k मानें। (2k + 4) / (7k + 4) = 3/8 से k = 4। आयु = 2 × 4 = 8 वर्ष।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.ages",
+   "d": "MEDIUM",
+   "q": "The ratio of the present ages of Arjun and Suresh is 6 : 3. After 4 years the ratio will be 13 : 7. What is Arjun's present age?",
+   "qh": "अर्जुन और सुरेश की वर्तमान आयु का अनुपात 6 : 3 है। 4 वर्ष बाद यह अनुपात 13 : 7 होगा। अर्जुन की वर्तमान आयु क्या है?",
+   "o": [
+    "50 years",
+    "49 years",
+    "41 years",
+    "46 years",
+    "48 years"
+   ],
+   "oh": [
+    "50 वर्ष",
+    "49 वर्ष",
+    "41 वर्ष",
+    "46 वर्ष",
+    "48 वर्ष"
+   ],
+   "a": 4,
+   "e": "Let ages be 6k and 3k. (6k + 4) / (3k + 4) = 13/7 gives k = 8. Arjun = 6 × 8 = 48 years.",
+   "eh": "आयु 6k और 3k मानें। (6k + 4) / (3k + 4) = 13/7 से k = 8। आयु = 6 × 8 = 48 वर्ष।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.mixture",
+   "d": "MEDIUM",
+   "q": "A 60-litre mixture has milk and water in the ratio 4 : 1. How much water must be added to make the ratio 1 : 1?",
+   "qh": "60 लीटर मिश्रण में दूध और पानी का अनुपात 4 : 1 है। अनुपात 1 : 1 करने के लिए कितना पानी मिलाना होगा?",
+   "o": [
+    "22 litres",
+    "40 litres",
+    "36 litres",
+    "48 litres",
+    "42 litres"
+   ],
+   "oh": [
+    "22 लीटर",
+    "40 लीटर",
+    "36 लीटर",
+    "48 लीटर",
+    "42 लीटर"
+   ],
+   "a": 2,
+   "e": "Milk = 48 L, water = 12 L. Need 48 : (water + x) = 1 : 1, so water + x = 48 and x = 36 L.",
+   "eh": "दूध = 48 ली, पानी = 12 ली। 48 : (पानी + x) = 1 : 1 से x = 36 लीटर।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.mixture",
+   "d": "MEDIUM",
+   "q": "A 120-litre mixture has milk and water in the ratio 4 : 1. How much water must be added to make the ratio 1 : 1?",
+   "qh": "120 लीटर मिश्रण में दूध और पानी का अनुपात 4 : 1 है। अनुपात 1 : 1 करने के लिए कितना पानी मिलाना होगा?",
+   "o": [
+    "42 litres",
+    "99 litres",
+    "84 litres",
+    "102 litres",
+    "72 litres"
+   ],
+   "oh": [
+    "42 लीटर",
+    "99 लीटर",
+    "84 लीटर",
+    "102 लीटर",
+    "72 लीटर"
+   ],
+   "a": 4,
+   "e": "Milk = 96 L, water = 24 L. Need 96 : (water + x) = 1 : 1, so water + x = 96 and x = 72 L.",
+   "eh": "दूध = 96 ली, पानी = 24 ली। 96 : (पानी + x) = 1 : 1 से x = 72 लीटर।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.mixture",
+   "d": "MEDIUM",
+   "q": "A 80-litre mixture has milk and water in the ratio 3 : 2. How much water must be added to make the ratio 3 : 4?",
+   "qh": "80 लीटर मिश्रण में दूध और पानी का अनुपात 3 : 2 है। अनुपात 3 : 4 करने के लिए कितना पानी मिलाना होगा?",
+   "o": [
+    "37 litres",
+    "32 litres",
+    "33 litres",
+    "22 litres",
+    "31 litres"
+   ],
+   "oh": [
+    "37 लीटर",
+    "32 लीटर",
+    "33 लीटर",
+    "22 लीटर",
+    "31 लीटर"
+   ],
+   "a": 1,
+   "e": "Milk = 48 L, water = 32 L. Need 48 : (water + x) = 3 : 4, so water + x = 64 and x = 32 L.",
+   "eh": "दूध = 48 ली, पानी = 32 ली। 48 : (पानी + x) = 3 : 4 से x = 32 लीटर।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.mixture",
+   "d": "MEDIUM",
+   "q": "A 120-litre mixture has milk and water in the ratio 5 : 3. How much water must be added to make the ratio 3 : 4?",
+   "qh": "120 लीटर मिश्रण में दूध और पानी का अनुपात 5 : 3 है। अनुपात 3 : 4 करने के लिए कितना पानी मिलाना होगा?",
+   "o": [
+    "42 litres",
+    "55 litres",
+    "31 litres",
+    "34 litres",
+    "47 litres"
+   ],
+   "oh": [
+    "42 लीटर",
+    "55 लीटर",
+    "31 लीटर",
+    "34 लीटर",
+    "47 लीटर"
+   ],
+   "a": 1,
+   "e": "Milk = 75 L, water = 45 L. Need 75 : (water + x) = 3 : 4, so water + x = 100 and x = 55 L.",
+   "eh": "दूध = 75 ली, पानी = 45 ली। 75 : (पानी + x) = 3 : 4 से x = 55 लीटर।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.boats",
+   "d": "MEDIUM",
+   "q": "A boat's speed in still water is 10 km/h and the stream flows at 3 km/h. How long does it take to go 182 km upstream and come back?",
+   "qh": "शांत जल में नाव की चाल 10 किमी/घंटा और धारा की चाल 3 किमी/घंटा है। 182 किमी धारा के विपरीत जाकर वापस आने में कितना समय लगेगा?",
+   "o": [
+    "38 h",
+    "43 h",
+    "42 h",
+    "36 h",
+    "40 h"
+   ],
+   "oh": [
+    "38 घंटे",
+    "43 घंटे",
+    "42 घंटे",
+    "36 घंटे",
+    "40 घंटे"
+   ],
+   "a": 4,
+   "e": "Upstream 7 km/h, downstream 13 km/h. Time = 182/7 + 182/13 = 40 h.",
+   "eh": "धारा के विपरीत 7, धारा के साथ 13 किमी/घंटा। समय = 182/7 + 182/13 = 40 घंटे।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.boats",
+   "d": "MEDIUM",
+   "q": "A boat's speed in still water is 15 km/h and the stream flows at 5 km/h. How long does it take to go 200 km upstream and come back?",
+   "qh": "शांत जल में नाव की चाल 15 किमी/घंटा और धारा की चाल 5 किमी/घंटा है। 200 किमी धारा के विपरीत जाकर वापस आने में कितना समय लगेगा?",
+   "o": [
+    "30 h",
+    "33 h",
+    "34 h",
+    "27 h",
+    "29 h"
+   ],
+   "oh": [
+    "30 घंटे",
+    "33 घंटे",
+    "34 घंटे",
+    "27 घंटे",
+    "29 घंटे"
+   ],
+   "a": 0,
+   "e": "Upstream 10 km/h, downstream 20 km/h. Time = 200/10 + 200/20 = 30 h.",
+   "eh": "धारा के विपरीत 10, धारा के साथ 20 किमी/घंटा। समय = 200/10 + 200/20 = 30 घंटे।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.boats",
+   "d": "MEDIUM",
+   "q": "A boat's speed in still water is 12 km/h and the stream flows at 4 km/h. How long does it take to go 128 km upstream and come back?",
+   "qh": "शांत जल में नाव की चाल 12 किमी/घंटा और धारा की चाल 4 किमी/घंटा है। 128 किमी धारा के विपरीत जाकर वापस आने में कितना समय लगेगा?",
+   "o": [
+    "22 h",
+    "28 h",
+    "23 h",
+    "24 h",
+    "27 h"
+   ],
+   "oh": [
+    "22 घंटे",
+    "28 घंटे",
+    "23 घंटे",
+    "24 घंटे",
+    "27 घंटे"
+   ],
+   "a": 3,
+   "e": "Upstream 8 km/h, downstream 16 km/h. Time = 128/8 + 128/16 = 24 h.",
+   "eh": "धारा के विपरीत 8, धारा के साथ 16 किमी/घंटा। समय = 128/8 + 128/16 = 24 घंटे।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "qa.boats",
+   "d": "MEDIUM",
+   "q": "A boat's speed in still water is 20 km/h and the stream flows at 5 km/h. How long does it take to go 375 km upstream and come back?",
+   "qh": "शांत जल में नाव की चाल 20 किमी/घंटा और धारा की चाल 5 किमी/घंटा है। 375 किमी धारा के विपरीत जाकर वापस आने में कितना समय लगेगा?",
+   "o": [
+    "36 h",
+    "38 h",
+    "40 h",
+    "39 h",
+    "41 h"
+   ],
+   "oh": [
+    "36 घंटे",
+    "38 घंटे",
+    "40 घंटे",
+    "39 घंटे",
+    "41 घंटे"
+   ],
+   "a": 2,
+   "e": "Upstream 15 km/h, downstream 25 km/h. Time = 375/15 + 375/25 = 40 h.",
+   "eh": "धारा के विपरीत 15, धारा के साथ 25 किमी/घंटा। समय = 375/15 + 375/25 = 40 घंटे।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "arith.ci-si-difference",
+   "d": "MEDIUM",
+   "q": "What is the difference between compound interest (compounded yearly) and simple interest on ₹10000 for 2 years at 15% per annum?",
+   "qh": "₹10000 पर 15% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज (वार्षिक संयोजित) और साधारण ब्याज का अंतर क्या है?",
+   "o": [
+    "₹139",
+    "₹348",
+    "₹241",
+    "₹263",
+    "₹225"
+   ],
+   "oh": [
+    "₹139",
+    "₹348",
+    "₹241",
+    "₹263",
+    "₹225"
+   ],
+   "a": 4,
+   "e": "For 2 years, CI − SI = P(r/100)² = 10000 × (15/100)² = ₹225.",
+   "eh": "2 वर्ष के लिए CI − SI = P(r/100)² = 10000 × (15/100)² = ₹225।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "arith.ci-si-difference",
+   "d": "MEDIUM",
+   "q": "What is the difference between compound interest (compounded yearly) and simple interest on ₹12000 for 2 years at 5% per annum?",
+   "qh": "₹12000 पर 5% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज (वार्षिक संयोजित) और साधारण ब्याज का अंतर क्या है?",
+   "o": [
+    "₹26",
+    "₹36",
+    "₹30",
+    "₹19",
+    "₹35"
+   ],
+   "oh": [
+    "₹26",
+    "₹36",
+    "₹30",
+    "₹19",
+    "₹35"
+   ],
+   "a": 2,
+   "e": "For 2 years, CI − SI = P(r/100)² = 12000 × (5/100)² = ₹30.",
+   "eh": "2 वर्ष के लिए CI − SI = P(r/100)² = 12000 × (5/100)² = ₹30।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "arith.ci-si-difference",
+   "d": "MEDIUM",
+   "q": "What is the difference between compound interest (compounded yearly) and simple interest on ₹10000 for 2 years at 10% per annum?",
+   "qh": "₹10000 पर 10% वार्षिक दर से 2 वर्ष के चक्रवृद्धि ब्याज (वार्षिक संयोजित) और साधारण ब्याज का अंतर क्या है?",
+   "o": [
+    "₹100",
+    "₹106",
+    "₹79",
+    "₹70",
+    "₹147"
+   ],
+   "oh": [
+    "₹100",
+    "₹106",
+    "₹79",
+    "₹70",
+    "₹147"
+   ],
+   "a": 0,
+   "e": "For 2 years, CI − SI = P(r/100)² = 10000 × (10/100)² = ₹100.",
+   "eh": "2 वर्ष के लिए CI − SI = P(r/100)² = 10000 × (10/100)² = ₹100।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "arith.discount-profit",
+   "d": "MEDIUM",
+   "q": "A shopkeeper marks an article 30% above its cost price of ₹960 and gives a discount of 10%. What is his profit percentage?",
+   "qh": "एक दुकानदार ₹960 क्रय मूल्य वाली वस्तु पर 30% अधिक मूल्य अंकित करता है और 10% छूट देता है। उसका लाभ प्रतिशत क्या है?",
+   "o": [
+    "24%",
+    "19%",
+    "13%",
+    "17%",
+    "10%"
+   ],
+   "oh": [
+    "24%",
+    "19%",
+    "13%",
+    "17%",
+    "10%"
+   ],
+   "a": 3,
+   "e": "Marked price = ₹1248; selling price = ₹1123.2; profit = ₹163.2 = 17% of ₹960.",
+   "eh": "अंकित मूल्य = ₹1248; विक्रय मूल्य = ₹1123.2; लाभ = ₹163.2 = ₹960 का 17%।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "arith.discount-profit",
+   "d": "MEDIUM",
+   "q": "A shopkeeper marks an article 25% above its cost price of ₹600 and gives a discount of 10%. What is his profit percentage?",
+   "qh": "एक दुकानदार ₹600 क्रय मूल्य वाली वस्तु पर 25% अधिक मूल्य अंकित करता है और 10% छूट देता है। उसका लाभ प्रतिशत क्या है?",
+   "o": [
+    "16.7%",
+    "19.2%",
+    "12.5%",
+    "18%",
+    "13.9%"
+   ],
+   "oh": [
+    "16.7%",
+    "19.2%",
+    "12.5%",
+    "18%",
+    "13.9%"
+   ],
+   "a": 2,
+   "e": "Marked price = ₹750; selling price = ₹675; profit = ₹75 = 12.5% of ₹600.",
+   "eh": "अंकित मूल्य = ₹750; विक्रय मूल्य = ₹675; लाभ = ₹75 = ₹600 का 12.5%।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "arith.discount-profit",
+   "d": "MEDIUM",
+   "q": "A shopkeeper marks an article 30% above its cost price of ₹480 and gives a discount of 10%. What is his profit percentage?",
+   "qh": "एक दुकानदार ₹480 क्रय मूल्य वाली वस्तु पर 30% अधिक मूल्य अंकित करता है और 10% छूट देता है। उसका लाभ प्रतिशत क्या है?",
+   "o": [
+    "24%",
+    "12%",
+    "11%",
+    "17%",
+    "21%"
+   ],
+   "oh": [
+    "24%",
+    "12%",
+    "11%",
+    "17%",
+    "21%"
+   ],
+   "a": 3,
+   "e": "Marked price = ₹624; selling price = ₹561.6; profit = ₹81.6 = 17% of ₹480.",
+   "eh": "अंकित मूल्य = ₹624; विक्रय मूल्य = ₹561.6; लाभ = ₹81.6 = ₹480 का 17%।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-arith",
+   "st": "ibps-qa-arith-core",
+   "k": "arith.discount-profit",
+   "d": "MEDIUM",
+   "q": "A shopkeeper marks an article 25% above its cost price of ₹960 and gives a discount of 10%. What is his profit percentage?",
+   "qh": "एक दुकानदार ₹960 क्रय मूल्य वाली वस्तु पर 25% अधिक मूल्य अंकित करता है और 10% छूट देता है। उसका लाभ प्रतिशत क्या है?",
+   "o": [
+    "7.3%",
+    "9.6%",
+    "18.6%",
+    "12.5%",
+    "19%"
+   ],
+   "oh": [
+    "7.3%",
+    "9.6%",
+    "18.6%",
+    "12.5%",
+    "19%"
+   ],
+   "a": 3,
+   "e": "Marked price = ₹1200; selling price = ₹1080; profit = ₹120 = 12.5% of ₹960.",
+   "eh": "अंकित मूल्य = ₹1200; विक्रय मूल्य = ₹1080; लाभ = ₹120 = ₹960 का 12.5%।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.quadratic-compare",
+   "d": "MEDIUM",
+   "q": "I. x² + 5x − 36 = 0  II. y² − 4 = 0. Find the relation between x and y.",
+   "qh": "I. x² + 5x − 36 = 0  II. y² − 4 = 0। x और y के बीच संबंध ज्ञात कीजिए।",
+   "o": [
+    "x < y",
+    "x ≥ y",
+    "x ≤ y",
+    "x = y or no relation can be established",
+    "x > y"
+   ],
+   "oh": [
+    "x < y",
+    "x ≥ y",
+    "x ≤ y",
+    "x = y या कोई संबंध स्थापित नहीं किया जा सकता",
+    "x > y"
+   ],
+   "a": 3,
+   "e": "Roots of I: x = 4, -9. Roots of II: y = -2, 2. Comparing every pair gives: x = y or no relation can be established.",
+   "eh": "I के मूल: x = 4, -9। II के मूल: y = -2, 2। सभी युग्मों की तुलना से: x = y या कोई संबंध स्थापित नहीं किया जा सकता।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.quadratic-compare",
+   "d": "MEDIUM",
+   "q": "I. x² + 10x + 16 = 0  II. y² + 2y − 63 = 0. Find the relation between x and y.",
+   "qh": "I. x² + 10x + 16 = 0  II. y² + 2y − 63 = 0। x और y के बीच संबंध ज्ञात कीजिए।",
+   "o": [
+    "x ≥ y",
+    "x ≤ y",
+    "x < y",
+    "x > y",
+    "x = y or no relation can be established"
+   ],
+   "oh": [
+    "x ≥ y",
+    "x ≤ y",
+    "x < y",
+    "x > y",
+    "x = y या कोई संबंध स्थापित नहीं किया जा सकता"
+   ],
+   "a": 4,
+   "e": "Roots of I: x = -2, -8. Roots of II: y = 7, -9. Comparing every pair gives: x = y or no relation can be established.",
+   "eh": "I के मूल: x = -2, -8। II के मूल: y = 7, -9। सभी युग्मों की तुलना से: x = y या कोई संबंध स्थापित नहीं किया जा सकता।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.quadratic-compare",
+   "d": "MEDIUM",
+   "q": "I. x² − 12x + 35 = 0  II. y² + 12y + 27 = 0. Find the relation between x and y.",
+   "qh": "I. x² − 12x + 35 = 0  II. y² + 12y + 27 = 0। x और y के बीच संबंध ज्ञात कीजिए।",
+   "o": [
+    "x = y or no relation can be established",
+    "x > y",
+    "x ≤ y",
+    "x < y",
+    "x ≥ y"
+   ],
+   "oh": [
+    "x = y या कोई संबंध स्थापित नहीं किया जा सकता",
+    "x > y",
+    "x ≤ y",
+    "x < y",
+    "x ≥ y"
+   ],
+   "a": 1,
+   "e": "Roots of I: x = 7, 5. Roots of II: y = -9, -3. Comparing every pair gives: x > y.",
+   "eh": "I के मूल: x = 7, 5। II के मूल: y = -9, -3। सभी युग्मों की तुलना से: x > y।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.quadratic-compare",
+   "d": "MEDIUM",
+   "q": "I. x² − 4 = 0  II. y² − 10y + 16 = 0. Find the relation between x and y.",
+   "qh": "I. x² − 4 = 0  II. y² − 10y + 16 = 0। x और y के बीच संबंध ज्ञात कीजिए।",
+   "o": [
+    "x < y",
+    "x > y",
+    "x ≤ y",
+    "x ≥ y",
+    "x = y or no relation can be established"
+   ],
+   "oh": [
+    "x < y",
+    "x > y",
+    "x ≤ y",
+    "x ≥ y",
+    "x = y या कोई संबंध स्थापित नहीं किया जा सकता"
+   ],
+   "a": 2,
+   "e": "Roots of I: x = 2, -2. Roots of II: y = 8, 2. Comparing every pair gives: x ≤ y.",
+   "eh": "I के मूल: x = 2, -2। II के मूल: y = 8, 2। सभी युग्मों की तुलना से: x ≤ y।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.quadratic-compare",
+   "d": "MEDIUM",
+   "q": "I. x² − 1x − 42 = 0  II. y² + 10y + 24 = 0. Find the relation between x and y.",
+   "qh": "I. x² − 1x − 42 = 0  II. y² + 10y + 24 = 0। x और y के बीच संबंध ज्ञात कीजिए।",
+   "o": [
+    "x ≤ y",
+    "x ≥ y",
+    "x > y",
+    "x = y or no relation can be established",
+    "x < y"
+   ],
+   "oh": [
+    "x ≤ y",
+    "x ≥ y",
+    "x > y",
+    "x = y या कोई संबंध स्थापित नहीं किया जा सकता",
+    "x < y"
+   ],
+   "a": 3,
+   "e": "Roots of I: x = 7, -6. Roots of II: y = -6, -4. Comparing every pair gives: x = y or no relation can be established.",
+   "eh": "I के मूल: x = 7, -6। II के मूल: y = -6, -4। सभी युग्मों की तुलना से: x = y या कोई संबंध स्थापित नहीं किया जा सकता।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.quadratic-compare",
+   "d": "MEDIUM",
+   "q": "I. x² − 8x + 12 = 0  II. y² + 1y − 12 = 0. Find the relation between x and y.",
+   "qh": "I. x² − 8x + 12 = 0  II. y² + 1y − 12 = 0। x और y के बीच संबंध ज्ञात कीजिए।",
+   "o": [
+    "x ≥ y",
+    "x > y",
+    "x ≤ y",
+    "x = y or no relation can be established",
+    "x < y"
+   ],
+   "oh": [
+    "x ≥ y",
+    "x > y",
+    "x ≤ y",
+    "x = y या कोई संबंध स्थापित नहीं किया जा सकता",
+    "x < y"
+   ],
+   "a": 3,
+   "e": "Roots of I: x = 2, 6. Roots of II: y = 3, -4. Comparing every pair gives: x = y or no relation can be established.",
+   "eh": "I के मूल: x = 2, 6। II के मूल: y = 3, -4। सभी युग्मों की तुलना से: x = y या कोई संबंध स्थापित नहीं किया जा सकता।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.quadratic-compare",
+   "d": "MEDIUM",
+   "q": "I. x² + 5x − 24 = 0  II. y² + 1y − 6 = 0. Find the relation between x and y.",
+   "qh": "I. x² + 5x − 24 = 0  II. y² + 1y − 6 = 0। x और y के बीच संबंध ज्ञात कीजिए।",
+   "o": [
+    "x ≥ y",
+    "x < y",
+    "x > y",
+    "x = y or no relation can be established",
+    "x ≤ y"
+   ],
+   "oh": [
+    "x ≥ y",
+    "x < y",
+    "x > y",
+    "x = y या कोई संबंध स्थापित नहीं किया जा सकता",
+    "x ≤ y"
+   ],
+   "a": 3,
+   "e": "Roots of I: x = 3, -8. Roots of II: y = 2, -3. Comparing every pair gives: x = y or no relation can be established.",
+   "eh": "I के मूल: x = 3, -8। II के मूल: y = 2, -3। सभी युग्मों की तुलना से: x = y या कोई संबंध स्थापित नहीं किया जा सकता।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.quadratic-compare",
+   "d": "MEDIUM",
+   "q": "I. x² − 6x − 27 = 0  II. y² − 12y + 32 = 0. Find the relation between x and y.",
+   "qh": "I. x² − 6x − 27 = 0  II. y² − 12y + 32 = 0। x और y के बीच संबंध ज्ञात कीजिए।",
+   "o": [
+    "x < y",
+    "x = y or no relation can be established",
+    "x ≥ y",
+    "x > y",
+    "x ≤ y"
+   ],
+   "oh": [
+    "x < y",
+    "x = y या कोई संबंध स्थापित नहीं किया जा सकता",
+    "x ≥ y",
+    "x > y",
+    "x ≤ y"
+   ],
+   "a": 1,
+   "e": "Roots of I: x = 9, -3. Roots of II: y = 8, 4. Comparing every pair gives: x = y or no relation can be established.",
+   "eh": "I के मूल: x = 9, -3। II के मूल: y = 8, 4। सभी युग्मों की तुलना से: x = y या कोई संबंध स्थापित नहीं किया जा सकता।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.quadratic-compare",
+   "d": "MEDIUM",
+   "q": "I. x² − 8x + 15 = 0  II. y² + 6y + 8 = 0. Find the relation between x and y.",
+   "qh": "I. x² − 8x + 15 = 0  II. y² + 6y + 8 = 0। x और y के बीच संबंध ज्ञात कीजिए।",
+   "o": [
+    "x ≤ y",
+    "x < y",
+    "x = y or no relation can be established",
+    "x ≥ y",
+    "x > y"
+   ],
+   "oh": [
+    "x ≤ y",
+    "x < y",
+    "x = y या कोई संबंध स्थापित नहीं किया जा सकता",
+    "x ≥ y",
+    "x > y"
+   ],
+   "a": 4,
+   "e": "Roots of I: x = 3, 5. Roots of II: y = -2, -4. Comparing every pair gives: x > y.",
+   "eh": "I के मूल: x = 3, 5। II के मूल: y = -2, -4। सभी युग्मों की तुलना से: x > y।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.quadratic-compare",
+   "d": "MEDIUM",
+   "q": "I. x² − 11x + 28 = 0  II. y² − 81 = 0. Find the relation between x and y.",
+   "qh": "I. x² − 11x + 28 = 0  II. y² − 81 = 0। x और y के बीच संबंध ज्ञात कीजिए।",
+   "o": [
+    "x < y",
+    "x = y or no relation can be established",
+    "x ≤ y",
+    "x > y",
+    "x ≥ y"
+   ],
+   "oh": [
+    "x < y",
+    "x = y या कोई संबंध स्थापित नहीं किया जा सकता",
+    "x ≤ y",
+    "x > y",
+    "x ≥ y"
+   ],
+   "a": 1,
+   "e": "Roots of I: x = 4, 7. Roots of II: y = 9, -9. Comparing every pair gives: x = y or no relation can be established.",
+   "eh": "I के मूल: x = 4, 7। II के मूल: y = 9, -9। सभी युग्मों की तुलना से: x = y या कोई संबंध स्थापित नहीं किया जा सकता।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.approximation",
+   "d": "EASY",
+   "q": "What approximate value should come in place of ?  39.97% of 799.6 + 11.98² − 196.2 = ?",
+   "qh": "प्रश्नचिह्न (?) के स्थान पर लगभग कौन-सा मान आएगा?  799.6 का 39.97% + 11.98² − 196.2 = ?",
+   "o": [
+    "268",
+    "301",
+    "254",
+    "272",
+    "303"
+   ],
+   "oh": [
+    "268",
+    "301",
+    "254",
+    "272",
+    "303"
+   ],
+   "a": 0,
+   "e": "Round: 40% of 800 = 320; 12² = 144; 320 + 144 − 196 ≈ 268.",
+   "eh": "पूर्णांकन: 800 का 40% = 320; 12² = 144; 320 + 144 − 196 ≈ 268।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.approximation",
+   "d": "EASY",
+   "q": "What approximate value should come in place of ?  31.99% of 449.9 + 8.03² − 120.2 = ?",
+   "qh": "प्रश्नचिह्न (?) के स्थान पर लगभग कौन-सा मान आएगा?  449.9 का 31.99% + 8.03² − 120.2 = ?",
+   "o": [
+    "83",
+    "88",
+    "72",
+    "92",
+    "108"
+   ],
+   "oh": [
+    "83",
+    "88",
+    "72",
+    "92",
+    "108"
+   ],
+   "a": 1,
+   "e": "Round: 32% of 450 = 144; 8² = 64; 144 + 64 − 120 ≈ 88.",
+   "eh": "पूर्णांकन: 450 का 32% = 144; 8² = 64; 144 + 64 − 120 ≈ 88।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.approximation",
+   "d": "EASY",
+   "q": "What approximate value should come in place of ?  39.97% of 599.8 + 14.02² − 143.9 = ?",
+   "qh": "प्रश्नचिह्न (?) के स्थान पर लगभग कौन-सा मान आएगा?  599.8 का 39.97% + 14.02² − 143.9 = ?",
+   "o": [
+    "280",
+    "302",
+    "323",
+    "292",
+    "283"
+   ],
+   "oh": [
+    "280",
+    "302",
+    "323",
+    "292",
+    "283"
+   ],
+   "a": 3,
+   "e": "Round: 40% of 600 = 240; 14² = 196; 240 + 196 − 144 ≈ 292.",
+   "eh": "पूर्णांकन: 600 का 40% = 240; 14² = 196; 240 + 196 − 144 ≈ 292।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.approximation",
+   "d": "EASY",
+   "q": "What approximate value should come in place of ?  44.96% of 1200.3 + 6.97² − 196.2 = ?",
+   "qh": "प्रश्नचिह्न (?) के स्थान पर लगभग कौन-सा मान आएगा?  1200.3 का 44.96% + 6.97² − 196.2 = ?",
+   "o": [
+    "457",
+    "361",
+    "436",
+    "393",
+    "337"
+   ],
+   "oh": [
+    "457",
+    "361",
+    "436",
+    "393",
+    "337"
+   ],
+   "a": 3,
+   "e": "Round: 45% of 1200 = 540; 7² = 49; 540 + 49 − 196 ≈ 393.",
+   "eh": "पूर्णांकन: 1200 का 45% = 540; 7² = 49; 540 + 49 − 196 ≈ 393।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.approximation",
+   "d": "EASY",
+   "q": "What approximate value should come in place of ?  24.98% of 640.2 + 6.97² − 143.9 = ?",
+   "qh": "प्रश्नचिह्न (?) के स्थान पर लगभग कौन-सा मान आएगा?  640.2 का 24.98% + 6.97² − 143.9 = ?",
+   "o": [
+    "60",
+    "58",
+    "65",
+    "47",
+    "85"
+   ],
+   "oh": [
+    "60",
+    "58",
+    "65",
+    "47",
+    "85"
+   ],
+   "a": 2,
+   "e": "Round: 25% of 640 = 160; 7² = 49; 160 + 49 − 144 ≈ 65.",
+   "eh": "पूर्णांकन: 640 का 25% = 160; 7² = 49; 160 + 49 − 144 ≈ 65।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.approximation",
+   "d": "EASY",
+   "q": "What approximate value should come in place of ?  39.97% of 799.6 + 8.03² − 196.2 = ?",
+   "qh": "प्रश्नचिह्न (?) के स्थान पर लगभग कौन-सा मान आएगा?  799.6 का 39.97% + 8.03² − 196.2 = ?",
+   "o": [
+    "213",
+    "195",
+    "188",
+    "174",
+    "183"
+   ],
+   "oh": [
+    "213",
+    "195",
+    "188",
+    "174",
+    "183"
+   ],
+   "a": 2,
+   "e": "Round: 40% of 800 = 320; 8² = 64; 320 + 64 − 196 ≈ 188.",
+   "eh": "पूर्णांकन: 800 का 40% = 320; 8² = 64; 320 + 64 − 196 ≈ 188।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.approximation",
+   "d": "EASY",
+   "q": "What approximate value should come in place of ?  15.02% of 799.6 + 14.02² − 168.1 = ?",
+   "qh": "प्रश्नचिह्न (?) के स्थान पर लगभग कौन-सा मान आएगा?  799.6 का 15.02% + 14.02² − 168.1 = ?",
+   "o": [
+    "131",
+    "148",
+    "137",
+    "124",
+    "154"
+   ],
+   "oh": [
+    "131",
+    "148",
+    "137",
+    "124",
+    "154"
+   ],
+   "a": 1,
+   "e": "Round: 15% of 800 = 120; 14² = 196; 120 + 196 − 168 ≈ 148.",
+   "eh": "पूर्णांकन: 800 का 15% = 120; 14² = 196; 120 + 196 − 168 ≈ 148।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "qa.approximation",
+   "d": "EASY",
+   "q": "What approximate value should come in place of ?  31.99% of 640.2 + 11.98² − 120.2 = ?",
+   "qh": "प्रश्नचिह्न (?) के स्थान पर लगभग कौन-सा मान आएगा?  640.2 का 31.99% + 11.98² − 120.2 = ?",
+   "o": [
+    "229",
+    "256",
+    "218",
+    "244",
+    "251"
+   ],
+   "oh": [
+    "229",
+    "256",
+    "218",
+    "244",
+    "251"
+   ],
+   "a": 0,
+   "e": "Round: 32% of 640 = 204.8; 12² = 144; 204.8 + 144 − 120 ≈ 229.",
+   "eh": "पूर्णांकन: 640 का 32% = 204.8; 12² = 144; 204.8 + 144 − 120 ≈ 229।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "rsn.number-series",
+   "d": "MEDIUM",
+   "q": "Find the missing number: 2, 6, 14, 30, ?, 126",
+   "qh": "लुप्त संख्या ज्ञात कीजिए: 2, 6, 14, 30, ?, 126",
+   "o": [
+    "68",
+    "70",
+    "62",
+    "67",
+    "66"
+   ],
+   "oh": [
+    "68",
+    "70",
+    "62",
+    "67",
+    "66"
+   ],
+   "a": 2,
+   "e": "Pattern: ×2 + 2. The missing term is 62.",
+   "eh": "पैटर्न: ×2 + 2। लुप्त पद 62 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "rsn.number-series",
+   "d": "EASY",
+   "q": "Find the missing number: 19, 24, 30, 37, 45, ?",
+   "qh": "लुप्त संख्या ज्ञात कीजिए: 19, 24, 30, 37, 45, ?",
+   "o": [
+    "54",
+    "49",
+    "61",
+    "60",
+    "46"
+   ],
+   "oh": [
+    "54",
+    "49",
+    "61",
+    "60",
+    "46"
+   ],
+   "a": 0,
+   "e": "Pattern: differences increase by 1. The missing term is 54.",
+   "eh": "पैटर्न: अंतर 1 से बढ़ते हैं। लुप्त पद 54 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "rsn.number-series",
+   "d": "EASY",
+   "q": "Find the missing number: 4, 8, 16, ?, 44, 64",
+   "qh": "लुप्त संख्या ज्ञात कीजिए: 4, 8, 16, ?, 44, 64",
+   "o": [
+    "34",
+    "32",
+    "28",
+    "23",
+    "33"
+   ],
+   "oh": [
+    "34",
+    "32",
+    "28",
+    "23",
+    "33"
+   ],
+   "a": 2,
+   "e": "Pattern: differences increase by 4. The missing term is 28.",
+   "eh": "पैटर्न: अंतर 4 से बढ़ते हैं। लुप्त पद 28 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "rsn.number-series",
+   "d": "EASY",
+   "q": "Find the missing number: 15, 24, 35, 48, ?, 80",
+   "qh": "लुप्त संख्या ज्ञात कीजिए: 15, 24, 35, 48, ?, 80",
+   "o": [
+    "57",
+    "68",
+    "64",
+    "63",
+    "60"
+   ],
+   "oh": [
+    "57",
+    "68",
+    "64",
+    "63",
+    "60"
+   ],
+   "a": 3,
+   "e": "Pattern: n² − 1 for consecutive n. The missing term is 63.",
+   "eh": "पैटर्न: क्रमागत n के लिए n² − 1। लुप्त पद 63 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "rsn.number-series",
+   "d": "EASY",
+   "q": "Find the missing number: 8, 15, 24, 35, ?, 63",
+   "qh": "लुप्त संख्या ज्ञात कीजिए: 8, 15, 24, 35, ?, 63",
+   "o": [
+    "42",
+    "54",
+    "45",
+    "48",
+    "53"
+   ],
+   "oh": [
+    "42",
+    "54",
+    "45",
+    "48",
+    "53"
+   ],
+   "a": 3,
+   "e": "Pattern: n² − 1 for consecutive n. The missing term is 48.",
+   "eh": "पैटर्न: क्रमागत n के लिए n² − 1। लुप्त पद 48 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "rsn.number-series",
+   "d": "EASY",
+   "q": "Find the missing number: 5, 9, 16, 26, 39, ?",
+   "qh": "लुप्त संख्या ज्ञात कीजिए: 5, 9, 16, 26, 39, ?",
+   "o": [
+    "55",
+    "49",
+    "53",
+    "54",
+    "63"
+   ],
+   "oh": [
+    "55",
+    "49",
+    "53",
+    "54",
+    "63"
+   ],
+   "a": 0,
+   "e": "Pattern: differences increase by 3. The missing term is 55.",
+   "eh": "पैटर्न: अंतर 3 से बढ़ते हैं। लुप्त पद 55 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-calc",
+   "st": "ibps-qa-calc-core",
+   "k": "rsn.number-series",
+   "d": "MEDIUM",
+   "q": "Find the missing number: 5, 13, 29, ?, 125, 253",
+   "qh": "लुप्त संख्या ज्ञात कीजिए: 5, 13, 29, ?, 125, 253",
+   "o": [
+    "55",
+    "53",
+    "67",
+    "65",
+    "61"
+   ],
+   "oh": [
+    "55",
+    "53",
+    "67",
+    "65",
+    "61"
+   ],
+   "a": 4,
+   "e": "Pattern: ×2 + 3. The missing term is 61.",
+   "eh": "पैटर्न: ×2 + 3। लुप्त पद 61 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. W and R are not neighbours. Only one person sits between V and T, and T is to the right of V. W and V are not neighbours. Q sits immediately to the right of W. P and T are not neighbours. P sits immediately to the right of Q. Only one person sits between Q and V, and V is to the right of Q. Who sits second from the left end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और R पड़ोसी नहीं हैं। V और T के बीच केवल एक व्यक्ति बैठा है और T, V के दाईं ओर है। W और V पड़ोसी नहीं हैं। Q, W के ठीक दाएँ बैठा है। P और T पड़ोसी नहीं हैं। P, Q के ठीक दाएँ बैठा है। Q और V के बीच केवल एक व्यक्ति बैठा है और V, Q के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "Q",
+    "R",
+    "W",
+    "T",
+    "V"
+   ],
+   "oh": [
+    "Q",
+    "R",
+    "W",
+    "T",
+    "V"
+   ],
+   "a": 0,
+   "e": "The clues fix one order from left to right: W, Q, P, V, R, T. So the answer is Q.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, Q, P, V, R, T। अतः उत्तर Q है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. P and S are not neighbours. Only one person sits between Q and R, and R is to the right of Q. T and Q are not neighbours. Only one person sits between R and S, and S is to the right of R. Only one person sits between P and V, and V is to the right of P. R sits immediately to the right of P. Who sits second from the left end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। P और S पड़ोसी नहीं हैं। Q और R के बीच केवल एक व्यक्ति बैठा है और R, Q के दाईं ओर है। T और Q पड़ोसी नहीं हैं। R और S के बीच केवल एक व्यक्ति बैठा है और S, R के दाईं ओर है। P और V के बीच केवल एक व्यक्ति बैठा है और V, P के दाईं ओर है। R, P के ठीक दाएँ बैठा है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "S",
+    "T",
+    "V",
+    "R",
+    "P"
+   ],
+   "oh": [
+    "S",
+    "T",
+    "V",
+    "R",
+    "P"
+   ],
+   "a": 4,
+   "e": "The clues fix one order from left to right: Q, P, R, V, S, T. So the answer is P.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: Q, P, R, V, S, T। अतः उत्तर P है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. Two people sit between T and S, and T is to the left of S. S does not sit at either end. W and Q are not neighbours. S and Q are not neighbours. U sits immediately to the right of T. T and Q are not neighbours. Who sits second from the left end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। T और S के बीच दो व्यक्ति बैठे हैं और T, S के बाईं ओर है। S किसी भी छोर पर नहीं बैठा है। W और Q पड़ोसी नहीं हैं। S और Q पड़ोसी नहीं हैं। U, T के ठीक दाएँ बैठा है। T और Q पड़ोसी नहीं हैं। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "R",
+    "U",
+    "T",
+    "S",
+    "Q"
+   ],
+   "oh": [
+    "R",
+    "U",
+    "T",
+    "S",
+    "Q"
+   ],
+   "a": 1,
+   "e": "The clues fix one order from left to right: T, U, W, S, R, Q. So the answer is U.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, U, W, S, R, Q। अतः उत्तर U है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. R does not sit at either end. V does not sit at either end. Q sits at the extreme right end. W and S are not neighbours. Two people sit between V and U, and V is to the left of U. Two people sit between S and W, and S is to the left of W. Who sits second from the left end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R किसी भी छोर पर नहीं बैठा है। V किसी भी छोर पर नहीं बैठा है। Q सबसे दाएँ छोर पर बैठा है। W और S पड़ोसी नहीं हैं। V और U के बीच दो व्यक्ति बैठे हैं और V, U के बाईं ओर है। S और W के बीच दो व्यक्ति बैठे हैं और S, W के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "S",
+    "V",
+    "U",
+    "W",
+    "R"
+   ],
+   "oh": [
+    "S",
+    "V",
+    "U",
+    "W",
+    "R"
+   ],
+   "a": 1,
+   "e": "The clues fix one order from left to right: S, V, R, W, U, Q. So the answer is V.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: S, V, R, W, U, Q। अतः उत्तर V है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "MEDIUM",
+   "q": "Six people sit in a row facing north. W sits at the extreme left end. Two people sit between T and U, and T is to the left of U. P sits immediately to the right of Q. S sits at the extreme right end. Who sits second from the left end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W सबसे बाएँ छोर पर बैठा है। T और U के बीच दो व्यक्ति बैठे हैं और T, U के बाईं ओर है। P, Q के ठीक दाएँ बैठा है। S सबसे दाएँ छोर पर बैठा है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "W",
+    "Q",
+    "S",
+    "P",
+    "T"
+   ],
+   "oh": [
+    "W",
+    "Q",
+    "S",
+    "P",
+    "T"
+   ],
+   "a": 4,
+   "e": "The clues fix one order from left to right: W, T, Q, P, U, S. So the answer is T.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, T, Q, P, U, S। अतः उत्तर T है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. Two people sit between V and S, and V is to the left of S. Two people sit between T and P, and T is to the left of P. P and Q are not neighbours. U sits immediately to the right of P. P and S are not neighbours. Who sits at the extreme right end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V और S के बीच दो व्यक्ति बैठे हैं और V, S के बाईं ओर है। T और P के बीच दो व्यक्ति बैठे हैं और T, P के बाईं ओर है। P और Q पड़ोसी नहीं हैं। U, P के ठीक दाएँ बैठा है। P और S पड़ोसी नहीं हैं। सबसे दाएँ छोर पर कौन बैठा है?",
+   "o": [
+    "V",
+    "Q",
+    "S",
+    "P",
+    "U"
+   ],
+   "oh": [
+    "V",
+    "Q",
+    "S",
+    "P",
+    "U"
+   ],
+   "a": 2,
+   "e": "The clues fix one order from left to right: T, Q, V, P, U, S. So the answer is S.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, Q, V, P, U, S। अतः उत्तर S है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. Only one person sits between V and U, and U is to the right of V. S and T are not neighbours. Q and U are not neighbours. Two people sit between S and U, and S is to the left of U. T and Q are not neighbours. T sits immediately to the right of U. Who sits immediately to the left of R?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V और U के बीच केवल एक व्यक्ति बैठा है और U, V के दाईं ओर है। S और T पड़ोसी नहीं हैं। Q और U पड़ोसी नहीं हैं। S और U के बीच दो व्यक्ति बैठे हैं और S, U के बाईं ओर है। T और Q पड़ोसी नहीं हैं। T, U के ठीक दाएँ बैठा है। R के ठीक बाएँ कौन बैठा है?",
+   "o": [
+    "V",
+    "R",
+    "T",
+    "U",
+    "S"
+   ],
+   "oh": [
+    "V",
+    "R",
+    "T",
+    "U",
+    "S"
+   ],
+   "a": 0,
+   "e": "The clues fix one order from left to right: Q, S, V, R, U, T. So the answer is V.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: Q, S, V, R, U, T। अतः उत्तर V है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. Only one person sits between W and Q, and Q is to the right of W. Q sits immediately to the right of U. W does not sit at either end. T and W are not neighbours. Two people sit between W and S, and W is to the left of S. T sits at the extreme right end. Who sits immediately to the right of U?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और Q के बीच केवल एक व्यक्ति बैठा है और Q, W के दाईं ओर है। Q, U के ठीक दाएँ बैठा है। W किसी भी छोर पर नहीं बैठा है। T और W पड़ोसी नहीं हैं। W और S के बीच दो व्यक्ति बैठे हैं और W, S के बाईं ओर है। T सबसे दाएँ छोर पर बैठा है। U के ठीक दाएँ कौन बैठा है?",
+   "o": [
+    "V",
+    "T",
+    "S",
+    "W",
+    "Q"
+   ],
+   "oh": [
+    "V",
+    "T",
+    "S",
+    "W",
+    "Q"
+   ],
+   "a": 4,
+   "e": "The clues fix one order from left to right: V, W, U, Q, S, T. So the answer is Q.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, W, U, Q, S, T। अतः उत्तर Q है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. W does not sit at either end. Two people sit between W and Q, and W is to the left of Q. P sits immediately to the right of R. U sits at the extreme left end. Two people sit between U and P, and U is to the left of P. Who sits immediately to the right of R?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W किसी भी छोर पर नहीं बैठा है। W और Q के बीच दो व्यक्ति बैठे हैं और W, Q के बाईं ओर है। P, R के ठीक दाएँ बैठा है। U सबसे बाएँ छोर पर बैठा है। U और P के बीच दो व्यक्ति बैठे हैं और U, P के बाईं ओर है। R के ठीक दाएँ कौन बैठा है?",
+   "o": [
+    "P",
+    "U",
+    "Q",
+    "W",
+    "V"
+   ],
+   "oh": [
+    "P",
+    "U",
+    "Q",
+    "W",
+    "V"
+   ],
+   "a": 0,
+   "e": "The clues fix one order from left to right: U, W, R, P, Q, V. So the answer is P.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, W, R, P, Q, V। अतः उत्तर P है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. R and P are not neighbours. P sits immediately to the right of U. Two people sit between U and T, and U is to the left of T. V and T are not neighbours. Only one person sits between R and P, and P is to the right of R. Who sits second from the left end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R और P पड़ोसी नहीं हैं। P, U के ठीक दाएँ बैठा है। U और T के बीच दो व्यक्ति बैठे हैं और U, T के बाईं ओर है। V और T पड़ोसी नहीं हैं। R और P के बीच केवल एक व्यक्ति बैठा है और P, R के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "V",
+    "S",
+    "U",
+    "R",
+    "T"
+   ],
+   "oh": [
+    "V",
+    "S",
+    "U",
+    "R",
+    "T"
+   ],
+   "a": 3,
+   "e": "The clues fix one order from left to right: V, R, U, P, S, T. So the answer is R.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, R, U, P, S, T। अतः उत्तर R है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. S and W are not neighbours. Only one person sits between S and T, and T is to the right of S. P does not sit at either end. T and W are not neighbours. T does not sit at either end. V and T are not neighbours. W sits immediately to the right of P. Only one person sits between P and V, and V is to the right of P. Who sits immediately to the left of P?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S और W पड़ोसी नहीं हैं। S और T के बीच केवल एक व्यक्ति बैठा है और T, S के दाईं ओर है। P किसी भी छोर पर नहीं बैठा है। T और W पड़ोसी नहीं हैं। T किसी भी छोर पर नहीं बैठा है। V और T पड़ोसी नहीं हैं। W, P के ठीक दाएँ बैठा है। P और V के बीच केवल एक व्यक्ति बैठा है और V, P के दाईं ओर है। P के ठीक बाएँ कौन बैठा है?",
+   "o": [
+    "T",
+    "S",
+    "W",
+    "V",
+    "R"
+   ],
+   "oh": [
+    "T",
+    "S",
+    "W",
+    "V",
+    "R"
+   ],
+   "a": 0,
+   "e": "The clues fix one order from left to right: S, R, T, P, W, V. So the answer is T.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: S, R, T, P, W, V। अतः उत्तर T है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. Q and V are not neighbours. Q and P are not neighbours. Only one person sits between P and T, and T is to the right of P. U sits immediately to the right of T. Only one person sits between U and W, and W is to the right of U. Who sits at the extreme right end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। Q और V पड़ोसी नहीं हैं। Q और P पड़ोसी नहीं हैं। P और T के बीच केवल एक व्यक्ति बैठा है और T, P के दाईं ओर है। U, T के ठीक दाएँ बैठा है। U और W के बीच केवल एक व्यक्ति बैठा है और W, U के दाईं ओर है। सबसे दाएँ छोर पर कौन बैठा है?",
+   "o": [
+    "V",
+    "Q",
+    "T",
+    "W",
+    "P"
+   ],
+   "oh": [
+    "V",
+    "Q",
+    "T",
+    "W",
+    "P"
+   ],
+   "a": 3,
+   "e": "The clues fix one order from left to right: P, V, T, U, Q, W. So the answer is W.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: P, V, T, U, Q, W। अतः उत्तर W है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. R sits immediately to the right of V. W and V are not neighbours. S and W are not neighbours. Only one person sits between W and Q, and Q is to the right of W. Two people sit between Q and R, and Q is to the left of R. Who sits second from the left end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R, V के ठीक दाएँ बैठा है। W और V पड़ोसी नहीं हैं। S और W पड़ोसी नहीं हैं। W और Q के बीच केवल एक व्यक्ति बैठा है और Q, W के दाईं ओर है। Q और R के बीच दो व्यक्ति बैठे हैं और Q, R के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "P",
+    "Q",
+    "V",
+    "R",
+    "W"
+   ],
+   "oh": [
+    "P",
+    "Q",
+    "V",
+    "R",
+    "W"
+   ],
+   "a": 0,
+   "e": "The clues fix one order from left to right: W, P, Q, S, V, R. So the answer is P.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, P, Q, S, V, R। अतः उत्तर P है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. R and W are not neighbours. Two people sit between Q and R, and Q is to the left of R. Only one person sits between T and R, and R is to the right of T. Q does not sit at either end. V and Q are not neighbours. Only one person sits between Q and V, and V is to the right of Q. U sits at the extreme right end. Who sits at the extreme right end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R और W पड़ोसी नहीं हैं। Q और R के बीच दो व्यक्ति बैठे हैं और Q, R के बाईं ओर है। T और R के बीच केवल एक व्यक्ति बैठा है और R, T के दाईं ओर है। Q किसी भी छोर पर नहीं बैठा है। V और Q पड़ोसी नहीं हैं। Q और V के बीच केवल एक व्यक्ति बैठा है और V, Q के दाईं ओर है। U सबसे दाएँ छोर पर बैठा है। सबसे दाएँ छोर पर कौन बैठा है?",
+   "o": [
+    "T",
+    "U",
+    "Q",
+    "W",
+    "R"
+   ],
+   "oh": [
+    "T",
+    "U",
+    "Q",
+    "W",
+    "R"
+   ],
+   "a": 1,
+   "e": "The clues fix one order from left to right: W, Q, T, V, R, U. So the answer is U.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, Q, T, V, R, U। अतः उत्तर U है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. T and W are not neighbours. S sits immediately to the right of W. Two people sit between T and S, and T is to the left of S. U sits at the extreme left end. Q and S are not neighbours. W sits immediately to the right of Q. R sits immediately to the right of U. Who sits immediately to the left of Q?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। T और W पड़ोसी नहीं हैं। S, W के ठीक दाएँ बैठा है। T और S के बीच दो व्यक्ति बैठे हैं और T, S के बाईं ओर है। U सबसे बाएँ छोर पर बैठा है। Q और S पड़ोसी नहीं हैं। W, Q के ठीक दाएँ बैठा है। R, U के ठीक दाएँ बैठा है। Q के ठीक बाएँ कौन बैठा है?",
+   "o": [
+    "S",
+    "T",
+    "R",
+    "U",
+    "Q"
+   ],
+   "oh": [
+    "S",
+    "T",
+    "R",
+    "U",
+    "Q"
+   ],
+   "a": 1,
+   "e": "The clues fix one order from left to right: U, R, T, Q, W, S. So the answer is T.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, R, T, Q, W, S। अतः उत्तर T है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. R sits immediately to the right of W. R and P are not neighbours. W and Q are not neighbours. W and P are not neighbours. U sits immediately to the right of P. U sits at the extreme right end. Two people sit between S and U, and S is to the left of U. Who sits immediately to the right of S?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R, W के ठीक दाएँ बैठा है। R और P पड़ोसी नहीं हैं। W और Q पड़ोसी नहीं हैं। W और P पड़ोसी नहीं हैं। U, P के ठीक दाएँ बैठा है। U सबसे दाएँ छोर पर बैठा है। S और U के बीच दो व्यक्ति बैठे हैं और S, U के बाईं ओर है। S के ठीक दाएँ कौन बैठा है?",
+   "o": [
+    "R",
+    "S",
+    "Q",
+    "P",
+    "W"
+   ],
+   "oh": [
+    "R",
+    "S",
+    "Q",
+    "P",
+    "W"
+   ],
+   "a": 2,
+   "e": "The clues fix one order from left to right: W, R, S, Q, P, U. So the answer is Q.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, R, S, Q, P, U। अतः उत्तर Q है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. W sits immediately to the right of Q. Two people sit between V and W, and V is to the left of W. V and R are not neighbours. P sits immediately to the right of V. V does not sit at either end. Only one person sits between Q and R, and R is to the right of Q. Who sits second from the left end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W, Q के ठीक दाएँ बैठा है। V और W के बीच दो व्यक्ति बैठे हैं और V, W के बाईं ओर है। V और R पड़ोसी नहीं हैं। P, V के ठीक दाएँ बैठा है। V किसी भी छोर पर नहीं बैठा है। Q और R के बीच केवल एक व्यक्ति बैठा है और R, Q के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "Q",
+    "R",
+    "W",
+    "P",
+    "V"
+   ],
+   "oh": [
+    "Q",
+    "R",
+    "W",
+    "P",
+    "V"
+   ],
+   "a": 4,
+   "e": "The clues fix one order from left to right: T, V, P, Q, W, R. So the answer is V.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, V, P, Q, W, R। अतः उत्तर V है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. U and Q are not neighbours. R and P are not neighbours. R and S are not neighbours. Q sits immediately to the right of S. T sits at the extreme left end. Two people sit between U and R, and U is to the left of R. Who sits second from the left end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। U और Q पड़ोसी नहीं हैं। R और P पड़ोसी नहीं हैं। R और S पड़ोसी नहीं हैं। Q, S के ठीक दाएँ बैठा है। T सबसे बाएँ छोर पर बैठा है। U और R के बीच दो व्यक्ति बैठे हैं और U, R के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "P",
+    "U",
+    "T",
+    "Q",
+    "R"
+   ],
+   "oh": [
+    "P",
+    "U",
+    "T",
+    "Q",
+    "R"
+   ],
+   "a": 0,
+   "e": "The clues fix one order from left to right: T, P, U, S, Q, R. So the answer is P.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, P, U, S, Q, R। अतः उत्तर P है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. W and R are not neighbours. Two people sit between V and Q, and V is to the left of Q. S does not sit at either end. Q and R are not neighbours. Only one person sits between S and W, and W is to the right of S. V sits immediately to the right of P. Who sits at the extreme right end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और R पड़ोसी नहीं हैं। V और Q के बीच दो व्यक्ति बैठे हैं और V, Q के बाईं ओर है। S किसी भी छोर पर नहीं बैठा है। Q और R पड़ोसी नहीं हैं। S और W के बीच केवल एक व्यक्ति बैठा है और W, S के दाईं ओर है। V, P के ठीक दाएँ बैठा है। सबसे दाएँ छोर पर कौन बैठा है?",
+   "o": [
+    "R",
+    "Q",
+    "V",
+    "W",
+    "P"
+   ],
+   "oh": [
+    "R",
+    "Q",
+    "V",
+    "W",
+    "P"
+   ],
+   "a": 3,
+   "e": "The clues fix one order from left to right: P, V, R, S, Q, W. So the answer is W.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: P, V, R, S, Q, W। अतः उत्तर W है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. W and T are not neighbours. W sits immediately to the right of Q. Only one person sits between T and Q, and Q is to the right of T. S and T are not neighbours. T sits immediately to the right of R. S sits at the extreme right end. Who sits immediately to the right of P?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और T पड़ोसी नहीं हैं। W, Q के ठीक दाएँ बैठा है। T और Q के बीच केवल एक व्यक्ति बैठा है और Q, T के दाईं ओर है। S और T पड़ोसी नहीं हैं। T, R के ठीक दाएँ बैठा है। S सबसे दाएँ छोर पर बैठा है। P के ठीक दाएँ कौन बैठा है?",
+   "o": [
+    "S",
+    "P",
+    "W",
+    "R",
+    "Q"
+   ],
+   "oh": [
+    "S",
+    "P",
+    "W",
+    "R",
+    "Q"
+   ],
+   "a": 4,
+   "e": "The clues fix one order from left to right: R, T, P, Q, W, S. So the answer is Q.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: R, T, P, Q, W, S। अतः उत्तर Q है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. V sits immediately to the right of Q. Q sits immediately to the right of R. V does not sit at either end. P sits immediately to the right of W. V and W are not neighbours. Two people sit between P and V, and P is to the left of V. Who sits second from the left end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V, Q के ठीक दाएँ बैठा है। Q, R के ठीक दाएँ बैठा है। V किसी भी छोर पर नहीं बैठा है। P, W के ठीक दाएँ बैठा है। V और W पड़ोसी नहीं हैं। P और V के बीच दो व्यक्ति बैठे हैं और P, V के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "R",
+    "V",
+    "U",
+    "W",
+    "P"
+   ],
+   "oh": [
+    "R",
+    "V",
+    "U",
+    "W",
+    "P"
+   ],
+   "a": 4,
+   "e": "The clues fix one order from left to right: W, P, R, Q, V, U. So the answer is P.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, P, R, Q, V, U। अतः उत्तर P है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. Q does not sit at either end. R and T are not neighbours. P does not sit at either end. W and Q are not neighbours. Only one person sits between Q and T, and T is to the right of Q. Q sits immediately to the right of R. Only one person sits between R and P, and P is to the right of R. R and S are not neighbours. T and W are not neighbours. R does not sit at either end. S sits at the extreme left end. Who sits immediately to the left of Q?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। Q किसी भी छोर पर नहीं बैठा है। R और T पड़ोसी नहीं हैं। P किसी भी छोर पर नहीं बैठा है। W और Q पड़ोसी नहीं हैं। Q और T के बीच केवल एक व्यक्ति बैठा है और T, Q के दाईं ओर है। Q, R के ठीक दाएँ बैठा है। R और P के बीच केवल एक व्यक्ति बैठा है और P, R के दाईं ओर है। R और S पड़ोसी नहीं हैं। T और W पड़ोसी नहीं हैं। R किसी भी छोर पर नहीं बैठा है। S सबसे बाएँ छोर पर बैठा है। Q के ठीक बाएँ कौन बैठा है?",
+   "o": [
+    "S",
+    "W",
+    "T",
+    "Q",
+    "R"
+   ],
+   "oh": [
+    "S",
+    "W",
+    "T",
+    "Q",
+    "R"
+   ],
+   "a": 4,
+   "e": "The clues fix one order from left to right: S, W, R, Q, P, T. So the answer is R.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: S, W, R, Q, P, T। अतः उत्तर R है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. W and Q are not neighbours. V and S are not neighbours. S sits immediately to the right of Q. T sits at the extreme left end. R does not sit at either end. T and Q are not neighbours. W and S are not neighbours. Two people sit between W and Q, and W is to the left of Q. Q sits immediately to the right of V. Who sits immediately to the right of R?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और Q पड़ोसी नहीं हैं। V और S पड़ोसी नहीं हैं। S, Q के ठीक दाएँ बैठा है। T सबसे बाएँ छोर पर बैठा है। R किसी भी छोर पर नहीं बैठा है। T और Q पड़ोसी नहीं हैं। W और S पड़ोसी नहीं हैं। W और Q के बीच दो व्यक्ति बैठे हैं और W, Q के बाईं ओर है। Q, V के ठीक दाएँ बैठा है। R के ठीक दाएँ कौन बैठा है?",
+   "o": [
+    "T",
+    "W",
+    "Q",
+    "V",
+    "R"
+   ],
+   "oh": [
+    "T",
+    "W",
+    "Q",
+    "V",
+    "R"
+   ],
+   "a": 3,
+   "e": "The clues fix one order from left to right: T, W, R, V, Q, S. So the answer is V.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, W, R, V, Q, S। अतः उत्तर V है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. S and R are not neighbours. Two people sit between R and S, and R is to the left of S. Only one person sits between Q and S, and S is to the right of Q. Q and P are not neighbours. Only one person sits between T and P, and P is to the right of T. Two people sit between U and T, and U is to the left of T. Who sits second from the left end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S और R पड़ोसी नहीं हैं। R और S के बीच दो व्यक्ति बैठे हैं और R, S के बाईं ओर है। Q और S के बीच केवल एक व्यक्ति बैठा है और S, Q के दाईं ओर है। Q और P पड़ोसी नहीं हैं। T और P के बीच केवल एक व्यक्ति बैठा है और P, T के दाईं ओर है। U और T के बीच दो व्यक्ति बैठे हैं और U, T के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "P",
+    "T",
+    "U",
+    "R",
+    "S"
+   ],
+   "oh": [
+    "P",
+    "T",
+    "U",
+    "R",
+    "S"
+   ],
+   "a": 3,
+   "e": "The clues fix one order from left to right: U, R, Q, T, S, P. So the answer is R.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, R, Q, T, S, P। अतः उत्तर R है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. Two people sit between P and S, and P is to the left of S. T sits at the extreme right end. Q and S are not neighbours. Q does not sit at either end. Only one person sits between V and W, and W is to the right of V. Who sits second from the left end?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। P और S के बीच दो व्यक्ति बैठे हैं और P, S के बाईं ओर है। T सबसे दाएँ छोर पर बैठा है। Q और S पड़ोसी नहीं हैं। Q किसी भी छोर पर नहीं बैठा है। V और W के बीच केवल एक व्यक्ति बैठा है और W, V के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "S",
+    "Q",
+    "W",
+    "P",
+    "T"
+   ],
+   "oh": [
+    "S",
+    "Q",
+    "W",
+    "P",
+    "T"
+   ],
+   "a": 1,
+   "e": "The clues fix one order from left to right: P, Q, V, S, W, T. So the answer is Q.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: P, Q, V, S, W, T। अतः उत्तर Q है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.linear-seating",
+   "d": "HARD",
+   "q": "Six people sit in a row facing north. S sits immediately to the right of W. T and U are not neighbours. P sits immediately to the right of S. Only one person sits between V and W, and W is to the right of V. T sits immediately to the right of P. Who sits immediately to the right of W?",
+   "qh": "छह व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S, W के ठीक दाएँ बैठा है। T और U पड़ोसी नहीं हैं। P, S के ठीक दाएँ बैठा है। V और W के बीच केवल एक व्यक्ति बैठा है और W, V के दाईं ओर है। T, P के ठीक दाएँ बैठा है। W के ठीक दाएँ कौन बैठा है?",
+   "o": [
+    "T",
+    "V",
+    "W",
+    "S",
+    "U"
+   ],
+   "oh": [
+    "T",
+    "V",
+    "W",
+    "S",
+    "U"
+   ],
+   "a": 3,
+   "e": "The clues fix one order from left to right: V, U, W, S, P, T. So the answer is S.",
+   "eh": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, U, W, S, P, T। अतः उत्तर S है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: Q ≤ K ≥ P < J = L. Conclusions: I. Q < L  II. Q ≤ K. Which conclusion(s) are definitely true?",
+   "qh": "कथन: Q ≤ K ≥ P < J = L। निष्कर्ष: I. Q < L  II. Q ≤ K। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Only conclusion I follows",
+    "Both I and II follow",
+    "Either I or II follows",
+    "Neither I nor II follows",
+    "Only conclusion II follows"
+   ],
+   "oh": [
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "या तो I या II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है"
+   ],
+   "a": 4,
+   "e": "I: Q < L is not definite (the chain gives Q ? (opposite signs) L). II: Q ≤ K is true (the chain gives Q ≤ K).",
+   "eh": "I: Q < L निश्चित नहीं है (श्रृंखला से Q ? (विपरीत चिह्न) L)। II: Q ≤ K सत्य है (श्रृंखला से Q ≤ K)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: S = U ≥ G > P = W. Conclusions: I. G > P  II. S ≥ U. Which conclusion(s) are definitely true?",
+   "qh": "कथन: S = U ≥ G > P = W। निष्कर्ष: I. G > P  II. S ≥ U। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Only conclusion II follows",
+    "Only conclusion I follows",
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Either I or II follows"
+   ],
+   "oh": [
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "न तो I और न ही II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है"
+   ],
+   "a": 2,
+   "e": "I: G > P is true (the chain gives G > P). II: S ≥ U is true (the chain gives S = U).",
+   "eh": "I: G > P सत्य है (श्रृंखला से G > P)। II: S ≥ U सत्य है (श्रृंखला से S = U)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: J < G ≥ W = E = B. Conclusions: I. G ≥ B  II. J ≤ E. Which conclusion(s) are definitely true?",
+   "qh": "कथन: J < G ≥ W = E = B। निष्कर्ष: I. G ≥ B  II. J ≤ E। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Only conclusion I follows",
+    "Both I and II follow",
+    "Only conclusion II follows",
+    "Either I or II follows",
+    "Neither I nor II follows"
+   ],
+   "oh": [
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है"
+   ],
+   "a": 0,
+   "e": "I: G ≥ B is true (the chain gives G ≥ B). II: J ≤ E is not definite (the chain gives J ? (opposite signs) E).",
+   "eh": "I: G ≥ B सत्य है (श्रृंखला से G ≥ B)। II: J ≤ E निश्चित नहीं है (श्रृंखला से J ? (विपरीत चिह्न) E)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: L ≥ K ≥ G ≥ M = Q. Conclusions: I. M = Q  II. G < M. Which conclusion(s) are definitely true?",
+   "qh": "कथन: L ≥ K ≥ G ≥ M = Q। निष्कर्ष: I. M = Q  II. G < M। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Either I or II follows",
+    "Both I and II follow",
+    "Only conclusion I follows",
+    "Neither I nor II follows",
+    "Only conclusion II follows"
+   ],
+   "oh": [
+    "या तो I या II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है"
+   ],
+   "a": 2,
+   "e": "I: M = Q is true (the chain gives M = Q). II: G < M is not definite (the chain gives G ≥ M).",
+   "eh": "I: M = Q सत्य है (श्रृंखला से M = Q)। II: G < M निश्चित नहीं है (श्रृंखला से G ≥ M)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: X ≤ R < Q ≥ G > L. Conclusions: I. Q ≥ G  II. G > L. Which conclusion(s) are definitely true?",
+   "qh": "कथन: X ≤ R < Q ≥ G > L। निष्कर्ष: I. Q ≥ G  II. G > L। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Neither I nor II follows",
+    "Either I or II follows",
+    "Only conclusion I follows",
+    "Only conclusion II follows",
+    "Both I and II follow"
+   ],
+   "oh": [
+    "न तो I और न ही II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं"
+   ],
+   "a": 4,
+   "e": "I: Q ≥ G is true (the chain gives Q ≥ G). II: G > L is true (the chain gives G > L).",
+   "eh": "I: Q ≥ G सत्य है (श्रृंखला से Q ≥ G)। II: G > L सत्य है (श्रृंखला से G > L)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: A ≤ X = L ≤ E ≥ M. Conclusions: I. A ≤ L  II. X = L. Which conclusion(s) are definitely true?",
+   "qh": "कथन: A ≤ X = L ≤ E ≥ M। निष्कर्ष: I. A ≤ L  II. X = L। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Only conclusion I follows",
+    "Either I or II follows",
+    "Only conclusion II follows"
+   ],
+   "oh": [
+    "न तो I और न ही II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है"
+   ],
+   "a": 1,
+   "e": "I: A ≤ L is true (the chain gives A ≤ L). II: X = L is true (the chain gives X = L).",
+   "eh": "I: A ≤ L सत्य है (श्रृंखला से A ≤ L)। II: X = L सत्य है (श्रृंखला से X = L)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: G < W > Y < A < Z. Conclusions: I. G = Y  II. W > Y. Which conclusion(s) are definitely true?",
+   "qh": "कथन: G < W > Y < A < Z। निष्कर्ष: I. G = Y  II. W > Y। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Only conclusion I follows",
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Either I or II follows",
+    "Only conclusion II follows"
+   ],
+   "oh": [
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "या तो I या II अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है"
+   ],
+   "a": 4,
+   "e": "I: G = Y is not definite (the chain gives G ? (opposite signs) Y). II: W > Y is true (the chain gives W > Y).",
+   "eh": "I: G = Y निश्चित नहीं है (श्रृंखला से G ? (विपरीत चिह्न) Y)। II: W > Y सत्य है (श्रृंखला से W > Y)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: B = X < K < E > Q. Conclusions: I. B < X  II. X < E. Which conclusion(s) are definitely true?",
+   "qh": "कथन: B = X < K < E > Q। निष्कर्ष: I. B < X  II. X < E। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Neither I nor II follows",
+    "Either I or II follows",
+    "Only conclusion I follows",
+    "Only conclusion II follows",
+    "Both I and II follow"
+   ],
+   "oh": [
+    "न तो I और न ही II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं"
+   ],
+   "a": 3,
+   "e": "I: B < X is not definite (the chain gives B = X). II: X < E is true (the chain gives X < E).",
+   "eh": "I: B < X निश्चित नहीं है (श्रृंखला से B = X)। II: X < E सत्य है (श्रृंखला से X < E)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: C = Q = B > U > J. Conclusions: I. Q = B  II. Q = J. Which conclusion(s) are definitely true?",
+   "qh": "कथन: C = Q = B > U > J। निष्कर्ष: I. Q = B  II. Q = J। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Both I and II follow",
+    "Either I or II follows",
+    "Only conclusion II follows",
+    "Only conclusion I follows",
+    "Neither I nor II follows"
+   ],
+   "oh": [
+    "I और II दोनों अनुसरण करते हैं",
+    "या तो I या II अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है"
+   ],
+   "a": 3,
+   "e": "I: Q = B is true (the chain gives Q = B). II: Q = J is not definite (the chain gives Q > J).",
+   "eh": "I: Q = B सत्य है (श्रृंखला से Q = B)। II: Q = J निश्चित नहीं है (श्रृंखला से Q > J)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: D ≥ F ≤ W ≥ Q = H. Conclusions: I. D > W  II. D ≤ F. Which conclusion(s) are definitely true?",
+   "qh": "कथन: D ≥ F ≤ W ≥ Q = H। निष्कर्ष: I. D > W  II. D ≤ F। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Only conclusion I follows",
+    "Either I or II follows",
+    "Neither I nor II follows",
+    "Only conclusion II follows",
+    "Both I and II follow"
+   ],
+   "oh": [
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं"
+   ],
+   "a": 2,
+   "e": "I: D > W is not definite (the chain gives D ? (opposite signs) W). II: D ≤ F is not definite (the chain gives D ≥ F).",
+   "eh": "I: D > W निश्चित नहीं है (श्रृंखला से D ? (विपरीत चिह्न) W)। II: D ≤ F निश्चित नहीं है (श्रृंखला से D ≥ F)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: C < V ≥ A ≥ S = Q. Conclusions: I. V ≤ S  II. A > Q. Which conclusion(s) are definitely true?",
+   "qh": "कथन: C < V ≥ A ≥ S = Q। निष्कर्ष: I. V ≤ S  II. A > Q। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Only conclusion II follows",
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Either I or II follows",
+    "Only conclusion I follows"
+   ],
+   "oh": [
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "या तो I या II अनुसरण करता है",
+    "केवल निष्कर्ष I अनुसरण करता है"
+   ],
+   "a": 1,
+   "e": "I: V ≤ S is not definite (the chain gives V ≥ S). II: A > Q is not definite (the chain gives A ≥ Q).",
+   "eh": "I: V ≤ S निश्चित नहीं है (श्रृंखला से V ≥ S)। II: A > Q निश्चित नहीं है (श्रृंखला से A ≥ Q)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: W ≤ Z ≥ T = D ≤ X. Conclusions: I. T ≥ X  II. Z ≤ X. Which conclusion(s) are definitely true?",
+   "qh": "कथन: W ≤ Z ≥ T = D ≤ X। निष्कर्ष: I. T ≥ X  II. Z ≤ X। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Only conclusion I follows",
+    "Either I or II follows",
+    "Neither I nor II follows",
+    "Only conclusion II follows",
+    "Both I and II follow"
+   ],
+   "oh": [
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं"
+   ],
+   "a": 2,
+   "e": "I: T ≥ X is not definite (the chain gives T ≤ X). II: Z ≤ X is not definite (the chain gives Z ? (opposite signs) X).",
+   "eh": "I: T ≥ X निश्चित नहीं है (श्रृंखला से T ≤ X)। II: Z ≤ X निश्चित नहीं है (श्रृंखला से Z ? (विपरीत चिह्न) X)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: W ≤ C ≤ A ≥ S ≤ R. Conclusions: I. W ≥ R  II. W ≥ S. Which conclusion(s) are definitely true?",
+   "qh": "कथन: W ≤ C ≤ A ≥ S ≤ R। निष्कर्ष: I. W ≥ R  II. W ≥ S। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Only conclusion II follows",
+    "Both I and II follow",
+    "Only conclusion I follows",
+    "Neither I nor II follows",
+    "Either I or II follows"
+   ],
+   "oh": [
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है"
+   ],
+   "a": 3,
+   "e": "I: W ≥ R is not definite (the chain gives W ? (opposite signs) R). II: W ≥ S is not definite (the chain gives W ? (opposite signs) S).",
+   "eh": "I: W ≥ R निश्चित नहीं है (श्रृंखला से W ? (विपरीत चिह्न) R)। II: W ≥ S निश्चित नहीं है (श्रृंखला से W ? (विपरीत चिह्न) S)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: E = U ≤ S < J = W. Conclusions: I. E ≥ U  II. E ≤ J. Which conclusion(s) are definitely true?",
+   "qh": "कथन: E = U ≤ S < J = W। निष्कर्ष: I. E ≥ U  II. E ≤ J। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Neither I nor II follows",
+    "Only conclusion II follows",
+    "Either I or II follows",
+    "Both I and II follow",
+    "Only conclusion I follows"
+   ],
+   "oh": [
+    "न तो I और न ही II अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "केवल निष्कर्ष I अनुसरण करता है"
+   ],
+   "a": 3,
+   "e": "I: E ≥ U is true (the chain gives E = U). II: E ≤ J is true (the chain gives E < J).",
+   "eh": "I: E ≥ U सत्य है (श्रृंखला से E = U)। II: E ≤ J सत्य है (श्रृंखला से E < J)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: L ≥ J ≥ H < M = X. Conclusions: I. H = X  II. J = X. Which conclusion(s) are definitely true?",
+   "qh": "कथन: L ≥ J ≥ H < M = X। निष्कर्ष: I. H = X  II. J = X। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Either I or II follows",
+    "Both I and II follow",
+    "Only conclusion II follows",
+    "Neither I nor II follows",
+    "Only conclusion I follows"
+   ],
+   "oh": [
+    "या तो I या II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "केवल निष्कर्ष I अनुसरण करता है"
+   ],
+   "a": 3,
+   "e": "I: H = X is not definite (the chain gives H < X). II: J = X is not definite (the chain gives J ? (opposite signs) X).",
+   "eh": "I: H = X निश्चित नहीं है (श्रृंखला से H < X)। II: J = X निश्चित नहीं है (श्रृंखला से J ? (विपरीत चिह्न) X)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: X = J ≥ T ≤ W > Y. Conclusions: I. J > Y  II. W > Y. Which conclusion(s) are definitely true?",
+   "qh": "कथन: X = J ≥ T ≤ W > Y। निष्कर्ष: I. J > Y  II. W > Y। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Neither I nor II follows",
+    "Only conclusion I follows",
+    "Both I and II follow",
+    "Either I or II follows",
+    "Only conclusion II follows"
+   ],
+   "oh": [
+    "न तो I और न ही II अनुसरण करता है",
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "या तो I या II अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है"
+   ],
+   "a": 4,
+   "e": "I: J > Y is not definite (the chain gives J ? (opposite signs) Y). II: W > Y is true (the chain gives W > Y).",
+   "eh": "I: J > Y निश्चित नहीं है (श्रृंखला से J ? (विपरीत चिह्न) Y)। II: W > Y सत्य है (श्रृंखला से W > Y)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: G ≥ T ≤ B ≤ U > Q. Conclusions: I. G ≥ T  II. T = Q. Which conclusion(s) are definitely true?",
+   "qh": "कथन: G ≥ T ≤ B ≤ U > Q। निष्कर्ष: I. G ≥ T  II. T = Q। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Only conclusion II follows",
+    "Neither I nor II follows",
+    "Either I or II follows",
+    "Only conclusion I follows",
+    "Both I and II follow"
+   ],
+   "oh": [
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं"
+   ],
+   "a": 3,
+   "e": "I: G ≥ T is true (the chain gives G ≥ T). II: T = Q is not definite (the chain gives T ? (opposite signs) Q).",
+   "eh": "I: G ≥ T सत्य है (श्रृंखला से G ≥ T)। II: T = Q निश्चित नहीं है (श्रृंखला से T ? (विपरीत चिह्न) Q)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: E ≥ A < D ≤ W > C. Conclusions: I. A ≥ C  II. A ≤ D. Which conclusion(s) are definitely true?",
+   "qh": "कथन: E ≥ A < D ≤ W > C। निष्कर्ष: I. A ≥ C  II. A ≤ D। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Only conclusion II follows",
+    "Only conclusion I follows",
+    "Either I or II follows"
+   ],
+   "oh": [
+    "I और II दोनों अनुसरण करते हैं",
+    "न तो I और न ही II अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "या तो I या II अनुसरण करता है"
+   ],
+   "a": 2,
+   "e": "I: A ≥ C is not definite (the chain gives A ? (opposite signs) C). II: A ≤ D is true (the chain gives A < D).",
+   "eh": "I: A ≥ C निश्चित नहीं है (श्रृंखला से A ? (विपरीत चिह्न) C)। II: A ≤ D सत्य है (श्रृंखला से A < D)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: H > P < T = B < E. Conclusions: I. P < B  II. T = B. Which conclusion(s) are definitely true?",
+   "qh": "कथन: H > P < T = B < E। निष्कर्ष: I. P < B  II. T = B। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Both I and II follow",
+    "Either I or II follows",
+    "Only conclusion II follows",
+    "Neither I nor II follows",
+    "Only conclusion I follows"
+   ],
+   "oh": [
+    "I और II दोनों अनुसरण करते हैं",
+    "या तो I या II अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "केवल निष्कर्ष I अनुसरण करता है"
+   ],
+   "a": 0,
+   "e": "I: P < B is true (the chain gives P < B). II: T = B is true (the chain gives T = B).",
+   "eh": "I: P < B सत्य है (श्रृंखला से P < B)। II: T = B सत्य है (श्रृंखला से T = B)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-ineq",
+   "st": "ibps-rsn-ineq-core",
+   "k": "rsn.inequality",
+   "d": "MEDIUM",
+   "q": "Statement: S ≥ C ≥ A > Q ≥ V. Conclusions: I. S ≥ A  II. C > Q. Which conclusion(s) are definitely true?",
+   "qh": "कथन: S ≥ C ≥ A > Q ≥ V। निष्कर्ष: I. S ≥ A  II. C > Q। कौन-सा/से निष्कर्ष निश्चित रूप से सत्य है/हैं?",
+   "o": [
+    "Either I or II follows",
+    "Only conclusion II follows",
+    "Neither I nor II follows",
+    "Only conclusion I follows",
+    "Both I and II follow"
+   ],
+   "oh": [
+    "या तो I या II अनुसरण करता है",
+    "केवल निष्कर्ष II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "केवल निष्कर्ष I अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं"
+   ],
+   "a": 4,
+   "e": "I: S ≥ A is true (the chain gives S ≥ A). II: C > Q is true (the chain gives C > Q).",
+   "eh": "I: S ≥ A सत्य है (श्रृंखला से S ≥ A)। II: C > Q सत्य है (श्रृंखला से C > Q)।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.direction",
+   "d": "MEDIUM",
+   "q": "Pooja walks 3 km East, then 4 km North, then 6 km West. How far is Pooja from the starting point?",
+   "qh": "पूजा 3 किमी पूर्व, फिर 4 किमी उत्तर, फिर 6 किमी पश्चिम चलता है। वह आरंभिक बिंदु से कितनी दूरी पर है?",
+   "o": [
+    "6 km",
+    "5 km",
+    "3 km",
+    "8 km",
+    "4 km"
+   ],
+   "oh": [
+    "6 किमी",
+    "5 किमी",
+    "3 किमी",
+    "8 किमी",
+    "4 किमी"
+   ],
+   "a": 1,
+   "e": "Net movement: 3 km West and 4 km North. Distance = √(-3² + 4²) = 5 km; direction North-West.",
+   "eh": "कुल विस्थापन: 3 किमी पश्चिम और 4 किमी उत्तर। दूरी = 5 किमी; दिशा उत्तर-पश्चिम।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.direction",
+   "d": "MEDIUM",
+   "q": "Pooja walks 5 km South, then 5 km East, then 5 km North. In which direction is Pooja now from the starting point?",
+   "qh": "पूजा 5 किमी दक्षिण, फिर 5 किमी पूर्व, फिर 5 किमी उत्तर चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?",
+   "o": [
+    "South-East",
+    "South-West",
+    "North-West",
+    "East",
+    "North-East"
+   ],
+   "oh": [
+    "दक्षिण-पूर्व",
+    "दक्षिण-पश्चिम",
+    "उत्तर-पश्चिम",
+    "पूर्व",
+    "उत्तर-पूर्व"
+   ],
+   "a": 3,
+   "e": "Net movement: 5 km East and 0 km North. Distance = √(5² + 0²) = 5 km; direction East.",
+   "eh": "कुल विस्थापन: 5 किमी पूर्व और 0 किमी उत्तर। दूरी = 5 किमी; दिशा पूर्व।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.direction",
+   "d": "MEDIUM",
+   "q": "Sunita walks 12 km North, then 3 km East, then 12 km South. How far is Sunita from the starting point?",
+   "qh": "सुनीता 12 किमी उत्तर, फिर 3 किमी पूर्व, फिर 12 किमी दक्षिण चलता है। वह आरंभिक बिंदु से कितनी दूरी पर है?",
+   "o": [
+    "8 km",
+    "7 km",
+    "4 km",
+    "3 km",
+    "9 km"
+   ],
+   "oh": [
+    "8 किमी",
+    "7 किमी",
+    "4 किमी",
+    "3 किमी",
+    "9 किमी"
+   ],
+   "a": 3,
+   "e": "Net movement: 3 km East and 0 km North. Distance = √(3² + 0²) = 3 km; direction East.",
+   "eh": "कुल विस्थापन: 3 किमी पूर्व और 0 किमी उत्तर। दूरी = 3 किमी; दिशा पूर्व।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.direction",
+   "d": "MEDIUM",
+   "q": "Kiran walks 4 km West, then 5 km North, then 4 km East. In which direction is Kiran now from the starting point?",
+   "qh": "किरण 4 किमी पश्चिम, फिर 5 किमी उत्तर, फिर 4 किमी पूर्व चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?",
+   "o": [
+    "West",
+    "North-West",
+    "South-West",
+    "East",
+    "North"
+   ],
+   "oh": [
+    "पश्चिम",
+    "उत्तर-पश्चिम",
+    "दक्षिण-पश्चिम",
+    "पूर्व",
+    "उत्तर"
+   ],
+   "a": 4,
+   "e": "Net movement: 0 km East and 5 km North. Distance = √(0² + 5²) = 5 km; direction North.",
+   "eh": "कुल विस्थापन: 0 किमी पूर्व और 5 किमी उत्तर। दूरी = 5 किमी; दिशा उत्तर।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.direction",
+   "d": "MEDIUM",
+   "q": "Ravi walks 10 km South, then 4 km West, then 10 km North. In which direction is Ravi now from the starting point?",
+   "qh": "रवि 10 किमी दक्षिण, फिर 4 किमी पश्चिम, फिर 10 किमी उत्तर चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?",
+   "o": [
+    "East",
+    "West",
+    "South-West",
+    "North-West",
+    "South-East"
+   ],
+   "oh": [
+    "पूर्व",
+    "पश्चिम",
+    "दक्षिण-पश्चिम",
+    "उत्तर-पश्चिम",
+    "दक्षिण-पूर्व"
+   ],
+   "a": 1,
+   "e": "Net movement: 4 km West and 0 km North. Distance = √(-4² + 0²) = 4 km; direction West.",
+   "eh": "कुल विस्थापन: 4 किमी पश्चिम और 0 किमी उत्तर। दूरी = 4 किमी; दिशा पश्चिम।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.direction",
+   "d": "MEDIUM",
+   "q": "Meena walks 8 km East, then 12 km North, then 8 km West. In which direction is Meena now from the starting point?",
+   "qh": "मीना 8 किमी पूर्व, फिर 12 किमी उत्तर, फिर 8 किमी पश्चिम चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?",
+   "o": [
+    "North",
+    "West",
+    "South",
+    "North-West",
+    "South-West"
+   ],
+   "oh": [
+    "उत्तर",
+    "पश्चिम",
+    "दक्षिण",
+    "उत्तर-पश्चिम",
+    "दक्षिण-पश्चिम"
+   ],
+   "a": 0,
+   "e": "Net movement: 0 km East and 12 km North. Distance = √(0² + 12²) = 12 km; direction North.",
+   "eh": "कुल विस्थापन: 0 किमी पूर्व और 12 किमी उत्तर। दूरी = 12 किमी; दिशा उत्तर।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.direction",
+   "d": "MEDIUM",
+   "q": "Arjun walks 12 km South, then 4 km West, then 12 km North. In which direction is Arjun now from the starting point?",
+   "qh": "अर्जुन 12 किमी दक्षिण, फिर 4 किमी पश्चिम, फिर 12 किमी उत्तर चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?",
+   "o": [
+    "North",
+    "North-East",
+    "South-East",
+    "West",
+    "South"
+   ],
+   "oh": [
+    "उत्तर",
+    "उत्तर-पूर्व",
+    "दक्षिण-पूर्व",
+    "पश्चिम",
+    "दक्षिण"
+   ],
+   "a": 3,
+   "e": "Net movement: 4 km West and 0 km North. Distance = √(-4² + 0²) = 4 km; direction West.",
+   "eh": "कुल विस्थापन: 4 किमी पश्चिम और 0 किमी उत्तर। दूरी = 4 किमी; दिशा पश्चिम।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.direction",
+   "d": "MEDIUM",
+   "q": "Rahul walks 5 km East, then 12 km North, then 4 km East. How far is Rahul from the starting point?",
+   "qh": "राहुल 5 किमी पूर्व, फिर 12 किमी उत्तर, फिर 4 किमी पूर्व चलता है। वह आरंभिक बिंदु से कितनी दूरी पर है?",
+   "o": [
+    "17 km",
+    "19 km",
+    "12 km",
+    "15 km",
+    "13 km"
+   ],
+   "oh": [
+    "17 किमी",
+    "19 किमी",
+    "12 किमी",
+    "15 किमी",
+    "13 किमी"
+   ],
+   "a": 3,
+   "e": "Net movement: 9 km East and 12 km North. Distance = √(9² + 12²) = 15 km; direction North-East.",
+   "eh": "कुल विस्थापन: 9 किमी पूर्व और 12 किमी उत्तर। दूरी = 15 किमी; दिशा उत्तर-पूर्व।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.direction",
+   "d": "MEDIUM",
+   "q": "Vikas walks 6 km North, then 8 km West, then 12 km South. In which direction is Vikas now from the starting point?",
+   "qh": "विकास 6 किमी उत्तर, फिर 8 किमी पश्चिम, फिर 12 किमी दक्षिण चलता है। अब वह आरंभिक बिंदु से किस दिशा में है?",
+   "o": [
+    "West",
+    "North-West",
+    "East",
+    "South",
+    "South-West"
+   ],
+   "oh": [
+    "पश्चिम",
+    "उत्तर-पश्चिम",
+    "पूर्व",
+    "दक्षिण",
+    "दक्षिण-पश्चिम"
+   ],
+   "a": 4,
+   "e": "Net movement: 8 km West and 6 km South. Distance = √(-8² + -6²) = 10 km; direction South-West.",
+   "eh": "कुल विस्थापन: 8 किमी पश्चिम और 6 किमी दक्षिण। दूरी = 10 किमी; दिशा दक्षिण-पश्चिम।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.coding-shift",
+   "d": "EASY",
+   "q": "In a certain code, LETTER is written as JCRRCP. How is WINDOW written in that code?",
+   "qh": "किसी कूट भाषा में LETTER को JCRRCP लिखा जाता है। उसी कूट में WINDOW को कैसे लिखा जाएगा?",
+   "o": [
+    "YKPFQY",
+    "WINDOW",
+    "UMBLGU",
+    "TFKALT",
+    "UGLBMU"
+   ],
+   "oh": [
+    "YKPFQY",
+    "WINDOW",
+    "UMBLGU",
+    "TFKALT",
+    "UGLBMU"
+   ],
+   "a": 4,
+   "e": "Here each letter is moved -2 in the alphabet. So WINDOW → UGLBMU.",
+   "eh": "यहाँ प्रत्येक अक्षर वर्णमाला में -2 स्थान खिसकाया गया है। अतः WINDOW → UGLBMU।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.coding-shift",
+   "d": "EASY",
+   "q": "In a certain code, LETTER is written as KDSSDQ. How is PLANET written in that code?",
+   "qh": "किसी कूट भाषा में LETTER को KDSSDQ लिखा जाता है। उसी कूट में PLANET को कैसे लिखा जाएगा?",
+   "o": [
+    "QMBOFU",
+    "PLANET",
+    "OKZMDS",
+    "NJYLCR",
+    "SDMZKO"
+   ],
+   "oh": [
+    "QMBOFU",
+    "PLANET",
+    "OKZMDS",
+    "NJYLCR",
+    "SDMZKO"
+   ],
+   "a": 2,
+   "e": "Here each letter is moved -1 in the alphabet. So PLANET → OKZMDS.",
+   "eh": "यहाँ प्रत्येक अक्षर वर्णमाला में -1 स्थान खिसकाया गया है। अतः PLANET → OKZMDS।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.coding-shift",
+   "d": "MEDIUM",
+   "q": "In a certain code, WINDOW is written as UMBLGU. How is TICKET written in that code?",
+   "qh": "किसी कूट भाषा में WINDOW को UMBLGU लिखा जाता है। उसी कूट में TICKET को कैसे लिखा जाएगा?",
+   "o": [
+    "QFZHBQ",
+    "TICKET",
+    "RCIAGR",
+    "RGAICR",
+    "VKEMGV"
+   ],
+   "oh": [
+    "QFZHBQ",
+    "TICKET",
+    "RCIAGR",
+    "RGAICR",
+    "VKEMGV"
+   ],
+   "a": 2,
+   "e": "Here each letter is moved -2 in the alphabet and the word is then reversed. So TICKET → RCIAGR.",
+   "eh": "यहाँ प्रत्येक अक्षर वर्णमाला में -2 स्थान खिसकाया गया है और फिर शब्द को उल्टा लिखा गया है। अतः TICKET → RCIAGR।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.coding-shift",
+   "d": "MEDIUM",
+   "q": "In a certain code, LETTER is written as QDSSDK. How is PENCIL written in that code?",
+   "qh": "किसी कूट भाषा में LETTER को QDSSDK लिखा जाता है। उसी कूट में PENCIL को कैसे लिखा जाएगा?",
+   "o": [
+    "PENCIL",
+    "QFODJM",
+    "NCLAGJ",
+    "KHBMDO",
+    "ODMBHK"
+   ],
+   "oh": [
+    "PENCIL",
+    "QFODJM",
+    "NCLAGJ",
+    "KHBMDO",
+    "ODMBHK"
+   ],
+   "a": 3,
+   "e": "Here each letter is moved -1 in the alphabet and the word is then reversed. So PENCIL → KHBMDO.",
+   "eh": "यहाँ प्रत्येक अक्षर वर्णमाला में -1 स्थान खिसकाया गया है और फिर शब्द को उल्टा लिखा गया है। अतः PENCIL → KHBMDO।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.coding-shift",
+   "d": "EASY",
+   "q": "In a certain code, PENCIL is written as NCLAGJ. How is BRIDGE written in that code?",
+   "qh": "किसी कूट भाषा में PENCIL को NCLAGJ लिखा जाता है। उसी कूट में BRIDGE को कैसे लिखा जाएगा?",
+   "o": [
+    "AQHCFD",
+    "DTKFIG",
+    "BRIDGE",
+    "YOFADB",
+    "ZPGBEC"
+   ],
+   "oh": [
+    "AQHCFD",
+    "DTKFIG",
+    "BRIDGE",
+    "YOFADB",
+    "ZPGBEC"
+   ],
+   "a": 4,
+   "e": "Here each letter is moved -2 in the alphabet. So BRIDGE → ZPGBEC.",
+   "eh": "यहाँ प्रत्येक अक्षर वर्णमाला में -2 स्थान खिसकाया गया है। अतः BRIDGE → ZPGBEC।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.coding-shift",
+   "d": "EASY",
+   "q": "In a certain code, STATION is written as UVCVKQP. How is BRIDGE written in that code?",
+   "qh": "किसी कूट भाषा में STATION को UVCVKQP लिखा जाता है। उसी कूट में BRIDGE को कैसे लिखा जाएगा?",
+   "o": [
+    "DTKFIG",
+    "ZPGBEC",
+    "GIFKTD",
+    "EULGJH",
+    "FVMHKI"
+   ],
+   "oh": [
+    "DTKFIG",
+    "ZPGBEC",
+    "GIFKTD",
+    "EULGJH",
+    "FVMHKI"
+   ],
+   "a": 0,
+   "e": "Here each letter is moved +2 in the alphabet. So BRIDGE → DTKFIG.",
+   "eh": "यहाँ प्रत्येक अक्षर वर्णमाला में +2 स्थान खिसकाया गया है। अतः BRIDGE → DTKFIG।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.coding-shift",
+   "d": "MEDIUM",
+   "q": "In a certain code, ENGINE is written as GPKIPG. How is MARKET written in that code?",
+   "qh": "किसी कूट भाषा में ENGINE को GPKIPG लिखा जाता है। उसी कूट में MARKET को कैसे लिखा जाएगा?",
+   "o": [
+    "QEVOIX",
+    "KYPICR",
+    "VGMTCO",
+    "NBSLFU",
+    "OCTMGV"
+   ],
+   "oh": [
+    "QEVOIX",
+    "KYPICR",
+    "VGMTCO",
+    "NBSLFU",
+    "OCTMGV"
+   ],
+   "a": 2,
+   "e": "Here each letter is moved +2 in the alphabet and the word is then reversed. So MARKET → VGMTCO.",
+   "eh": "यहाँ प्रत्येक अक्षर वर्णमाला में +2 स्थान खिसकाया गया है और फिर शब्द को उल्टा लिखा गया है। अतः MARKET → VGMTCO।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.coding-shift",
+   "d": "EASY",
+   "q": "In a certain code, PLATFORM is written as RNCVHQTO. How is GARDEN written in that code?",
+   "qh": "किसी कूट भाषा में PLATFORM को RNCVHQTO लिखा जाता है। उसी कूट में GARDEN को कैसे लिखा जाएगा?",
+   "o": [
+    "PGFTCI",
+    "KEVHIR",
+    "JDUGHQ",
+    "EYPBCL",
+    "ICTFGP"
+   ],
+   "oh": [
+    "PGFTCI",
+    "KEVHIR",
+    "JDUGHQ",
+    "EYPBCL",
+    "ICTFGP"
+   ],
+   "a": 4,
+   "e": "Here each letter is moved +2 in the alphabet. So GARDEN → ICTFGP.",
+   "eh": "यहाँ प्रत्येक अक्षर वर्णमाला में +2 स्थान खिसकाया गया है। अतः GARDEN → ICTFGP।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.ranking",
+   "d": "EASY",
+   "q": "In a row of students, Arjun is 9th from the left and 9th from the right. How many students are in the row?",
+   "qh": "विद्यार्थियों की एक पंक्ति में अर्जुन बाएँ से 9वें और दाएँ से 9वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?",
+   "o": [
+    "14",
+    "18",
+    "20",
+    "17",
+    "19"
+   ],
+   "oh": [
+    "14",
+    "18",
+    "20",
+    "17",
+    "19"
+   ],
+   "a": 3,
+   "e": "Total = 9 + 9 − 1 = 17.",
+   "eh": "कुल = 9 + 9 − 1 = 17।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.ranking",
+   "d": "EASY",
+   "q": "In a row of students, Suresh is 21th from the left and 16th from the right. How many students are in the row?",
+   "qh": "विद्यार्थियों की एक पंक्ति में सुरेश बाएँ से 21वें और दाएँ से 16वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?",
+   "o": [
+    "34",
+    "32",
+    "36",
+    "33",
+    "40"
+   ],
+   "oh": [
+    "34",
+    "32",
+    "36",
+    "33",
+    "40"
+   ],
+   "a": 2,
+   "e": "Total = 21 + 16 − 1 = 36.",
+   "eh": "कुल = 21 + 16 − 1 = 36।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.ranking",
+   "d": "EASY",
+   "q": "In a row of students, Kiran is 23th from the left and 8th from the right. How many students are in the row?",
+   "qh": "विद्यार्थियों की एक पंक्ति में किरण बाएँ से 23वें और दाएँ से 8वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?",
+   "o": [
+    "27",
+    "30",
+    "28",
+    "31",
+    "26"
+   ],
+   "oh": [
+    "27",
+    "30",
+    "28",
+    "31",
+    "26"
+   ],
+   "a": 1,
+   "e": "Total = 23 + 8 − 1 = 30.",
+   "eh": "कुल = 23 + 8 − 1 = 30।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.ranking",
+   "d": "EASY",
+   "q": "In a row of students, Ravi is 12th from the left and 22th from the right. How many students are in the row?",
+   "qh": "विद्यार्थियों की एक पंक्ति में रवि बाएँ से 12वें और दाएँ से 22वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?",
+   "o": [
+    "33",
+    "34",
+    "35",
+    "36",
+    "32"
+   ],
+   "oh": [
+    "33",
+    "34",
+    "35",
+    "36",
+    "32"
+   ],
+   "a": 0,
+   "e": "Total = 12 + 22 − 1 = 33.",
+   "eh": "कुल = 12 + 22 − 1 = 33।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p1.reason",
+   "d": "MEDIUM",
+   "q": "Read the passage and answer the question.\n\nSmall farmers in many developing economies sell their produce soon after harvest, when prices are at their lowest. They do so not because they misjudge the market but because they need cash for school fees, debts and seed. Warehouse receipt systems try to break this cycle: a farmer stores grain in a certified warehouse and receives a receipt that a bank accepts as collateral. The farmer gets a loan today and sells later, when prices recover. The idea is simple, but it works only where warehouses are trusted, banks are willing to lend against receipts, and farmers live close enough to a warehouse for the trip to be worth it.\n\nAccording to the passage, why do small farmers sell right after harvest?",
+   "o": [
+    "They misread market trends",
+    "They expect prices to fall further",
+    "Banks require them to sell",
+    "They need cash for immediate expenses",
+    "Warehouses refuse to store grain"
+   ],
+   "a": 3,
+   "e": "The passage says they sell because they need cash for fees, debts and seed, not because they misjudge the market."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p1.collateral",
+   "d": "MEDIUM",
+   "q": "Read the passage and answer the question.\n\nSmall farmers in many developing economies sell their produce soon after harvest, when prices are at their lowest. They do so not because they misjudge the market but because they need cash for school fees, debts and seed. Warehouse receipt systems try to break this cycle: a farmer stores grain in a certified warehouse and receives a receipt that a bank accepts as collateral. The farmer gets a loan today and sells later, when prices recover. The idea is simple, but it works only where warehouses are trusted, banks are willing to lend against receipts, and farmers live close enough to a warehouse for the trip to be worth it.\n\nIn a warehouse receipt system, what does the bank accept as collateral?",
+   "o": [
+    "The farmer's livestock",
+    "The farmer's land title",
+    "Future crop insurance",
+    "The receipt for grain stored in a certified warehouse",
+    "A government guarantee"
+   ],
+   "a": 3,
+   "e": "The receipt issued by the certified warehouse is accepted as collateral."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p1.condition",
+   "d": "HARD",
+   "q": "Read the passage and answer the question.\n\nSmall farmers in many developing economies sell their produce soon after harvest, when prices are at their lowest. They do so not because they misjudge the market but because they need cash for school fees, debts and seed. Warehouse receipt systems try to break this cycle: a farmer stores grain in a certified warehouse and receives a receipt that a bank accepts as collateral. The farmer gets a loan today and sells later, when prices recover. The idea is simple, but it works only where warehouses are trusted, banks are willing to lend against receipts, and farmers live close enough to a warehouse for the trip to be worth it.\n\nWhich of the following is NOT mentioned as a condition for the system to work?",
+   "o": [
+    "Farmers must live close enough to a warehouse",
+    "Grain must be stored in a certified warehouse",
+    "Government price support for grain",
+    "Warehouses must be trusted",
+    "Banks must be willing to lend against receipts"
+   ],
+   "a": 2,
+   "e": "Trust, willing banks and distance are mentioned; government price support is not."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p1.tone",
+   "d": "MEDIUM",
+   "q": "Read the passage and answer the question.\n\nSmall farmers in many developing economies sell their produce soon after harvest, when prices are at their lowest. They do so not because they misjudge the market but because they need cash for school fees, debts and seed. Warehouse receipt systems try to break this cycle: a farmer stores grain in a certified warehouse and receives a receipt that a bank accepts as collateral. The farmer gets a loan today and sells later, when prices recover. The idea is simple, but it works only where warehouses are trusted, banks are willing to lend against receipts, and farmers live close enough to a warehouse for the trip to be worth it.\n\nThe author's attitude towards warehouse receipt systems is best described as",
+   "o": [
+    "cautiously positive",
+    "openly hostile",
+    "indifferent",
+    "sarcastic",
+    "uncritically enthusiastic"
+   ],
+   "a": 0,
+   "e": "The author calls the idea simple and useful but lists conditions it depends on: cautiously positive."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p1.vocab",
+   "d": "EASY",
+   "q": "Read the passage and answer the question.\n\nSmall farmers in many developing economies sell their produce soon after harvest, when prices are at their lowest. They do so not because they misjudge the market but because they need cash for school fees, debts and seed. Warehouse receipt systems try to break this cycle: a farmer stores grain in a certified warehouse and receives a receipt that a bank accepts as collateral. The farmer gets a loan today and sells later, when prices recover. The idea is simple, but it works only where warehouses are trusted, banks are willing to lend against receipts, and farmers live close enough to a warehouse for the trip to be worth it.\n\nWhich word is closest in meaning to 'recover' as used in the passage?",
+   "o": [
+    "collapse",
+    "stagnate",
+    "disappear",
+    "rise again",
+    "fluctuate"
+   ],
+   "a": 3,
+   "e": "Prices 'recover' means they rise again after falling."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p2.uneven",
+   "d": "MEDIUM",
+   "q": "Read the passage and answer the question.\n\nDigital payments have spread quickly in India, but the shift has not been even. Urban merchants adopted QR codes within months, while many rural shopkeepers still prefer cash because of patchy connectivity and fear of disputes they cannot resolve. Policy-makers often treat the number of transactions as the measure of success. A better measure may be whether people who once depended on moneylenders can now build a record of payments that lenders trust. Volume shows activity; a credit history shows inclusion.\n\nWhy do many rural shopkeepers still prefer cash, according to the passage?",
+   "o": [
+    "Government restrictions on QR codes",
+    "Poor connectivity and fear of unresolved disputes",
+    "Lack of smartphones among customers",
+    "Banks charge them heavy fees",
+    "High taxes on digital payments"
+   ],
+   "a": 1,
+   "e": "The passage names patchy connectivity and fear of disputes they cannot resolve."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p2.measure",
+   "d": "HARD",
+   "q": "Read the passage and answer the question.\n\nDigital payments have spread quickly in India, but the shift has not been even. Urban merchants adopted QR codes within months, while many rural shopkeepers still prefer cash because of patchy connectivity and fear of disputes they cannot resolve. Policy-makers often treat the number of transactions as the measure of success. A better measure may be whether people who once depended on moneylenders can now build a record of payments that lenders trust. Volume shows activity; a credit history shows inclusion.\n\nWhat does the author suggest as a better measure of success?",
+   "o": [
+    "The speed of urban adoption",
+    "The number of QR codes issued",
+    "The total number of transactions",
+    "The value of cash withdrawn",
+    "Whether former borrowers from moneylenders can build a trusted payment record"
+   ],
+   "a": 4,
+   "e": "The author proposes building a payment record that lenders trust as the better measure."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p2.main",
+   "d": "MEDIUM",
+   "q": "Read the passage and answer the question.\n\nDigital payments have spread quickly in India, but the shift has not been even. Urban merchants adopted QR codes within months, while many rural shopkeepers still prefer cash because of patchy connectivity and fear of disputes they cannot resolve. Policy-makers often treat the number of transactions as the measure of success. A better measure may be whether people who once depended on moneylenders can now build a record of payments that lenders trust. Volume shows activity; a credit history shows inclusion.\n\nWhich of the following best states the main idea of the passage?",
+   "o": [
+    "Urban merchants dislike cash",
+    "QR codes are unsafe",
+    "Moneylenders benefit from digital payments",
+    "Rural India has rejected digital payments",
+    "Transaction volume alone does not show financial inclusion"
+   ],
+   "a": 4,
+   "e": "The last line sums it up: volume shows activity, a credit history shows inclusion."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p2.antonym",
+   "d": "EASY",
+   "q": "Read the passage and answer the question.\n\nDigital payments have spread quickly in India, but the shift has not been even. Urban merchants adopted QR codes within months, while many rural shopkeepers still prefer cash because of patchy connectivity and fear of disputes they cannot resolve. Policy-makers often treat the number of transactions as the measure of success. A better measure may be whether people who once depended on moneylenders can now build a record of payments that lenders trust. Volume shows activity; a credit history shows inclusion.\n\nWhich word is most nearly OPPOSITE in meaning to 'patchy' as used in the passage?",
+   "o": [
+    "consistent",
+    "weak",
+    "scattered",
+    "broken",
+    "irregular"
+   ],
+   "a": 0,
+   "e": "'Patchy' means uneven; its opposite is consistent."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.err.sv",
+   "d": "MEDIUM",
+   "q": "Find the part of the sentence that contains an error.\n\nEach of the candidates / have submitted / the required documents / before the deadline.",
+   "o": [
+    "(A) Each of the candidates",
+    "(B) have submitted",
+    "(C) the required documents",
+    "(D) before the deadline",
+    "(E) No error"
+   ],
+   "a": 1,
+   "e": "'Each' takes a singular verb: 'has submitted'."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.err.since",
+   "d": "MEDIUM",
+   "q": "Find the part of the sentence that contains an error.\n\nShe has been working / in this branch / since five years / and knows every customer.",
+   "o": [
+    "(A) She has been working",
+    "(B) in this branch",
+    "(C) since five years",
+    "(D) and knows every customer",
+    "(E) No error"
+   ],
+   "a": 2,
+   "e": "Use 'for' with a period of time: 'for five years'."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.err.compar",
+   "d": "MEDIUM",
+   "q": "Find the part of the sentence that contains an error.\n\nOf the two proposals, / the second one is / the best / according to the committee.",
+   "o": [
+    "(A) Of the two proposals,",
+    "(B) the second one is",
+    "(C) the best",
+    "(D) according to the committee",
+    "(E) No error"
+   ],
+   "a": 2,
+   "e": "When comparing two, use the comparative 'better'."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.err.article",
+   "d": "EASY",
+   "q": "Find the part of the sentence that contains an error.\n\nHe is / an honest man / and a European / by birth.",
+   "o": [
+    "(A) He is",
+    "(B) an honest man",
+    "(C) and a European",
+    "(D) by birth",
+    "(E) No error"
+   ],
+   "a": 4,
+   "e": "'An honest' (silent h) and 'a European' (yoo sound) are both correct."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.err.noun",
+   "d": "MEDIUM",
+   "q": "Find the part of the sentence that contains an error.\n\nThe bank has asked / all its staffs / to complete the training / by Friday.",
+   "o": [
+    "(A) The bank has asked",
+    "(B) all its staffs",
+    "(C) to complete the training",
+    "(D) by Friday",
+    "(E) No error"
+   ],
+   "a": 1,
+   "e": "'Staff' is a collective noun with no plural 's' here: 'all its staff'."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.err.conditional",
+   "d": "HARD",
+   "q": "Find the part of the sentence that contains an error.\n\nIf I would have known / about the meeting, / I would have / attended it.",
+   "o": [
+    "(A) If I would have known",
+    "(B) about the meeting,",
+    "(C) I would have",
+    "(D) attended it",
+    "(E) No error"
+   ],
+   "a": 0,
+   "e": "In a third conditional the if-clause takes the past perfect: 'If I had known'."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.err.pronoun",
+   "d": "MEDIUM",
+   "q": "Find the part of the sentence that contains an error.\n\nNeither the manager / nor his assistants / was present / at the review.",
+   "o": [
+    "(A) Neither the manager",
+    "(B) nor his assistants",
+    "(C) was present",
+    "(D) at the review",
+    "(E) No error"
+   ],
+   "a": 2,
+   "e": "With neither/nor the verb agrees with the nearer subject 'assistants': 'were present'."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.fill.prep",
+   "d": "EASY",
+   "q": "Fill in the blank: The new policy will come ____ effect from 1 April.",
+   "o": [
+    "on",
+    "at",
+    "to",
+    "in",
+    "into"
+   ],
+   "a": 4,
+   "e": "The phrase is 'come into effect'."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.fill.double",
+   "d": "MEDIUM",
+   "q": "Choose the pair that fills both blanks: The committee ____ the report carefully before it ____ its decision.",
+   "o": [
+    "examined, announced",
+    "examine, announces",
+    "examining, announced",
+    "examines, announcing",
+    "had examine, announce"
+   ],
+   "a": 0,
+   "e": "Both actions are in the past: 'examined ... announced'."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.improve.tense",
+   "d": "MEDIUM",
+   "q": "Choose the best replacement for the bold part: By the time the auditors arrived, the clerk **has finished** the ledger.",
+   "o": [
+    "No improvement needed",
+    "had finished",
+    "finishes",
+    "was finish",
+    "has been finishing"
+   ],
+   "a": 1,
+   "e": "An earlier past action before another past action takes the past perfect 'had finished'."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.improve.parallel",
+   "d": "HARD",
+   "q": "Choose the best replacement for the bold part: The scheme aims at reducing costs, improving service and **to increase** coverage.",
+   "o": [
+    "increased",
+    "to increasing",
+    "increase",
+    "No improvement needed",
+    "increasing"
+   ],
+   "a": 4,
+   "e": "Keep the list parallel: reducing, improving and increasing."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.fill.conj",
+   "d": "MEDIUM",
+   "q": "Fill in the blank: ____ the rain was heavy, the branch opened on time.",
+   "o": [
+    "Unless",
+    "Since",
+    "Although",
+    "Therefore",
+    "Because"
+   ],
+   "a": 2,
+   "e": "A contrast is needed: 'Although'."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.rearrange",
+   "d": "HARD",
+   "q": "Rearrange the parts to form a meaningful sentence:\nP: to repay their loans on time\nQ: helped many small traders\nR: the extended credit period\nS: during the slow season",
+   "o": [
+    "RQPS",
+    "QRPS",
+    "RPQS",
+    "SPQR",
+    "PQRS"
+   ],
+   "a": 0,
+   "e": "'The extended credit period helped many small traders to repay their loans on time during the slow season' = R Q P S."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.rearrange-2",
+   "d": "HARD",
+   "q": "Rearrange the parts to form a meaningful sentence:\nP: the customers were informed\nQ: through text messages\nR: about the change in branch timings\nS: a week in advance",
+   "o": [
+    "PRQS",
+    "QPRS",
+    "RSPQ",
+    "SPRQ",
+    "PQSR"
+   ],
+   "a": 0,
+   "e": "'The customers were informed about the change in branch timings through text messages a week in advance' = P R Q S."
+  },
+  {
+   "t": "ibps-eng-grammar",
+   "st": "ibps-eng-grammar-core",
+   "k": "gr.fill.modal",
+   "d": "EASY",
+   "q": "Fill in the blank: Applicants ____ carry a valid photo identity card to the exam centre.",
+   "o": [
+    "might",
+    "need",
+    "would",
+    "must",
+    "could"
+   ],
+   "a": 3,
+   "e": "An obligation is expressed by 'must'."
+  },
+  {
+   "t": "ibps-eng-vocab",
+   "st": "ibps-eng-vocab-core",
+   "k": "vo.syn.prudent",
+   "d": "MEDIUM",
+   "q": "Choose the word most similar in meaning to PRUDENT.",
+   "o": [
+    "lazy",
+    "reckless",
+    "sensible",
+    "noisy",
+    "generous"
+   ],
+   "a": 2,
+   "e": "Prudent means careful and sensible."
+  },
+  {
+   "t": "ibps-eng-vocab",
+   "st": "ibps-eng-vocab-core",
+   "k": "vo.ant.scarce",
+   "d": "EASY",
+   "q": "Choose the word most opposite in meaning to SCARCE.",
+   "o": [
+    "sparse",
+    "limited",
+    "rare",
+    "plentiful",
+    "meagre"
+   ],
+   "a": 3,
+   "e": "Scarce means in short supply; plentiful is the opposite."
+  },
+  {
+   "t": "ibps-eng-vocab",
+   "st": "ibps-eng-vocab-core",
+   "k": "vo.syn.mitigate",
+   "d": "MEDIUM",
+   "q": "Choose the word most similar in meaning to MITIGATE.",
+   "o": [
+    "ignore",
+    "measure",
+    "postpone",
+    "reduce",
+    "worsen"
+   ],
+   "a": 3,
+   "e": "To mitigate is to make less severe."
+  },
+  {
+   "t": "ibps-eng-vocab",
+   "st": "ibps-eng-vocab-core",
+   "k": "vo.ant.transparent",
+   "d": "MEDIUM",
+   "q": "Choose the word most opposite in meaning to TRANSPARENT.",
+   "o": [
+    "clear",
+    "visible",
+    "obvious",
+    "honest",
+    "opaque"
+   ],
+   "a": 4,
+   "e": "Transparent (open, see-through) is opposite to opaque."
+  },
+  {
+   "t": "ibps-eng-vocab",
+   "st": "ibps-eng-vocab-core",
+   "k": "vo.idiom.bush",
+   "d": "MEDIUM",
+   "q": "Choose the meaning of the idiom 'to beat around the bush'.",
+   "o": [
+    "to win easily",
+    "to clean up a mess",
+    "to search everywhere",
+    "to work very hard",
+    "to avoid the main point"
+   ],
+   "a": 4,
+   "e": "It means to avoid talking about the main subject directly."
+  },
+  {
+   "t": "ibps-eng-vocab",
+   "st": "ibps-eng-vocab-core",
+   "k": "vo.idiom.cold-feet",
+   "d": "MEDIUM",
+   "q": "Choose the meaning of the idiom 'to get cold feet'.",
+   "o": [
+    "to lose money",
+    "to become nervous and back out",
+    "to feel lonely",
+    "to travel in winter",
+    "to fall ill"
+   ],
+   "a": 1,
+   "e": "It means to lose courage just before doing something planned."
+  },
+  {
+   "t": "ibps-eng-vocab",
+   "st": "ibps-eng-vocab-core",
+   "k": "vo.oneword.bankrupt",
+   "d": "EASY",
+   "q": "Choose the one word for: a person who is unable to pay his debts.",
+   "o": [
+    "solvent",
+    "debtor",
+    "creditor",
+    "guarantor",
+    "insolvent"
+   ],
+   "a": 4,
+   "e": "Insolvent means unable to pay debts; a creditor is owed money."
+  },
+  {
+   "t": "ibps-eng-vocab",
+   "st": "ibps-eng-vocab-core",
+   "k": "vo.spell",
+   "d": "MEDIUM",
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "accommodate",
+    "accomodate",
+    "acomodate",
+    "acommodate",
+    "accommodete"
+   ],
+   "a": 0,
+   "e": "The correct spelling has double c and double m: accommodate."
+  },
+  {
+   "t": "ibps-eng-vocab",
+   "st": "ibps-eng-vocab-core",
+   "k": "vo.cloze.robust",
+   "d": "MEDIUM",
+   "q": "Choose the word that best fits: The economy showed ____ growth despite global uncertainty.",
+   "o": [
+    "absent",
+    "reluctant",
+    "robust",
+    "fragile",
+    "obsolete"
+   ],
+   "a": 2,
+   "e": "'Despite uncertainty' implies strong growth: robust."
+  },
+  {
+   "t": "ibps-eng-vocab",
+   "st": "ibps-eng-vocab-core",
+   "k": "vo.phrasal",
+   "d": "MEDIUM",
+   "q": "Choose the correct phrasal verb: The bank decided to ____ the old branch and open a new one nearby.",
+   "o": [
+    "look after",
+    "put off",
+    "shut down",
+    "shut up",
+    "turn up"
+   ],
+   "a": 2,
+   "e": "'Shut down' means close permanently."
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+  "examCode": "MPPSC",
+  "examName": "MPPSC State Service Preliminary Examination, General Studies",
+  "examNameHi": "एमपीपीएससी राज्य सेवा प्रारंभिक परीक्षा, सामान्य अध्ययन",
+  "version": "2027.1",
+  "cycle": "SSE 2027",
+  "conductingBody": "Madhya Pradesh Public Service Commission (MPPSC), Indore",
+  "verification": "SECONDARY_CONSISTENT",
+  "verificationNote": "The official SSE 2026 GS booklet (mppsc.mp.gov.in) prints 100 questions, 300 marks, 2 hours, +3 for a correct answer and -1 for a wrong one. This is a change from earlier years (200 marks, no negative marking). Section sizes are averages, not official.",
+  "pattern": {
+    "mode": "Offline OMR, objective MCQ",
+    "totalQuestions": 100,
+    "totalMarks": 300,
+    "durationMinutes": 120,
+    "optionsPerQuestion": 4,
+    "marking": {
+      "correct": 3,
+      "incorrect": -1,
+      "unanswered": 0
+    },
+    "negativeMarking": true,
+    "level": "Graduate level; mostly direct single-fact questions with some match-the-list, and a strong MP-specific share.",
+    "languages": [
+      "HI",
+      "EN"
+    ],
+    "languageNote": "Booklet in Hindi and English; Hindi version prevails in disputes."
+  },
+  "sections": [
+    {
+      "subjectId": "mpp-history",
+      "name": "History",
+      "nameHi": "इतिहास",
+      "questions": 16,
+      "marks": 48
+    },
+    {
+      "subjectId": "mpp-geography",
+      "name": "Geography",
+      "nameHi": "भूगोल",
+      "questions": 15,
+      "marks": 45
+    },
+    {
+      "subjectId": "mpp-polity",
+      "name": "Polity",
+      "nameHi": "राजव्यवस्था",
+      "questions": 13,
+      "marks": 39
+    },
+    {
+      "subjectId": "mpp-economy",
+      "name": "Economy",
+      "nameHi": "अर्थव्यवस्था",
+      "questions": 12,
+      "marks": 36
+    },
+    {
+      "subjectId": "mpp-science",
+      "name": "Science, Technology and Environment",
+      "nameHi": "विज्ञान, प्रौद्योगिकी एवं पर्यावरण",
+      "questions": 18,
+      "marks": 54
+    },
+    {
+      "subjectId": "mpp-culture",
+      "name": "MP Culture and Tribes",
+      "nameHi": "मप्र संस्कृति एवं जनजातियाँ",
+      "questions": 14,
+      "marks": 42
+    },
+    {
+      "subjectId": "mpp-current",
+      "name": "Current Affairs and Sports",
+      "nameHi": "समसामयिकी एवं खेल",
+      "questions": 12,
+      "marks": 36
+    }
+  ],
+  "topicWeightsNote": "From the official SSE 2025 and 2026 booklets and the 2019 booklet, plus the unit-wise syllabus. MP-specific questions are about 35 to 40 percent of the paper.",
+  "syllabus": [
+    {
+      "id": "mpp-history",
+      "name": "History of India and Madhya Pradesh",
+      "nameHi": "भारत एवं मध्यप्रदेश का इतिहास",
+      "topics": [
+        {
+          "id": "mpp-hist-india",
+          "name": "History of India",
+          "nameHi": "भारत का इतिहास",
+          "weight": 3,
+          "conceptNote": "Ancient to modern India and the freedom movement.",
+          "subtopics": [
+            {
+              "id": "mpp-hist-india-core",
+              "name": "Indian history",
+              "nameHi": "भारतीय इतिहास"
+            }
+          ]
+        },
+        {
+          "id": "mpp-hist-mp",
+          "name": "History of Madhya Pradesh",
+          "nameHi": "मध्यप्रदेश का इतिहास",
+          "weight": 2,
+          "conceptNote": "Dynasties of MP (Paramaras, Chandelas, Holkars, Scindias, Gonds), 1857 in MP, freedom fighters, formation of MP in 1956.",
+          "subtopics": [
+            {
+              "id": "mpp-hist-mp-core",
+              "name": "MP dynasties and movements",
+              "nameHi": "मप्र के राजवंश और आंदोलन"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mpp-geography",
+      "name": "Geography of India and Madhya Pradesh",
+      "nameHi": "भारत एवं मध्यप्रदेश का भूगोल",
+      "topics": [
+        {
+          "id": "mpp-geo-india",
+          "name": "Geography of India and the World",
+          "nameHi": "भारत एवं विश्व का भूगोल",
+          "weight": 3,
+          "conceptNote": "Physical, climate, resources.",
+          "subtopics": [
+            {
+              "id": "mpp-geo-india-core",
+              "name": "India and world",
+              "nameHi": "भारत और विश्व"
+            }
+          ]
+        },
+        {
+          "id": "mpp-geo-mp",
+          "name": "Geography of Madhya Pradesh",
+          "nameHi": "मध्यप्रदेश का भूगोल",
+          "weight": 2,
+          "conceptNote": "Rivers, plateaus, forests, minerals, national parks, districts and divisions of MP.",
+          "subtopics": [
+            {
+              "id": "mpp-geo-mp-core",
+              "name": "MP physical and resources",
+              "nameHi": "मप्र भौतिक और संसाधन"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mpp-polity",
+      "name": "Constitution, Government and Polity",
+      "nameHi": "संविधान, शासन एवं राजव्यवस्था",
+      "topics": [
+        {
+          "id": "mpp-pol-india",
+          "name": "Indian Constitution and Polity",
+          "nameHi": "भारतीय संविधान एवं राजव्यवस्था",
+          "weight": 3,
+          "conceptNote": "Rights, organs, amendments, bodies.",
+          "subtopics": [
+            {
+              "id": "mpp-pol-india-core",
+              "name": "Constitution",
+              "nameHi": "संविधान"
+            }
+          ]
+        },
+        {
+          "id": "mpp-pol-mp",
+          "name": "Government of Madhya Pradesh",
+          "nameHi": "मध्यप्रदेश का शासन",
+          "weight": 1,
+          "conceptNote": "Governor, Vidhan Sabha, Panchayati Raj in MP, state commissions.",
+          "subtopics": [
+            {
+              "id": "mpp-pol-mp-core",
+              "name": "State government",
+              "nameHi": "राज्य शासन"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mpp-economy",
+      "name": "Economy of India and Madhya Pradesh",
+      "nameHi": "भारत एवं मध्यप्रदेश की अर्थव्यवस्था",
+      "topics": [
+        {
+          "id": "mpp-eco-india",
+          "name": "Indian Economy",
+          "nameHi": "भारतीय अर्थव्यवस्था",
+          "weight": 3,
+          "conceptNote": "Banking, budget, planning, schemes.",
+          "subtopics": [
+            {
+              "id": "mpp-eco-india-core",
+              "name": "Indian economy",
+              "nameHi": "भारतीय अर्थव्यवस्था"
+            }
+          ]
+        },
+        {
+          "id": "mpp-eco-mp",
+          "name": "Economy of Madhya Pradesh",
+          "nameHi": "मध्यप्रदेश की अर्थव्यवस्था",
+          "weight": 1,
+          "conceptNote": "Agriculture, industry, schemes of MP.",
+          "subtopics": [
+            {
+              "id": "mpp-eco-mp-core",
+              "name": "MP economy",
+              "nameHi": "मप्र अर्थव्यवस्था"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mpp-science",
+      "name": "Science, Technology and Environment",
+      "nameHi": "विज्ञान, प्रौद्योगिकी एवं पर्यावरण",
+      "topics": [
+        {
+          "id": "mpp-sci-general",
+          "name": "General Science",
+          "nameHi": "सामान्य विज्ञान",
+          "weight": 3,
+          "conceptNote": "Physics, chemistry, biology, health.",
+          "subtopics": [
+            {
+              "id": "mpp-sci-general-core",
+              "name": "General science",
+              "nameHi": "सामान्य विज्ञान"
+            }
+          ]
+        },
+        {
+          "id": "mpp-sci-env",
+          "name": "Environment and Ecology",
+          "nameHi": "पर्यावरण एवं पारिस्थितिकी",
+          "weight": 2,
+          "conceptNote": "Ecology, pollution, conservation.",
+          "subtopics": [
+            {
+              "id": "mpp-sci-env-core",
+              "name": "Environment",
+              "nameHi": "पर्यावरण"
+            }
+          ]
+        },
+        {
+          "id": "mpp-sci-ict",
+          "name": "Information and Communication Technology",
+          "nameHi": "सूचना एवं संचार प्रौद्योगिकी",
+          "weight": 1,
+          "conceptNote": "Computers, internet, e-governance.",
+          "subtopics": [
+            {
+              "id": "mpp-sci-ict-core",
+              "name": "ICT",
+              "nameHi": "आईसीटी"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mpp-culture",
+      "name": "Culture, Tribes and Heritage of Madhya Pradesh",
+      "nameHi": "मध्यप्रदेश की संस्कृति, जनजातियाँ एवं धरोहर",
+      "topics": [
+        {
+          "id": "mpp-cul-tribes",
+          "name": "Tribes of Madhya Pradesh",
+          "nameHi": "मध्यप्रदेश की जनजातियाँ",
+          "weight": 2,
+          "conceptNote": "Bhil, Gond, Baiga, Sahariya, Korku; dances, festivals, PESA.",
+          "subtopics": [
+            {
+              "id": "mpp-cul-tribes-core",
+              "name": "Tribal life",
+              "nameHi": "जनजातीय जीवन"
+            }
+          ]
+        },
+        {
+          "id": "mpp-cul-heritage",
+          "name": "Art, Literature and Heritage of MP",
+          "nameHi": "मप्र की कला, साहित्य एवं धरोहर",
+          "weight": 2,
+          "conceptNote": "Khajuraho, Sanchi, Bhimbetka, festivals, awards, writers, musicians.",
+          "subtopics": [
+            {
+              "id": "mpp-cul-heritage-core",
+              "name": "Heritage and awards",
+              "nameHi": "धरोहर और सम्मान"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mpp-current",
+      "name": "Current Affairs and Sports",
+      "nameHi": "समसामयिक घटनाएँ एवं खेल",
+      "topics": [
+        {
+          "id": "mpp-cur-general",
+          "name": "National and International Events",
+          "nameHi": "राष्ट्रीय एवं अंतरराष्ट्रीय घटनाएँ",
+          "weight": 2,
+          "conceptNote": "Organisations, schemes, awards.",
+          "subtopics": [
+            {
+              "id": "mpp-cur-general-core",
+              "name": "Events",
+              "nameHi": "घटनाएँ"
+            }
+          ]
+        },
+        {
+          "id": "mpp-cur-sports",
+          "name": "Sports",
+          "nameHi": "खेलकूद",
+          "weight": 1,
+          "conceptNote": "Trophies, venues, MP sports academies.",
+          "subtopics": [
+            {
+              "id": "mpp-cur-sports-core",
+              "name": "Sports",
+              "nameHi": "खेल"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mppsc-qp",
+      "title": "MPPSC previous year question papers (SSE 2019, 2025, 2026 Prelims GS)",
+      "url": "https://mppsc.mp.gov.in/Oldquestionpaper",
+      "organization": "MPPSC",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25",
+      "cycle": "2019-2026",
+      "verification": "OFFICIAL",
+      "notes": ""
+    },
+    {
+      "id": "mppsc-syllabus",
+      "title": "MPPSC syllabus and scheme",
+      "url": "https://mppsc.mp.gov.in/Syllabus",
+      "organization": "MPPSC",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25",
+      "cycle": "2027",
+      "verification": "OFFICIAL_SUMMARY",
+      "notes": ""
+    }
+  ],
+  "conflicts": []
+}

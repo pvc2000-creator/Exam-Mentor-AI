@@ -1,3 +1,4 @@
+import { activeExamCode } from "@/lib/exams";
 import Link from "next/link";
 import clsx from "clsx";
 import { AlertTriangle, ArrowRight, Award, CalendarCheck, ClipboardList, Clock, Compass, Gauge, Lightbulb, RotateCcw, SearchCheck, Target, TrendingUp, Trophy, type LucideIcon } from "lucide-react";
@@ -17,7 +18,7 @@ export const metadata = { title: "My overall progress · ExamMentor AI" };
 /** One page with the student's whole picture: averages from every test, and a button for everything else. */
 export default async function ProgressPage() {
   const user = await requirePageUser();
-  const [d, lang, board] = await Promise.all([getDashboard(user.id), getLang(), badgeBoard(user.id)]);
+  const [d, lang, board] = await Promise.all([getDashboard(user.id, activeExamCode(user.targetExam)), getLang(), badgeBoard(user.id)]);
   const t = (en: string, hi: string) => tr(lang, en, hi);
   const n = d.attempts.length;
   const avgPct = n ? Math.round((d.attempts.reduce((s, a) => s + a.pct, 0) / n) * 100) : 0;

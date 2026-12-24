@@ -1,3 +1,4 @@
+import { activeExamCode } from "@/lib/exams";
 import { requirePageUser } from "@/lib/server/auth";
 import { prisma } from "@/lib/server/db";
 import { expireOverdue } from "@/lib/server/mocks";
@@ -18,7 +19,7 @@ export default async function MocksPage({ searchParams }: { searchParams: Promis
   const lang = await getLang();
   const t = (en: string, hi: string) => tr(lang, en, hi);
   const [catalog, startingDone] = await Promise.all([
-    topicCatalog(),
+    topicCatalog(activeExamCode(user.targetExam)),
     prisma.attempt.count({ where: { userId: user.id, status: { not: "IN_PROGRESS" }, mockTest: { type: "DIAGNOSTIC" } } }),
   ]);
   // The starting test is offered until the student has taken it once; then only the three kinds remain.

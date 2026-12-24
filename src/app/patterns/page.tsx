@@ -1,3 +1,4 @@
+import { activeExamCode } from "@/lib/exams";
 import Link from "next/link";
 import { requirePageUser } from "@/lib/server/auth";
 import { topicCatalog } from "@/lib/server/queries";
@@ -13,7 +14,7 @@ export const metadata = { title: "My mistake patterns · ExamMentor AI" };
 export default async function PatternsPage() {
   const [user, lang] = await Promise.all([requirePageUser(), getLang()]);
   const t = (en: string, hi: string) => tr(lang, en, hi);
-  const [{ patterns, tests }, cat] = await Promise.all([topPatterns(user.id), topicCatalog()]);
+  const [{ patterns, tests }, cat] = await Promise.all([topPatterns(user.id), topicCatalog(activeExamCode(user.targetExam))]);
   return (
     <div className="mx-auto max-w-3xl space-y-5">
       <PageHeader

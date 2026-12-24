@@ -1,0 +1,227 @@
+{
+  "examCode": "BANKING",
+  "examName": "IBPS PO Preliminary Examination",
+  "examNameHi": "आईबीपीएस पीओ प्रारंभिक परीक्षा",
+  "version": "2026.1",
+  "cycle": "IBPS PO 2026",
+  "conductingBody": "Institute of Banking Personnel Selection (IBPS)",
+  "verification": "SECONDARY_CONSISTENT",
+  "verificationNote": "IBPS does not publish past papers. Pattern from the IBPS PO 2025 notice as summarised in exam reviews: 100 questions, 60 minutes (20 per section, sectional timing), -0.25, five options. The app does not enforce sectional time yet. SBI PO and clerk exams are not covered yet.",
+  "pattern": {
+    "mode": "Computer-based test, objective MCQ",
+    "totalQuestions": 100,
+    "totalMarks": 100,
+    "durationMinutes": 60,
+    "optionsPerQuestion": 5,
+    "marking": {
+      "correct": 1,
+      "incorrect": -0.25,
+      "unanswered": 0
+    },
+    "negativeMarking": true,
+    "level": "Moderate; speed test with lengthy arithmetic and DI, 3-4 puzzle sets.",
+    "languages": [
+      "HI",
+      "EN"
+    ],
+    "languageNote": "English Language section is in English only; the other sections are bilingual."
+  },
+  "sections": [
+    {
+      "subjectId": "ibps-english",
+      "name": "English Language",
+      "nameHi": "अंग्रेज़ी भाषा",
+      "questions": 30,
+      "marks": 30
+    },
+    {
+      "subjectId": "ibps-quant",
+      "name": "Quantitative Aptitude",
+      "nameHi": "संख्यात्मक अभियोग्यता",
+      "questions": 35,
+      "marks": 35
+    },
+    {
+      "subjectId": "ibps-reasoning",
+      "name": "Reasoning Ability",
+      "nameHi": "तर्कशक्ति",
+      "questions": 35,
+      "marks": 35
+    }
+  ],
+  "topicWeightsNote": "From the 2025 shift reviews: Reasoning (puzzles 18, inequality 3, syllogism 3, blood relation 3, misc 8); English (RC 8, error 3-4, fillers 4-5, para jumble 5, word swap 4, word usage 3); Quant (DI 15, quadratic 5, approximation 5, arithmetic 10).",
+  "syllabus": [
+    {
+      "id": "ibps-english",
+      "name": "English Language",
+      "nameHi": "अंग्रेज़ी भाषा",
+      "topics": [
+        {
+          "id": "ibps-eng-rc",
+          "name": "Reading Comprehension",
+          "nameHi": "पठन बोध",
+          "weight": 8,
+          "conceptNote": "Short passages with inference and vocabulary questions.",
+          "subtopics": [
+            {
+              "id": "ibps-eng-rc-core",
+              "name": "Reading",
+              "nameHi": "पठन"
+            }
+          ]
+        },
+        {
+          "id": "ibps-eng-grammar",
+          "name": "Error Detection and Sentence Improvement",
+          "nameHi": "त्रुटि पहचान एवं वाक्य सुधार",
+          "weight": 8,
+          "conceptNote": "Subject-verb agreement, tenses, prepositions.",
+          "subtopics": [
+            {
+              "id": "ibps-eng-grammar-core",
+              "name": "Grammar",
+              "nameHi": "व्याकरण"
+            }
+          ]
+        },
+        {
+          "id": "ibps-eng-vocab",
+          "name": "Fillers, Word Usage and Para Jumbles",
+          "nameHi": "रिक्त स्थान, शब्द प्रयोग एवं वाक्य क्रम",
+          "weight": 14,
+          "conceptNote": "Vocabulary in context.",
+          "subtopics": [
+            {
+              "id": "ibps-eng-vocab-core",
+              "name": "Vocabulary",
+              "nameHi": "शब्दावली"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ibps-quant",
+      "name": "Quantitative Aptitude",
+      "nameHi": "संख्यात्मक अभियोग्यता",
+      "topics": [
+        {
+          "id": "ibps-qa-di",
+          "name": "Data Interpretation",
+          "nameHi": "आंकड़ा निर्वचन",
+          "weight": 15,
+          "conceptNote": "Tables and caselets; percentage and ratio on given data.",
+          "subtopics": [
+            {
+              "id": "ibps-qa-di-core",
+              "name": "DI",
+              "nameHi": "डीआई"
+            }
+          ]
+        },
+        {
+          "id": "ibps-qa-arith",
+          "name": "Arithmetic Word Problems",
+          "nameHi": "अंकगणितीय शब्द समस्याएँ",
+          "weight": 10,
+          "conceptNote": "Partnership, ages, profit, interest, mixtures, work.",
+          "subtopics": [
+            {
+              "id": "ibps-qa-arith-core",
+              "name": "Arithmetic",
+              "nameHi": "अंकगणित"
+            }
+          ]
+        },
+        {
+          "id": "ibps-qa-calc",
+          "name": "Quadratic Equations, Approximation and Number Series",
+          "nameHi": "द्विघात समीकरण, सन्निकटन एवं संख्या श्रृंखला",
+          "weight": 10,
+          "conceptNote": "Fast calculation.",
+          "subtopics": [
+            {
+              "id": "ibps-qa-calc-core",
+              "name": "Calculation",
+              "nameHi": "गणना"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ibps-reasoning",
+      "name": "Reasoning Ability",
+      "nameHi": "तर्कशक्ति",
+      "topics": [
+        {
+          "id": "ibps-rsn-puzzle",
+          "name": "Puzzles and Seating Arrangement",
+          "nameHi": "पहेली एवं बैठक व्यवस्था",
+          "weight": 18,
+          "conceptNote": "Linear, circular, box and date-based puzzles.",
+          "subtopics": [
+            {
+              "id": "ibps-rsn-puzzle-core",
+              "name": "Puzzles",
+              "nameHi": "पहेलियाँ"
+            }
+          ]
+        },
+        {
+          "id": "ibps-rsn-ineq",
+          "name": "Inequality and Syllogism",
+          "nameHi": "असमिका एवं न्याय निगमन",
+          "weight": 7,
+          "conceptNote": "Coded and direct inequalities; only-a-few syllogisms.",
+          "subtopics": [
+            {
+              "id": "ibps-rsn-ineq-core",
+              "name": "Inequality and syllogism",
+              "nameHi": "असमिका और न्याय निगमन"
+            }
+          ]
+        },
+        {
+          "id": "ibps-rsn-misc",
+          "name": "Blood Relation, Direction, Coding and Miscellaneous",
+          "nameHi": "रक्त संबंध, दिशा, कोडिंग एवं विविध",
+          "weight": 10,
+          "conceptNote": "Short logic.",
+          "subtopics": [
+            {
+              "id": "ibps-rsn-misc-core",
+              "name": "Misc",
+              "nameHi": "विविध"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ibps-po-review-cp",
+      "title": "IBPS PO Prelims exam analysis 2025",
+      "url": "https://www.careerpower.in/blog/ibps-po-prelims-exam-analysis-2025",
+      "organization": "Career Power (secondary)",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25",
+      "cycle": "2025",
+      "verification": "SECONDARY",
+      "notes": ""
+    },
+    {
+      "id": "ibps-po-review-pw",
+      "title": "IBPS PO exam analysis 2025",
+      "url": "https://www.pw.live/banking/exams/ibps-po-exam-analysis-2025",
+      "organization": "Physics Wallah (secondary)",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25",
+      "cycle": "2025",
+      "verification": "SECONDARY",
+      "notes": ""
+    }
+  ],
+  "conflicts": []
+}

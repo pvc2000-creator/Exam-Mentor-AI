@@ -6,7 +6,7 @@ import { z } from "zod";
 import type { MockType, Prisma } from "@prisma/client";
 import { prisma } from "./db";
 import { HttpError } from "./http";
-import { getActiveConfig } from "./syllabus";
+import { examCodeForUser, getActiveConfig } from "./syllabus";
 import { recomputeProfile, loadEvents, taggedMistakes } from "./profile";
 import { pausedAt } from "./pause";
 import { allocateMock, type MockTypeT, type TopicProfile } from "../engine/allocation";
@@ -108,7 +108,7 @@ export const CONCEPT_RETEST_SHARE = 0.15;
 export async function createMock(userId: string, input: CreateMockInput, opts: { now?: Date; policy?: LearningPolicy } = {}) {
   const now = opts.now ?? new Date();
   const policy = opts.policy ?? DEFAULT_POLICY;
-  const { id: syllabusVersionId, config: cfg } = await getActiveConfig();
+  const { id: syllabusVersionId, config: cfg } = await getActiveConfig(await examCodeForUser(userId));
   const type = input.type as MockTypeT;
 
   let topics = cfg.syllabus.flatMap((s) => s.topics.map((t) => ({ id: t.id, subjectId: s.id, name: t.name, weight: t.weight })));

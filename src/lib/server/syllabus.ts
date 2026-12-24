@@ -3,9 +3,26 @@ import path from "node:path";
 import { prisma } from "./db";
 import { parseExamConfig, type ExamConfig } from "../exam-config";
 import type { SyllabusLookup } from "../questions/validate";
+import { activeExamCode, DEFAULT_EXAM_CODE } from "../exams";
 
-export const EXAM_CODE = "MP_POLICE_CONSTABLE";
+export const EXAM_CODE = DEFAULT_EXAM_CODE;
 export const DEFAULT_CONFIG_PATH = path.join(process.cwd(), "data/exam-config/mp-police-constable-2026.json");
+
+/** Config files of every exam on the platform, with the AI-authored question file for each (MP's comes from bank.ts). */
+export const EXAM_CONFIG_FILES: Array<{ config: string; authored?: string }> = [
+  { config: "mp-police-constable-2026.json" },
+  { config: "upsc-cse-prelims-2027.json", authored: "authored-upsc.json" },
+  { config: "mppsc-prelims-2027.json", authored: "authored-mppsc.json" },
+  { config: "uppsc-pcs-prelims-2027.json", authored: "authored-uppsc.json" },
+  { config: "rrb-ntpc-cbt1-2026.json", authored: "authored-railways.json" },
+  { config: "ibps-po-prelims-2026.json", authored: "authored-banking.json" },
+];
+
+/** The exam a student is preparing for (their chosen exam if open, otherwise MP Constable). */
+export async function examCodeForUser(userId: string): Promise<string> {
+  const u = await prisma.user.findUnique({ where: { id: userId }, select: { targetExam: true } });
+  return activeExamCode(u?.targetExam);
+}
 
 export function loadConfigFile(p = DEFAULT_CONFIG_PATH): ExamConfig {
   return parseExamConfig(JSON.parse(fs.readFileSync(p, "utf8")));
@@ -17,7 +34,7 @@ export async function getActiveConfig(examCode = EXAM_CODE) {
     where: { exam: { code: examCode }, isActive: true },
     orderBy: { createdAt: "desc" },
   });
-  if (!row) throw new Error("No active syllabus version. Run `npm run db:seed`.");
+  if (!row) throw new Error(`No active syllabus version for ${examCode}. Run \`npm run db:seed\`.`);
   return { id: row.id, version: row.version, config: parseExamConfig(row.config) };
 }
 

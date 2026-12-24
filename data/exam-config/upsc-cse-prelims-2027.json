@@ -1,0 +1,409 @@
+{
+  "examCode": "UPSC_CSE",
+  "examName": "UPSC Civil Services (Preliminary) Examination, General Studies Paper I",
+  "examNameHi": "यूपीएससी सिविल सेवा (प्रारंभिक) परीक्षा, सामान्य अध्ययन प्रश्न-पत्र I",
+  "version": "2027.1",
+  "cycle": "CSE Prelims 2027",
+  "conductingBody": "Union Public Service Commission (UPSC), New Delhi",
+  "verification": "SECONDARY_CONSISTENT",
+  "verificationNote": "Pattern (100 questions, 200 marks, 2 hours, one-third negative marking) is printed on the official 2024, 2025 and 2026 GS Paper I booklets downloaded from upsc.gov.in. Section sizes are averages of a subject count, not official; the real paper mixes subjects. CSAT (Paper II) is qualifying at 33% and is not modelled.",
+  "pattern": {
+    "mode": "Offline OMR, objective MCQ",
+    "totalQuestions": 100,
+    "totalMarks": 200,
+    "durationMinutes": 120,
+    "optionsPerQuestion": 4,
+    "marking": {
+      "correct": 2,
+      "incorrect": -0.6666666666666666,
+      "unanswered": 0
+    },
+    "negativeMarking": true,
+    "level": "Graduate level; most questions are multi-statement (\"how many of the above are correct\", Statement-I / Statement-II).",
+    "languages": [
+      "HI",
+      "EN"
+    ],
+    "languageNote": "Booklet is printed in Hindi and English."
+  },
+  "sections": [
+    {
+      "subjectId": "up-history",
+      "name": "History and Indian Culture",
+      "nameHi": "इतिहास एवं भारतीय संस्कृति",
+      "questions": 18,
+      "marks": 36
+    },
+    {
+      "subjectId": "up-geography",
+      "name": "Geography",
+      "nameHi": "भूगोल",
+      "questions": 14,
+      "marks": 28
+    },
+    {
+      "subjectId": "up-polity",
+      "name": "Polity and Governance",
+      "nameHi": "राजव्यवस्था एवं शासन",
+      "questions": 15,
+      "marks": 30
+    },
+    {
+      "subjectId": "up-economy",
+      "name": "Economy",
+      "nameHi": "अर्थव्यवस्था",
+      "questions": 16,
+      "marks": 32
+    },
+    {
+      "subjectId": "up-environment",
+      "name": "Environment and Ecology",
+      "nameHi": "पर्यावरण एवं पारिस्थितिकी",
+      "questions": 15,
+      "marks": 30
+    },
+    {
+      "subjectId": "up-science",
+      "name": "Science and Technology",
+      "nameHi": "विज्ञान एवं प्रौद्योगिकी",
+      "questions": 12,
+      "marks": 24
+    },
+    {
+      "subjectId": "up-current",
+      "name": "Current Events and IR",
+      "nameHi": "समसामयिकी एवं अंतरराष्ट्रीय संबंध",
+      "questions": 10,
+      "marks": 20
+    }
+  ],
+  "topicWeightsNote": "Weights from a subject count of the 2024 to 2026 GS Paper I booklets and published year-wise subject tables for 2015 to 2026. Weights are relative inside each section.",
+  "syllabus": [
+    {
+      "id": "up-history",
+      "name": "History and Indian Culture",
+      "nameHi": "इतिहास एवं भारतीय संस्कृति",
+      "topics": [
+        {
+          "id": "up-hist-ancient",
+          "name": "Ancient India",
+          "nameHi": "प्राचीन भारत",
+          "weight": 4,
+          "conceptNote": "Harappan to Gupta and post-Gupta: dynasties, Buddhism and Jainism, inscriptions, travellers. UPSC asks for precise identification, often of lesser-known facts.",
+          "subtopics": [
+            {
+              "id": "up-hist-ancient-core",
+              "name": "Dynasties, religion and sources",
+              "nameHi": "राजवंश, धर्म और स्रोत"
+            }
+          ]
+        },
+        {
+          "id": "up-hist-medieval",
+          "name": "Medieval India",
+          "nameHi": "मध्यकालीन भारत",
+          "weight": 3,
+          "conceptNote": "Delhi Sultanate, Vijayanagara, Mughals, Bhakti and Sufi movements, administration and revenue terms.",
+          "subtopics": [
+            {
+              "id": "up-hist-medieval-core",
+              "name": "Sultanate, Mughals and Bhakti",
+              "nameHi": "सल्तनत, मुगल और भक्ति"
+            }
+          ]
+        },
+        {
+          "id": "up-hist-modern",
+          "name": "Modern India and the Freedom Struggle",
+          "nameHi": "आधुनिक भारत और स्वतंत्रता संग्राम",
+          "weight": 6,
+          "conceptNote": "1757 to 1947: Acts, reform movements, Congress sessions, Gandhian movements, personalities. Statement questions test exact details.",
+          "subtopics": [
+            {
+              "id": "up-hist-modern-core",
+              "name": "British rule and the national movement",
+              "nameHi": "ब्रिटिश शासन और राष्ट्रीय आंदोलन"
+            }
+          ]
+        },
+        {
+          "id": "up-art-culture",
+          "name": "Art and Culture",
+          "nameHi": "कला एवं संस्कृति",
+          "weight": 3,
+          "conceptNote": "Temple architecture, painting schools, dance and music forms, festivals, UNESCO heritage.",
+          "subtopics": [
+            {
+              "id": "up-art-culture-core",
+              "name": "Architecture, painting and performing arts",
+              "nameHi": "स्थापत्य, चित्रकला और प्रदर्शन कलाएँ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "up-geography",
+      "name": "Indian and World Geography",
+      "nameHi": "भारत एवं विश्व का भूगोल",
+      "topics": [
+        {
+          "id": "up-geo-physical",
+          "name": "Physical Geography",
+          "nameHi": "भौतिक भूगोल",
+          "weight": 4,
+          "conceptNote": "Earth's interior, landforms, climatology, oceanography. Concepts, not definitions.",
+          "subtopics": [
+            {
+              "id": "up-geo-physical-core",
+              "name": "Landforms, climate and oceans",
+              "nameHi": "स्थलरूप, जलवायु और महासागर"
+            }
+          ]
+        },
+        {
+          "id": "up-geo-india",
+          "name": "Geography of India",
+          "nameHi": "भारत का भूगोल",
+          "weight": 5,
+          "conceptNote": "Rivers, soils, monsoon, minerals, agriculture, location of places and protected areas.",
+          "subtopics": [
+            {
+              "id": "up-geo-india-core",
+              "name": "Rivers, resources and agriculture",
+              "nameHi": "नदियाँ, संसाधन और कृषि"
+            }
+          ]
+        },
+        {
+          "id": "up-geo-world",
+          "name": "World Geography and Mapping",
+          "nameHi": "विश्व भूगोल और मानचित्र",
+          "weight": 3,
+          "conceptNote": "Straits, lakes, countries bordering seas, places in the news.",
+          "subtopics": [
+            {
+              "id": "up-geo-world-core",
+              "name": "Places and regions",
+              "nameHi": "स्थान और क्षेत्र"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "up-polity",
+      "name": "Indian Polity and Governance",
+      "nameHi": "भारतीय राजव्यवस्था एवं शासन",
+      "topics": [
+        {
+          "id": "up-pol-constitution",
+          "name": "Constitution and Rights",
+          "nameHi": "संविधान और अधिकार",
+          "weight": 5,
+          "conceptNote": "Preamble, Fundamental Rights, DPSP, amendments, schedules, basic structure.",
+          "subtopics": [
+            {
+              "id": "up-pol-constitution-core",
+              "name": "Rights, duties and amendments",
+              "nameHi": "अधिकार, कर्तव्य और संशोधन"
+            }
+          ]
+        },
+        {
+          "id": "up-pol-institutions",
+          "name": "Parliament, Executive and Judiciary",
+          "nameHi": "संसद, कार्यपालिका और न्यायपालिका",
+          "weight": 5,
+          "conceptNote": "Procedures, powers, constitutional and statutory bodies.",
+          "subtopics": [
+            {
+              "id": "up-pol-institutions-core",
+              "name": "Organs and bodies",
+              "nameHi": "अंग और निकाय"
+            }
+          ]
+        },
+        {
+          "id": "up-pol-federal",
+          "name": "Federalism, Local Government and Governance",
+          "nameHi": "संघवाद, स्थानीय शासन और सुशासन",
+          "weight": 3,
+          "conceptNote": "Centre-state relations, Panchayati Raj, emergency provisions.",
+          "subtopics": [
+            {
+              "id": "up-pol-federal-core",
+              "name": "Centre, states and local bodies",
+              "nameHi": "केंद्र, राज्य और स्थानीय निकाय"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "up-economy",
+      "name": "Economic and Social Development",
+      "nameHi": "आर्थिक एवं सामाजिक विकास",
+      "topics": [
+        {
+          "id": "up-eco-macro",
+          "name": "Money, Banking and Inflation",
+          "nameHi": "मुद्रा, बैंकिंग और मुद्रास्फीति",
+          "weight": 5,
+          "conceptNote": "RBI tools, money supply, inflation measures, banking terms.",
+          "subtopics": [
+            {
+              "id": "up-eco-macro-core",
+              "name": "Monetary system",
+              "nameHi": "मौद्रिक प्रणाली"
+            }
+          ]
+        },
+        {
+          "id": "up-eco-fiscal",
+          "name": "Budget, Taxation and External Sector",
+          "nameHi": "बजट, कराधान और बाह्य क्षेत्र",
+          "weight": 4,
+          "conceptNote": "Deficits, GST, balance of payments, exchange rate, WTO and IMF.",
+          "subtopics": [
+            {
+              "id": "up-eco-fiscal-core",
+              "name": "Fiscal and external",
+              "nameHi": "राजकोषीय और बाह्य"
+            }
+          ]
+        },
+        {
+          "id": "up-eco-sectors",
+          "name": "Agriculture, Industry and Social Sector",
+          "nameHi": "कृषि, उद्योग और सामाजिक क्षेत्र",
+          "weight": 3,
+          "conceptNote": "MSP, PDS, schemes, poverty and human development indices.",
+          "subtopics": [
+            {
+              "id": "up-eco-sectors-core",
+              "name": "Sectors and schemes",
+              "nameHi": "क्षेत्र और योजनाएँ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "up-environment",
+      "name": "Environment and Ecology",
+      "nameHi": "पर्यावरण एवं पारिस्थितिकी",
+      "topics": [
+        {
+          "id": "up-env-ecology",
+          "name": "Ecology and Biodiversity",
+          "nameHi": "पारिस्थितिकी और जैव विविधता",
+          "weight": 5,
+          "conceptNote": "Ecosystems, species, protected areas, IUCN categories.",
+          "subtopics": [
+            {
+              "id": "up-env-ecology-core",
+              "name": "Ecosystems and species",
+              "nameHi": "पारिस्थितिकी तंत्र और प्रजातियाँ"
+            }
+          ]
+        },
+        {
+          "id": "up-env-climate",
+          "name": "Climate Change and Conventions",
+          "nameHi": "जलवायु परिवर्तन और अभिसमय",
+          "weight": 4,
+          "conceptNote": "Greenhouse gases, UNFCCC, Ramsar, CITES, pollution and laws.",
+          "subtopics": [
+            {
+              "id": "up-env-climate-core",
+              "name": "Climate and treaties",
+              "nameHi": "जलवायु और संधियाँ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "up-science",
+      "name": "General Science and Technology",
+      "nameHi": "सामान्य विज्ञान एवं प्रौद्योगिकी",
+      "topics": [
+        {
+          "id": "up-sci-tech",
+          "name": "Space, IT, Defence and Biotechnology",
+          "nameHi": "अंतरिक्ष, आईटी, रक्षा और जैव प्रौद्योगिकी",
+          "weight": 5,
+          "conceptNote": "Applied technology in the news: satellites, AI, genome editing, vaccines.",
+          "subtopics": [
+            {
+              "id": "up-sci-tech-core",
+              "name": "Applied technology",
+              "nameHi": "अनुप्रयुक्त प्रौद्योगिकी"
+            }
+          ]
+        },
+        {
+          "id": "up-sci-basic",
+          "name": "Everyday Science",
+          "nameHi": "दैनिक विज्ञान",
+          "weight": 3,
+          "conceptNote": "Physics, chemistry and biology behind everyday phenomena and health.",
+          "subtopics": [
+            {
+              "id": "up-sci-basic-core",
+              "name": "Concepts in daily life",
+              "nameHi": "दैनिक जीवन में अवधारणाएँ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "up-current",
+      "name": "Current Events and International Relations",
+      "nameHi": "समसामयिक घटनाएँ एवं अंतरराष्ट्रीय संबंध",
+      "topics": [
+        {
+          "id": "up-cur-ir",
+          "name": "International Organisations and Groupings",
+          "nameHi": "अंतरराष्ट्रीय संगठन और समूह",
+          "weight": 5,
+          "conceptNote": "UN bodies, G20, BRICS, SCO, QUAD and their members and mandates.",
+          "subtopics": [
+            {
+              "id": "up-cur-ir-core",
+              "name": "Bodies and groupings",
+              "nameHi": "निकाय और समूह"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "upsc-qp-archive",
+      "title": "UPSC previous year question papers (CSP 2024, 2025, 2026 GS Paper I)",
+      "url": "https://upsc.gov.in/examinations/previous-question-papers",
+      "organization": "UPSC",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25",
+      "cycle": "2024-2026",
+      "verification": "OFFICIAL",
+      "notes": "Booklets kept off the repository; see past-papers/upsc-prelims on the build PC."
+    },
+    {
+      "id": "upsc-cse-rules",
+      "title": "Civil Services Examination notice: scheme and syllabus of Preliminary Examination",
+      "url": "https://upsc.gov.in/examinations/active-exams",
+      "organization": "UPSC",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25",
+      "cycle": "2027",
+      "verification": "OFFICIAL_SUMMARY",
+      "notes": "Syllabus headings as in the annual notice."
+    }
+  ],
+  "conflicts": []
+}

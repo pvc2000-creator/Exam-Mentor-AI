@@ -25,7 +25,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const user = await requirePageUser();
   const exam = examByCode(user.targetExam);
   if (!exam?.open) redirect("/exams");
-  const d = await getDashboard(user.id);
+  const d = await getDashboard(user.id, exam.code);
   const [pendingReview, news, mistakes, lang, startingDone, perf, board, plan] = await Promise.all([
     prisma.attempt.findFirst({ where: { userId: user.id, status: { not: "IN_PROGRESS" }, reviewCompletedAt: null }, orderBy: { submittedAt: "desc" }, select: { id: true, mockTest: { select: { title: true, type: true } } } }),
     latestNews(10),

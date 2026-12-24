@@ -1,0 +1,3600 @@
+{
+ "meta": {
+  "examCode": "UPPSC",
+  "description": "Original practice questions written for ExamMentor AI for the UPPSC PCS Prelims GS Paper I. They are NOT official previous-year questions: the pattern, topic weights and question styles were studied from published papers and coaching-site analyses, and every stem here is newly written. Computed maths and reasoning items come from generators whose answers are calculated. None has had independent human review yet, so they import as PROVISIONAL.",
+  "origin": "AI_AUTHORED",
+  "author": "ExamMentor AI build (AI-authored, 2026-12-25)",
+  "license": "Project-owned synthetic content (CC BY 4.0 intended; confirm before public release)",
+  "fields": "t=topic, st=subtopic, k=skill, d=difficulty, q/qh=stem EN/HI, o/oh=options EN/HI, a=index of correct option, e/eh=explanation EN/HI"
+ },
+ "items": [
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.mahajanapadas",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Kosala had its capital at Shravasti. 2. Vatsa had its capital at Kaushambi. 3. Avanti had its capital at Rajagriha. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "Avanti's capitals were Ujjayini and Mahishmati; Rajagriha was the capital of Magadha.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. कोसल की राजधानी श्रावस्ती थी। 2. वत्स की राजधानी कौशांबी थी। 3. अवंति की राजधानी राजगृह थी। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "अवंति की राजधानियाँ उज्जयिनी और माहिष्मती थीं; राजगृह मगध की राजधानी थी।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.buddha",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): The Buddha delivered his first sermon at Sarnath. Reason (R): The event is known as Dharmachakra Pravartana. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 1,
+   "e": "Both are true, but naming the event does not explain why it happened at Sarnath.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): बुद्ध ने अपना प्रथम उपदेश सारनाथ में दिया। कारण (R): यह घटना धर्मचक्र प्रवर्तन के नाम से जानी जाती है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, परंतु घटना का नाम यह नहीं बताता कि वह सारनाथ में क्यों हुई।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.travellers",
+   "d": "MEDIUM",
+   "q": "Match List-I (traveller) with List-II (ruler visited). List-I: A. Megasthenes; B. Fa-Hien; C. Hiuen Tsang; D. Ibn Battuta. List-II: 1. Chandragupta II; 2. Muhammad bin Tughlaq; 3. Harshavardhana; 4. Chandragupta Maurya. Select the correct code.",
+   "o": [
+    "A-1, B-4, C-3, D-2",
+    "A-4, B-1, C-2, D-3",
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "a": 2,
+   "e": "Megasthenes - Chandragupta Maurya; Fa-Hien - Chandragupta II; Hiuen Tsang - Harsha; Ibn Battuta - Muhammad bin Tughlaq.",
+   "qh": "सूची-I (यात्री) को सूची-II (जिस शासक के समय आए) से सुमेलित कीजिए। सूची-I: A. मेगस्थनीज़; B. फाह्यान; C. ह्वेनसांग; D. इब्न बतूता। सूची-II: 1. चंद्रगुप्त द्वितीय; 2. मुहम्मद बिन तुगलक; 3. हर्षवर्धन; 4. चंद्रगुप्त मौर्य। सही कूट चुनिए।",
+   "oh": [
+    "A-1, B-4, C-3, D-2",
+    "A-4, B-1, C-2, D-3",
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "eh": "मेगस्थनीज़ - चंद्रगुप्त मौर्य; फाह्यान - चंद्रगुप्त द्वितीय; ह्वेनसांग - हर्ष; इब्न बतूता - मुहम्मद बिन तुगलक।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.jainism",
+   "d": "EASY",
+   "q": "Who was the 24th Tirthankara of Jainism?",
+   "o": [
+    "Neminatha",
+    "Mahavira",
+    "Parshvanatha",
+    "Rishabhadeva"
+   ],
+   "a": 1,
+   "e": "Mahavira was the 24th Tirthankara; Parshvanatha was the 23rd and Rishabhadeva the first.",
+   "qh": "जैन धर्म के 24वें तीर्थंकर कौन थे?",
+   "oh": [
+    "नेमिनाथ",
+    "महावीर",
+    "पार्श्वनाथ",
+    "ऋषभदेव"
+   ],
+   "eh": "महावीर 24वें तीर्थंकर थे; पार्श्वनाथ 23वें और ऋषभदेव पहले।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.kanishka",
+   "d": "MEDIUM",
+   "q": "Which Kushana ruler started the Shaka era in 78 CE?",
+   "o": [
+    "Kujula Kadphises",
+    "Huvishka",
+    "Vima Kadphises",
+    "Kanishka"
+   ],
+   "a": 3,
+   "e": "The Shaka era of 78 CE is generally linked with Kanishka's accession; it is the basis of India's national calendar.",
+   "qh": "किस कुषाण शासक ने 78 ई. में शक संवत शुरू किया?",
+   "oh": [
+    "कुजुल कडफिसेस",
+    "हुविष्क",
+    "विम कडफिसेस",
+    "कनिष्क"
+   ],
+   "eh": "78 ई. का शक संवत सामान्यतः कनिष्क के राज्यारोहण से जुड़ा है; यह भारत के राष्ट्रीय पंचांग का आधार है।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.harsha",
+   "d": "MEDIUM",
+   "q": "Harshavardhana held his great religious assemblies at",
+   "o": [
+    "Taxila and Peshawar",
+    "Kannauj and Prayag",
+    "Ujjain and Mathura",
+    "Pataliputra and Vaishali"
+   ],
+   "a": 1,
+   "e": "Harsha held an assembly at Kannauj and the quinquennial assembly at Prayag, described by Hiuen Tsang.",
+   "qh": "हर्षवर्धन ने अपनी महान धार्मिक सभाएँ कहाँ आयोजित कीं?",
+   "oh": [
+    "तक्षशिला और पेशावर",
+    "कन्नौज और प्रयाग",
+    "उज्जैन और मथुरा",
+    "पाटलिपुत्र और वैशाली"
+   ],
+   "eh": "हर्ष ने कन्नौज में सभा और प्रयाग में पंचवर्षीय सभा आयोजित की, जिसका वर्णन ह्वेनसांग ने किया।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.sultanate",
+   "d": "HARD",
+   "q": "Consider the following pairs (ruler : dynasty): 1. Balban : Slave (Mamluk) 2. Firuz Shah : Tughlaq 3. Bahlul : Sayyid How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "Bahlul Lodi founded the Lodi dynasty in 1451.",
+   "qh": "निम्नलिखित युग्मों (शासक : वंश) पर विचार कीजिए: 1. बलबन : गुलाम (मामलुक) 2. फ़िरोज़ शाह : तुगलक 3. बहलोल : सैयद उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "बहलोल लोदी ने 1451 में लोदी वंश की स्थापना की।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.akbar",
+   "d": "MEDIUM",
+   "q": "Akbar's religious synthesis was called",
+   "o": [
+    "Sulh-i-Kul only as a tax",
+    "Din-i-Ilahi (Tauhid-i-Ilahi)",
+    "Mahzar",
+    "Ibadat Khana"
+   ],
+   "a": 1,
+   "e": "Din-i-Ilahi (1582) was Akbar's spiritual order; Sulh-i-Kul was his policy of universal peace, Ibadat Khana the hall of debates and the Mahzar a 1579 decree.",
+   "qh": "अकबर का धार्मिक समन्वय क्या कहलाता था?",
+   "oh": [
+    "केवल कर के रूप में सुलह-ए-कुल",
+    "दीन-ए-इलाही (तौहीद-ए-इलाही)",
+    "महज़र",
+    "इबादत खाना"
+   ],
+   "eh": "दीन-ए-इलाही (1582) अकबर का आध्यात्मिक मार्ग था; सुलह-ए-कुल सार्वभौमिक शांति की नीति, इबादत खाना वाद-विवाद भवन और महज़र 1579 का घोषणा-पत्र था।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.fatehpur",
+   "d": "HARD",
+   "q": "Given below are two statements. Assertion (A): Akbar built the Buland Darwaza at Fatehpur Sikri. Reason (R): It commemorates his victory over Gujarat. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and the Gujarat victory (1573) is the reason the gateway was built.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): अकबर ने फ़तेहपुर सीकरी में बुलंद दरवाज़ा बनवाया। कारण (R): यह उसकी गुजरात विजय की स्मृति में है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और गुजरात विजय (1573) ही इस द्वार के निर्माण का कारण है।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.chronology",
+   "d": "MEDIUM",
+   "q": "Arrange in chronological order: 1. Battle of Tarain (second) 2. Battle of Khanwa 3. Battle of Talikota 4. Battle of Haldighati",
+   "o": [
+    "1-2-4-3",
+    "2-1-3-4",
+    "1-2-3-4",
+    "1-3-2-4"
+   ],
+   "a": 2,
+   "e": "Tarain II (1192), Khanwa (1527), Talikota (1565), Haldighati (1576).",
+   "qh": "कालानुक्रम में व्यवस्थित कीजिए: 1. तराइन का (दूसरा) युद्ध 2. खानवा का युद्ध 3. तालीकोटा का युद्ध 4. हल्दीघाटी का युद्ध",
+   "oh": [
+    "1-2-4-3",
+    "2-1-3-4",
+    "1-2-3-4",
+    "1-3-2-4"
+   ],
+   "eh": "तराइन II (1192), खानवा (1527), तालीकोटा (1565), हल्दीघाटी (1576)।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.sufi",
+   "d": "MEDIUM",
+   "q": "The dargah of Sheikh Salim Chishti is at",
+   "o": [
+    "Ajmer",
+    "Kalyar",
+    "Fatehpur Sikri",
+    "Delhi (Nizamuddin)"
+   ],
+   "a": 2,
+   "e": "Sheikh Salim Chishti's tomb is in the Jama Masjid complex at Fatehpur Sikri; Moinuddin Chishti's dargah is at Ajmer.",
+   "qh": "शेख सलीम चिश्ती की दरगाह कहाँ है?",
+   "oh": [
+    "अजमेर",
+    "कलियर",
+    "फ़तेहपुर सीकरी",
+    "दिल्ली (निज़ामुद्दीन)"
+   ],
+   "eh": "शेख सलीम चिश्ती का मक़बरा फ़तेहपुर सीकरी की जामा मस्जिद परिसर में है; मोइनुद्दीन चिश्ती की दरगाह अजमेर में है।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.1857",
+   "d": "EASY",
+   "q": "The revolt of 1857 began at",
+   "o": [
+    "Meerut",
+    "Kanpur",
+    "Lucknow",
+    "Jhansi"
+   ],
+   "a": 0,
+   "e": "Sepoys at Meerut rose on 10 May 1857 and marched to Delhi.",
+   "qh": "1857 का विद्रोह कहाँ से शुरू हुआ?",
+   "oh": [
+    "मेरठ",
+    "कानपुर",
+    "लखनऊ",
+    "झाँसी"
+   ],
+   "eh": "10 मई 1857 को मेरठ के सिपाहियों ने विद्रोह किया और दिल्ली की ओर बढ़े।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.1857-leaders",
+   "d": "MEDIUM",
+   "q": "Match List-I (centre of 1857) with List-II (leader). List-I: A. Lucknow; B. Kanpur; C. Jhansi; D. Bareilly. List-II: 1. Begum Hazrat Mahal; 2. Khan Bahadur Khan; 3. Nana Saheb; 4. Rani Lakshmibai. Select the correct code.",
+   "o": [
+    "A-1, B-3, C-2, D-4",
+    "A-1, B-3, C-4, D-2",
+    "A-4, B-3, C-2, D-1",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "a": 1,
+   "e": "Lucknow - Begum Hazrat Mahal; Kanpur - Nana Saheb; Jhansi - Rani Lakshmibai; Bareilly - Khan Bahadur Khan.",
+   "qh": "सूची-I (1857 का केंद्र) को सूची-II (नेता) से सुमेलित कीजिए। सूची-I: A. लखनऊ; B. कानपुर; C. झाँसी; D. बरेली। सूची-II: 1. बेगम हज़रत महल; 2. ख़ान बहादुर ख़ान; 3. नाना साहब; 4. रानी लक्ष्मीबाई। सही कूट चुनिए।",
+   "oh": [
+    "A-1, B-3, C-2, D-4",
+    "A-1, B-3, C-4, D-2",
+    "A-4, B-3, C-2, D-1",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "eh": "लखनऊ - बेगम हज़रत महल; कानपुर - नाना साहब; झाँसी - रानी लक्ष्मीबाई; बरेली - ख़ान बहादुर ख़ान।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.chauri-chaura",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): Gandhi withdrew the Non-Cooperation Movement in February 1922. Reason (R): A mob set fire to a police station at Chauri Chaura in Gorakhpur district. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and the Chauri Chaura violence (4 February 1922) was the reason for the withdrawal.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): गांधी ने फरवरी 1922 में असहयोग आंदोलन वापस ले लिया। कारण (R): गोरखपुर ज़िले के चौरी चौरा में भीड़ ने एक पुलिस थाने में आग लगा दी। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और चौरी चौरा की हिंसा (4 फरवरी 1922) ही आंदोलन वापसी का कारण थी।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.kakori",
+   "d": "MEDIUM",
+   "q": "The Kakori train action of 1925 was carried out by the",
+   "o": [
+    "Anushilan Samiti",
+    "Ghadar Party",
+    "Abhinav Bharat",
+    "Hindustan Republican Association"
+   ],
+   "a": 3,
+   "e": "Members of the HRA, including Ram Prasad Bismil and Ashfaqulla Khan, looted a train near Kakori (Lucknow) on 9 August 1925.",
+   "qh": "1925 की काकोरी ट्रेन कार्रवाई किसने की?",
+   "oh": [
+    "अनुशीलन समिति",
+    "ग़दर पार्टी",
+    "अभिनव भारत",
+    "हिंदुस्तान रिपब्लिकन एसोसिएशन"
+   ],
+   "eh": "HRA के सदस्यों, जिनमें राम प्रसाद बिस्मिल और अशफ़ाक़उल्ला ख़ान थे, ने 9 अगस्त 1925 को काकोरी (लखनऊ) के पास ट्रेन लूटी।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.reforms",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Arya Samaj was founded by Swami Dayanand Saraswati in 1875. 2. The Ramakrishna Mission was founded by Swami Vivekananda in 1897. 3. The Aligarh Movement was led by Syed Ahmad Khan. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 3,
+   "e": "All three are correct.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. आर्य समाज की स्थापना स्वामी दयानंद सरस्वती ने 1875 में की। 2. रामकृष्ण मिशन की स्थापना स्वामी विवेकानंद ने 1897 में की। 3. अलीगढ़ आंदोलन का नेतृत्व सैयद अहमद ख़ान ने किया। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "तीनों सही हैं।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.surat",
+   "d": "MEDIUM",
+   "q": "The split between the Moderates and Extremists in the Congress occurred at the session of",
+   "o": [
+    "Banaras, 1905",
+    "Lucknow, 1916",
+    "Calcutta, 1906",
+    "Surat, 1907"
+   ],
+   "a": 3,
+   "e": "The Congress split at Surat in 1907; the two wings reunited at Lucknow in 1916.",
+   "qh": "कांग्रेस में नरमपंथियों और गरमपंथियों के बीच विभाजन किस अधिवेशन में हुआ?",
+   "oh": [
+    "बनारस, 1905",
+    "लखनऊ, 1916",
+    "कलकत्ता, 1906",
+    "सूरत, 1907"
+   ],
+   "eh": "1907 में सूरत में कांग्रेस का विभाजन हुआ; 1916 में लखनऊ में दोनों धड़े फिर मिले।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.simon",
+   "d": "HARD",
+   "q": "Given below are two statements. Assertion (A): Indians boycotted the Simon Commission (1928). Reason (R): The Commission had no Indian member. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and the all-white composition was the main reason for the boycott.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): भारतीयों ने साइमन कमीशन (1928) का बहिष्कार किया। कारण (R): आयोग में कोई भारतीय सदस्य नहीं था। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और केवल अंग्रेज़ सदस्यों वाली संरचना ही बहिष्कार का मुख्य कारण थी।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.chronology-modern",
+   "d": "MEDIUM",
+   "q": "Arrange in chronological order: 1. Dandi March 2. Poona Pact 3. Gandhi-Irwin Pact 4. Government of India Act 1935",
+   "o": [
+    "1-2-3-4",
+    "3-1-2-4",
+    "1-3-2-4",
+    "1-3-4-2"
+   ],
+   "a": 2,
+   "e": "Dandi March (1930), Gandhi-Irwin Pact (1931), Poona Pact (1932), GoI Act (1935).",
+   "qh": "कालानुक्रम में व्यवस्थित कीजिए: 1. दांडी मार्च 2. पूना समझौता 3. गांधी-इरविन समझौता 4. भारत शासन अधिनियम 1935",
+   "oh": [
+    "1-2-3-4",
+    "3-1-2-4",
+    "1-3-2-4",
+    "1-3-4-2"
+   ],
+   "eh": "दांडी मार्च (1930), गांधी-इरविन समझौता (1931), पूना समझौता (1932), भारत शासन अधिनियम (1935)।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.ina",
+   "d": "MEDIUM",
+   "q": "The INA trials of 1945 were held at",
+   "o": [
+    "Yerwada Jail, Pune",
+    "Fort William, Calcutta",
+    "Red Fort, Delhi",
+    "Andaman Cellular Jail"
+   ],
+   "a": 2,
+   "e": "The INA officers Shah Nawaz Khan, P. K. Sahgal and G. S. Dhillon were tried at the Red Fort.",
+   "qh": "1945 के आज़ाद हिंद फ़ौज (INA) मुकदमे कहाँ चले?",
+   "oh": [
+    "यरवदा जेल, पुणे",
+    "फ़ोर्ट विलियम, कलकत्ता",
+    "लाल किला, दिल्ली",
+    "अंडमान सेलुलर जेल"
+   ],
+   "eh": "INA अधिकारी शाहनवाज़ ख़ान, पी. के. सहगल और जी. एस. ढिल्लों पर लाल किले में मुकदमा चला।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.subsidiary",
+   "d": "MEDIUM",
+   "q": "The Subsidiary Alliance system was introduced by",
+   "o": [
+    "Warren Hastings",
+    "Lord Dalhousie",
+    "Lord Minto",
+    "Lord Wellesley"
+   ],
+   "a": 3,
+   "e": "Wellesley (1798-1805) used the Subsidiary Alliance; Awadh signed one in 1801.",
+   "qh": "सहायक संधि प्रणाली किसने लागू की?",
+   "oh": [
+    "वारेन हेस्टिंग्स",
+    "लॉर्ड डलहौजी",
+    "लॉर्ड मिंटो",
+    "लॉर्ड वेलेज़ली"
+   ],
+   "eh": "वेलेज़ली (1798-1805) ने सहायक संधि का प्रयोग किया; अवध ने 1801 में संधि की।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.home-rule",
+   "d": "MEDIUM",
+   "q": "The Home Rule Leagues of 1916 were started by",
+   "o": [
+    "Lala Lajpat Rai and Bipin Chandra Pal",
+    "Bal Gangadhar Tilak and Annie Besant",
+    "C. R. Das and Motilal Nehru",
+    "Gandhi and Nehru"
+   ],
+   "a": 1,
+   "e": "Tilak started his League in April 1916 and Annie Besant hers in September 1916.",
+   "qh": "1916 की होम रूल लीग किन्होंने शुरू कीं?",
+   "oh": [
+    "लाला लाजपत राय और बिपिन चंद्र पाल",
+    "बाल गंगाधर तिलक और एनी बेसेंट",
+    "सी. आर. दास और मोतीलाल नेहरू",
+    "गांधी और नेहरू"
+   ],
+   "eh": "तिलक ने अप्रैल 1916 में और एनी बेसेंट ने सितंबर 1916 में अपनी लीग शुरू की।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.continents",
+   "d": "EASY",
+   "q": "Which is the largest continent by area?",
+   "o": [
+    "Africa",
+    "Antarctica",
+    "North America",
+    "Asia"
+   ],
+   "a": 3,
+   "e": "Asia covers about 30% of the Earth's land area.",
+   "qh": "क्षेत्रफल की दृष्टि से सबसे बड़ा महाद्वीप कौन-सा है?",
+   "oh": [
+    "अफ़्रीका",
+    "अंटार्कटिका",
+    "उत्तरी अमेरिका",
+    "एशिया"
+   ],
+   "eh": "एशिया पृथ्वी के लगभग 30% स्थलीय क्षेत्र पर फैला है।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.seasons",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): Seasons change on the Earth. Reason (R): The Earth's axis is tilted at about 23.5° to the perpendicular of its orbital plane. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and the axial tilt combined with revolution causes the seasons.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): पृथ्वी पर ऋतुएँ बदलती हैं। कारण (R): पृथ्वी का अक्ष अपनी कक्षीय तल के लंब से लगभग 23.5° झुका है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और परिक्रमण के साथ अक्षीय झुकाव ही ऋतु परिवर्तन का कारण है।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.local-winds",
+   "d": "MEDIUM",
+   "q": "Match List-I (local wind) with List-II (region). List-I: A. Chinook; B. Foehn; C. Sirocco; D. Harmattan. List-II: 1. West Africa; 2. Sahara to Mediterranean; 3. Rocky Mountains; 4. Alps. Select the correct code.",
+   "o": [
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "a": 0,
+   "e": "Chinook - Rockies; Foehn - Alps; Sirocco - from the Sahara across the Mediterranean; Harmattan - West Africa.",
+   "qh": "सूची-I (स्थानीय पवन) को सूची-II (क्षेत्र) से सुमेलित कीजिए। सूची-I: A. चिनूक; B. फ़ॉन; C. सिरोको; D. हरमट्टन। सूची-II: 1. पश्चिम अफ़्रीका; 2. सहारा से भूमध्य सागर; 3. रॉकी पर्वत; 4. आल्प्स। सही कूट चुनिए।",
+   "oh": [
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "eh": "चिनूक - रॉकी; फ़ॉन - आल्प्स; सिरोको - सहारा से भूमध्य सागर पार; हरमट्टन - पश्चिम अफ़्रीका।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.trench",
+   "d": "MEDIUM",
+   "q": "The deepest point in the oceans, the Challenger Deep, lies in the",
+   "o": [
+    "Puerto Rico Trench",
+    "Tonga Trench",
+    "Java Trench",
+    "Mariana Trench"
+   ],
+   "a": 3,
+   "e": "The Challenger Deep (about 10,900 m) is in the Mariana Trench in the western Pacific.",
+   "qh": "महासागरों का सबसे गहरा बिंदु चैलेंजर डीप कहाँ स्थित है?",
+   "oh": [
+    "प्यूर्टो रिको गर्त",
+    "टोंगा गर्त",
+    "जावा गर्त",
+    "मेरियाना गर्त"
+   ],
+   "eh": "चैलेंजर डीप (लगभग 10,900 मी) पश्चिमी प्रशांत के मेरियाना गर्त में है।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.rocks",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Marble is a metamorphic rock formed from limestone. 2. Basalt is a sedimentary rock. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Basalt is an extrusive igneous rock formed from lava.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. संगमरमर चूना पत्थर से बनी कायांतरित चट्टान है। 2. बेसाल्ट एक अवसादी चट्टान है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "बेसाल्ट लावा से बनी बहिर्वेधी आग्नेय चट्टान है।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.desert",
+   "d": "EASY",
+   "q": "The Atacama Desert is located in",
+   "o": [
+    "Chile",
+    "Mongolia",
+    "Namibia",
+    "Australia"
+   ],
+   "a": 0,
+   "e": "The Atacama in northern Chile is one of the driest places on Earth.",
+   "qh": "अटाकामा मरुस्थल कहाँ स्थित है?",
+   "oh": [
+    "चिली",
+    "मंगोलिया",
+    "नामीबिया",
+    "ऑस्ट्रेलिया"
+   ],
+   "eh": "उत्तरी चिली का अटाकामा पृथ्वी के सबसे शुष्क स्थानों में है।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.pressure-belts",
+   "d": "MEDIUM",
+   "q": "The doldrums are a belt of",
+   "o": [
+    "westerly winds",
+    "polar high pressure",
+    "equatorial low pressure with calm winds",
+    "subtropical high pressure"
+   ],
+   "a": 2,
+   "e": "The doldrums lie near the equator where rising air creates low pressure and calm conditions.",
+   "qh": "डोलड्रम्स किसकी पेटी है?",
+   "oh": [
+    "पछुआ पवनें",
+    "ध्रुवीय उच्च वायुदाब",
+    "शांत पवनों वाली विषुवतीय निम्न वायुदाब पेटी",
+    "उपोष्ण उच्च वायुदाब"
+   ],
+   "eh": "डोलड्रम्स विषुवत रेखा के पास है जहाँ उठती हवा से निम्न दाब और शांत स्थिति बनती है।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.volcano",
+   "d": "MEDIUM",
+   "q": "The 'Ring of Fire' is associated with the",
+   "o": [
+    "Arctic Ocean",
+    "Atlantic Ocean",
+    "Pacific Ocean",
+    "Indian Ocean"
+   ],
+   "a": 2,
+   "e": "About 75% of the world's active volcanoes lie around the Pacific Ring of Fire.",
+   "qh": "'अग्नि वलय' (रिंग ऑफ़ फ़ायर) किससे संबंधित है?",
+   "oh": [
+    "आर्कटिक महासागर",
+    "अटलांटिक महासागर",
+    "प्रशांत महासागर",
+    "हिंद महासागर"
+   ],
+   "eh": "विश्व के लगभग 75% सक्रिय ज्वालामुखी प्रशांत अग्नि वलय के आसपास हैं।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.canals",
+   "d": "MEDIUM",
+   "q": "The Panama Canal connects",
+   "o": [
+    "the Black Sea and Caspian Sea",
+    "the North Sea and Baltic Sea",
+    "the Mediterranean and Red Sea",
+    "the Atlantic and Pacific Oceans"
+   ],
+   "a": 3,
+   "e": "The Panama Canal joins the Atlantic and Pacific; the Suez joins the Mediterranean and Red Sea.",
+   "qh": "पनामा नहर किन्हें जोड़ती है?",
+   "oh": [
+    "काला सागर और कैस्पियन सागर",
+    "उत्तरी सागर और बाल्टिक सागर",
+    "भूमध्य सागर और लाल सागर",
+    "अटलांटिक और प्रशांत महासागर"
+   ],
+   "eh": "पनामा नहर अटलांटिक और प्रशांत को जोड़ती है; स्वेज़ भूमध्य सागर और लाल सागर को।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.longitude",
+   "d": "MEDIUM",
+   "q": "A difference of 1° of longitude corresponds to a time difference of",
+   "o": [
+    "1 hour",
+    "1 minute",
+    "15 minutes",
+    "4 minutes"
+   ],
+   "a": 3,
+   "e": "360° = 24 hours, so 1° = 4 minutes and 15° = 1 hour.",
+   "qh": "देशांतर में 1° का अंतर कितने समय-अंतर के बराबर होता है?",
+   "oh": [
+    "1 घंटा",
+    "1 मिनट",
+    "15 मिनट",
+    "4 मिनट"
+   ],
+   "eh": "360° = 24 घंटे, अतः 1° = 4 मिनट और 15° = 1 घंटा।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.india-location",
+   "d": "EASY",
+   "q": "India's southernmost point (Indira Point) is in",
+   "o": [
+    "Kanyakumari",
+    "Great Nicobar",
+    "Lakshadweep",
+    "Rameswaram"
+   ],
+   "a": 1,
+   "e": "Indira Point is on Great Nicobar Island. Kanyakumari is the southern tip of the mainland.",
+   "qh": "भारत का सबसे दक्षिणी बिंदु (इंदिरा पॉइंट) कहाँ है?",
+   "oh": [
+    "कन्याकुमारी",
+    "ग्रेट निकोबार",
+    "लक्षद्वीप",
+    "रामेश्वरम"
+   ],
+   "eh": "इंदिरा पॉइंट ग्रेट निकोबार द्वीप पर है। कन्याकुमारी मुख्य भूमि का दक्षिणी छोर है।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.west-coast",
+   "d": "HARD",
+   "q": "Given below are two statements. Assertion (A): The west coast of India receives heavy rainfall in the south-west monsoon. Reason (R): The Western Ghats force the moist winds to rise (orographic lifting). Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and the orographic lift over the Ghats explains the heavy windward rainfall.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): दक्षिण-पश्चिम मानसून में भारत के पश्चिमी तट पर भारी वर्षा होती है। कारण (R): पश्चिमी घाट नम पवनों को ऊपर उठने के लिए बाध्य करते हैं (पर्वतीय उत्थापन)। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और घाटों पर पर्वतीय उत्थापन ही पवनमुखी ढलान पर भारी वर्षा का कारण है।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.river-cities",
+   "d": "MEDIUM",
+   "q": "Match List-I (city) with List-II (river). List-I: A. Lucknow; B. Ayodhya; C. Mathura; D. Jabalpur. List-II: 1. Yamuna; 2. Narmada; 3. Gomti; 4. Saryu (Ghaghra). Select the correct code.",
+   "o": [
+    "A-3, B-4, C-1, D-2",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "a": 0,
+   "e": "Lucknow - Gomti; Ayodhya - Saryu; Mathura - Yamuna; Jabalpur - Narmada.",
+   "qh": "सूची-I (नगर) को सूची-II (नदी) से सुमेलित कीजिए। सूची-I: A. लखनऊ; B. अयोध्या; C. मथुरा; D. जबलपुर। सूची-II: 1. यमुना; 2. नर्मदा; 3. गोमती; 4. सरयू (घाघरा)। सही कूट चुनिए।",
+   "oh": [
+    "A-3, B-4, C-1, D-2",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "eh": "लखनऊ - गोमती; अयोध्या - सरयू; मथुरा - यमुना; जबलपुर - नर्मदा।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.lakes",
+   "d": "MEDIUM",
+   "q": "Which is the largest saline water lake in India?",
+   "o": [
+    "Wular",
+    "Chilika",
+    "Pulicat",
+    "Sambhar"
+   ],
+   "a": 1,
+   "e": "Chilika (Odisha) is India's largest brackish-water lagoon; Sambhar is the largest inland salt lake; Wular is a large freshwater lake.",
+   "qh": "भारत की सबसे बड़ी खारे पानी की झील कौन-सी है?",
+   "oh": [
+    "वुलर",
+    "चिल्का",
+    "पुलिकट",
+    "सांभर"
+   ],
+   "eh": "चिल्का (ओडिशा) भारत की सबसे बड़ी खारे पानी की लैगून है; सांभर सबसे बड़ी अंतर्देशीय नमक झील और वुलर बड़ी मीठे पानी की झील है।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.crops",
+   "d": "MEDIUM",
+   "q": "Which State is the largest producer of sugarcane in India?",
+   "o": [
+    "Maharashtra",
+    "Uttar Pradesh",
+    "Tamil Nadu",
+    "Karnataka"
+   ],
+   "a": 1,
+   "e": "Uttar Pradesh produces the most sugarcane, followed by Maharashtra.",
+   "qh": "भारत में गन्ने का सबसे बड़ा उत्पादक राज्य कौन-सा है?",
+   "oh": [
+    "महाराष्ट्र",
+    "उत्तर प्रदेश",
+    "तमिलनाडु",
+    "कर्नाटक"
+   ],
+   "eh": "उत्तर प्रदेश सबसे अधिक गन्ना उत्पादित करता है, इसके बाद महाराष्ट्र।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.himalaya",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Shiwalik range is the outermost (southernmost) range of the Himalaya. 2. Duns are longitudinal valleys between the Shiwaliks and the Lesser Himalaya. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct; Dehradun is the best-known dun.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. शिवालिक श्रेणी हिमालय की सबसे बाहरी (दक्षिणी) श्रेणी है। 2. दून शिवालिक और लघु हिमालय के बीच की अनुदैर्ध्य घाटियाँ हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं; देहरादून सबसे प्रसिद्ध दून है।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.census",
+   "d": "MEDIUM",
+   "q": "According to Census 2011, which State has the highest population?",
+   "o": [
+    "Uttar Pradesh",
+    "West Bengal",
+    "Maharashtra",
+    "Bihar"
+   ],
+   "a": 0,
+   "e": "UP had about 19.98 crore people in 2011, the most of any State.",
+   "qh": "जनगणना 2011 के अनुसार किस राज्य की जनसंख्या सबसे अधिक है?",
+   "oh": [
+    "उत्तर प्रदेश",
+    "पश्चिम बंगाल",
+    "महाराष्ट्र",
+    "बिहार"
+   ],
+   "eh": "2011 में उप्र की जनसंख्या लगभग 19.98 करोड़ थी, जो सभी राज्यों में सबसे अधिक है।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.minerals",
+   "d": "MEDIUM",
+   "q": "Kudremukh in Karnataka is famous for",
+   "o": [
+    "gold",
+    "coal",
+    "iron ore",
+    "mica"
+   ],
+   "a": 2,
+   "e": "Kudremukh was a major iron ore mine (mining stopped in 2006 on environmental grounds); Kolar was known for gold.",
+   "qh": "कर्नाटक का कुद्रेमुख किसके लिए प्रसिद्ध है?",
+   "oh": [
+    "सोना",
+    "कोयला",
+    "लौह अयस्क",
+    "अभ्रक"
+   ],
+   "eh": "कुद्रेमुख प्रमुख लौह अयस्क खदान थी (2006 में पर्यावरणीय कारणों से खनन बंद); कोलार सोने के लिए प्रसिद्ध था।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.ports",
+   "d": "MEDIUM",
+   "q": "Which is India's major port located on the eastern coast?",
+   "o": [
+    "Paradip",
+    "Kandla (Deendayal)",
+    "Mormugao",
+    "New Mangalore"
+   ],
+   "a": 0,
+   "e": "Paradip (Odisha) is on the east coast; the other three are on the west coast.",
+   "qh": "भारत के पूर्वी तट पर स्थित प्रमुख बंदरगाह कौन-सा है?",
+   "oh": [
+    "पारादीप",
+    "कांडला (दीनदयाल)",
+    "मार्मागाओ",
+    "न्यू मंगलौर"
+   ],
+   "eh": "पारादीप (ओडिशा) पूर्वी तट पर है; बाकी तीन पश्चिमी तट पर हैं।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.soil-red",
+   "d": "MEDIUM",
+   "q": "Red soil gets its colour mainly from",
+   "o": [
+    "iron oxide",
+    "humus",
+    "calcium carbonate",
+    "aluminium silicate"
+   ],
+   "a": 0,
+   "e": "Diffusion of iron through crystalline rocks gives red soil its colour.",
+   "qh": "लाल मिट्टी का रंग मुख्य रूप से किसके कारण होता है?",
+   "oh": [
+    "आयरन ऑक्साइड",
+    "ह्यूमस",
+    "कैल्शियम कार्बोनेट",
+    "एल्युमिनियम सिलिकेट"
+   ],
+   "eh": "क्रिस्टलीय चट्टानों में लोहे के विसरण से लाल मिट्टी का रंग बनता है।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.tribes-india",
+   "d": "MEDIUM",
+   "q": "The Toda tribe lives in the",
+   "o": [
+    "Rajmahal hills",
+    "Nilgiri hills",
+    "Garo hills",
+    "Aravalli hills"
+   ],
+   "a": 1,
+   "e": "The Todas are a pastoral tribe of the Nilgiri hills in Tamil Nadu.",
+   "qh": "टोडा जनजाति कहाँ निवास करती है?",
+   "oh": [
+    "राजमहल पहाड़ियाँ",
+    "नीलगिरि पहाड़ियाँ",
+    "गारो पहाड़ियाँ",
+    "अरावली पहाड़ियाँ"
+   ],
+   "eh": "टोडा तमिलनाडु की नीलगिरि पहाड़ियों की एक पशुपालक जनजाति है।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.sources",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The idea of Fundamental Rights was borrowed from the US Constitution. 2. Directive Principles were borrowed from the Irish Constitution. 3. The concept of the Concurrent List was borrowed from the Canadian Constitution. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "The Concurrent List came from Australia; Canada inspired a federation with a strong Centre and residuary powers with the Centre.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. मौलिक अधिकारों का विचार अमेरिकी संविधान से लिया गया। 2. नीति निदेशक तत्व आयरिश संविधान से लिए गए। 3. समवर्ती सूची की अवधारणा कनाडा के संविधान से ली गई। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "समवर्ती सूची ऑस्ट्रेलिया से ली गई; कनाडा से सशक्त केंद्र वाला संघ और अवशिष्ट शक्तियाँ केंद्र में रखने का विचार आया।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.dpsp-justiciable",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): Directive Principles of State Policy are not enforceable in courts. Reason (R): Article 37 says they are fundamental in governance but not enforceable by any court. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and Article 37 is precisely what makes them non-justiciable.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): राज्य के नीति निदेशक तत्व न्यायालयों द्वारा प्रवर्तनीय नहीं हैं। कारण (R): अनुच्छेद 37 कहता है कि ये शासन में मूलभूत हैं पर किसी न्यायालय द्वारा प्रवर्तनीय नहीं। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और अनुच्छेद 37 ही इन्हें गैर-न्यायोचित बनाता है।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.articles",
+   "d": "MEDIUM",
+   "q": "Match List-I (Article) with List-II (subject). List-I: A. Article 14; B. Article 32; C. Article 280; D. Article 324. List-II: 1. Finance Commission; 2. Equality before law; 3. Constitutional remedies; 4. Election Commission. Select the correct code.",
+   "o": [
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-3, C-1, D-4",
+    "A-1, B-2, C-3, D-4"
+   ],
+   "a": 2,
+   "e": "Article 14 - equality; 32 - constitutional remedies; 280 - Finance Commission; 324 - Election Commission.",
+   "qh": "सूची-I (अनुच्छेद) को सूची-II (विषय) से सुमेलित कीजिए। सूची-I: A. अनुच्छेद 14; B. अनुच्छेद 32; C. अनुच्छेद 280; D. अनुच्छेद 324। सूची-II: 1. वित्त आयोग; 2. विधि के समक्ष समता; 3. संवैधानिक उपचार; 4. निर्वाचन आयोग। सही कूट चुनिए।",
+   "oh": [
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-3, C-1, D-4",
+    "A-1, B-2, C-3, D-4"
+   ],
+   "eh": "अनुच्छेद 14 - समता; 32 - संवैधानिक उपचार; 280 - वित्त आयोग; 324 - निर्वाचन आयोग।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.heart-soul",
+   "d": "EASY",
+   "q": "Dr. Ambedkar called which Article the 'heart and soul' of the Constitution?",
+   "o": [
+    "Article 368",
+    "Article 14",
+    "Article 32",
+    "Article 21"
+   ],
+   "a": 2,
+   "e": "Article 32, the right to constitutional remedies, was called the heart and soul of the Constitution.",
+   "qh": "डॉ. आंबेडकर ने किस अनुच्छेद को संविधान का 'हृदय और आत्मा' कहा?",
+   "oh": [
+    "अनुच्छेद 368",
+    "अनुच्छेद 14",
+    "अनुच्छेद 32",
+    "अनुच्छेद 21"
+   ],
+   "eh": "संवैधानिक उपचारों के अधिकार अनुच्छेद 32 को संविधान का हृदय और आत्मा कहा गया।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.lok-sabha",
+   "d": "HARD",
+   "q": "With reference to the Lok Sabha, consider the following statements: 1. Its normal term is five years from the date of its first meeting. 2. It can be dissolved by the President on the advice of the Council of Ministers. 3. A no-confidence motion can be moved in either House of Parliament. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "The Council of Ministers is responsible to the Lok Sabha, so a no-confidence motion can be moved only there.",
+   "qh": "लोकसभा के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. इसका सामान्य कार्यकाल पहली बैठक की तिथि से पाँच वर्ष है। 2. मंत्रिपरिषद की सलाह पर राष्ट्रपति इसे भंग कर सकते हैं। 3. अविश्वास प्रस्ताव संसद के किसी भी सदन में लाया जा सकता है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "मंत्रिपरिषद लोकसभा के प्रति उत्तरदायी है, इसलिए अविश्वास प्रस्ताव केवल वहीं लाया जा सकता है।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.anti-defection",
+   "d": "MEDIUM",
+   "q": "The anti-defection law was added to the Constitution by the",
+   "o": [
+    "52nd Amendment, 1985",
+    "73rd Amendment, 1992",
+    "42nd Amendment, 1976",
+    "61st Amendment, 1989"
+   ],
+   "a": 0,
+   "e": "The 52nd Amendment added the Tenth Schedule. The 61st lowered the voting age to 18; the 73rd is about panchayats.",
+   "qh": "दल-बदल विरोधी कानून किसके द्वारा संविधान में जोड़ा गया?",
+   "oh": [
+    "52वाँ संशोधन, 1985",
+    "73वाँ संशोधन, 1992",
+    "42वाँ संशोधन, 1976",
+    "61वाँ संशोधन, 1989"
+   ],
+   "eh": "52वें संशोधन ने दसवीं अनुसूची जोड़ी। 61वें ने मतदान आयु 18 की; 73वाँ पंचायतों से संबंधित है।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.uts",
+   "d": "MEDIUM",
+   "q": "Which Article provides for a special status for Delhi as the National Capital Territory?",
+   "o": [
+    "Article 239AA",
+    "Article 244",
+    "Article 371",
+    "Article 370"
+   ],
+   "a": 0,
+   "e": "Article 239AA was added by the 69th Amendment (1991) for Delhi.",
+   "qh": "राष्ट्रीय राजधानी क्षेत्र के रूप में दिल्ली के लिए विशेष प्रावधान किस अनुच्छेद में है?",
+   "oh": [
+    "अनुच्छेद 239AA",
+    "अनुच्छेद 244",
+    "अनुच्छेद 371",
+    "अनुच्छेद 370"
+   ],
+   "eh": "अनुच्छेद 239AA दिल्ली के लिए 69वें संशोधन (1991) से जोड़ा गया।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.governor-ordinance",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Governor of a State can promulgate ordinances under Article 213. 2. The Chief Minister is appointed by the President. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "The Chief Minister is appointed by the Governor under Article 164.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. राज्यपाल अनुच्छेद 213 के तहत अध्यादेश जारी कर सकते हैं। 2. मुख्यमंत्री की नियुक्ति राष्ट्रपति करते हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "मुख्यमंत्री की नियुक्ति राज्यपाल अनुच्छेद 164 के तहत करते हैं।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.supreme-court",
+   "d": "MEDIUM",
+   "q": "Judges of the Supreme Court retire at the age of",
+   "o": [
+    "70 years",
+    "60 years",
+    "65 years",
+    "62 years"
+   ],
+   "a": 2,
+   "e": "Supreme Court judges retire at 65 and High Court judges at 62.",
+   "qh": "सर्वोच्च न्यायालय के न्यायाधीश किस आयु में सेवानिवृत्त होते हैं?",
+   "oh": [
+    "70 वर्ष",
+    "60 वर्ष",
+    "65 वर्ष",
+    "62 वर्ष"
+   ],
+   "eh": "सर्वोच्च न्यायालय के न्यायाधीश 65 और उच्च न्यायालय के 62 वर्ष में सेवानिवृत्त होते हैं।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.panchayat",
+   "d": "MEDIUM",
+   "q": "The three-tier Panchayati Raj system was recommended by the",
+   "o": [
+    "Balwant Rai Mehta Committee",
+    "G. V. K. Rao Committee",
+    "Ashok Mehta Committee",
+    "L. M. Singhvi Committee"
+   ],
+   "a": 0,
+   "e": "The Balwant Rai Mehta Committee (1957) recommended the three-tier system; the Ashok Mehta Committee (1977) suggested two tiers.",
+   "qh": "त्रिस्तरीय पंचायती राज प्रणाली की सिफ़ारिश किसने की?",
+   "oh": [
+    "बलवंत राय मेहता समिति",
+    "जी. वी. के. राव समिति",
+    "अशोक मेहता समिति",
+    "एल. एम. सिंघवी समिति"
+   ],
+   "eh": "बलवंत राय मेहता समिति (1957) ने त्रिस्तरीय प्रणाली की सिफ़ारिश की; अशोक मेहता समिति (1977) ने दो स्तर सुझाए।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.rajya-sabha-money",
+   "d": "HARD",
+   "q": "Given below are two statements. Assertion (A): The Rajya Sabha cannot reject a Money Bill. Reason (R): The Rajya Sabha is a permanent House not subject to dissolution. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 1,
+   "e": "Both are true, but permanence does not explain the limits on its power over Money Bills (Article 109 does).",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): राज्यसभा धन विधेयक को अस्वीकार नहीं कर सकती। कारण (R): राज्यसभा एक स्थायी सदन है जो भंग नहीं होता। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, पर स्थायी होना धन विधेयक पर इसकी सीमित शक्ति की व्याख्या नहीं करता (अनुच्छेद 109 करता है)।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.emergency-44",
+   "d": "HARD",
+   "q": "After the 44th Amendment, a National Emergency can be proclaimed on the ground of",
+   "o": [
+    "internal disturbance",
+    "financial instability",
+    "war, external aggression or armed rebellion",
+    "failure of constitutional machinery in a State"
+   ],
+   "a": 2,
+   "e": "The 44th Amendment (1978) replaced 'internal disturbance' with 'armed rebellion' in Article 352.",
+   "qh": "44वें संशोधन के बाद राष्ट्रीय आपातकाल किस आधार पर घोषित किया जा सकता है?",
+   "oh": [
+    "आंतरिक अशांति",
+    "वित्तीय अस्थिरता",
+    "युद्ध, बाह्य आक्रमण या सशस्त्र विद्रोह",
+    "किसी राज्य में संवैधानिक तंत्र की विफलता"
+   ],
+   "eh": "44वें संशोधन (1978) ने अनुच्छेद 352 में 'आंतरिक अशांति' को 'सशस्त्र विद्रोह' से बदला।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.languages",
+   "d": "MEDIUM",
+   "q": "How many languages are listed in the Eighth Schedule?",
+   "o": [
+    "14",
+    "22",
+    "18",
+    "24"
+   ],
+   "a": 1,
+   "e": "There are 22 languages; Bodo, Dogri, Maithili and Santhali were added in 2003 by the 92nd Amendment.",
+   "qh": "आठवीं अनुसूची में कितनी भाषाएँ सूचीबद्ध हैं?",
+   "oh": [
+    "14",
+    "22",
+    "18",
+    "24"
+   ],
+   "eh": "22 भाषाएँ हैं; बोडो, डोगरी, मैथिली और संथाली 92वें संशोधन (2003) से जोड़ी गईं।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.cic",
+   "d": "MEDIUM",
+   "q": "The Central Information Commission was set up under the",
+   "o": [
+    "Lokpal Act, 2013",
+    "Official Secrets Act",
+    "Right to Information Act, 2005",
+    "Constitution (Article 315)"
+   ],
+   "a": 2,
+   "e": "The CIC is a statutory body under the RTI Act, 2005.",
+   "qh": "केंद्रीय सूचना आयोग किसके तहत स्थापित किया गया?",
+   "oh": [
+    "लोकपाल अधिनियम, 2013",
+    "शासकीय गोपनीयता अधिनियम",
+    "सूचना का अधिकार अधिनियम, 2005",
+    "संविधान (अनुच्छेद 315)"
+   ],
+   "eh": "CIC सूचना का अधिकार अधिनियम, 2005 के तहत एक वैधानिक निकाय है।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.attorney-general",
+   "d": "MEDIUM",
+   "q": "Who among the following has the right to speak in Parliament without being a member?",
+   "o": [
+    "Chief Justice of India",
+    "Comptroller and Auditor General",
+    "Attorney General of India",
+    "Chief Election Commissioner"
+   ],
+   "a": 2,
+   "e": "Under Article 88 the Attorney General can speak in either House but cannot vote.",
+   "qh": "निम्नलिखित में से किसे सदस्य न होते हुए भी संसद में बोलने का अधिकार है?",
+   "oh": [
+    "भारत के मुख्य न्यायाधीश",
+    "नियंत्रक एवं महालेखा परीक्षक",
+    "भारत के महान्यायवादी",
+    "मुख्य निर्वाचन आयुक्त"
+   ],
+   "eh": "अनुच्छेद 88 के तहत महान्यायवादी किसी भी सदन में बोल सकते हैं पर मत नहीं दे सकते।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.finance-bill",
+   "d": "MEDIUM",
+   "q": "Which Article requires the Annual Financial Statement (Budget) to be laid before Parliament?",
+   "o": [
+    "Article 110",
+    "Article 117",
+    "Article 112",
+    "Article 266"
+   ],
+   "a": 2,
+   "e": "Article 112 provides for the Annual Financial Statement; Article 110 defines Money Bills and 266 the Consolidated Fund.",
+   "qh": "किस अनुच्छेद के तहत वार्षिक वित्तीय विवरण (बजट) संसद के समक्ष रखना आवश्यक है?",
+   "oh": [
+    "अनुच्छेद 110",
+    "अनुच्छेद 117",
+    "अनुच्छेद 112",
+    "अनुच्छेद 266"
+   ],
+   "eh": "अनुच्छेद 112 वार्षिक वित्तीय विवरण का प्रावधान करता है; अनुच्छेद 110 धन विधेयक और 266 संचित निधि से संबंधित है।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.vp-election",
+   "d": "HARD",
+   "q": "The Vice-President of India is elected by",
+   "o": [
+    "members of the Rajya Sabha only",
+    "the people directly",
+    "members of both Houses of Parliament",
+    "elected members of Parliament and State Assemblies"
+   ],
+   "a": 2,
+   "e": "Under Article 66, all members (elected and nominated) of both Houses form the electoral college; State Assemblies take no part.",
+   "qh": "भारत के उपराष्ट्रपति का निर्वाचन कौन करता है?",
+   "oh": [
+    "केवल राज्यसभा के सदस्य",
+    "जनता द्वारा प्रत्यक्ष",
+    "संसद के दोनों सदनों के सदस्य",
+    "संसद और राज्य विधानसभाओं के निर्वाचित सदस्य"
+   ],
+   "eh": "अनुच्छेद 66 के तहत दोनों सदनों के सभी सदस्य (निर्वाचित और मनोनीत) निर्वाचक मंडल बनाते हैं; राज्य विधानसभाएँ भाग नहीं लेतीं।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.permanent-settlement",
+   "d": "MEDIUM",
+   "q": "The Permanent Settlement of Bengal (1793) was introduced by",
+   "o": [
+    "Lord Cornwallis",
+    "Lord Hastings",
+    "Warren Hastings",
+    "Lord Wellesley"
+   ],
+   "a": 0,
+   "e": "Cornwallis fixed land revenue permanently with zamindars in 1793.",
+   "qh": "बंगाल का स्थायी बंदोबस्त (1793) किसने लागू किया?",
+   "oh": [
+    "लॉर्ड कॉर्नवालिस",
+    "लॉर्ड हेस्टिंग्स",
+    "वारेन हेस्टिंग्स",
+    "लॉर्ड वेलेज़ली"
+   ],
+   "eh": "कॉर्नवालिस ने 1793 में ज़मींदारों के साथ भू-राजस्व स्थायी रूप से तय किया।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.chola",
+   "d": "MEDIUM",
+   "q": "Which Chola ruler led a naval expedition to Srivijaya (South-East Asia)?",
+   "o": [
+    "Kulottunga I",
+    "Rajaraja I",
+    "Rajendra I",
+    "Karikala"
+   ],
+   "a": 2,
+   "e": "Rajendra I's naval expedition against Srivijaya took place around 1025 CE.",
+   "qh": "किस चोल शासक ने श्रीविजय (दक्षिण-पूर्व एशिया) पर नौसैनिक अभियान किया?",
+   "oh": [
+    "कुलोत्तुंग प्रथम",
+    "राजराज प्रथम",
+    "राजेंद्र प्रथम",
+    "करिकाल"
+   ],
+   "eh": "राजेंद्र प्रथम का श्रीविजय के विरुद्ध नौसैनिक अभियान लगभग 1025 ई. में हुआ।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.national-waterway",
+   "d": "MEDIUM",
+   "q": "National Waterway 1 runs on the Ganga-Bhagirathi-Hooghly system between",
+   "o": [
+    "Sadiya and Dhubri",
+    "Prayagraj and Haldia",
+    "Kollam and Kottapuram",
+    "Varanasi and Patna"
+   ],
+   "a": 1,
+   "e": "NW-1 runs from Prayagraj to Haldia (about 1,620 km). NW-2 is Sadiya-Dhubri on the Brahmaputra; NW-3 is in Kerala.",
+   "qh": "राष्ट्रीय जलमार्ग 1 गंगा-भागीरथी-हुगली तंत्र पर किनके बीच है?",
+   "oh": [
+    "सदिया और धुबरी",
+    "प्रयागराज और हल्दिया",
+    "कोल्लम और कोट्टापुरम",
+    "वाराणसी और पटना"
+   ],
+   "eh": "NW-1 प्रयागराज से हल्दिया (लगभग 1,620 किमी) तक है। NW-2 ब्रह्मपुत्र पर सदिया-धुबरी; NW-3 केरल में है।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.tiger-reserves",
+   "d": "MEDIUM",
+   "q": "Which of the following is a tiger reserve in Uttar Pradesh?",
+   "o": [
+    "Rajaji",
+    "Pilibhit",
+    "Valmiki",
+    "Corbett"
+   ],
+   "a": 1,
+   "e": "Pilibhit (UP) is a tiger reserve; Corbett and Rajaji are in Uttarakhand and Valmiki in Bihar.",
+   "qh": "निम्नलिखित में से कौन-सा उत्तर प्रदेश का टाइगर रिज़र्व है?",
+   "oh": [
+    "राजाजी",
+    "पीलीभीत",
+    "वाल्मीकि",
+    "कॉर्बेट"
+   ],
+   "eh": "पीलीभीत (उप्र) टाइगर रिज़र्व है; कॉर्बेट और राजाजी उत्तराखंड में तथा वाल्मीकि बिहार में है।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.latitude-lines",
+   "d": "EASY",
+   "q": "The Equator passes through which of these countries?",
+   "o": [
+    "India",
+    "Mexico",
+    "Kenya",
+    "Egypt"
+   ],
+   "a": 2,
+   "e": "The Equator crosses Kenya (also Ecuador, Brazil, Indonesia and others), not Egypt, India or Mexico.",
+   "qh": "विषुवत रेखा इनमें से किस देश से होकर गुज़रती है?",
+   "oh": [
+    "भारत",
+    "मेक्सिको",
+    "केन्या",
+    "मिस्र"
+   ],
+   "eh": "विषुवत रेखा केन्या (और इक्वाडोर, ब्राज़ील, इंडोनेशिया आदि) से गुज़रती है, मिस्र, भारत या मेक्सिको से नहीं।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.fundamental-rights-2",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Article 19 guarantees six freedoms to citizens. 2. Article 21 protects life and personal liberty of all persons, including non-citizens. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct. Article 19 rights are for citizens only; Article 21 applies to every person.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. अनुच्छेद 19 नागरिकों को छह स्वतंत्रताओं की गारंटी देता है। 2. अनुच्छेद 21 विदेशियों सहित सभी व्यक्तियों के जीवन और दैहिक स्वतंत्रता की रक्षा करता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं। अनुच्छेद 19 केवल नागरिकों के लिए है; अनुच्छेद 21 हर व्यक्ति पर लागू है।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.president-veto",
+   "d": "HARD",
+   "q": "The President's power to keep a Bill pending indefinitely without assent or return is called",
+   "o": [
+    "suspensive veto",
+    "pocket veto",
+    "qualified veto",
+    "absolute veto"
+   ],
+   "a": 1,
+   "e": "Because Article 111 sets no time limit, the President can sit on an ordinary Bill; President Zail Singh used it on the Postal Bill in 1986.",
+   "qh": "किसी विधेयक को न स्वीकृति देकर और न लौटाकर अनिश्चित काल तक रोकने की राष्ट्रपति की शक्ति क्या कहलाती है?",
+   "oh": [
+    "निलंबनकारी वीटो",
+    "जेबी वीटो",
+    "विशेषित वीटो",
+    "आत्यंतिक वीटो"
+   ],
+   "eh": "अनुच्छेद 111 में समय-सीमा नहीं है, इसलिए राष्ट्रपति साधारण विधेयक रोक सकते हैं; 1986 में राष्ट्रपति ज़ैल सिंह ने डाक विधेयक पर इसका प्रयोग किया।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.nhrc",
+   "d": "MEDIUM",
+   "q": "The National Human Rights Commission is chaired by",
+   "o": [
+    "a serving High Court judge",
+    "the Vice-President",
+    "a former Chief Justice or judge of the Supreme Court",
+    "the Union Home Minister"
+   ],
+   "a": 2,
+   "e": "Since the 2019 amendment, a former Chief Justice of India or a former Supreme Court judge can head the NHRC.",
+   "qh": "राष्ट्रीय मानवाधिकार आयोग की अध्यक्षता कौन करता है?",
+   "oh": [
+    "उच्च न्यायालय के कार्यरत न्यायाधीश",
+    "उपराष्ट्रपति",
+    "सर्वोच्च न्यायालय के पूर्व मुख्य न्यायाधीश या न्यायाधीश",
+    "केंद्रीय गृह मंत्री"
+   ],
+   "eh": "2019 के संशोधन के बाद भारत के पूर्व मुख्य न्यायाधीश या सर्वोच्च न्यायालय के पूर्व न्यायाधीश NHRC के अध्यक्ष हो सकते हैं।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.state-legislature",
+   "d": "MEDIUM",
+   "q": "Which of these States has a bicameral legislature (Vidhan Parishad)?",
+   "o": [
+    "Madhya Pradesh",
+    "Gujarat",
+    "Rajasthan",
+    "Uttar Pradesh"
+   ],
+   "a": 3,
+   "e": "UP, Bihar, Maharashtra, Karnataka, Andhra Pradesh and Telangana have Legislative Councils; MP, Rajasthan and Gujarat do not.",
+   "qh": "इनमें से किस राज्य में द्विसदनीय विधायिका (विधान परिषद) है?",
+   "oh": [
+    "मध्यप्रदेश",
+    "गुजरात",
+    "राजस्थान",
+    "उत्तर प्रदेश"
+   ],
+   "eh": "उप्र, बिहार, महाराष्ट्र, कर्नाटक, आंध्र प्रदेश और तेलंगाना में विधान परिषद है; मप्र, राजस्थान और गुजरात में नहीं।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.national-income",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. GDP measures the value of final goods and services produced within the country's borders. 2. GNP = GDP + net factor income from abroad. 3. NNP = GNP + depreciation. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "NNP = GNP − depreciation.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. GDP देश की सीमा के भीतर उत्पादित अंतिम वस्तुओं और सेवाओं का मूल्य मापता है। 2. GNP = GDP + विदेश से शुद्ध साधन आय। 3. NNP = GNP + मूल्यह्रास। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "NNP = GNP − मूल्यह्रास।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.repo",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): When the RBI raises the repo rate, loans tend to become costlier. Reason (R): Banks pay more to borrow from the RBI and pass the cost on. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and the higher cost of funds is why lending rates rise.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): जब RBI रेपो दर बढ़ाता है, तो ऋण महंगे होने लगते हैं। कारण (R): बैंकों को RBI से उधार लेने पर अधिक भुगतान करना पड़ता है और वे लागत आगे बढ़ा देते हैं। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और निधि की बढ़ी लागत ही ऋण दर बढ़ने का कारण है।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.schemes",
+   "d": "MEDIUM",
+   "q": "Match List-I (scheme) with List-II (purpose). List-I: A. PM Jan Dhan Yojana; B. PM Mudra Yojana; C. PM Ujjwala Yojana; D. Atal Pension Yojana. List-II: 1. Loans to micro enterprises; 2. Bank accounts for all; 3. Pension for unorganised workers; 4. LPG connections for poor households. Select the correct code.",
+   "o": [
+    "A-2, B-1, C-4, D-3",
+    "A-4, B-1, C-2, D-3",
+    "A-4, B-3, C-2, D-1",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "a": 0,
+   "e": "Jan Dhan (2014) - accounts; Mudra (2015) - micro loans; Ujjwala (2016) - LPG; Atal Pension (2015) - pensions.",
+   "qh": "सूची-I (योजना) को सूची-II (उद्देश्य) से सुमेलित कीजिए। सूची-I: A. प्रधानमंत्री जन धन योजना; B. प्रधानमंत्री मुद्रा योजना; C. प्रधानमंत्री उज्ज्वला योजना; D. अटल पेंशन योजना। सूची-II: 1. सूक्ष्म उद्यमों को ऋण; 2. सभी के लिए बैंक खाते; 3. असंगठित श्रमिकों के लिए पेंशन; 4. गरीब परिवारों को LPG कनेक्शन। सही कूट चुनिए।",
+   "oh": [
+    "A-2, B-1, C-4, D-3",
+    "A-4, B-1, C-2, D-3",
+    "A-4, B-3, C-2, D-1",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "eh": "जन धन (2014) - खाते; मुद्रा (2015) - सूक्ष्म ऋण; उज्ज्वला (2016) - LPG; अटल पेंशन (2015) - पेंशन।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.five-year",
+   "d": "MEDIUM",
+   "q": "The First Five-Year Plan (1951-56) gave the highest priority to",
+   "o": [
+    "tourism",
+    "heavy industry",
+    "agriculture and irrigation",
+    "poverty removal"
+   ],
+   "a": 2,
+   "e": "The First Plan, based on the Harrod-Domar model, stressed agriculture; the Second (Mahalanobis) stressed heavy industry.",
+   "qh": "प्रथम पंचवर्षीय योजना (1951-56) ने सर्वोच्च प्राथमिकता किसे दी?",
+   "oh": [
+    "पर्यटन",
+    "भारी उद्योग",
+    "कृषि और सिंचाई",
+    "गरीबी उन्मूलन"
+   ],
+   "eh": "हैरोड-डोमर मॉडल पर आधारित प्रथम योजना ने कृषि पर ज़ोर दिया; दूसरी (महालनोबिस) ने भारी उद्योग पर।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.sebi",
+   "d": "EASY",
+   "q": "Which body regulates the securities market in India?",
+   "o": [
+    "SEBI",
+    "IRDAI",
+    "RBI",
+    "PFRDA"
+   ],
+   "a": 0,
+   "e": "SEBI regulates securities; IRDAI insurance; PFRDA pensions.",
+   "qh": "भारत में प्रतिभूति बाज़ार का नियामक कौन है?",
+   "oh": [
+    "सेबी",
+    "IRDAI",
+    "RBI",
+    "PFRDA"
+   ],
+   "eh": "सेबी प्रतिभूतियों का; IRDAI बीमा का; PFRDA पेंशन का नियामक है।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.direct-taxes",
+   "d": "MEDIUM",
+   "q": "Which of the following are direct taxes? 1. Income tax 2. Corporation tax 3. Customs duty 4. Securities Transaction Tax How many of the above are direct taxes?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Income tax, corporation tax and STT are direct taxes; customs duty is indirect.",
+   "qh": "निम्नलिखित में से कौन-से प्रत्यक्ष कर हैं? 1. आयकर 2. निगम कर 3. सीमा शुल्क 4. प्रतिभूति लेन-देन कर उपर्युक्त में से कितने प्रत्यक्ष कर हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "आयकर, निगम कर और STT प्रत्यक्ष कर हैं; सीमा शुल्क अप्रत्यक्ष कर है।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.nabard",
+   "d": "MEDIUM",
+   "q": "NABARD was set up in 1982 on the recommendation of the",
+   "o": [
+    "Rangarajan Committee",
+    "Narasimham Committee",
+    "Shivaraman Committee",
+    "Kelkar Committee"
+   ],
+   "a": 2,
+   "e": "The B. Sivaraman Committee (CRAFICARD) recommended NABARD for rural credit.",
+   "qh": "नाबार्ड की स्थापना 1982 में किसकी सिफ़ारिश पर हुई?",
+   "oh": [
+    "रंगराजन समिति",
+    "नरसिम्हम समिति",
+    "शिवरामन समिति",
+    "केलकर समिति"
+   ],
+   "eh": "बी. शिवरामन समिति (CRAFICARD) ने ग्रामीण ऋण हेतु नाबार्ड की सिफ़ारिश की।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.fiscal-deficit",
+   "d": "HARD",
+   "q": "Given below are two statements. Assertion (A): A high fiscal deficit can push up interest rates. Reason (R): Heavy government borrowing competes with private borrowers for savings. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and this crowding-out effect explains the pressure on interest rates.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): उच्च राजकोषीय घाटा ब्याज दरें बढ़ा सकता है। कारण (R): भारी सरकारी उधारी बचत के लिए निजी उधारकर्ताओं से प्रतिस्पर्धा करती है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और यही क्राउडिंग-आउट प्रभाव ब्याज दरों पर दबाव का कारण है।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.mgnrega",
+   "d": "MEDIUM",
+   "q": "MGNREGA guarantees how many days of wage employment per rural household per year?",
+   "o": [
+    "150 days",
+    "60 days",
+    "100 days",
+    "200 days"
+   ],
+   "a": 2,
+   "e": "The 2005 Act guarantees 100 days of unskilled manual work per rural household per year.",
+   "qh": "मनरेगा प्रति ग्रामीण परिवार प्रति वर्ष कितने दिनों के मज़दूरी रोज़गार की गारंटी देता है?",
+   "oh": [
+    "150 दिन",
+    "60 दिन",
+    "100 दिन",
+    "200 दिन"
+   ],
+   "eh": "2005 का अधिनियम प्रति ग्रामीण परिवार प्रति वर्ष 100 दिनों के अकुशल शारीरिक कार्य की गारंटी देता है।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.hdi",
+   "d": "MEDIUM",
+   "q": "The Human Development Index combines",
+   "o": [
+    "health, housing and sanitation",
+    "life expectancy, education and per capita income",
+    "literacy, sex ratio and poverty",
+    "GDP, inflation and unemployment"
+   ],
+   "a": 1,
+   "e": "The HDI (UNDP, since 1990) uses health (life expectancy), education (schooling) and GNI per capita.",
+   "qh": "मानव विकास सूचकांक किनको मिलाता है?",
+   "oh": [
+    "स्वास्थ्य, आवास और स्वच्छता",
+    "जीवन प्रत्याशा, शिक्षा और प्रति व्यक्ति आय",
+    "साक्षरता, लिंगानुपात और गरीबी",
+    "GDP, मुद्रास्फीति और बेरोज़गारी"
+   ],
+   "eh": "HDI (UNDP, 1990 से) स्वास्थ्य (जीवन प्रत्याशा), शिक्षा (स्कूली वर्ष) और प्रति व्यक्ति GNI का उपयोग करता है।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.green-revolution",
+   "d": "EASY",
+   "q": "The Green Revolution in India first succeeded mainly in",
+   "o": [
+    "oilseeds",
+    "wheat",
+    "cotton",
+    "pulses"
+   ],
+   "a": 1,
+   "e": "High-yielding wheat varieties in Punjab, Haryana and western UP led the Green Revolution of the late 1960s.",
+   "qh": "भारत में हरित क्रांति पहले मुख्य रूप से किस फसल में सफल हुई?",
+   "oh": [
+    "तिलहन",
+    "गेहूँ",
+    "कपास",
+    "दालें"
+   ],
+   "eh": "1960 के दशक के अंत में पंजाब, हरियाणा और पश्चिमी उप्र में गेहूँ की उच्च उपज किस्मों ने हरित क्रांति का नेतृत्व किया।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.banking-terms",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. SLR is the share of deposits banks must keep in liquid assets such as government securities. 2. CRR is kept by banks with themselves as cash in their vaults. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "CRR is maintained as cash balances with the RBI, not in bank vaults.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. SLR जमाओं का वह हिस्सा है जिसे बैंकों को सरकारी प्रतिभूतियों जैसी तरल परिसंपत्तियों में रखना होता है। 2. CRR बैंक अपनी तिजोरी में नकद के रूप में स्वयं रखते हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "CRR RBI के पास नकद शेष के रूप में रखा जाता है, बैंक की तिजोरी में नहीं।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.wto",
+   "d": "MEDIUM",
+   "q": "The World Trade Organization came into existence in",
+   "o": [
+    "1995",
+    "2001",
+    "1947",
+    "1991"
+   ],
+   "a": 0,
+   "e": "The WTO replaced GATT on 1 January 1995.",
+   "qh": "विश्व व्यापार संगठन कब अस्तित्व में आया?",
+   "oh": [
+    "1995",
+    "2001",
+    "1947",
+    "1991"
+   ],
+   "eh": "WTO ने 1 जनवरी 1995 को GATT का स्थान लिया।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.inflation-types",
+   "d": "MEDIUM",
+   "q": "Inflation combined with stagnant growth and high unemployment is called",
+   "o": [
+    "disinflation",
+    "hyperinflation",
+    "stagflation",
+    "reflation"
+   ],
+   "a": 2,
+   "e": "Stagflation = stagnation + inflation, as seen in the 1970s oil shocks.",
+   "qh": "स्थिर विकास और उच्च बेरोज़गारी के साथ मुद्रास्फीति को क्या कहते हैं?",
+   "oh": [
+    "अवस्फीति",
+    "अति मुद्रास्फीति",
+    "मुद्रास्फीतिजनित मंदी (स्टैगफ़्लेशन)",
+    "पुनःस्फीति"
+   ],
+   "eh": "स्टैगफ़्लेशन = गतिरोध + मुद्रास्फीति, जैसा 1970 के दशक के तेल संकट में देखा गया।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.gst-council",
+   "d": "MEDIUM",
+   "q": "The GST Council takes decisions by a majority of not less than",
+   "o": [
+    "three-fourths of weighted votes",
+    "unanimity only",
+    "two-thirds of members present",
+    "simple majority"
+   ],
+   "a": 0,
+   "e": "Decisions need three-fourths of weighted votes; the Centre has one-third and the States together two-thirds.",
+   "qh": "GST परिषद कितने बहुमत से निर्णय लेती है?",
+   "oh": [
+    "भारित मतों का तीन-चौथाई",
+    "केवल सर्वसम्मति",
+    "उपस्थित सदस्यों का दो-तिहाई",
+    "साधारण बहुमत"
+   ],
+   "eh": "निर्णयों के लिए भारित मतों का तीन-चौथाई चाहिए; केंद्र का एक-तिहाई और राज्यों का मिलाकर दो-तिहाई भार है।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.poverty-line",
+   "d": "MEDIUM",
+   "q": "Which committee's methodology (2009) was used for official poverty estimates of 2011-12?",
+   "o": [
+    "Lakdawala Committee",
+    "Tendulkar Committee",
+    "Rangarajan Committee",
+    "Alagh Committee"
+   ],
+   "a": 1,
+   "e": "The Planning Commission's 2011-12 estimates (21.9%) used the Tendulkar methodology; the Rangarajan report (2014) was not formally adopted.",
+   "qh": "2011-12 के आधिकारिक गरीबी अनुमानों में किस समिति (2009) की पद्धति प्रयुक्त हुई?",
+   "oh": [
+    "लकड़ावाला समिति",
+    "तेंदुलकर समिति",
+    "रंगराजन समिति",
+    "अलघ समिति"
+   ],
+   "eh": "योजना आयोग के 2011-12 के अनुमान (21.9%) तेंदुलकर पद्धति पर थे; रंगराजन रिपोर्ट (2014) औपचारिक रूप से नहीं अपनाई गई।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.fdi",
+   "d": "MEDIUM",
+   "q": "Which of the following is NOT a component of India's foreign exchange reserves?",
+   "o": [
+    "Special Drawing Rights",
+    "Foreign direct investment stock",
+    "Gold",
+    "Foreign currency assets"
+   ],
+   "a": 1,
+   "e": "Reserves comprise foreign currency assets, gold, SDRs and the reserve tranche position in the IMF.",
+   "qh": "निम्नलिखित में से कौन-सा भारत के विदेशी मुद्रा भंडार का घटक नहीं है?",
+   "oh": [
+    "विशेष आहरण अधिकार",
+    "प्रत्यक्ष विदेशी निवेश स्टॉक",
+    "सोना",
+    "विदेशी मुद्रा परिसंपत्तियाँ"
+   ],
+   "eh": "भंडार में विदेशी मुद्रा परिसंपत्तियाँ, सोना, SDR और IMF में रिज़र्व ट्रांच स्थिति शामिल हैं।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.msme",
+   "d": "MEDIUM",
+   "q": "Under the revised definition (2020), MSMEs are classified on the basis of",
+   "o": [
+    "location only",
+    "investment and turnover",
+    "number of employees only",
+    "export earnings only"
+   ],
+   "a": 1,
+   "e": "Since 2020, MSMEs are classified by both investment in plant and machinery and annual turnover.",
+   "qh": "संशोधित परिभाषा (2020) के अनुसार MSME का वर्गीकरण किस आधार पर होता है?",
+   "oh": [
+    "केवल स्थान",
+    "निवेश और कारोबार",
+    "केवल कर्मचारियों की संख्या",
+    "केवल निर्यात आय"
+   ],
+   "eh": "2020 से MSME का वर्गीकरण संयंत्र और मशीनरी में निवेश और वार्षिक कारोबार दोनों से होता है।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.sdr-basket",
+   "d": "HARD",
+   "q": "The 'Twin Balance Sheet' problem refers to stress on the balance sheets of",
+   "o": [
+    "Centre and States",
+    "banks and corporates",
+    "exporters and importers",
+    "RBI and SEBI"
+   ],
+   "a": 1,
+   "e": "The Economic Survey 2016-17 described over-leveraged companies and NPA-burdened banks as the twin balance sheet problem.",
+   "qh": "'ट्विन बैलेंस शीट' समस्या किनकी बैलेंस शीट पर दबाव को दर्शाती है?",
+   "oh": [
+    "केंद्र और राज्य",
+    "बैंक और कॉर्पोरेट",
+    "निर्यातक और आयातक",
+    "RBI और सेबी"
+   ],
+   "eh": "आर्थिक सर्वेक्षण 2016-17 ने अति-ऋणग्रस्त कंपनियों और NPA से दबे बैंकों को ट्विन बैलेंस शीट समस्या कहा।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.newton",
+   "d": "EASY",
+   "q": "A rocket works on the principle of",
+   "o": [
+    "conservation of linear momentum",
+    "Archimedes' principle",
+    "Pascal's law",
+    "Bernoulli's principle"
+   ],
+   "a": 0,
+   "e": "Exhaust gases are pushed back and the rocket moves forward (Newton's third law / momentum conservation).",
+   "qh": "रॉकेट किस सिद्धांत पर कार्य करता है?",
+   "oh": [
+    "रैखिक संवेग संरक्षण",
+    "आर्किमिडीज़ सिद्धांत",
+    "पास्कल का नियम",
+    "बरनौली सिद्धांत"
+   ],
+   "eh": "निकास गैसें पीछे जाती हैं और रॉकेट आगे बढ़ता है (न्यूटन का तीसरा नियम / संवेग संरक्षण)।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.ice",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): Ice floats on water. Reason (R): Ice is less dense than liquid water. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and the lower density of ice is the reason it floats.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): बर्फ़ पानी पर तैरती है। कारण (R): बर्फ़ का घनत्व तरल जल से कम होता है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और बर्फ़ का कम घनत्व ही उसके तैरने का कारण है।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.instruments",
+   "d": "MEDIUM",
+   "q": "Match List-I (instrument) with List-II (quantity measured). List-I: A. Barometer; B. Hygrometer; C. Ammeter; D. Seismograph. List-II: 1. Electric current; 2. Humidity; 3. Earthquake waves; 4. Atmospheric pressure. Select the correct code.",
+   "o": [
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-3, C-1, D-2",
+    "A-4, B-2, C-3, D-1",
+    "A-3, B-4, C-1, D-2"
+   ],
+   "a": 0,
+   "e": "Barometer - pressure; hygrometer - humidity; ammeter - current; seismograph - earthquake waves.",
+   "qh": "सूची-I (उपकरण) को सूची-II (मापी जाने वाली राशि) से सुमेलित कीजिए। सूची-I: A. बैरोमीटर; B. हाइग्रोमीटर; C. एमीटर; D. सीस्मोग्राफ़। सूची-II: 1. विद्युत धारा; 2. आर्द्रता; 3. भूकंप तरंगें; 4. वायुमंडलीय दाब। सही कूट चुनिए।",
+   "oh": [
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-3, C-1, D-2",
+    "A-4, B-2, C-3, D-1",
+    "A-3, B-4, C-1, D-2"
+   ],
+   "eh": "बैरोमीटर - दाब; हाइग्रोमीटर - आर्द्रता; एमीटर - धारा; सीस्मोग्राफ़ - भूकंप तरंगें।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.insulin",
+   "d": "EASY",
+   "q": "Insulin is secreted by the",
+   "o": [
+    "pancreas",
+    "adrenal gland",
+    "liver",
+    "thyroid"
+   ],
+   "a": 0,
+   "e": "Beta cells of the islets of Langerhans in the pancreas secrete insulin.",
+   "qh": "इंसुलिन किसके द्वारा स्रावित होता है?",
+   "oh": [
+    "अग्न्याशय",
+    "अधिवृक्क ग्रंथि",
+    "यकृत",
+    "थायरॉयड"
+   ],
+   "eh": "अग्न्याशय की लैंगरहैंस द्वीपिकाओं की बीटा कोशिकाएँ इंसुलिन स्रावित करती हैं।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.dna",
+   "d": "MEDIUM",
+   "q": "Which nitrogenous base is found in RNA but not in DNA?",
+   "o": [
+    "Adenine",
+    "Uracil",
+    "Thymine",
+    "Guanine"
+   ],
+   "a": 1,
+   "e": "RNA has uracil in place of thymine.",
+   "qh": "कौन-सा नाइट्रोजनी क्षार RNA में पाया जाता है पर DNA में नहीं?",
+   "oh": [
+    "एडेनिन",
+    "यूरेसिल",
+    "थायमिन",
+    "ग्वानिन"
+   ],
+   "eh": "RNA में थायमिन के स्थान पर यूरेसिल होता है।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.metals",
+   "d": "MEDIUM",
+   "q": "Which metal is liquid at room temperature?",
+   "o": [
+    "Gallium",
+    "Sodium",
+    "Mercury",
+    "Tin"
+   ],
+   "a": 2,
+   "e": "Mercury is liquid at room temperature; gallium melts at about 30°C, just above room temperature.",
+   "qh": "कौन-सी धातु कमरे के तापमान पर द्रव होती है?",
+   "oh": [
+    "गैलियम",
+    "सोडियम",
+    "पारा",
+    "टिन"
+   ],
+   "eh": "पारा कमरे के तापमान पर द्रव है; गैलियम लगभग 30°C पर पिघलता है, जो कमरे के तापमान से थोड़ा अधिक है।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.vaccination",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. BCG vaccine protects against tuberculosis. 2. Polio is caused by a bacterium. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Polio is caused by the poliovirus. India was certified polio-free in 2014.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. BCG टीका क्षय रोग से बचाता है। 2. पोलियो एक जीवाणु के कारण होता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "पोलियो पोलियो वायरस से होता है। भारत को 2014 में पोलियो-मुक्त प्रमाणित किया गया।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.nuclear",
+   "d": "MEDIUM",
+   "q": "Nuclear reactors in power plants produce energy by",
+   "o": [
+    "combustion",
+    "radioactive decay of carbon",
+    "nuclear fusion",
+    "nuclear fission"
+   ],
+   "a": 3,
+   "e": "Present reactors split heavy nuclei such as U-235 (fission); the Sun runs on fusion.",
+   "qh": "बिजलीघरों के परमाणु रिएक्टर किस प्रक्रिया से ऊर्जा उत्पन्न करते हैं?",
+   "oh": [
+    "दहन",
+    "कार्बन का रेडियोधर्मी क्षय",
+    "नाभिकीय संलयन",
+    "नाभिकीय विखंडन"
+   ],
+   "eh": "वर्तमान रिएक्टर U-235 जैसे भारी नाभिकों को तोड़ते (विखंडन) हैं; सूर्य संलयन से चलता है।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.heart",
+   "d": "EASY",
+   "q": "How many chambers does the human heart have?",
+   "o": [
+    "Four",
+    "Two",
+    "Five",
+    "Three"
+   ],
+   "a": 0,
+   "e": "Two atria and two ventricles.",
+   "qh": "मानव हृदय में कितने कक्ष होते हैं?",
+   "oh": [
+    "Four",
+    "Two",
+    "Five",
+    "Three"
+   ],
+   "eh": "दो अलिंद और दो निलय।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.gaganyaan",
+   "d": "MEDIUM",
+   "q": "Gaganyaan is India's mission for",
+   "o": [
+    "deep-sea mining",
+    "sending humans to space",
+    "landing on Mars",
+    "studying the Sun"
+   ],
+   "a": 1,
+   "e": "Gaganyaan is ISRO's human spaceflight programme to low Earth orbit.",
+   "qh": "गगनयान भारत का किस हेतु मिशन है?",
+   "oh": [
+    "गहरे समुद्र में खनन",
+    "मनुष्यों को अंतरिक्ष में भेजना",
+    "मंगल पर उतरना",
+    "सूर्य का अध्ययन"
+   ],
+   "eh": "गगनयान इसरो का निम्न भू-कक्षा तक मानव अंतरिक्ष उड़ान कार्यक्रम है।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.lpg",
+   "d": "MEDIUM",
+   "q": "The main constituent of LPG is",
+   "o": [
+    "butane",
+    "ethane",
+    "methane",
+    "hydrogen"
+   ],
+   "a": 0,
+   "e": "LPG is mainly butane and propane; CNG is mainly methane. Ethyl mercaptan is added for smell.",
+   "qh": "LPG का मुख्य घटक क्या है?",
+   "oh": [
+    "ब्यूटेन",
+    "एथेन",
+    "मीथेन",
+    "हाइड्रोजन"
+   ],
+   "eh": "LPG मुख्यतः ब्यूटेन और प्रोपेन है; CNG मुख्यतः मीथेन है। गंध हेतु एथिल मरकैप्टन मिलाया जाता है।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.sound",
+   "d": "MEDIUM",
+   "q": "Sounds of frequency below 20 Hz are called",
+   "o": [
+    "infrasonic",
+    "ultrasonic",
+    "supersonic",
+    "audible"
+   ],
+   "a": 0,
+   "e": "Human hearing spans about 20 Hz to 20 kHz; below is infrasonic and above is ultrasonic.",
+   "qh": "20 Hz से कम आवृत्ति की ध्वनियाँ क्या कहलाती हैं?",
+   "oh": [
+    "अवश्रव्य",
+    "पराश्रव्य",
+    "पराध्वनिक",
+    "श्रव्य"
+   ],
+   "eh": "मानव श्रवण लगभग 20 Hz से 20 kHz तक है; इससे नीचे अवश्रव्य और ऊपर पराश्रव्य।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.computer",
+   "d": "EASY",
+   "q": "Which of the following is NOT an operating system?",
+   "o": [
+    "Oracle Database",
+    "Windows",
+    "Linux",
+    "Android"
+   ],
+   "a": 0,
+   "e": "Oracle Database is a database management system; the others are operating systems.",
+   "qh": "निम्नलिखित में से कौन-सा ऑपरेटिंग सिस्टम नहीं है?",
+   "oh": [
+    "ओरेकल डेटाबेस",
+    "विंडोज़",
+    "लिनक्स",
+    "एंड्रॉइड"
+   ],
+   "eh": "ओरेकल डेटाबेस एक डेटाबेस प्रबंधन प्रणाली है; बाकी ऑपरेटिंग सिस्टम हैं।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.digestion",
+   "d": "MEDIUM",
+   "q": "Bile, which helps in fat digestion, is produced by the",
+   "o": [
+    "liver",
+    "stomach",
+    "pancreas",
+    "gall bladder"
+   ],
+   "a": 0,
+   "e": "The liver produces bile; the gall bladder only stores it.",
+   "qh": "वसा पाचन में सहायक पित्त किसके द्वारा बनता है?",
+   "oh": [
+    "यकृत",
+    "आमाशय",
+    "अग्न्याशय",
+    "पित्ताशय"
+   ],
+   "eh": "पित्त यकृत बनाता है; पित्ताशय केवल उसका संग्रह करता है।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.mirror",
+   "d": "MEDIUM",
+   "q": "Which mirror is used as a rear-view mirror in vehicles?",
+   "o": [
+    "Convex mirror",
+    "Concave mirror",
+    "Cylindrical mirror",
+    "Plane mirror"
+   ],
+   "a": 0,
+   "e": "A convex mirror gives an erect, diminished image with a wide field of view.",
+   "qh": "वाहनों में पश्च-दृश्य दर्पण के रूप में कौन-सा दर्पण प्रयुक्त होता है?",
+   "oh": [
+    "उत्तल दर्पण",
+    "अवतल दर्पण",
+    "बेलनाकार दर्पण",
+    "समतल दर्पण"
+   ],
+   "eh": "उत्तल दर्पण सीधा, छोटा प्रतिबिंब और विस्तृत दृश्य क्षेत्र देता है।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.hard-water",
+   "d": "MEDIUM",
+   "q": "Temporary hardness of water is due to bicarbonates of",
+   "o": [
+    "calcium and magnesium",
+    "sodium and potassium",
+    "aluminium and zinc",
+    "iron and copper"
+   ],
+   "a": 0,
+   "e": "Bicarbonates of Ca and Mg cause temporary hardness, removable by boiling.",
+   "qh": "जल की अस्थायी कठोरता किसके बाइकार्बोनेट के कारण होती है?",
+   "oh": [
+    "कैल्शियम और मैग्नीशियम",
+    "सोडियम और पोटैशियम",
+    "एल्युमिनियम और जस्ता",
+    "लोहा और ताँबा"
+   ],
+   "eh": "Ca और Mg के बाइकार्बोनेट अस्थायी कठोरता देते हैं, जो उबालने से दूर हो जाती है।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.biodiversity-day",
+   "d": "EASY",
+   "q": "International Day for Biological Diversity is observed on",
+   "o": [
+    "16 September",
+    "5 June",
+    "22 April",
+    "22 May"
+   ],
+   "a": 3,
+   "e": "22 May marks the adoption of the text of the Convention on Biological Diversity (1992).",
+   "qh": "अंतरराष्ट्रीय जैव विविधता दिवस कब मनाया जाता है?",
+   "oh": [
+    "16 सितंबर",
+    "5 जून",
+    "22 अप्रैल",
+    "22 मई"
+   ],
+   "eh": "22 मई जैव विविधता अभिसमय (1992) के पाठ को अपनाने का दिन है।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.acid-rain",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): Acid rain damages marble monuments such as the Taj Mahal. Reason (R): Sulphuric acid reacts with calcium carbonate in marble. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and the acid-carbonate reaction ('marble cancer') explains the damage.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): अम्लीय वर्षा ताजमहल जैसे संगमरमर स्मारकों को नुकसान पहुँचाती है। कारण (R): सल्फ़्यूरिक अम्ल संगमरमर के कैल्शियम कार्बोनेट से अभिक्रिया करता है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और अम्ल-कार्बोनेट अभिक्रिया ('मार्बल कैंसर') ही इस क्षति का कारण है।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.ramsar-up",
+   "d": "MEDIUM",
+   "q": "Which of the following Ramsar sites is in Uttar Pradesh?",
+   "o": [
+    "Keoladeo",
+    "Sambhar",
+    "Chilika",
+    "Sur Sarovar (Keetham Lake)"
+   ],
+   "a": 3,
+   "e": "Sur Sarovar near Agra is a Ramsar site in UP; Chilika is in Odisha and Keoladeo and Sambhar in Rajasthan.",
+   "qh": "निम्नलिखित में से कौन-सा रामसर स्थल उत्तर प्रदेश में है?",
+   "oh": [
+    "केवलादेव",
+    "सांभर",
+    "चिल्का",
+    "सूर सरोवर (कीठम झील)"
+   ],
+   "eh": "आगरा के पास सूर सरोवर उप्र का रामसर स्थल है; चिल्का ओडिशा में तथा केवलादेव और सांभर राजस्थान में हैं।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.ecology-terms",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. An ecotone is a transition zone between two ecosystems. 2. Biomagnification is the increase of a pollutant's concentration at higher trophic levels. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct; DDT is a classic example of biomagnification.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. इकोटोन दो पारिस्थितिकी तंत्रों के बीच का संक्रमण क्षेत्र है। 2. जैव-आवर्धन उच्च पोषी स्तरों पर किसी प्रदूषक की सांद्रता में वृद्धि है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं; DDT जैव-आवर्धन का क्लासिक उदाहरण है।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.namami-gange",
+   "d": "MEDIUM",
+   "q": "'Namami Gange' is a programme for",
+   "o": [
+    "conservation and cleaning of the Ganga",
+    "interlinking of rivers",
+    "inland navigation only",
+    "flood forecasting"
+   ],
+   "a": 0,
+   "e": "Namami Gange (2014) is the Centre's integrated mission for pollution abatement and rejuvenation of the Ganga.",
+   "qh": "'नमामि गंगे' किसके लिए कार्यक्रम है?",
+   "oh": [
+    "गंगा का संरक्षण और सफ़ाई",
+    "नदियों को जोड़ना",
+    "केवल अंतर्देशीय नौवहन",
+    "बाढ़ पूर्वानुमान"
+   ],
+   "eh": "नमामि गंगे (2014) गंगा के प्रदूषण नियंत्रण और पुनर्जीवन हेतु केंद्र का एकीकृत मिशन है।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.dolphin",
+   "d": "MEDIUM",
+   "q": "India's national aquatic animal is the",
+   "o": [
+    "Olive ridley turtle",
+    "Gangetic river dolphin",
+    "Dugong",
+    "Gharial"
+   ],
+   "a": 1,
+   "e": "The Gangetic dolphin was declared the national aquatic animal in 2009.",
+   "qh": "भारत का राष्ट्रीय जलीय जीव कौन-सा है?",
+   "oh": [
+    "ओलिव रिडले कछुआ",
+    "गंगा नदी डॉल्फ़िन",
+    "डुगोंग",
+    "घड़ियाल"
+   ],
+   "eh": "गंगा डॉल्फ़िन को 2009 में राष्ट्रीय जलीय जीव घोषित किया गया।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.chipko",
+   "d": "EASY",
+   "q": "The Chipko movement was related to",
+   "o": [
+    "wildlife hunting",
+    "mining rights",
+    "protection of trees",
+    "protection of rivers"
+   ],
+   "a": 2,
+   "e": "Villagers, led by people like Gaura Devi and Sunderlal Bahuguna, hugged trees to stop felling in the 1970s Himalaya.",
+   "qh": "चिपको आंदोलन किससे संबंधित था?",
+   "oh": [
+    "वन्यजीव शिकार",
+    "खनन अधिकार",
+    "पेड़ों की रक्षा",
+    "नदियों की रक्षा"
+   ],
+   "eh": "1970 के दशक में हिमालय में गौरा देवी, सुंदरलाल बहुगुणा जैसे लोगों के नेतृत्व में ग्रामीणों ने कटाई रोकने हेतु पेड़ों को गले लगाया।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.e-waste",
+   "d": "MEDIUM",
+   "q": "Which of the following is a greenhouse gas emitted largely by paddy fields and livestock?",
+   "o": [
+    "Sulphur dioxide",
+    "Methane",
+    "Carbon monoxide",
+    "Ozone"
+   ],
+   "a": 1,
+   "e": "Flooded rice fields and ruminant digestion release methane.",
+   "qh": "निम्नलिखित में से कौन-सी ग्रीनहाउस गैस मुख्यतः धान के खेतों और पशुधन से निकलती है?",
+   "oh": [
+    "सल्फ़र डाइऑक्साइड",
+    "मीथेन",
+    "कार्बन मोनोऑक्साइड",
+    "ओज़ोन"
+   ],
+   "eh": "जलमग्न धान के खेत और जुगाली करने वाले पशुओं का पाचन मीथेन छोड़ते हैं।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.cop",
+   "d": "MEDIUM",
+   "q": "The Conference of the Parties (COP) is the supreme decision-making body of the",
+   "o": [
+    "UNFCCC",
+    "WHO",
+    "WTO",
+    "IMF"
+   ],
+   "a": 0,
+   "e": "COP meetings of the UN Framework Convention on Climate Change are held annually; COP21 adopted the Paris Agreement.",
+   "qh": "पक्षकारों का सम्मेलन (COP) किसका सर्वोच्च निर्णय निकाय है?",
+   "oh": [
+    "UNFCCC",
+    "WHO",
+    "WTO",
+    "IMF"
+   ],
+   "eh": "जलवायु परिवर्तन पर UN फ़्रेमवर्क अभिसमय की COP बैठकें प्रतिवर्ष होती हैं; COP21 ने पेरिस समझौता अपनाया।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.bio-reserve",
+   "d": "MEDIUM",
+   "q": "Which of the following is NOT a biosphere reserve in India?",
+   "o": [
+    "Sundarbans",
+    "Nilgiri",
+    "Dudhwa",
+    "Pachmarhi"
+   ],
+   "a": 2,
+   "e": "Dudhwa (UP) is a national park and tiger reserve, not a biosphere reserve. Nilgiri, Pachmarhi and Sundarbans are biosphere reserves.",
+   "qh": "निम्नलिखित में से कौन-सा भारत का जैवमंडल आरक्षित क्षेत्र नहीं है?",
+   "oh": [
+    "सुंदरबन",
+    "नीलगिरि",
+    "दुधवा",
+    "पचमढ़ी"
+   ],
+   "eh": "दुधवा (उप्र) राष्ट्रीय उद्यान और टाइगर रिज़र्व है, जैवमंडल आरक्षित क्षेत्र नहीं। नीलगिरि, पचमढ़ी और सुंदरबन जैवमंडल आरक्षित क्षेत्र हैं।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.lifestyle",
+   "d": "MEDIUM",
+   "q": "'Mission LiFE', launched by India in 2022, stands for",
+   "o": [
+    "Lifestyle for Environment",
+    "Life Insurance for Everyone",
+    "Light for Every Village",
+    "Land, Forest and Ecology"
+   ],
+   "a": 0,
+   "e": "Mission LiFE (Lifestyle for Environment) promotes mindful consumption and was launched in October 2022.",
+   "qh": "भारत द्वारा 2022 में शुरू 'मिशन LiFE' का पूर्ण रूप क्या है?",
+   "oh": [
+    "लाइफ़स्टाइल फ़ॉर एनवायरनमेंट",
+    "लाइफ़ इंश्योरेंस फ़ॉर एवरीवन",
+    "लाइट फ़ॉर एवरी विलेज",
+    "लैंड, फ़ॉरेस्ट एंड इकोलॉजी"
+   ],
+   "eh": "मिशन LiFE (पर्यावरण हेतु जीवनशैली) सजग उपभोग को बढ़ावा देता है, अक्टूबर 2022 में शुरू हुआ।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.divisions",
+   "d": "MEDIUM",
+   "q": "How many administrative divisions does Uttar Pradesh have?",
+   "o": [
+    "20",
+    "75",
+    "18",
+    "17"
+   ],
+   "a": 2,
+   "e": "UP has 18 divisions and 75 districts.",
+   "qh": "उत्तर प्रदेश में कितने प्रशासनिक मंडल हैं?",
+   "oh": [
+    "20",
+    "75",
+    "18",
+    "17"
+   ],
+   "eh": "उप्र में 18 मंडल और 75 ज़िले हैं।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.legislature",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Uttar Pradesh Vidhan Sabha has 403 elected members. 2. Uttar Pradesh sends 80 members to the Lok Sabha. 3. Uttar Pradesh sends 20 members to the Rajya Sabha. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "UP sends 31 members to the Rajya Sabha.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. उत्तर प्रदेश विधानसभा में 403 निर्वाचित सदस्य हैं। 2. उत्तर प्रदेश से 80 सदस्य लोकसभा में जाते हैं। 3. उत्तर प्रदेश से 20 सदस्य राज्यसभा में जाते हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "उप्र से 31 सदस्य राज्यसभा में जाते हैं।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.first-cm",
+   "d": "EASY",
+   "q": "Who was the first Chief Minister of Uttar Pradesh after 1950?",
+   "o": [
+    "Chandra Bhanu Gupta",
+    "Govind Ballabh Pant",
+    "Sampurnanand",
+    "Sucheta Kripalani"
+   ],
+   "a": 1,
+   "e": "G. B. Pant was Premier of the United Provinces and became UP's first Chief Minister.",
+   "qh": "1950 के बाद उत्तर प्रदेश के पहले मुख्यमंत्री कौन थे?",
+   "oh": [
+    "चंद्रभानु गुप्त",
+    "गोविंद बल्लभ पंत",
+    "संपूर्णानंद",
+    "सुचेता कृपलानी"
+   ],
+   "eh": "जी. बी. पंत संयुक्त प्रांत के प्रधानमंत्री थे और उप्र के पहले मुख्यमंत्री बने।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.sucheta",
+   "d": "MEDIUM",
+   "q": "Sucheta Kripalani, who became Chief Minister of Uttar Pradesh in 1963, was",
+   "o": [
+    "the first woman Union Minister",
+    "India's first woman Governor",
+    "India's first woman Chief Minister",
+    "the first woman Speaker of the Lok Sabha"
+   ],
+   "a": 2,
+   "e": "Sucheta Kripalani was the first woman CM in India. Sarojini Naidu (UP, 1947) was the first woman Governor.",
+   "qh": "1963 में उत्तर प्रदेश की मुख्यमंत्री बनीं सुचेता कृपलानी",
+   "oh": [
+    "पहली महिला केंद्रीय मंत्री थीं",
+    "भारत की पहली महिला राज्यपाल थीं",
+    "भारत की पहली महिला मुख्यमंत्री थीं",
+    "लोकसभा की पहली महिला अध्यक्ष थीं"
+   ],
+   "eh": "सुचेता कृपलानी भारत की पहली महिला मुख्यमंत्री थीं। सरोजिनी नायडू (उप्र, 1947) पहली महिला राज्यपाल थीं।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.day",
+   "d": "MEDIUM",
+   "q": "Uttar Pradesh Diwas is celebrated on",
+   "o": [
+    "26 January",
+    "24 January",
+    "1 November",
+    "15 August"
+   ],
+   "a": 1,
+   "e": "On 24 January 1950 the United Provinces was renamed Uttar Pradesh.",
+   "qh": "उत्तर प्रदेश दिवस कब मनाया जाता है?",
+   "oh": [
+    "26 जनवरी",
+    "24 जनवरी",
+    "1 नवंबर",
+    "15 अगस्त"
+   ],
+   "eh": "24 जनवरी 1950 को संयुक्त प्रांत का नाम बदलकर उत्तर प्रदेश किया गया।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.odop",
+   "d": "MEDIUM",
+   "q": "Match List-I (district) with List-II (product famous under ODOP). List-I: A. Firozabad; B. Moradabad; C. Bhadohi; D. Kannauj. List-II: 1. Glassware; 2. Perfume (ittar); 3. Brassware (metal craft); 4. Carpets. Select the correct code.",
+   "o": [
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-4, C-2, D-3",
+    "A-4, B-1, C-3, D-2",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "a": 3,
+   "e": "Firozabad - glass; Moradabad - brass; Bhadohi - carpets; Kannauj - perfume. ODOP was launched on 24 January 2018.",
+   "qh": "सूची-I (ज़िला) को सूची-II (ODOP के तहत प्रसिद्ध उत्पाद) से सुमेलित कीजिए। सूची-I: A. फ़िरोज़ाबाद; B. मुरादाबाद; C. भदोही; D. कन्नौज। सूची-II: 1. काँच के सामान; 2. इत्र; 3. पीतल के बर्तन (धातु शिल्प); 4. कालीन। सही कूट चुनिए।",
+   "oh": [
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-4, C-2, D-3",
+    "A-4, B-1, C-3, D-2",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "eh": "फ़िरोज़ाबाद - काँच; मुरादाबाद - पीतल; भदोही - कालीन; कन्नौज - इत्र। ODOP 24 जनवरी 2018 को शुरू हुआ।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.gomti",
+   "d": "MEDIUM",
+   "q": "The Gomti river originates in which district of Uttar Pradesh?",
+   "o": [
+    "Bahraich",
+    "Sitapur",
+    "Pilibhit",
+    "Lakhimpur Kheri"
+   ],
+   "a": 2,
+   "e": "The Gomti rises from Gomat Taal (Fulhar Jheel) near Madho Tanda in Pilibhit district and joins the Ganga near Ghazipur.",
+   "qh": "गोमती नदी का उद्गम उत्तर प्रदेश के किस ज़िले में है?",
+   "oh": [
+    "बहराइच",
+    "सीतापुर",
+    "पीलीभीत",
+    "लखीमपुर खीरी"
+   ],
+   "eh": "गोमती पीलीभीत ज़िले में माधो टांडा के पास गोमत ताल (फुलहर झील) से निकलकर गाज़ीपुर के पास गंगा में मिलती है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.dudhwa",
+   "d": "EASY",
+   "q": "Dudhwa National Park is located in which district?",
+   "o": [
+    "Bijnor",
+    "Lalitpur",
+    "Pilibhit",
+    "Lakhimpur Kheri"
+   ],
+   "a": 3,
+   "e": "Dudhwa, on the Indo-Nepal border, is in Lakhimpur Kheri district.",
+   "qh": "दुधवा राष्ट्रीय उद्यान किस ज़िले में स्थित है?",
+   "oh": [
+    "बिजनौर",
+    "ललितपुर",
+    "पीलीभीत",
+    "लखीमपुर खीरी"
+   ],
+   "eh": "भारत-नेपाल सीमा पर स्थित दुधवा लखीमपुर खीरी ज़िले में है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.rihand",
+   "d": "MEDIUM",
+   "q": "The Govind Ballabh Pant Sagar reservoir is formed by the dam on the",
+   "o": [
+    "Ken river",
+    "Rihand river",
+    "Sharda river",
+    "Betwa river"
+   ],
+   "a": 1,
+   "e": "The Rihand dam in Sonbhadra district created the G. B. Pant Sagar, one of India's largest artificial lakes.",
+   "qh": "गोविंद बल्लभ पंत सागर जलाशय किस नदी पर बने बाँध से बना है?",
+   "oh": [
+    "केन नदी",
+    "रिहंद नदी",
+    "शारदा नदी",
+    "बेतवा नदी"
+   ],
+   "eh": "सोनभद्र ज़िले में रिहंद बाँध से जी. बी. पंत सागर बना, जो भारत की सबसे बड़ी कृत्रिम झीलों में है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.prayagraj",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): Prayagraj is called 'Triveni'. Reason (R): The Ganga, the Yamuna and the mythical Saraswati are believed to meet there. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and the belief in the three-river confluence gives the name Triveni Sangam.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): प्रयागराज को 'त्रिवेणी' कहा जाता है। कारण (R): माना जाता है कि वहाँ गंगा, यमुना और पौराणिक सरस्वती का संगम होता है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और तीन नदियों के संगम की मान्यता से ही त्रिवेणी संगम नाम पड़ा।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.charkula",
+   "d": "MEDIUM",
+   "q": "Charkula, a folk dance with a lamp-laden wheel balanced on the head, belongs to",
+   "o": [
+    "Braj region",
+    "Purvanchal (Bhojpur)",
+    "Awadh",
+    "Bundelkhand"
+   ],
+   "a": 0,
+   "e": "Charkula is performed in the Braj region (Mathura) around Holi.",
+   "qh": "सिर पर दीपों से सजा चक्र संतुलित करने वाला लोक नृत्य चरकुला किस क्षेत्र का है?",
+   "oh": [
+    "ब्रज क्षेत्र",
+    "पूर्वांचल (भोजपुर)",
+    "अवध",
+    "बुंदेलखंड"
+   ],
+   "eh": "चरकुला होली के आसपास ब्रज क्षेत्र (मथुरा) में किया जाता है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.kajri",
+   "d": "MEDIUM",
+   "q": "Kajri, a folk song sung in the rainy season, is especially associated with",
+   "o": [
+    "Agra",
+    "Meerut",
+    "Jhansi",
+    "Mirzapur"
+   ],
+   "a": 3,
+   "e": "Kajri of Mirzapur and Varanasi is sung in Sawan (the monsoon month).",
+   "qh": "वर्षा ऋतु में गाया जाने वाला लोकगीत कजरी विशेष रूप से किससे जुड़ा है?",
+   "oh": [
+    "आगरा",
+    "मेरठ",
+    "झाँसी",
+    "मिर्ज़ापुर"
+   ],
+   "eh": "मिर्ज़ापुर और वाराणसी की कजरी सावन में गाई जाती है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.kushinagar",
+   "d": "EASY",
+   "q": "The Buddha attained Mahaparinirvana at",
+   "o": [
+    "Kushinagar",
+    "Sarnath",
+    "Shravasti",
+    "Kaushambi"
+   ],
+   "a": 0,
+   "e": "Kushinagar in eastern UP is where the Buddha died; it now has an international airport.",
+   "qh": "बुद्ध को महापरिनिर्वाण कहाँ प्राप्त हुआ?",
+   "oh": [
+    "कुशीनगर",
+    "सारनाथ",
+    "श्रावस्ती",
+    "कौशांबी"
+   ],
+   "eh": "पूर्वी उप्र का कुशीनगर बुद्ध के महापरिनिर्वाण का स्थल है; अब यहाँ अंतरराष्ट्रीय हवाई अड्डा है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.expressway",
+   "d": "MEDIUM",
+   "q": "The Purvanchal Expressway connects Lucknow with",
+   "o": [
+    "Gorakhpur",
+    "Ghazipur",
+    "Agra",
+    "Chitrakoot"
+   ],
+   "a": 1,
+   "e": "The Purvanchal Expressway runs from Lucknow to Ghazipur. The Bundelkhand Expressway links Chitrakoot with Etawah.",
+   "qh": "पूर्वांचल एक्सप्रेसवे लखनऊ को किससे जोड़ता है?",
+   "oh": [
+    "गोरखपुर",
+    "गाज़ीपुर",
+    "आगरा",
+    "चित्रकूट"
+   ],
+   "eh": "पूर्वांचल एक्सप्रेसवे लखनऊ से गाज़ीपुर तक है। बुंदेलखंड एक्सप्रेसवे चित्रकूट को इटावा से जोड़ता है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.chikankari",
+   "d": "EASY",
+   "q": "Chikankari embroidery is a famous craft of",
+   "o": [
+    "Agra",
+    "Lucknow",
+    "Saharanpur",
+    "Varanasi"
+   ],
+   "a": 1,
+   "e": "Lucknow chikan embroidery has a GI tag. Saharanpur is known for woodcraft.",
+   "qh": "चिकनकारी कढ़ाई किसका प्रसिद्ध शिल्प है?",
+   "oh": [
+    "आगरा",
+    "लखनऊ",
+    "सहारनपुर",
+    "वाराणसी"
+   ],
+   "eh": "लखनऊ की चिकन कढ़ाई को GI टैग प्राप्त है। सहारनपुर काष्ठ शिल्प के लिए प्रसिद्ध है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.betwa",
+   "d": "MEDIUM",
+   "q": "The Betwa river joins the Yamuna in which district?",
+   "o": [
+    "Jalaun",
+    "Hamirpur",
+    "Etawah",
+    "Banda"
+   ],
+   "a": 1,
+   "e": "The Betwa meets the Yamuna near Hamirpur; the Chambal joins the Yamuna in Etawah district.",
+   "qh": "बेतवा नदी किस ज़िले में यमुना से मिलती है?",
+   "oh": [
+    "जालौन",
+    "हमीरपुर",
+    "इटावा",
+    "बाँदा"
+   ],
+   "eh": "बेतवा हमीरपुर के पास यमुना से मिलती है; चंबल इटावा ज़िले में यमुना से मिलती है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.high-court",
+   "d": "EASY",
+   "q": "The principal seat of the Allahabad High Court is at",
+   "o": [
+    "Varanasi",
+    "Kanpur",
+    "Lucknow",
+    "Prayagraj"
+   ],
+   "a": 3,
+   "e": "The Allahabad High Court sits at Prayagraj, with a bench at Lucknow.",
+   "qh": "इलाहाबाद उच्च न्यायालय की मुख्य पीठ कहाँ है?",
+   "oh": [
+    "वाराणसी",
+    "कानपुर",
+    "लखनऊ",
+    "प्रयागराज"
+   ],
+   "eh": "इलाहाबाद उच्च न्यायालय प्रयागराज में है और लखनऊ में इसकी खंडपीठ है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.airport",
+   "d": "MEDIUM",
+   "q": "Noida International Airport is being built at",
+   "o": [
+    "Dadri",
+    "Jewar",
+    "Khurja",
+    "Hindon"
+   ],
+   "a": 1,
+   "e": "Noida International Airport is at Jewar in Gautam Buddh Nagar district.",
+   "qh": "नोएडा अंतरराष्ट्रीय हवाई अड्डा कहाँ बनाया जा रहा है?",
+   "oh": [
+    "दादरी",
+    "जेवर",
+    "खुर्जा",
+    "हिंडन"
+   ],
+   "eh": "नोएडा अंतरराष्ट्रीय हवाई अड्डा गौतम बुद्ध नगर ज़िले के जेवर में है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.literature",
+   "d": "HARD",
+   "q": "Consider the following pairs (writer : work): 1. Premchand : Godan 2. Tulsidas : Ramcharitmanas 3. Jaishankar Prasad : Kamayani How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 2,
+   "e": "All three pairs are correct; all three writers came from present Uttar Pradesh (Lamhi, Rajapur/Soron and Varanasi).",
+   "qh": "निम्नलिखित युग्मों (लेखक : कृति) पर विचार कीजिए: 1. प्रेमचंद : गोदान 2. तुलसीदास : रामचरितमानस 3. जयशंकर प्रसाद : कामायनी उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "तीनों युग्म सही हैं; तीनों लेखक वर्तमान उत्तर प्रदेश (लमही, राजापुर/सोरों और वाराणसी) से थे।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.ganga-entry",
+   "d": "MEDIUM",
+   "q": "The Ganga enters the plains of Uttar Pradesh in which district?",
+   "o": [
+    "Saharanpur",
+    "Bulandshahr",
+    "Bijnor",
+    "Meerut"
+   ],
+   "a": 2,
+   "e": "After Haridwar (Uttarakhand), the Ganga enters UP in Bijnor district.",
+   "qh": "गंगा उत्तर प्रदेश के मैदान में किस ज़िले में प्रवेश करती है?",
+   "oh": [
+    "सहारनपुर",
+    "बुलंदशहर",
+    "बिजनौर",
+    "मेरठ"
+   ],
+   "eh": "हरिद्वार (उत्तराखंड) के बाद गंगा बिजनौर ज़िले में उप्र में प्रवेश करती है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.sarnath-capital",
+   "d": "MEDIUM",
+   "q": "The Lion Capital adopted as India's national emblem was found at",
+   "o": [
+    "Sanchi",
+    "Kaushambi",
+    "Lauriya Nandangarh",
+    "Sarnath"
+   ],
+   "a": 3,
+   "e": "The Ashokan Lion Capital from Sarnath (Varanasi) was adopted on 26 January 1950.",
+   "qh": "भारत के राष्ट्रीय प्रतीक के रूप में अपनाया गया सिंह शीर्ष कहाँ मिला था?",
+   "oh": [
+    "साँची",
+    "कौशांबी",
+    "लौरिया नंदनगढ़",
+    "सारनाथ"
+   ],
+   "eh": "सारनाथ (वाराणसी) का अशोक सिंह शीर्ष 26 जनवरी 1950 को अपनाया गया।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.kumbh",
+   "d": "MEDIUM",
+   "q": "The Maha Kumbh Mela of 2025 was held at",
+   "o": [
+    "Haridwar",
+    "Prayagraj",
+    "Nashik",
+    "Ujjain"
+   ],
+   "a": 1,
+   "e": "The Maha Kumbh was held at Prayagraj from 13 January to 26 February 2025.",
+   "qh": "2025 का महाकुंभ मेला कहाँ आयोजित हुआ?",
+   "oh": [
+    "हरिद्वार",
+    "प्रयागराज",
+    "नासिक",
+    "उज्जैन"
+   ],
+   "eh": "महाकुंभ 13 जनवरी से 26 फरवरी 2025 तक प्रयागराज में आयोजित हुआ।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.chandrayaan",
+   "d": "MEDIUM",
+   "q": "The landing site of Chandrayaan-3's Vikram lander was named",
+   "o": [
+    "Shiv Shakti point",
+    "Vikram Sarabhai point",
+    "Jawahar point",
+    "Tiranga point"
+   ],
+   "a": 0,
+   "e": "The Chandrayaan-3 landing site is Shiv Shakti point; Chandrayaan-2's impact site was named Tiranga point. 23 August is National Space Day.",
+   "qh": "चंद्रयान-3 के विक्रम लैंडर के उतरने के स्थल का नाम क्या रखा गया?",
+   "oh": [
+    "शिव शक्ति बिंदु",
+    "विक्रम साराभाई बिंदु",
+    "जवाहर बिंदु",
+    "तिरंगा बिंदु"
+   ],
+   "eh": "चंद्रयान-3 का अवतरण स्थल शिव शक्ति बिंदु है; चंद्रयान-2 के टकराव स्थल को तिरंगा बिंदु कहा गया। 23 अगस्त राष्ट्रीय अंतरिक्ष दिवस है।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.paris-2024",
+   "d": "MEDIUM",
+   "q": "At the Paris Olympics 2024, Neeraj Chopra won which medal in javelin throw?",
+   "o": [
+    "Silver",
+    "Gold",
+    "No medal",
+    "Bronze"
+   ],
+   "a": 0,
+   "e": "Neeraj Chopra won silver at Paris 2024 (gold went to Pakistan's Arshad Nadeem); he had won gold at Tokyo 2020.",
+   "qh": "पेरिस ओलंपिक 2024 में नीरज चोपड़ा ने भाला फेंक में कौन-सा पदक जीता?",
+   "oh": [
+    "रजत",
+    "स्वर्ण",
+    "कोई पदक नहीं",
+    "कांस्य"
+   ],
+   "eh": "नीरज चोपड़ा ने पेरिस 2024 में रजत जीता (स्वर्ण पाकिस्तान के अरशद नदीम को मिला); टोक्यो 2020 में उन्होंने स्वर्ण जीता था।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.women-reservation",
+   "d": "MEDIUM",
+   "q": "The Constitution (106th Amendment) Act, 2023 provides for",
+   "o": [
+    "simultaneous elections",
+    "GST compensation to States",
+    "a national judicial appointments commission",
+    "one-third reservation for women in the Lok Sabha and State Assemblies"
+   ],
+   "a": 3,
+   "e": "The Nari Shakti Vandan Adhiniyam reserves one-third of seats for women; it takes effect after the next delimitation.",
+   "qh": "संविधान (106वाँ संशोधन) अधिनियम, 2023 किसका प्रावधान करता है?",
+   "oh": [
+    "एक साथ चुनाव",
+    "राज्यों को GST क्षतिपूर्ति",
+    "राष्ट्रीय न्यायिक नियुक्ति आयोग",
+    "लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए एक-तिहाई आरक्षण"
+   ],
+   "eh": "नारी शक्ति वंदन अधिनियम महिलाओं के लिए एक-तिहाई सीटें आरक्षित करता है; यह अगले परिसीमन के बाद लागू होगा।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.criminal-laws",
+   "d": "MEDIUM",
+   "q": "The Bharatiya Nyaya Sanhita, which came into force on 1 July 2024, replaced the",
+   "o": [
+    "Code of Criminal Procedure, 1973",
+    "Civil Procedure Code, 1908",
+    "Indian Evidence Act, 1872",
+    "Indian Penal Code, 1860"
+   ],
+   "a": 3,
+   "e": "BNS replaced the IPC; the BNSS replaced the CrPC and the Bharatiya Sakshya Adhiniyam replaced the Evidence Act.",
+   "qh": "1 जुलाई 2024 से लागू भारतीय न्याय संहिता ने किसका स्थान लिया?",
+   "oh": [
+    "दंड प्रक्रिया संहिता, 1973",
+    "सिविल प्रक्रिया संहिता, 1908",
+    "भारतीय साक्ष्य अधिनियम, 1872",
+    "भारतीय दंड संहिता, 1860"
+   ],
+   "eh": "BNS ने IPC का; BNSS ने CrPC का और भारतीय साक्ष्य अधिनियम ने साक्ष्य अधिनियम का स्थान लिया।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.ram-mandir",
+   "d": "EASY",
+   "q": "The consecration (Pran Pratishtha) of the Ram Lalla idol at the Ram temple in Ayodhya took place in",
+   "o": [
+    "August 2020",
+    "January 2024",
+    "November 2019",
+    "April 2023"
+   ],
+   "a": 1,
+   "e": "Pran Pratishtha was held on 22 January 2024. The foundation stone was laid in August 2020; the Supreme Court verdict came in November 2019.",
+   "qh": "अयोध्या के राम मंदिर में रामलला की प्राण प्रतिष्ठा कब हुई?",
+   "oh": [
+    "अगस्त 2020",
+    "जनवरी 2024",
+    "नवंबर 2019",
+    "अप्रैल 2023"
+   ],
+   "eh": "प्राण प्रतिष्ठा 22 जनवरी 2024 को हुई। शिलान्यास अगस्त 2020 में हुआ; सर्वोच्च न्यायालय का फ़ैसला नवंबर 2019 में आया।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.g20-presidency",
+   "d": "MEDIUM",
+   "q": "The theme of India's G20 presidency (2023) was",
+   "o": [
+    "Realizing Opportunities of the 21st Century for All",
+    "Vasudhaiva Kutumbakam: One Earth, One Family, One Future",
+    "Building Consensus for Fair Development",
+    "Recover Together, Recover Stronger"
+   ],
+   "a": 1,
+   "e": "India's theme was 'Vasudhaiva Kutumbakam: One Earth, One Family, One Future'. 'Recover Together, Recover Stronger' was Indonesia's (2022).",
+   "qh": "भारत की G20 अध्यक्षता (2023) का विषय क्या था?",
+   "oh": [
+    "सभी के लिए 21वीं सदी के अवसरों को साकार करना",
+    "वसुधैव कुटुंबकम: एक पृथ्वी, एक परिवार, एक भविष्य",
+    "निष्पक्ष विकास हेतु सहमति निर्माण",
+    "एक साथ उबरें, मज़बूती से उबरें"
+   ],
+   "eh": "भारत का विषय 'वसुधैव कुटुंबकम: एक पृथ्वी, एक परिवार, एक भविष्य' था। 'एक साथ उबरें, मज़बूती से उबरें' इंडोनेशिया (2022) का था।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.chess",
+   "d": "MEDIUM",
+   "q": "In December 2024, who became the youngest undisputed World Chess Champion?",
+   "o": [
+    "D. Gukesh",
+    "Arjun Erigaisi",
+    "Viswanathan Anand",
+    "R. Praggnanandhaa"
+   ],
+   "a": 0,
+   "e": "Gukesh beat Ding Liren in Singapore at 18 to become the youngest undisputed world champion.",
+   "qh": "दिसंबर 2024 में सबसे कम उम्र के निर्विवाद विश्व शतरंज चैंपियन कौन बने?",
+   "oh": [
+    "डी. गुकेश",
+    "अर्जुन एरिगैसी",
+    "विश्वनाथन आनंद",
+    "आर. प्रज्ञानानंद"
+   ],
+   "eh": "गुकेश ने 18 वर्ष की आयु में सिंगापुर में डिंग लिरेन को हराकर सबसे कम उम्र के निर्विवाद विश्व चैंपियन बने।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.t20",
+   "d": "MEDIUM",
+   "q": "India won the ICC Men's T20 World Cup 2024 by defeating",
+   "o": [
+    "Australia",
+    "England",
+    "South Africa",
+    "Pakistan"
+   ],
+   "a": 2,
+   "e": "India beat South Africa by 7 runs in the final at Barbados on 29 June 2024.",
+   "qh": "भारत ने ICC पुरुष T20 विश्व कप 2024 किसे हराकर जीता?",
+   "oh": [
+    "ऑस्ट्रेलिया",
+    "इंग्लैंड",
+    "दक्षिण अफ़्रीका",
+    "पाकिस्तान"
+   ],
+   "eh": "भारत ने 29 जून 2024 को बारबाडोस में फ़ाइनल में दक्षिण अफ़्रीका को 7 रन से हराया।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.census",
+   "d": "MEDIUM",
+   "q": "Which organisation conducts the decennial Census in India?",
+   "o": [
+    "National Statistical Office only",
+    "Office of the Registrar General and Census Commissioner",
+    "NITI Aayog",
+    "Election Commission"
+   ],
+   "a": 1,
+   "e": "The Census is conducted by the Office of the Registrar General and Census Commissioner under the Ministry of Home Affairs.",
+   "qh": "भारत में दशकीय जनगणना कौन-सा संगठन करता है?",
+   "oh": [
+    "केवल राष्ट्रीय सांख्यिकी कार्यालय",
+    "महापंजीयक एवं जनगणना आयुक्त का कार्यालय",
+    "नीति आयोग",
+    "निर्वाचन आयोग"
+   ],
+   "eh": "जनगणना गृह मंत्रालय के अधीन महापंजीयक एवं जनगणना आयुक्त का कार्यालय करता है।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.semicon",
+   "d": "MEDIUM",
+   "q": "The 'India Semiconductor Mission' is implemented under which ministry?",
+   "o": [
+    "Ministry of Commerce",
+    "Ministry of Electronics and IT",
+    "Ministry of Heavy Industries",
+    "Ministry of Science and Technology"
+   ],
+   "a": 1,
+   "e": "ISM (2021) is under MeitY, through Digital India Corporation.",
+   "qh": "'इंडिया सेमीकंडक्टर मिशन' किस मंत्रालय के अंतर्गत लागू है?",
+   "oh": [
+    "वाणिज्य मंत्रालय",
+    "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय",
+    "भारी उद्योग मंत्रालय",
+    "विज्ञान और प्रौद्योगिकी मंत्रालय"
+   ],
+   "eh": "ISM (2021) डिजिटल इंडिया कॉर्पोरेशन के माध्यम से MeitY के अंतर्गत है।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.upi-global",
+   "d": "MEDIUM",
+   "q": "India's real-time payment system UPI was launched in",
+   "o": [
+    "2010",
+    "2016",
+    "2014",
+    "2019"
+   ],
+   "a": 1,
+   "e": "NPCI launched UPI in April 2016.",
+   "qh": "भारत की त्वरित भुगतान प्रणाली UPI कब शुरू हुई?",
+   "oh": [
+    "2010",
+    "2016",
+    "2014",
+    "2019"
+   ],
+   "eh": "NPCI ने अप्रैल 2016 में UPI शुरू किया।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.vande-bharat",
+   "d": "EASY",
+   "q": "Vande Bharat trains are manufactured mainly at the",
+   "o": [
+    "Rail Coach Factory, Kapurthala",
+    "Chittaranjan Locomotive Works",
+    "Diesel Locomotive Works, Varanasi",
+    "Integral Coach Factory, Chennai"
+   ],
+   "a": 3,
+   "e": "The first Vande Bharat (2019) was built at ICF Chennai, which remains the main producer.",
+   "qh": "वंदे भारत ट्रेनें मुख्य रूप से कहाँ बनाई जाती हैं?",
+   "oh": [
+    "रेल कोच फ़ैक्टरी, कपूरथला",
+    "चित्तरंजन लोकोमोटिव वर्क्स",
+    "डीज़ल लोकोमोटिव वर्क्स, वाराणसी",
+    "इंटीग्रल कोच फ़ैक्टरी, चेन्नई"
+   ],
+   "eh": "पहली वंदे भारत (2019) ICF चेन्नई में बनी, जो अब भी मुख्य निर्माता है।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.olympics-host",
+   "d": "MEDIUM",
+   "q": "Which city will host the 2032 Summer Olympics?",
+   "o": [
+    "Brisbane",
+    "Ahmedabad",
+    "Los Angeles",
+    "Doha"
+   ],
+   "a": 0,
+   "e": "Brisbane hosts in 2032 and Los Angeles in 2028. India has expressed interest in 2036.",
+   "qh": "2032 के ग्रीष्मकालीन ओलंपिक की मेज़बानी कौन-सा शहर करेगा?",
+   "oh": [
+    "ब्रिस्बेन",
+    "अहमदाबाद",
+    "लॉस एंजेलिस",
+    "दोहा"
+   ],
+   "eh": "ब्रिस्बेन 2032 और लॉस एंजेलिस 2028 में मेज़बानी करेगा। भारत ने 2036 में रुचि दिखाई है।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.nobel-peace",
+   "d": "MEDIUM",
+   "q": "The Nobel Peace Prize is awarded in",
+   "o": [
+    "Stockholm",
+    "Oslo",
+    "Copenhagen",
+    "Geneva"
+   ],
+   "a": 1,
+   "e": "The Peace Prize is awarded in Oslo by the Norwegian Nobel Committee; the other Nobel Prizes are awarded in Stockholm.",
+   "qh": "नोबेल शांति पुरस्कार कहाँ प्रदान किया जाता है?",
+   "oh": [
+    "स्टॉकहोम",
+    "ओस्लो",
+    "कोपेनहेगन",
+    "जिनेवा"
+   ],
+   "eh": "शांति पुरस्कार नॉर्वेजियन नोबेल समिति द्वारा ओस्लो में दिया जाता है; अन्य नोबेल पुरस्कार स्टॉकहोम में दिए जाते हैं।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.bharat-ratna-2024",
+   "d": "MEDIUM",
+   "q": "In 2024, the Bharat Ratna was conferred posthumously on former Chief Minister of Bihar",
+   "o": [
+    "Lalu Prasad",
+    "Shri Krishna Sinha",
+    "Karpoori Thakur",
+    "Jagannath Mishra"
+   ],
+   "a": 2,
+   "e": "Karpoori Thakur received the Bharat Ratna in 2024 along with Chaudhary Charan Singh, P. V. Narasimha Rao, M. S. Swaminathan and L. K. Advani.",
+   "qh": "2024 में बिहार के किस पूर्व मुख्यमंत्री को मरणोपरांत भारत रत्न दिया गया?",
+   "oh": [
+    "लालू प्रसाद",
+    "श्रीकृष्ण सिन्हा",
+    "कर्पूरी ठाकुर",
+    "जगन्नाथ मिश्र"
+   ],
+   "eh": "कर्पूरी ठाकुर को 2024 में चौधरी चरण सिंह, पी. वी. नरसिम्हा राव, एम. एस. स्वामीनाथन और एल. के. आडवाणी के साथ भारत रत्न मिला।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.charan-singh",
+   "d": "MEDIUM",
+   "q": "Chaudhary Charan Singh, conferred the Bharat Ratna in 2024, was associated with which state's politics and agrarian reform?",
+   "o": [
+    "Punjab",
+    "Uttar Pradesh",
+    "Haryana",
+    "Rajasthan"
+   ],
+   "a": 1,
+   "e": "Charan Singh piloted zamindari abolition in UP, was UP's Chief Minister and later Prime Minister (1979-80). His birthday, 23 December, is Kisan Diwas.",
+   "qh": "2024 में भारत रत्न से सम्मानित चौधरी चरण सिंह किस राज्य की राजनीति और कृषि सुधार से जुड़े थे?",
+   "oh": [
+    "पंजाब",
+    "उत्तर प्रदेश",
+    "हरियाणा",
+    "राजस्थान"
+   ],
+   "eh": "चरण सिंह ने उप्र में ज़मींदारी उन्मूलन आगे बढ़ाया, उप्र के मुख्यमंत्री और बाद में प्रधानमंत्री (1979-80) रहे। उनका जन्मदिन 23 दिसंबर किसान दिवस है।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.space-docking",
+   "d": "HARD",
+   "q": "ISRO's SpaDeX mission (2024-25) demonstrated",
+   "o": [
+    "a Mars orbit insertion",
+    "a reusable crew capsule",
+    "docking of two satellites in space",
+    "a crewed landing on the Moon"
+   ],
+   "a": 2,
+   "e": "SpaDeX docked two small satellites in January 2025, making India the fourth country to achieve space docking.",
+   "qh": "इसरो के SpaDeX मिशन (2024-25) ने किसका प्रदर्शन किया?",
+   "oh": [
+    "मंगल कक्षा प्रवेश",
+    "पुन: प्रयोज्य चालक दल कैप्सूल",
+    "अंतरिक्ष में दो उपग्रहों की डॉकिंग",
+    "चंद्रमा पर मानवयुक्त अवतरण"
+   ],
+   "eh": "SpaDeX ने जनवरी 2025 में दो छोटे उपग्रहों को डॉक किया, जिससे भारत अंतरिक्ष डॉकिंग करने वाला चौथा देश बना।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.niti",
+   "d": "EASY",
+   "q": "In which year was the Planning Commission replaced by NITI Aayog?",
+   "o": [
+    "2017",
+    "2010",
+    "2015",
+    "2012"
+   ],
+   "a": 2,
+   "e": "NITI Aayog was set up on 1 January 2015; the Prime Minister is its chairperson.",
+   "qh": "योजना आयोग का स्थान नीति आयोग ने किस वर्ष लिया?",
+   "oh": [
+    "2017",
+    "2010",
+    "2015",
+    "2012"
+   ],
+   "eh": "नीति आयोग 1 जनवरी 2015 को गठित हुआ; प्रधानमंत्री इसके अध्यक्ष हैं।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.aditya-l1",
+   "d": "MEDIUM",
+   "q": "Aditya-L1, India's solar observatory, is placed in a halo orbit around",
+   "o": [
+    "Lagrange point L2",
+    "Mars",
+    "Lagrange point L1 of the Sun-Earth system",
+    "the Moon"
+   ],
+   "a": 2,
+   "e": "Aditya-L1 reached its halo orbit around L1, about 1.5 million km from Earth, in January 2024.",
+   "qh": "भारत की सौर वेधशाला आदित्य-L1 किसके चारों ओर हेलो कक्षा में स्थापित है?",
+   "oh": [
+    "लैग्रेंज बिंदु L2",
+    "मंगल",
+    "सूर्य-पृथ्वी तंत्र का लैग्रेंज बिंदु L1",
+    "चंद्रमा"
+   ],
+   "eh": "आदित्य-L1 जनवरी 2024 में पृथ्वी से लगभग 15 लाख किमी दूर L1 के चारों ओर हेलो कक्षा में पहुँचा।"
+  }
+ ]
+}

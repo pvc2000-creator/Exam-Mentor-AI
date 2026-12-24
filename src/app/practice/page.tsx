@@ -1,3 +1,4 @@
+import { activeExamCode } from "@/lib/exams";
 import { requirePageUser } from "@/lib/server/auth";
 import { topicCatalog } from "@/lib/server/queries";
 import { Card, PageHeader } from "@/components/ui";
@@ -8,9 +9,9 @@ import { tr } from "@/lib/i18n";
 export const metadata = { title: "Practice · ExamMentor AI" };
 
 export default async function PracticePage({ searchParams }: { searchParams: Promise<{ topic?: string; feedback?: string }> }) {
-  await requirePageUser();
+  const user = await requirePageUser();
   const { topic, feedback } = await searchParams;
-  const [catalog, lang] = await Promise.all([topicCatalog(), getLang()]);
+  const [catalog, lang] = await Promise.all([topicCatalog(activeExamCode(user.targetExam)), getLang()]);
   const subjects = catalog.subjects.map((s) => ({ id: s.id, name: catalog.subjectLabel(s.id, lang), topics: s.topics.map((t) => ({ id: t.id, name: catalog.topicLabel(t.id, lang) })) }));
   const initialTopic = topic && catalog.topicName.has(topic) ? topic : undefined;
   return (
