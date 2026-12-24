@@ -1,0 +1,2588 @@
+{
+ "meta": {
+  "examCode": "MPPSC",
+  "description": "Original practice questions written for ExamMentor AI for the MPPSC State Service Prelims GS Paper I. They are NOT official previous-year questions: the pattern, topic weights and question styles were studied from published papers and coaching-site analyses, and every stem here is newly written. Computed maths and reasoning items come from generators whose answers are calculated. None has had independent human review yet, so they import as PROVISIONAL.",
+  "origin": "AI_AUTHORED",
+  "author": "ExamMentor AI build (AI-authored, 2026-12-25)",
+  "license": "Project-owned synthetic content (CC BY 4.0 intended; confirm before public release)",
+  "fields": "t=topic, st=subtopic, k=skill, d=difficulty, q/qh=stem EN/HI, o/oh=options EN/HI, a=index of correct option, e/eh=explanation EN/HI"
+ },
+ "items": [
+  {
+   "t": "mpp-hist-india",
+   "st": "mpp-hist-india-core",
+   "k": "history.indus",
+   "d": "EASY",
+   "q": "The Great Bath was found at which Harappan site?",
+   "o": [
+    "Kalibangan",
+    "Harappa",
+    "Lothal",
+    "Mohenjo-daro"
+   ],
+   "a": 3,
+   "e": "The Great Bath is the best-known structure of Mohenjo-daro in Sindh.",
+   "qh": "विशाल स्नानागार किस हड़प्पा स्थल से मिला था?",
+   "oh": [
+    "कालीबंगा",
+    "हड़प्पा",
+    "लोथल",
+    "मोहनजोदड़ो"
+   ],
+   "eh": "विशाल स्नानागार सिंध स्थित मोहनजोदड़ो की सबसे प्रसिद्ध संरचना है।"
+  },
+  {
+   "t": "mpp-hist-india",
+   "st": "mpp-hist-india-core",
+   "k": "history.vedic",
+   "d": "MEDIUM",
+   "q": "The Gayatri Mantra is found in which text?",
+   "o": [
+    "Atharvaveda",
+    "Rigveda",
+    "Samaveda",
+    "Yajurveda"
+   ],
+   "a": 1,
+   "e": "The Gayatri Mantra, addressed to Savitri, is in the third mandala of the Rigveda.",
+   "qh": "गायत्री मंत्र किस ग्रंथ में मिलता है?",
+   "oh": [
+    "अथर्ववेद",
+    "ऋग्वेद",
+    "सामवेद",
+    "यजुर्वेद"
+   ],
+   "eh": "सवितृ को समर्पित गायत्री मंत्र ऋग्वेद के तीसरे मंडल में है।"
+  },
+  {
+   "t": "mpp-hist-india",
+   "st": "mpp-hist-india-core",
+   "k": "history.mauryan",
+   "d": "MEDIUM",
+   "q": "Who was the author of the 'Indica'?",
+   "o": [
+    "Fa-Hien",
+    "Kautilya",
+    "Megasthenes",
+    "Ptolemy"
+   ],
+   "a": 2,
+   "e": "Megasthenes, Seleucus' envoy to Chandragupta Maurya's court, wrote the Indica.",
+   "qh": "'इंडिका' के लेखक कौन थे?",
+   "oh": [
+    "फाह्यान",
+    "कौटिल्य",
+    "मेगस्थनीज़",
+    "टॉलेमी"
+   ],
+   "eh": "चंद्रगुप्त मौर्य के दरबार में सेल्यूकस के राजदूत मेगस्थनीज़ ने इंडिका लिखी।"
+  },
+  {
+   "t": "mpp-hist-india",
+   "st": "mpp-hist-india-core",
+   "k": "history.sultanate",
+   "d": "MEDIUM",
+   "q": "The first Battle of Panipat (1526) was fought between",
+   "o": [
+    "Akbar and Hemu",
+    "Babur and Rana Sanga",
+    "Ahmad Shah Abdali and the Marathas",
+    "Babur and Ibrahim Lodi"
+   ],
+   "a": 3,
+   "e": "Babur defeated Ibrahim Lodi in 1526, founding Mughal rule. Akbar beat Hemu at the second battle (1556); Abdali beat the Marathas at the third (1761).",
+   "qh": "पानीपत का प्रथम युद्ध (1526) किनके बीच लड़ा गया?",
+   "oh": [
+    "अकबर और हेमू",
+    "बाबर और राणा सांगा",
+    "अहमद शाह अब्दाली और मराठे",
+    "बाबर और इब्राहिम लोदी"
+   ],
+   "eh": "1526 में बाबर ने इब्राहिम लोदी को हराकर मुगल शासन की नींव रखी। दूसरे युद्ध (1556) में अकबर ने हेमू को और तीसरे (1761) में अब्दाली ने मराठों को हराया।"
+  },
+  {
+   "t": "mpp-hist-india",
+   "st": "mpp-hist-india-core",
+   "k": "history.modern",
+   "d": "MEDIUM",
+   "q": "In which year was the Indian National Congress founded?",
+   "o": [
+    "1857",
+    "1905",
+    "1885",
+    "1906"
+   ],
+   "a": 2,
+   "e": "The INC was founded in December 1885 in Bombay; W. C. Bonnerjee presided.",
+   "qh": "भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई?",
+   "oh": [
+    "1857",
+    "1905",
+    "1885",
+    "1906"
+   ],
+   "eh": "कांग्रेस की स्थापना दिसंबर 1885 में बंबई में हुई; अध्यक्षता डब्ल्यू. सी. बनर्जी ने की।"
+  },
+  {
+   "t": "mpp-hist-india",
+   "st": "mpp-hist-india-core",
+   "k": "history.freedom",
+   "d": "MEDIUM",
+   "q": "The Quit India Movement was launched in",
+   "o": [
+    "August 1920",
+    "August 1942",
+    "March 1930",
+    "January 1946"
+   ],
+   "a": 1,
+   "e": "The Quit India resolution was passed at Bombay on 8 August 1942 with Gandhi's call 'Do or Die'.",
+   "qh": "भारत छोड़ो आंदोलन कब शुरू हुआ?",
+   "oh": [
+    "अगस्त 1920",
+    "अगस्त 1942",
+    "मार्च 1930",
+    "जनवरी 1946"
+   ],
+   "eh": "भारत छोड़ो प्रस्ताव 8 अगस्त 1942 को बंबई में 'करो या मरो' के आह्वान के साथ पारित हुआ।"
+  },
+  {
+   "t": "mpp-hist-india",
+   "st": "mpp-hist-india-core",
+   "k": "history.newspapers",
+   "d": "MEDIUM",
+   "q": "Match List-I (newspaper) with List-II (founder). List-I: A. Kesari; B. Young India; C. Al-Hilal; D. Bombay Chronicle. List-II: 1. Mahatma Gandhi; 2. Maulana Abul Kalam Azad; 3. Bal Gangadhar Tilak; 4. Pherozeshah Mehta. Select the correct code.",
+   "o": [
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-3, C-2, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "a": 3,
+   "e": "Tilak ran Kesari; Gandhi edited Young India; Azad started Al-Hilal (1912); Pherozeshah Mehta founded the Bombay Chronicle (1910).",
+   "qh": "सूची-I (समाचार पत्र) को सूची-II (संस्थापक) से सुमेलित कीजिए। सूची-I: A. केसरी; B. यंग इंडिया; C. अल-हिलाल; D. बॉम्बे क्रॉनिकल। सूची-II: 1. महात्मा गांधी; 2. मौलाना अबुल कलाम आज़ाद; 3. बाल गंगाधर तिलक; 4. फ़िरोज़शाह मेहता। सही कूट चुनिए।",
+   "oh": [
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-3, C-2, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "eh": "तिलक का केसरी; गांधी का यंग इंडिया; आज़ाद का अल-हिलाल (1912); फ़िरोज़शाह मेहता का बॉम्बे क्रॉनिकल (1910)।"
+  },
+  {
+   "t": "mpp-hist-india",
+   "st": "mpp-hist-india-core",
+   "k": "history.gupta",
+   "d": "EASY",
+   "q": "Which ruler is known as the 'Napoleon of India'?",
+   "o": [
+    "Harshavardhana",
+    "Ashoka",
+    "Chandragupta Maurya",
+    "Samudragupta"
+   ],
+   "a": 3,
+   "e": "Historian V. A. Smith called Samudragupta the 'Napoleon of India' for his military campaigns.",
+   "qh": "किस शासक को 'भारत का नेपोलियन' कहा जाता है?",
+   "oh": [
+    "हर्षवर्धन",
+    "अशोक",
+    "चंद्रगुप्त मौर्य",
+    "समुद्रगुप्त"
+   ],
+   "eh": "इतिहासकार वी. ए. स्मिथ ने समुद्रगुप्त को उसके सैन्य अभियानों के कारण 'भारत का नेपोलियन' कहा।"
+  },
+  {
+   "t": "mpp-hist-india",
+   "st": "mpp-hist-india-core",
+   "k": "history.governors",
+   "d": "MEDIUM",
+   "q": "Who was the Governor-General when the Doctrine of Lapse was applied?",
+   "o": [
+    "Lord Dalhousie",
+    "Lord Cornwallis",
+    "Lord Wellesley",
+    "Lord William Bentinck"
+   ],
+   "a": 0,
+   "e": "Dalhousie (1848-56) annexed Satara, Jhansi, Nagpur and others under the Doctrine of Lapse.",
+   "qh": "हड़प नीति (व्यपगत का सिद्धांत) किस गवर्नर-जनरल के समय लागू की गई?",
+   "oh": [
+    "लॉर्ड डलहौजी",
+    "लॉर्ड कॉर्नवालिस",
+    "लॉर्ड वेलेज़ली",
+    "लॉर्ड विलियम बेंटिक"
+   ],
+   "eh": "डलहौजी (1848-56) ने हड़प नीति के तहत सतारा, झाँसी, नागपुर आदि को मिला लिया।"
+  },
+  {
+   "t": "mpp-hist-mp",
+   "st": "mpp-hist-mp-core",
+   "k": "mp.formation",
+   "d": "EASY",
+   "q": "Madhya Pradesh was formed on",
+   "o": [
+    "1 November 2000",
+    "1 November 1956",
+    "15 August 1947",
+    "26 January 1950"
+   ],
+   "a": 1,
+   "e": "MP was formed on 1 November 1956 under the States Reorganisation Act. Chhattisgarh was carved out on 1 November 2000.",
+   "qh": "मध्यप्रदेश का गठन कब हुआ?",
+   "oh": [
+    "1 नवंबर 2000",
+    "1 नवंबर 1956",
+    "15 अगस्त 1947",
+    "26 जनवरी 1950"
+   ],
+   "eh": "राज्य पुनर्गठन अधिनियम के तहत मप्र 1 नवंबर 1956 को बना। छत्तीसगढ़ 1 नवंबर 2000 को अलग हुआ।"
+  },
+  {
+   "t": "mpp-hist-mp",
+   "st": "mpp-hist-mp-core",
+   "k": "mp.first-cm",
+   "d": "EASY",
+   "q": "Who was the first Chief Minister of Madhya Pradesh?",
+   "o": [
+    "Dwarka Prasad Mishra",
+    "Bhagwantrao Mandloi",
+    "Kailash Nath Katju",
+    "Pt. Ravishankar Shukla"
+   ],
+   "a": 3,
+   "e": "Pt. Ravishankar Shukla became the first CM on 1 November 1956 and died in office on 31 December 1956.",
+   "qh": "मध्यप्रदेश के पहले मुख्यमंत्री कौन थे?",
+   "oh": [
+    "द्वारका प्रसाद मिश्र",
+    "भगवंतराव मंडलोई",
+    "कैलाशनाथ काटजू",
+    "पं. रविशंकर शुक्ल"
+   ],
+   "eh": "पं. रविशंकर शुक्ल 1 नवंबर 1956 को पहले मुख्यमंत्री बने और 31 दिसंबर 1956 को पद पर रहते निधन हुआ।"
+  },
+  {
+   "t": "mpp-hist-mp",
+   "st": "mpp-hist-mp-core",
+   "k": "mp.paramara",
+   "d": "MEDIUM",
+   "q": "Raja Bhoj, the famous Paramara ruler, had his capital at",
+   "o": [
+    "Dhar",
+    "Gwalior",
+    "Mandu",
+    "Ujjain"
+   ],
+   "a": 0,
+   "e": "Raja Bhoj (11th century) ruled Malwa from Dhar, where he built the Bhojshala.",
+   "qh": "प्रसिद्ध परमार शासक राजा भोज की राजधानी कहाँ थी?",
+   "oh": [
+    "धार",
+    "ग्वालियर",
+    "मांडू",
+    "उज्जैन"
+   ],
+   "eh": "राजा भोज (11वीं सदी) ने धार से मालवा पर शासन किया, जहाँ उन्होंने भोजशाला बनवाई।"
+  },
+  {
+   "t": "mpp-hist-mp",
+   "st": "mpp-hist-mp-core",
+   "k": "mp.durgavati",
+   "d": "MEDIUM",
+   "q": "Rani Durgavati of Garha-Mandla died fighting against the forces of",
+   "o": [
+    "Aurangzeb",
+    "Akbar's general Asaf Khan",
+    "Alauddin Khalji",
+    "Sher Shah Suri"
+   ],
+   "a": 1,
+   "e": "In 1564 Rani Durgavati fought Asaf Khan, Akbar's general, near Narrai and took her own life rather than be captured.",
+   "qh": "गढ़ा-मंडला की रानी दुर्गावती किसकी सेना से लड़ते हुए शहीद हुईं?",
+   "oh": [
+    "औरंगज़ेब",
+    "अकबर के सेनापति आसफ़ ख़ान",
+    "अलाउद्दीन खिलजी",
+    "शेरशाह सूरी"
+   ],
+   "eh": "1564 में रानी दुर्गावती ने अकबर के सेनापति आसफ़ ख़ान से नरई के पास युद्ध किया और बंदी बनने के बजाय आत्मबलिदान दिया।"
+  },
+  {
+   "t": "mpp-hist-mp",
+   "st": "mpp-hist-mp-core",
+   "k": "mp.holkar",
+   "d": "MEDIUM",
+   "q": "Ahilyabai Holkar made which town her capital?",
+   "o": [
+    "Ujjain",
+    "Indore",
+    "Maheshwar",
+    "Dewas"
+   ],
+   "a": 2,
+   "e": "Ahilyabai ruled the Holkar state from Maheshwar on the Narmada.",
+   "qh": "अहिल्याबाई होलकर ने किस नगर को अपनी राजधानी बनाया?",
+   "oh": [
+    "उज्जैन",
+    "इंदौर",
+    "महेश्वर",
+    "देवास"
+   ],
+   "eh": "अहिल्याबाई ने नर्मदा तट पर स्थित महेश्वर से होलकर राज्य पर शासन किया।"
+  },
+  {
+   "t": "mpp-hist-mp",
+   "st": "mpp-hist-mp-core",
+   "k": "mp.1857",
+   "d": "MEDIUM",
+   "q": "Tatya Tope was executed in 1859 at",
+   "o": [
+    "Sagar",
+    "Gwalior",
+    "Jhansi",
+    "Shivpuri"
+   ],
+   "a": 3,
+   "e": "Tatya Tope was hanged at Shivpuri on 18 April 1859.",
+   "qh": "तात्या टोपे को 1859 में कहाँ फाँसी दी गई?",
+   "oh": [
+    "सागर",
+    "ग्वालियर",
+    "झाँसी",
+    "शिवपुरी"
+   ],
+   "eh": "तात्या टोपे को 18 अप्रैल 1859 को शिवपुरी में फाँसी दी गई।"
+  },
+  {
+   "t": "mpp-hist-mp",
+   "st": "mpp-hist-mp-core",
+   "k": "mp.charan-paduka",
+   "d": "HARD",
+   "q": "The Charan Paduka massacre of 1931, called the 'Jallianwala Bagh of Madhya Pradesh', took place in which present district?",
+   "o": [
+    "Seoni",
+    "Jabalpur",
+    "Chhatarpur",
+    "Betul"
+   ],
+   "a": 2,
+   "e": "On 14 January 1931 British forces fired on a peaceful meeting at Charan Paduka on the Urmil river in Chhatarpur district.",
+   "qh": "1931 का चरण पादुका नरसंहार, जिसे 'मध्यप्रदेश का जलियाँवाला बाग' कहा जाता है, किस वर्तमान ज़िले में हुआ?",
+   "oh": [
+    "सिवनी",
+    "जबलपुर",
+    "छतरपुर",
+    "बैतूल"
+   ],
+   "eh": "14 जनवरी 1931 को छतरपुर ज़िले में उर्मिल नदी के तट पर चरण पादुका में शांतिपूर्ण सभा पर ब्रिटिश सेना ने गोली चलाई।"
+  },
+  {
+   "t": "mpp-hist-mp",
+   "st": "mpp-hist-mp-core",
+   "k": "mp.jhanda",
+   "d": "MEDIUM",
+   "q": "The Jhanda (Flag) Satyagraha of 1923 began in which city of present Madhya Pradesh?",
+   "o": [
+    "Gwalior",
+    "Indore",
+    "Bhopal",
+    "Jabalpur"
+   ],
+   "a": 3,
+   "e": "The Flag Satyagraha began at Jabalpur in March 1923 and later spread to Nagpur.",
+   "qh": "1923 का झंडा सत्याग्रह वर्तमान मध्यप्रदेश के किस नगर से शुरू हुआ?",
+   "oh": [
+    "ग्वालियर",
+    "इंदौर",
+    "भोपाल",
+    "जबलपुर"
+   ],
+   "eh": "झंडा सत्याग्रह मार्च 1923 में जबलपुर से शुरू होकर बाद में नागपुर तक फैला।"
+  },
+  {
+   "t": "mpp-hist-mp",
+   "st": "mpp-hist-mp-core",
+   "k": "mp.avantibai",
+   "d": "MEDIUM",
+   "q": "Rani Avantibai Lodhi, a heroine of 1857, ruled which estate?",
+   "o": [
+    "Bhopal",
+    "Rewa",
+    "Jhansi",
+    "Ramgarh"
+   ],
+   "a": 3,
+   "e": "Avantibai ruled Ramgarh (in present Dindori-Mandla region) and fought the British in 1857-58.",
+   "qh": "1857 की वीरांगना रानी अवंतीबाई लोधी किस रियासत की शासिका थीं?",
+   "oh": [
+    "भोपाल",
+    "रीवा",
+    "झाँसी",
+    "रामगढ़"
+   ],
+   "eh": "अवंतीबाई ने रामगढ़ (वर्तमान डिंडोरी-मंडला क्षेत्र) पर शासन किया और 1857-58 में अंग्रेज़ों से लड़ीं।"
+  },
+  {
+   "t": "mpp-geo-india",
+   "st": "mpp-geo-india-core",
+   "k": "geo.latitudes",
+   "d": "EASY",
+   "q": "The Tropic of Cancer does NOT pass through which of these states?",
+   "o": [
+    "Madhya Pradesh",
+    "Jharkhand",
+    "Mizoram",
+    "Odisha"
+   ],
+   "a": 3,
+   "e": "The Tropic of Cancer crosses Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram, not Odisha.",
+   "qh": "कर्क रेखा इनमें से किस राज्य से होकर नहीं गुज़रती?",
+   "oh": [
+    "मध्यप्रदेश",
+    "झारखंड",
+    "मिज़ोरम",
+    "ओडिशा"
+   ],
+   "eh": "कर्क रेखा गुजरात, राजस्थान, मप्र, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम से गुज़रती है, ओडिशा से नहीं।"
+  },
+  {
+   "t": "mpp-geo-india",
+   "st": "mpp-geo-india-core",
+   "k": "geo.peaks",
+   "d": "EASY",
+   "q": "The highest peak of peninsular India is",
+   "o": [
+    "Doddabetta",
+    "Dhupgarh",
+    "Mahendragiri",
+    "Anamudi"
+   ],
+   "a": 3,
+   "e": "Anamudi (2,695 m) in Kerala's Anaimalai hills is the highest peak south of the Himalaya.",
+   "qh": "प्रायद्वीपीय भारत की सबसे ऊँची चोटी कौन-सी है?",
+   "oh": [
+    "डोडाबेट्टा",
+    "धूपगढ़",
+    "महेंद्रगिरि",
+    "अनाईमुडी"
+   ],
+   "eh": "केरल की अन्नामलाई पहाड़ियों में अनाईमुडी (2,695 मी) हिमालय के दक्षिण की सबसे ऊँची चोटी है।"
+  },
+  {
+   "t": "mpp-geo-india",
+   "st": "mpp-geo-india-core",
+   "k": "geo.rivers-india",
+   "d": "MEDIUM",
+   "q": "Which river is known as the 'Dakshin Ganga'?",
+   "o": [
+    "Narmada",
+    "Godavari",
+    "Kaveri",
+    "Krishna"
+   ],
+   "a": 1,
+   "e": "The Godavari, the longest peninsular river, is called the Dakshin Ganga.",
+   "qh": "किस नदी को 'दक्षिण गंगा' कहा जाता है?",
+   "oh": [
+    "नर्मदा",
+    "गोदावरी",
+    "कावेरी",
+    "कृष्णा"
+   ],
+   "eh": "सबसे लंबी प्रायद्वीपीय नदी गोदावरी को दक्षिण गंगा कहा जाता है।"
+  },
+  {
+   "t": "mpp-geo-india",
+   "st": "mpp-geo-india-core",
+   "k": "geo.world",
+   "d": "MEDIUM",
+   "q": "The International Date Line roughly follows which meridian?",
+   "o": [
+    "82.5° E",
+    "180°",
+    "90° W",
+    "0°"
+   ],
+   "a": 1,
+   "e": "The International Date Line roughly follows 180° longitude, bending to avoid land.",
+   "qh": "अंतरराष्ट्रीय तिथि रेखा लगभग किस देशांतर का अनुसरण करती है?",
+   "oh": [
+    "82.5° पू",
+    "180°",
+    "90° प",
+    "0°"
+   ],
+   "eh": "अंतरराष्ट्रीय तिथि रेखा लगभग 180° देशांतर के साथ चलती है और भूमि से बचने के लिए मुड़ती है।"
+  },
+  {
+   "t": "mpp-geo-india",
+   "st": "mpp-geo-india-core",
+   "k": "geo.ist",
+   "d": "EASY",
+   "q": "Indian Standard Time is based on the 82.5° E meridian, which passes near",
+   "o": [
+    "Bhopal (Madhya Pradesh)",
+    "Mirzapur (Uttar Pradesh)",
+    "Nagpur (Maharashtra)",
+    "Kolkata (West Bengal)"
+   ],
+   "a": 1,
+   "e": "The 82°30' E meridian passes near Mirzapur (Naini, Prayagraj region) in Uttar Pradesh.",
+   "qh": "भारतीय मानक समय 82.5° पू देशांतर पर आधारित है, जो किसके पास से गुज़रता है?",
+   "oh": [
+    "भोपाल (मध्यप्रदेश)",
+    "मिर्ज़ापुर (उत्तर प्रदेश)",
+    "नागपुर (महाराष्ट्र)",
+    "कोलकाता (पश्चिम बंगाल)"
+   ],
+   "eh": "82°30' पू देशांतर उत्तर प्रदेश में मिर्ज़ापुर (नैनी, प्रयागराज क्षेत्र) के पास से गुज़रता है।"
+  },
+  {
+   "t": "mpp-geo-india",
+   "st": "mpp-geo-india-core",
+   "k": "geo.soils",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Laterite soil forms under high rainfall with alternate wet and dry seasons. 2. Alluvial soil is the most widespread soil in India. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct. Alluvial soil covers about 40% of India's area.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. लैटेराइट मिट्टी अधिक वर्षा और बारी-बारी से गीले-सूखे मौसम में बनती है। 2. जलोढ़ मिट्टी भारत में सबसे अधिक विस्तृत मिट्टी है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं। जलोढ़ मिट्टी भारत के लगभग 40% क्षेत्र में है।"
+  },
+  {
+   "t": "mpp-geo-india",
+   "st": "mpp-geo-india-core",
+   "k": "geo.world-rivers",
+   "d": "EASY",
+   "q": "Which is the longest river in the world by most measurements?",
+   "o": [
+    "Nile",
+    "Yangtze",
+    "Amazon",
+    "Mississippi"
+   ],
+   "a": 0,
+   "e": "The Nile (about 6,650 km) is usually listed as the longest; the Amazon carries the most water.",
+   "qh": "अधिकांश मापों के अनुसार विश्व की सबसे लंबी नदी कौन-सी है?",
+   "oh": [
+    "नील",
+    "यांग्त्ज़ी",
+    "अमेज़न",
+    "मिसिसिपी"
+   ],
+   "eh": "नील (लगभग 6,650 किमी) को प्रायः सबसे लंबी माना जाता है; अमेज़न में सबसे अधिक जल बहता है।"
+  },
+  {
+   "t": "mpp-geo-india",
+   "st": "mpp-geo-india-core",
+   "k": "geo.dams",
+   "d": "MEDIUM",
+   "q": "The Bhakra Nangal dam is built on which river?",
+   "o": [
+    "Chenab",
+    "Beas",
+    "Sutlej",
+    "Ravi"
+   ],
+   "a": 2,
+   "e": "Bhakra dam is on the Sutlej in Himachal Pradesh; its reservoir is the Gobind Sagar.",
+   "qh": "भाखड़ा नांगल बाँध किस नदी पर बना है?",
+   "oh": [
+    "चिनाब",
+    "ब्यास",
+    "सतलुज",
+    "रावी"
+   ],
+   "eh": "भाखड़ा बाँध हिमाचल प्रदेश में सतलुज पर है; इसका जलाशय गोविंद सागर है।"
+  },
+  {
+   "t": "mpp-geo-mp",
+   "st": "mpp-geo-mp-core",
+   "k": "mp.narmada",
+   "d": "EASY",
+   "q": "The Narmada river originates at",
+   "o": [
+    "Amarkantak",
+    "Janapav",
+    "Multai",
+    "Kumhra (Raisen)"
+   ],
+   "a": 0,
+   "e": "The Narmada rises at Amarkantak in Anuppur district. The Chambal rises at Janapav, the Tapti at Multai and the Betwa near Kumhra.",
+   "qh": "नर्मदा नदी का उद्गम कहाँ से होता है?",
+   "oh": [
+    "अमरकंटक",
+    "जानापाव",
+    "मुलताई",
+    "कुम्हरा (रायसेन)"
+   ],
+   "eh": "नर्मदा अनूपपुर ज़िले के अमरकंटक से निकलती है। चंबल जानापाव से, ताप्ती मुलताई से और बेतवा कुम्हरा के पास से निकलती है।"
+  },
+  {
+   "t": "mpp-geo-mp",
+   "st": "mpp-geo-mp-core",
+   "k": "mp.rivers-origin",
+   "d": "MEDIUM",
+   "q": "Match List-I (river) with List-II (place of origin). List-I: A. Chambal; B. Tapti; C. Son; D. Kshipra. List-II: 1. Kakri Bardi hills (Indore); 2. Amarkantak (Anuppur); 3. Janapav hills (Indore); 4. Multai (Betul). Select the correct code.",
+   "o": [
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-3, C-2, D-1",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "a": 0,
+   "e": "Chambal - Janapav near Mhow; Tapti - Multai; Son - Amarkantak; Kshipra - Kakri Bardi hills near Indore.",
+   "qh": "सूची-I (नदी) को सूची-II (उद्गम स्थल) से सुमेलित कीजिए। सूची-I: A. चंबल; B. ताप्ती; C. सोन; D. क्षिप्रा। सूची-II: 1. काकरी बरडी पहाड़ी (इंदौर); 2. अमरकंटक (अनूपपुर); 3. जानापाव पहाड़ी (इंदौर); 4. मुलताई (बैतूल)। सही कूट चुनिए।",
+   "oh": [
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-3, C-2, D-1",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "eh": "चंबल - महू के पास जानापाव; ताप्ती - मुलताई; सोन - अमरकंटक; क्षिप्रा - इंदौर के पास काकरी बरडी पहाड़ी।"
+  },
+  {
+   "t": "mpp-geo-mp",
+   "st": "mpp-geo-mp-core",
+   "k": "mp.dhupgarh",
+   "d": "EASY",
+   "q": "The highest peak of Madhya Pradesh, Dhupgarh, lies in which range?",
+   "o": [
+    "Aravalli",
+    "Maikal",
+    "Satpura (Mahadeo hills)",
+    "Vindhya"
+   ],
+   "a": 2,
+   "e": "Dhupgarh (about 1,350 m) is near Pachmarhi in the Mahadeo hills of the Satpura range.",
+   "qh": "मध्यप्रदेश की सबसे ऊँची चोटी धूपगढ़ किस पर्वत श्रेणी में है?",
+   "oh": [
+    "अरावली",
+    "मैकल",
+    "सतपुड़ा (महादेव पहाड़ी)",
+    "विंध्य"
+   ],
+   "eh": "धूपगढ़ (लगभग 1,350 मी) सतपुड़ा श्रेणी की महादेव पहाड़ियों में पचमढ़ी के पास है।"
+  },
+  {
+   "t": "mpp-geo-mp",
+   "st": "mpp-geo-mp-core",
+   "k": "mp.diamond",
+   "d": "EASY",
+   "q": "Diamonds in Madhya Pradesh are mined in which district?",
+   "o": [
+    "Panna",
+    "Singrauli",
+    "Katni",
+    "Balaghat"
+   ],
+   "a": 0,
+   "e": "Panna (Majhgawan mine of NMDC) is India's only diamond mining area.",
+   "qh": "मध्यप्रदेश में हीरे का खनन किस ज़िले में होता है?",
+   "oh": [
+    "पन्ना",
+    "सिंगरौली",
+    "कटनी",
+    "बालाघाट"
+   ],
+   "eh": "पन्ना (NMDC की मझगवाँ खदान) भारत का एकमात्र हीरा खनन क्षेत्र है।"
+  },
+  {
+   "t": "mpp-geo-mp",
+   "st": "mpp-geo-mp-core",
+   "k": "mp.copper",
+   "d": "MEDIUM",
+   "q": "Malanjkhand in Madhya Pradesh is famous for",
+   "o": [
+    "coal",
+    "bauxite",
+    "copper",
+    "limestone"
+   ],
+   "a": 2,
+   "e": "Malanjkhand in Balaghat district has India's largest open-cast copper mine (Hindustan Copper).",
+   "qh": "मध्यप्रदेश का मलाजखंड किसके लिए प्रसिद्ध है?",
+   "oh": [
+    "कोयला",
+    "बॉक्साइट",
+    "ताँबा",
+    "चूना पत्थर"
+   ],
+   "eh": "बालाघाट ज़िले के मलाजखंड में भारत की सबसे बड़ी खुली ताँबा खदान (हिंदुस्तान कॉपर) है।"
+  },
+  {
+   "t": "mpp-geo-mp",
+   "st": "mpp-geo-mp-core",
+   "k": "mp.parks",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Cheetahs from Namibia were released in Kuno National Park in September 2022. 2. Kanha National Park is known for the hard-ground barasingha. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct. Kuno is in Sheopur district; Kanha (Mandla-Balaghat) saved the hard-ground barasingha from near extinction.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. सितंबर 2022 में नामीबिया से लाए चीते कूनो राष्ट्रीय उद्यान में छोड़े गए। 2. कान्हा राष्ट्रीय उद्यान कठोर भूमि के बारहसिंगा के लिए प्रसिद्ध है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं। कूनो श्योपुर ज़िले में है; कान्हा (मंडला-बालाघाट) ने कठोर भूमि के बारहसिंगा को विलुप्ति से बचाया।"
+  },
+  {
+   "t": "mpp-geo-mp",
+   "st": "mpp-geo-mp-core",
+   "k": "mp.bandhavgarh",
+   "d": "MEDIUM",
+   "q": "Bandhavgarh Tiger Reserve is located in which district?",
+   "o": [
+    "Panna",
+    "Narmadapuram",
+    "Umaria",
+    "Seoni"
+   ],
+   "a": 2,
+   "e": "Bandhavgarh is in Umaria district. Pench is in Seoni-Chhindwara and Satpura in Narmadapuram.",
+   "qh": "बांधवगढ़ टाइगर रिज़र्व किस ज़िले में स्थित है?",
+   "oh": [
+    "पन्ना",
+    "नर्मदापुरम",
+    "उमरिया",
+    "सिवनी"
+   ],
+   "eh": "बांधवगढ़ उमरिया ज़िले में है। पेंच सिवनी-छिंदवाड़ा में और सतपुड़ा नर्मदापुरम में है।"
+  },
+  {
+   "t": "mpp-geo-mp",
+   "st": "mpp-geo-mp-core",
+   "k": "mp.soybean",
+   "d": "EASY",
+   "q": "Madhya Pradesh is called the 'Soya State' because it",
+   "o": [
+    "has the most soybean research labs",
+    "is the largest producer of soybean in India",
+    "imports the most soybean",
+    "grows soybean in winter only"
+   ],
+   "a": 1,
+   "e": "MP is India's largest soybean producer; soybean is a kharif crop grown mainly in Malwa.",
+   "qh": "मध्यप्रदेश को 'सोया राज्य' क्यों कहा जाता है?",
+   "oh": [
+    "यहाँ सबसे अधिक सोयाबीन शोध प्रयोगशालाएँ हैं",
+    "यह भारत में सोयाबीन का सबसे बड़ा उत्पादक है",
+    "यह सबसे अधिक सोयाबीन आयात करता है",
+    "यहाँ केवल सर्दियों में सोयाबीन उगाई जाती है"
+   ],
+   "eh": "मप्र भारत का सबसे बड़ा सोयाबीन उत्पादक है; सोयाबीन मुख्यतः मालवा में उगने वाली खरीफ फसल है।"
+  },
+  {
+   "t": "mpp-geo-mp",
+   "st": "mpp-geo-mp-core",
+   "k": "mp.dams",
+   "d": "MEDIUM",
+   "q": "Indira Sagar dam in Madhya Pradesh is built on which river?",
+   "o": [
+    "Son",
+    "Chambal",
+    "Narmada",
+    "Betwa"
+   ],
+   "a": 2,
+   "e": "Indira Sagar is on the Narmada at Punasa in Khandwa district; its reservoir is one of India's largest.",
+   "qh": "मध्यप्रदेश का इंदिरा सागर बाँध किस नदी पर बना है?",
+   "oh": [
+    "सोन",
+    "चंबल",
+    "नर्मदा",
+    "बेतवा"
+   ],
+   "eh": "इंदिरा सागर खंडवा ज़िले के पुनासा में नर्मदा पर है; इसका जलाशय भारत के सबसे बड़े जलाशयों में है।"
+  },
+  {
+   "t": "mpp-geo-mp",
+   "st": "mpp-geo-mp-core",
+   "k": "mp.plateau",
+   "d": "MEDIUM",
+   "q": "The Malwa plateau is made mainly of",
+   "o": [
+    "alluvium",
+    "granite",
+    "sandstone of the Vindhyan system",
+    "basaltic lava (Deccan Traps)"
+   ],
+   "a": 3,
+   "e": "Malwa is part of the Deccan Traps, which weathered into fertile black soil.",
+   "qh": "मालवा का पठार मुख्य रूप से किससे बना है?",
+   "oh": [
+    "जलोढ़",
+    "ग्रेनाइट",
+    "विंध्य क्रम का बलुआ पत्थर",
+    "बेसाल्टी लावा (दक्कन ट्रैप)"
+   ],
+   "eh": "मालवा दक्कन ट्रैप का भाग है, जिसके अपक्षय से उपजाऊ काली मिट्टी बनी।"
+  },
+  {
+   "t": "mpp-pol-india",
+   "st": "mpp-pol-india-core",
+   "k": "polity.articles",
+   "d": "EASY",
+   "q": "Which Article of the Constitution abolishes untouchability?",
+   "o": [
+    "Article 17",
+    "Article 14",
+    "Article 32",
+    "Article 21"
+   ],
+   "a": 0,
+   "e": "Article 17 abolishes untouchability and forbids its practice in any form.",
+   "qh": "संविधान का कौन-सा अनुच्छेद अस्पृश्यता का उन्मूलन करता है?",
+   "oh": [
+    "अनुच्छेद 17",
+    "अनुच्छेद 14",
+    "अनुच्छेद 32",
+    "अनुच्छेद 21"
+   ],
+   "eh": "अनुच्छेद 17 अस्पृश्यता का उन्मूलन करता है और किसी भी रूप में इसके आचरण का निषेध करता है।"
+  },
+  {
+   "t": "mpp-pol-india",
+   "st": "mpp-pol-india-core",
+   "k": "polity.ambedkar",
+   "d": "EASY",
+   "q": "Who was the Chairman of the Drafting Committee of the Constitution?",
+   "o": [
+    "Jawaharlal Nehru",
+    "Dr. B. R. Ambedkar",
+    "B. N. Rau",
+    "Dr. Rajendra Prasad"
+   ],
+   "a": 1,
+   "e": "Ambedkar chaired the Drafting Committee; Rajendra Prasad was President of the Constituent Assembly; B. N. Rau was its constitutional adviser.",
+   "qh": "संविधान की प्रारूप समिति के अध्यक्ष कौन थे?",
+   "oh": [
+    "जवाहरलाल नेहरू",
+    "डॉ. बी. आर. आंबेडकर",
+    "बी. एन. राव",
+    "डॉ. राजेंद्र प्रसाद"
+   ],
+   "eh": "आंबेडकर प्रारूप समिति के अध्यक्ष थे; राजेंद्र प्रसाद संविधान सभा के अध्यक्ष और बी. एन. राव संवैधानिक सलाहकार थे।"
+  },
+  {
+   "t": "mpp-pol-india",
+   "st": "mpp-pol-india-core",
+   "k": "polity.fundamental-duties",
+   "d": "MEDIUM",
+   "q": "Fundamental Duties were added to the Constitution on the recommendation of",
+   "o": [
+    "the Kothari Commission",
+    "the Sarkaria Commission",
+    "the Swaran Singh Committee",
+    "the Balwant Rai Mehta Committee"
+   ],
+   "a": 2,
+   "e": "The 42nd Amendment (1976) added Article 51A on the Swaran Singh Committee's advice.",
+   "qh": "मौलिक कर्तव्य किसकी सिफ़ारिश पर संविधान में जोड़े गए?",
+   "oh": [
+    "कोठारी आयोग",
+    "सरकारिया आयोग",
+    "स्वर्ण सिंह समिति",
+    "बलवंत राय मेहता समिति"
+   ],
+   "eh": "42वें संशोधन (1976) ने स्वर्ण सिंह समिति की सलाह पर अनुच्छेद 51A जोड़ा।"
+  },
+  {
+   "t": "mpp-pol-india",
+   "st": "mpp-pol-india-core",
+   "k": "polity.vice-president",
+   "d": "MEDIUM",
+   "q": "The Vice-President of India is the ex-officio Chairman of",
+   "o": [
+    "the Finance Commission",
+    "the Lok Sabha",
+    "the NITI Aayog",
+    "the Rajya Sabha"
+   ],
+   "a": 3,
+   "e": "Under Article 64, the Vice-President is the ex-officio Chairman of the Council of States.",
+   "qh": "भारत के उपराष्ट्रपति किसके पदेन सभापति होते हैं?",
+   "oh": [
+    "वित्त आयोग",
+    "लोकसभा",
+    "नीति आयोग",
+    "राज्यसभा"
+   ],
+   "eh": "अनुच्छेद 64 के तहत उपराष्ट्रपति राज्यसभा के पदेन सभापति हैं।"
+  },
+  {
+   "t": "mpp-pol-india",
+   "st": "mpp-pol-india-core",
+   "k": "polity.age",
+   "d": "EASY",
+   "q": "The minimum age to become a member of the Lok Sabha is",
+   "o": [
+    "21 years",
+    "30 years",
+    "35 years",
+    "25 years"
+   ],
+   "a": 3,
+   "e": "Article 84: 25 years for the Lok Sabha and 30 years for the Rajya Sabha.",
+   "qh": "लोकसभा सदस्य बनने की न्यूनतम आयु क्या है?",
+   "oh": [
+    "21 वर्ष",
+    "30 वर्ष",
+    "35 वर्ष",
+    "25 वर्ष"
+   ],
+   "eh": "अनुच्छेद 84: लोकसभा के लिए 25 वर्ष और राज्यसभा के लिए 30 वर्ष।"
+  },
+  {
+   "t": "mpp-pol-india",
+   "st": "mpp-pol-india-core",
+   "k": "polity.election-commission",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Election Commission of India is a constitutional body under Article 324. 2. The Election Commission conducts panchayat elections in the States. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Panchayat and municipal elections are conducted by State Election Commissions (Articles 243K and 243ZA).",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. भारत निर्वाचन आयोग अनुच्छेद 324 के तहत संवैधानिक निकाय है। 2. निर्वाचन आयोग राज्यों में पंचायत चुनाव कराता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "पंचायत और नगरीय निकाय चुनाव राज्य निर्वाचन आयोग कराते हैं (अनुच्छेद 243K और 243ZA)।"
+  },
+  {
+   "t": "mpp-pol-india",
+   "st": "mpp-pol-india-core",
+   "k": "polity.amendment",
+   "d": "MEDIUM",
+   "q": "Which Article deals with the procedure for amending the Constitution?",
+   "o": [
+    "Article 360",
+    "Article 352",
+    "Article 370",
+    "Article 368"
+   ],
+   "a": 3,
+   "e": "Article 368 in Part XX lays down the amendment procedure.",
+   "qh": "संविधान संशोधन की प्रक्रिया किस अनुच्छेद में है?",
+   "oh": [
+    "अनुच्छेद 360",
+    "अनुच्छेद 352",
+    "अनुच्छेद 370",
+    "अनुच्छेद 368"
+   ],
+   "eh": "भाग XX का अनुच्छेद 368 संशोधन प्रक्रिया बताता है।"
+  },
+  {
+   "t": "mpp-pol-india",
+   "st": "mpp-pol-india-core",
+   "k": "polity.lokpal",
+   "d": "MEDIUM",
+   "q": "The Lokpal and Lokayuktas Act was passed in",
+   "o": [
+    "2005",
+    "2019",
+    "2010",
+    "2013"
+   ],
+   "a": 3,
+   "e": "The Act was passed in 2013 (in force from January 2014); the first Lokpal was appointed in 2019.",
+   "qh": "लोकपाल और लोकायुक्त अधिनियम कब पारित हुआ?",
+   "oh": [
+    "2005",
+    "2019",
+    "2010",
+    "2013"
+   ],
+   "eh": "अधिनियम 2013 में पारित हुआ (जनवरी 2014 से लागू); पहले लोकपाल की नियुक्ति 2019 में हुई।"
+  },
+  {
+   "t": "mpp-pol-mp",
+   "st": "mpp-pol-mp-core",
+   "k": "mp.assembly",
+   "d": "EASY",
+   "q": "How many seats are there in the Madhya Pradesh Legislative Assembly?",
+   "o": [
+    "243",
+    "230",
+    "288",
+    "320"
+   ],
+   "a": 1,
+   "e": "The MP Vidhan Sabha has 230 elected seats. MP sends 29 members to the Lok Sabha and 11 to the Rajya Sabha.",
+   "qh": "मध्यप्रदेश विधानसभा में कितनी सीटें हैं?",
+   "oh": [
+    "243",
+    "230",
+    "288",
+    "320"
+   ],
+   "eh": "मप्र विधानसभा में 230 निर्वाचित सीटें हैं। मप्र से लोकसभा में 29 और राज्यसभा में 11 सदस्य जाते हैं।"
+  },
+  {
+   "t": "mpp-pol-mp",
+   "st": "mpp-pol-mp-core",
+   "k": "mp.lok-sabha",
+   "d": "EASY",
+   "q": "How many Lok Sabha seats does Madhya Pradesh have?",
+   "o": [
+    "29",
+    "11",
+    "25",
+    "40"
+   ],
+   "a": 0,
+   "e": "Madhya Pradesh has 29 Lok Sabha constituencies.",
+   "qh": "मध्यप्रदेश में लोकसभा की कितनी सीटें हैं?",
+   "oh": [
+    "29",
+    "11",
+    "25",
+    "40"
+   ],
+   "eh": "मध्यप्रदेश में 29 लोकसभा निर्वाचन क्षेत्र हैं।"
+  },
+  {
+   "t": "mpp-pol-mp",
+   "st": "mpp-pol-mp-core",
+   "k": "mp.high-court",
+   "d": "EASY",
+   "q": "The principal seat of the Madhya Pradesh High Court is at",
+   "o": [
+    "Gwalior",
+    "Jabalpur",
+    "Indore",
+    "Bhopal"
+   ],
+   "a": 1,
+   "e": "The High Court sits at Jabalpur, with benches at Indore and Gwalior.",
+   "qh": "मध्यप्रदेश उच्च न्यायालय की मुख्य पीठ कहाँ है?",
+   "oh": [
+    "ग्वालियर",
+    "जबलपुर",
+    "इंदौर",
+    "भोपाल"
+   ],
+   "eh": "उच्च न्यायालय जबलपुर में है, इंदौर और ग्वालियर में इसकी खंडपीठें हैं।"
+  },
+  {
+   "t": "mpp-eco-india",
+   "st": "mpp-eco-india-core",
+   "k": "eco.planning",
+   "d": "MEDIUM",
+   "q": "NITI Aayog replaced the Planning Commission in",
+   "o": [
+    "April 2014",
+    "March 2017",
+    "January 2012",
+    "January 2015"
+   ],
+   "a": 3,
+   "e": "NITI Aayog was set up on 1 January 2015 by an executive resolution.",
+   "qh": "नीति आयोग ने योजना आयोग का स्थान कब लिया?",
+   "oh": [
+    "अप्रैल 2014",
+    "मार्च 2017",
+    "जनवरी 2012",
+    "जनवरी 2015"
+   ],
+   "eh": "नीति आयोग 1 जनवरी 2015 को एक कार्यकारी प्रस्ताव द्वारा स्थापित हुआ।"
+  },
+  {
+   "t": "mpp-eco-india",
+   "st": "mpp-eco-india-core",
+   "k": "eco.rbi",
+   "d": "EASY",
+   "q": "The Reserve Bank of India was established in",
+   "o": [
+    "1947",
+    "1935",
+    "1949",
+    "1969"
+   ],
+   "a": 1,
+   "e": "The RBI was set up on 1 April 1935 under the RBI Act, 1934, and nationalised in 1949.",
+   "qh": "भारतीय रिज़र्व बैंक की स्थापना कब हुई?",
+   "oh": [
+    "1947",
+    "1935",
+    "1949",
+    "1969"
+   ],
+   "eh": "RBI की स्थापना RBI अधिनियम, 1934 के तहत 1 अप्रैल 1935 को हुई और 1949 में राष्ट्रीयकरण हुआ।"
+  },
+  {
+   "t": "mpp-eco-india",
+   "st": "mpp-eco-india-core",
+   "k": "eco.gdp",
+   "d": "MEDIUM",
+   "q": "Which sector contributes the largest share to India's GDP?",
+   "o": [
+    "Mining",
+    "Services",
+    "Agriculture",
+    "Manufacturing"
+   ],
+   "a": 1,
+   "e": "The services sector contributes more than half of India's gross value added.",
+   "qh": "भारत के सकल घरेलू उत्पाद में किस क्षेत्र का योगदान सबसे अधिक है?",
+   "oh": [
+    "खनन",
+    "सेवा क्षेत्र",
+    "कृषि",
+    "विनिर्माण"
+   ],
+   "eh": "सेवा क्षेत्र भारत के सकल मूल्य वर्धन में आधे से अधिक योगदान देता है।"
+  },
+  {
+   "t": "mpp-eco-india",
+   "st": "mpp-eco-india-core",
+   "k": "eco.schemes",
+   "d": "MEDIUM",
+   "q": "PM-KISAN provides eligible farmer families with how much income support per year?",
+   "o": [
+    "₹4,000",
+    "₹6,000",
+    "₹10,000",
+    "₹12,000"
+   ],
+   "a": 1,
+   "e": "PM-KISAN pays ₹6,000 a year in three instalments of ₹2,000 by direct benefit transfer.",
+   "qh": "पीएम-किसान पात्र किसान परिवारों को प्रति वर्ष कितनी आय सहायता देता है?",
+   "oh": [
+    "₹4,000",
+    "₹6,000",
+    "₹10,000",
+    "₹12,000"
+   ],
+   "eh": "पीएम-किसान ₹2,000 की तीन किस्तों में प्रति वर्ष ₹6,000 सीधे खाते में देता है।"
+  },
+  {
+   "t": "mpp-eco-india",
+   "st": "mpp-eco-india-core",
+   "k": "eco.taxes",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Income tax is a direct tax. 2. GST is a direct tax. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "GST is an indirect tax on supply of goods and services; its burden can be passed on to consumers.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. आयकर एक प्रत्यक्ष कर है। 2. GST एक प्रत्यक्ष कर है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "GST वस्तुओं और सेवाओं की आपूर्ति पर अप्रत्यक्ष कर है; इसका भार उपभोक्ता पर डाला जा सकता है।"
+  },
+  {
+   "t": "mpp-eco-india",
+   "st": "mpp-eco-india-core",
+   "k": "eco.banks",
+   "d": "MEDIUM",
+   "q": "The first phase of bank nationalisation in India (14 banks) took place in",
+   "o": [
+    "1991",
+    "1955",
+    "1969",
+    "1980"
+   ],
+   "a": 2,
+   "e": "Fourteen major banks were nationalised on 19 July 1969; six more followed in 1980.",
+   "qh": "भारत में बैंक राष्ट्रीयकरण का पहला चरण (14 बैंक) कब हुआ?",
+   "oh": [
+    "1991",
+    "1955",
+    "1969",
+    "1980"
+   ],
+   "eh": "19 जुलाई 1969 को 14 बड़े बैंकों का राष्ट्रीयकरण हुआ; 1980 में छह और।"
+  },
+  {
+   "t": "mpp-eco-india",
+   "st": "mpp-eco-india-core",
+   "k": "eco.inflation",
+   "d": "EASY",
+   "q": "A sustained rise in the general price level is called",
+   "o": [
+    "inflation",
+    "deflation",
+    "recession",
+    "devaluation"
+   ],
+   "a": 0,
+   "e": "Inflation is a sustained rise in the general price level; deflation is a sustained fall.",
+   "qh": "सामान्य मूल्य स्तर में निरंतर वृद्धि को क्या कहते हैं?",
+   "oh": [
+    "मुद्रास्फीति",
+    "अपस्फीति",
+    "मंदी",
+    "अवमूल्यन"
+   ],
+   "eh": "मुद्रास्फीति सामान्य मूल्य स्तर में निरंतर वृद्धि है; अपस्फीति निरंतर गिरावट है।"
+  },
+  {
+   "t": "mpp-eco-india",
+   "st": "mpp-eco-india-core",
+   "k": "eco.1991",
+   "d": "MEDIUM",
+   "q": "India's economic reforms (LPG) of 1991 were introduced when the Finance Minister was",
+   "o": [
+    "Yashwant Sinha",
+    "Dr. Manmohan Singh",
+    "Pranab Mukherjee",
+    "P. Chidambaram"
+   ],
+   "a": 1,
+   "e": "Dr. Manmohan Singh, Finance Minister under P. V. Narasimha Rao, presented the reform budget of July 1991.",
+   "qh": "1991 के भारत के आर्थिक सुधार (LPG) किस वित्त मंत्री के समय लागू हुए?",
+   "oh": [
+    "यशवंत सिन्हा",
+    "डॉ. मनमोहन सिंह",
+    "प्रणब मुखर्जी",
+    "पी. चिदंबरम"
+   ],
+   "eh": "पी. वी. नरसिम्हा राव सरकार में वित्त मंत्री डॉ. मनमोहन सिंह ने जुलाई 1991 का सुधार बजट प्रस्तुत किया।"
+  },
+  {
+   "t": "mpp-eco-mp",
+   "st": "mpp-eco-mp-core",
+   "k": "mp.ladli",
+   "d": "EASY",
+   "q": "The 'Ladli Laxmi Yojana' of Madhya Pradesh is meant for",
+   "o": [
+    "senior citizens",
+    "farmers",
+    "girls",
+    "street vendors"
+   ],
+   "a": 2,
+   "e": "Launched in 2007, it supports the education and well-being of girls through staged payments.",
+   "qh": "मध्यप्रदेश की 'लाड़ली लक्ष्मी योजना' किसके लिए है?",
+   "oh": [
+    "वरिष्ठ नागरिकों के लिए",
+    "किसानों के लिए",
+    "बालिकाओं के लिए",
+    "पथ विक्रेताओं के लिए"
+   ],
+   "eh": "2007 में शुरू यह योजना चरणबद्ध भुगतान से बालिकाओं की शिक्षा और कल्याण में सहायता करती है।"
+  },
+  {
+   "t": "mpp-eco-mp",
+   "st": "mpp-eco-mp-core",
+   "k": "mp.ladli-behna",
+   "d": "MEDIUM",
+   "q": "The 'Mukhyamantri Ladli Behna Yojana' of Madhya Pradesh, launched in 2023, gives monthly financial help to",
+   "o": [
+    "ex-servicemen",
+    "unemployed youth",
+    "eligible women",
+    "school students"
+   ],
+   "a": 2,
+   "e": "The scheme credits a monthly amount to eligible women aged 21 to 60 years.",
+   "qh": "2023 में शुरू मध्यप्रदेश की 'मुख्यमंत्री लाड़ली बहना योजना' किसे मासिक आर्थिक सहायता देती है?",
+   "oh": [
+    "पूर्व सैनिकों को",
+    "बेरोज़गार युवाओं को",
+    "पात्र महिलाओं को",
+    "स्कूली विद्यार्थियों को"
+   ],
+   "eh": "योजना 21 से 60 वर्ष की पात्र महिलाओं के खाते में मासिक राशि जमा करती है।"
+  },
+  {
+   "t": "mpp-eco-mp",
+   "st": "mpp-eco-mp-core",
+   "k": "mp.indore",
+   "d": "EASY",
+   "q": "Which city of Madhya Pradesh has been ranked India's cleanest city repeatedly in the Swachh Survekshan?",
+   "o": [
+    "Bhopal",
+    "Ujjain",
+    "Indore",
+    "Jabalpur"
+   ],
+   "a": 2,
+   "e": "Indore was ranked the cleanest city in seven straight Swachh Survekshan surveys (2017 to 2023).",
+   "qh": "स्वच्छ सर्वेक्षण में बार-बार भारत का सबसे स्वच्छ शहर किस मप्र नगर को चुना गया है?",
+   "oh": [
+    "भोपाल",
+    "उज्जैन",
+    "इंदौर",
+    "जबलपुर"
+   ],
+   "eh": "इंदौर लगातार सात स्वच्छ सर्वेक्षणों (2017 से 2023) में सबसे स्वच्छ शहर रहा।"
+  },
+  {
+   "t": "mpp-eco-mp",
+   "st": "mpp-eco-mp-core",
+   "k": "mp.pithampur",
+   "d": "MEDIUM",
+   "q": "Pithampur, a major industrial area often called the 'Detroit of India', is in which district?",
+   "o": [
+    "Ujjain",
+    "Dewas",
+    "Dhar",
+    "Indore"
+   ],
+   "a": 2,
+   "e": "Pithampur, an automobile hub near Indore, lies in Dhar district.",
+   "qh": "'भारत का डेट्रॉयट' कहे जाने वाला प्रमुख औद्योगिक क्षेत्र पीथमपुर किस ज़िले में है?",
+   "oh": [
+    "उज्जैन",
+    "देवास",
+    "धार",
+    "इंदौर"
+   ],
+   "eh": "इंदौर के पास का ऑटोमोबाइल केंद्र पीथमपुर धार ज़िले में है।"
+  },
+  {
+   "t": "mpp-sci-general",
+   "st": "mpp-sci-general-core",
+   "k": "sci.units",
+   "d": "EASY",
+   "q": "The SI unit of electric current is",
+   "o": [
+    "ampere",
+    "volt",
+    "watt",
+    "ohm"
+   ],
+   "a": 0,
+   "e": "Current is measured in amperes; volt is potential difference, ohm resistance, watt power.",
+   "qh": "विद्युत धारा की SI इकाई क्या है?",
+   "oh": [
+    "एम्पियर",
+    "वोल्ट",
+    "वाट",
+    "ओम"
+   ],
+   "eh": "धारा एम्पियर में मापी जाती है; वोल्ट विभवांतर, ओम प्रतिरोध और वाट शक्ति की इकाई है।"
+  },
+  {
+   "t": "mpp-sci-general",
+   "st": "mpp-sci-general-core",
+   "k": "sci.blood",
+   "d": "EASY",
+   "q": "Which blood group is called the universal donor?",
+   "o": [
+    "B negative",
+    "O negative",
+    "AB positive",
+    "A positive"
+   ],
+   "a": 1,
+   "e": "O negative red cells carry no A, B or Rh antigens, so they can be given to anyone in an emergency. AB positive is the universal recipient.",
+   "qh": "किस रक्त समूह को सर्वदाता कहा जाता है?",
+   "oh": [
+    "B ऋणात्मक",
+    "O ऋणात्मक",
+    "AB धनात्मक",
+    "A धनात्मक"
+   ],
+   "eh": "O ऋणात्मक लाल कोशिकाओं पर A, B या Rh प्रतिजन नहीं होते, इसलिए आपात स्थिति में किसी को भी दी जा सकती हैं। AB धनात्मक सर्वग्राही है।"
+  },
+  {
+   "t": "mpp-sci-general",
+   "st": "mpp-sci-general-core",
+   "k": "sci.chem",
+   "d": "EASY",
+   "q": "The chemical formula of common salt is",
+   "o": [
+    "KCl",
+    "NaHCO3",
+    "Na2CO3",
+    "NaCl"
+   ],
+   "a": 3,
+   "e": "Common salt is sodium chloride, NaCl. Na2CO3 is washing soda and NaHCO3 baking soda.",
+   "qh": "साधारण नमक का रासायनिक सूत्र क्या है?",
+   "oh": [
+    "KCl",
+    "NaHCO3",
+    "Na2CO3",
+    "NaCl"
+   ],
+   "eh": "साधारण नमक सोडियम क्लोराइड (NaCl) है। Na2CO3 धोने का सोडा और NaHCO3 खाने का सोडा है।"
+  },
+  {
+   "t": "mpp-sci-general",
+   "st": "mpp-sci-general-core",
+   "k": "sci.biology",
+   "d": "MEDIUM",
+   "q": "Which organelle is known as the 'powerhouse of the cell'?",
+   "o": [
+    "Golgi body",
+    "Mitochondria",
+    "Ribosome",
+    "Lysosome"
+   ],
+   "a": 1,
+   "e": "Mitochondria make ATP through cellular respiration.",
+   "qh": "किस कोशिकांग को 'कोशिका का ऊर्जा घर' कहा जाता है?",
+   "oh": [
+    "गॉल्जी काय",
+    "माइटोकॉन्ड्रिया",
+    "राइबोसोम",
+    "लाइसोसोम"
+   ],
+   "eh": "माइटोकॉन्ड्रिया कोशिकीय श्वसन द्वारा ATP बनाते हैं।"
+  },
+  {
+   "t": "mpp-sci-general",
+   "st": "mpp-sci-general-core",
+   "k": "sci.physics",
+   "d": "MEDIUM",
+   "q": "Sound travels fastest in",
+   "o": [
+    "steel",
+    "vacuum",
+    "water",
+    "air"
+   ],
+   "a": 0,
+   "e": "Sound is fastest in solids such as steel (about 5,900 m/s), slower in water (about 1,500 m/s) and air (about 343 m/s), and cannot travel in a vacuum.",
+   "qh": "ध्वनि सबसे तेज़ किसमें चलती है?",
+   "oh": [
+    "इस्पात",
+    "निर्वात",
+    "जल",
+    "वायु"
+   ],
+   "eh": "ध्वनि इस्पात जैसे ठोस में सबसे तेज़ (लगभग 5,900 मी/से), जल में (लगभग 1,500 मी/से) और वायु में (लगभग 343 मी/से) धीमी होती है तथा निर्वात में नहीं चलती।"
+  },
+  {
+   "t": "mpp-sci-general",
+   "st": "mpp-sci-general-core",
+   "k": "sci.disease",
+   "d": "EASY",
+   "q": "Malaria is caused by",
+   "o": [
+    "a virus",
+    "a bacterium",
+    "a protozoan (Plasmodium)",
+    "a fungus"
+   ],
+   "a": 2,
+   "e": "Malaria is caused by Plasmodium, spread by the bite of the female Anopheles mosquito.",
+   "qh": "मलेरिया किसके कारण होता है?",
+   "oh": [
+    "एक विषाणु",
+    "एक जीवाणु",
+    "एक प्रोटोज़ोआ (प्लाज़्मोडियम)",
+    "एक कवक"
+   ],
+   "eh": "मलेरिया प्लाज़्मोडियम से होता है, जो मादा एनोफ़िलीज़ मच्छर के काटने से फैलता है।"
+  },
+  {
+   "t": "mpp-sci-general",
+   "st": "mpp-sci-general-core",
+   "k": "sci.space-india",
+   "d": "MEDIUM",
+   "q": "India's first satellite, launched in 1975, was",
+   "o": [
+    "INSAT-1A",
+    "Bhaskara",
+    "Rohini",
+    "Aryabhata"
+   ],
+   "a": 3,
+   "e": "Aryabhata was launched on 19 April 1975 from the Soviet Union.",
+   "qh": "1975 में प्रक्षेपित भारत का पहला उपग्रह कौन-सा था?",
+   "oh": [
+    "इनसैट-1A",
+    "भास्कर",
+    "रोहिणी",
+    "आर्यभट"
+   ],
+   "eh": "आर्यभट 19 अप्रैल 1975 को सोवियत संघ से प्रक्षेपित हुआ।"
+  },
+  {
+   "t": "mpp-sci-general",
+   "st": "mpp-sci-general-core",
+   "k": "sci.acid",
+   "d": "MEDIUM",
+   "q": "The pH of pure water at 25°C is",
+   "o": [
+    "0",
+    "5.5",
+    "7",
+    "14"
+   ],
+   "a": 2,
+   "e": "Pure water is neutral with pH 7 at 25°C; acids are below 7 and bases above.",
+   "qh": "25°C पर शुद्ध जल का pH कितना होता है?",
+   "oh": [
+    "0",
+    "5.5",
+    "7",
+    "14"
+   ],
+   "eh": "25°C पर शुद्ध जल उदासीन है, pH 7; अम्ल 7 से कम और क्षार 7 से अधिक।"
+  },
+  {
+   "t": "mpp-sci-env",
+   "st": "mpp-sci-env-core",
+   "k": "env.ozone",
+   "d": "EASY",
+   "q": "Ozone Day is observed on",
+   "o": [
+    "16 September",
+    "5 June",
+    "21 March",
+    "22 April"
+   ],
+   "a": 0,
+   "e": "16 September marks the signing of the Montreal Protocol (1987). 5 June is World Environment Day; 22 April is Earth Day.",
+   "qh": "ओज़ोन दिवस कब मनाया जाता है?",
+   "oh": [
+    "16 सितंबर",
+    "5 जून",
+    "21 मार्च",
+    "22 अप्रैल"
+   ],
+   "eh": "16 सितंबर मॉन्ट्रियल प्रोटोकॉल (1987) पर हस्ताक्षर का दिन है। 5 जून विश्व पर्यावरण दिवस और 22 अप्रैल पृथ्वी दिवस है।"
+  },
+  {
+   "t": "mpp-sci-env",
+   "st": "mpp-sci-env-core",
+   "k": "env.bhopal",
+   "d": "MEDIUM",
+   "q": "The gas responsible for the Bhopal gas tragedy of 1984 was",
+   "o": [
+    "carbon monoxide",
+    "chlorine",
+    "methyl isocyanate",
+    "phosgene"
+   ],
+   "a": 2,
+   "e": "Methyl isocyanate leaked from the Union Carbide plant on the night of 2-3 December 1984.",
+   "qh": "1984 की भोपाल गैस त्रासदी के लिए उत्तरदायी गैस कौन-सी थी?",
+   "oh": [
+    "कार्बन मोनोऑक्साइड",
+    "क्लोरीन",
+    "मिथाइल आइसोसायनेट",
+    "फ़ॉस्जीन"
+   ],
+   "eh": "2-3 दिसंबर 1984 की रात यूनियन कार्बाइड संयंत्र से मिथाइल आइसोसायनेट का रिसाव हुआ।"
+  },
+  {
+   "t": "mpp-sci-env",
+   "st": "mpp-sci-env-core",
+   "k": "env.ramsar-mp",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Bhoj Wetland (Bhopal) is a Ramsar site. 2. Sakhya Sagar (Shivpuri) is a Ramsar site. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are Ramsar sites in MP; Bhoj Wetland was designated in 2002 and Sakhya Sagar in 2022.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. भोज आर्द्रभूमि (भोपाल) एक रामसर स्थल है। 2. साख्य सागर (शिवपुरी) एक रामसर स्थल है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों मप्र के रामसर स्थल हैं; भोज आर्द्रभूमि 2002 में और साख्य सागर 2022 में नामित हुआ।"
+  },
+  {
+   "t": "mpp-sci-env",
+   "st": "mpp-sci-env-core",
+   "k": "env.forest",
+   "d": "MEDIUM",
+   "q": "According to the India State of Forest Report, which State has the largest forest cover by area?",
+   "o": [
+    "Madhya Pradesh",
+    "Arunachal Pradesh",
+    "Chhattisgarh",
+    "Odisha"
+   ],
+   "a": 0,
+   "e": "Madhya Pradesh has the largest forest cover by area, followed by Arunachal Pradesh and Chhattisgarh.",
+   "qh": "भारत वन स्थिति रिपोर्ट के अनुसार क्षेत्रफल की दृष्टि से सबसे अधिक वनावरण किस राज्य में है?",
+   "oh": [
+    "मध्यप्रदेश",
+    "अरुणाचल प्रदेश",
+    "छत्तीसगढ़",
+    "ओडिशा"
+   ],
+   "eh": "क्षेत्रफल की दृष्टि से मप्र में सबसे अधिक वनावरण है, इसके बाद अरुणाचल प्रदेश और छत्तीसगढ़।"
+  },
+  {
+   "t": "mpp-sci-env",
+   "st": "mpp-sci-env-core",
+   "k": "env.greenhouse",
+   "d": "EASY",
+   "q": "Which gas contributes the most to the enhanced greenhouse effect by volume of emissions?",
+   "o": [
+    "Carbon dioxide",
+    "Argon",
+    "Oxygen",
+    "Nitrogen"
+   ],
+   "a": 0,
+   "e": "CO2 from fossil fuels is the largest contributor; oxygen, nitrogen and argon are not greenhouse gases.",
+   "qh": "उत्सर्जन की मात्रा के आधार पर बढ़े हुए ग्रीनहाउस प्रभाव में सबसे अधिक योगदान किस गैस का है?",
+   "oh": [
+    "कार्बन डाइऑक्साइड",
+    "आर्गन",
+    "ऑक्सीजन",
+    "नाइट्रोजन"
+   ],
+   "eh": "जीवाश्म ईंधन से निकली CO2 सबसे बड़ा योगदानकर्ता है; ऑक्सीजन, नाइट्रोजन और आर्गन ग्रीनहाउस गैसें नहीं हैं।"
+  },
+  {
+   "t": "mpp-sci-ict",
+   "st": "mpp-sci-ict-core",
+   "k": "ict.basics",
+   "d": "EASY",
+   "q": "Which of the following is an input device?",
+   "o": [
+    "Printer",
+    "Monitor",
+    "Scanner",
+    "Speaker"
+   ],
+   "a": 2,
+   "e": "A scanner sends data into the computer; the others are output devices.",
+   "qh": "निम्नलिखित में से कौन-सा एक इनपुट डिवाइस है?",
+   "oh": [
+    "प्रिंटर",
+    "मॉनिटर",
+    "स्कैनर",
+    "स्पीकर"
+   ],
+   "eh": "स्कैनर कंप्यूटर में डेटा भेजता है; बाकी आउटपुट डिवाइस हैं।"
+  },
+  {
+   "t": "mpp-sci-ict",
+   "st": "mpp-sci-ict-core",
+   "k": "ict.memory",
+   "d": "MEDIUM",
+   "q": "1 kilobyte equals",
+   "o": [
+    "1024 bytes",
+    "1024 bits",
+    "8 bytes",
+    "1000 bits"
+   ],
+   "a": 0,
+   "e": "In binary usage 1 KB = 1024 bytes and 1 byte = 8 bits.",
+   "qh": "1 किलोबाइट बराबर है",
+   "oh": [
+    "1024 बाइट",
+    "1024 बिट",
+    "8 बाइट",
+    "1000 बिट"
+   ],
+   "eh": "द्विआधारी प्रयोग में 1 KB = 1024 बाइट और 1 बाइट = 8 बिट।"
+  },
+  {
+   "t": "mpp-sci-ict",
+   "st": "mpp-sci-ict-core",
+   "k": "ict.internet",
+   "d": "MEDIUM",
+   "q": "What does 'URL' stand for?",
+   "o": [
+    "Uniform Resource Locator",
+    "Unified Remote Login",
+    "User Resource Line",
+    "Universal Routing Link"
+   ],
+   "a": 0,
+   "e": "A URL (Uniform Resource Locator) is the address of a resource on the web.",
+   "qh": "'URL' का पूर्ण रूप क्या है?",
+   "oh": [
+    "यूनिफ़ॉर्म रिसोर्स लोकेटर",
+    "यूनिफ़ाइड रिमोट लॉगिन",
+    "यूज़र रिसोर्स लाइन",
+    "यूनिवर्सल रूटिंग लिंक"
+   ],
+   "eh": "URL (यूनिफ़ॉर्म रिसोर्स लोकेटर) वेब पर किसी संसाधन का पता है।"
+  },
+  {
+   "t": "mpp-sci-ict",
+   "st": "mpp-sci-ict-core",
+   "k": "ict.egov",
+   "d": "MEDIUM",
+   "q": "UPI, India's real-time payment system, was developed by",
+   "o": [
+    "C-DAC",
+    "National Payments Corporation of India",
+    "State Bank of India",
+    "SEBI"
+   ],
+   "a": 1,
+   "e": "UPI was launched by NPCI in 2016 under the guidance of the RBI.",
+   "qh": "भारत की त्वरित भुगतान प्रणाली UPI किसने विकसित की?",
+   "oh": [
+    "सी-डैक",
+    "भारतीय राष्ट्रीय भुगतान निगम",
+    "भारतीय स्टेट बैंक",
+    "सेबी"
+   ],
+   "eh": "UPI को RBI के मार्गदर्शन में NPCI ने 2016 में शुरू किया।"
+  },
+  {
+   "t": "mpp-cul-tribes",
+   "st": "mpp-cul-tribes-core",
+   "k": "mp.bhil",
+   "d": "EASY",
+   "q": "Which is the largest tribe of Madhya Pradesh by population?",
+   "o": [
+    "Korku",
+    "Gond",
+    "Baiga",
+    "Bhil"
+   ],
+   "a": 3,
+   "e": "The Bhils are the largest tribe in MP, followed by the Gonds (Census 2011).",
+   "qh": "जनसंख्या की दृष्टि से मध्यप्रदेश की सबसे बड़ी जनजाति कौन-सी है?",
+   "oh": [
+    "कोरकू",
+    "गोंड",
+    "बैगा",
+    "भील"
+   ],
+   "eh": "जनगणना 2011 के अनुसार भील मप्र की सबसे बड़ी जनजाति है, इसके बाद गोंड।"
+  },
+  {
+   "t": "mpp-cul-tribes",
+   "st": "mpp-cul-tribes-core",
+   "k": "mp.bhagoria",
+   "d": "EASY",
+   "q": "Bhagoria is a festival of which tribe?",
+   "o": [
+    "Sahariya",
+    "Kol",
+    "Bhil",
+    "Baiga"
+   ],
+   "a": 2,
+   "e": "Bhagoria is celebrated before Holi by the Bhil and Bhilala tribes in Jhabua, Alirajpur and nearby districts.",
+   "qh": "भगोरिया किस जनजाति का उत्सव है?",
+   "oh": [
+    "सहरिया",
+    "कोल",
+    "भील",
+    "बैगा"
+   ],
+   "eh": "भगोरिया होली से पहले झाबुआ, अलीराजपुर आदि ज़िलों में भील और भिलाला जनजातियाँ मनाती हैं।"
+  },
+  {
+   "t": "mpp-cul-tribes",
+   "st": "mpp-cul-tribes-core",
+   "k": "mp.pvtg",
+   "d": "MEDIUM",
+   "q": "Which of the following are Particularly Vulnerable Tribal Groups (PVTGs) of Madhya Pradesh? 1. Baiga 2. Sahariya 3. Bharia How many of the above are PVTGs of MP?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 2,
+   "e": "MP's three PVTGs are the Baiga, Sahariya and Bharia.",
+   "qh": "निम्नलिखित में से कौन-से मध्यप्रदेश के विशेष रूप से कमज़ोर जनजातीय समूह (PVTG) हैं? 1. बैगा 2. सहरिया 3. भारिया उपर्युक्त में से कितने मप्र के PVTG हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "मप्र के तीन PVTG बैगा, सहरिया और भारिया हैं।"
+  },
+  {
+   "t": "mpp-cul-tribes",
+   "st": "mpp-cul-tribes-core",
+   "k": "mp.gond-art",
+   "d": "MEDIUM",
+   "q": "Jangarh Singh Shyam is known for bringing which art form to wide recognition?",
+   "o": [
+    "Warli painting",
+    "Madhubani painting",
+    "Pithora painting",
+    "Gond painting"
+   ],
+   "a": 3,
+   "e": "Jangarh Singh Shyam from Patangarh (Dindori) pioneered contemporary Gond painting.",
+   "qh": "जनगढ़ सिंह श्याम किस कला शैली को व्यापक पहचान दिलाने के लिए जाने जाते हैं?",
+   "oh": [
+    "वारली चित्रकला",
+    "मधुबनी चित्रकला",
+    "पिथौरा चित्रकला",
+    "गोंड चित्रकला"
+   ],
+   "eh": "पाटनगढ़ (डिंडोरी) के जनगढ़ सिंह श्याम ने समकालीन गोंड चित्रकला की शुरुआत की।"
+  },
+  {
+   "t": "mpp-cul-tribes",
+   "st": "mpp-cul-tribes-core",
+   "k": "mp.pithora",
+   "d": "MEDIUM",
+   "q": "Pithora painting is associated mainly with which tribe of Madhya Pradesh?",
+   "o": [
+    "Bhil (Bhilala)",
+    "Gond",
+    "Baiga",
+    "Korku"
+   ],
+   "a": 0,
+   "e": "Pithora wall paintings are made by the Bhil and Bhilala (and Rathwa) communities of the Jhabua-Alirajpur region.",
+   "qh": "पिथौरा चित्रकला मुख्य रूप से मध्यप्रदेश की किस जनजाति से जुड़ी है?",
+   "oh": [
+    "भील (भिलाला)",
+    "गोंड",
+    "बैगा",
+    "कोरकू"
+   ],
+   "eh": "पिथौरा भित्ति चित्र झाबुआ-अलीराजपुर क्षेत्र के भील, भिलाला (और राठवा) समुदाय बनाते हैं।"
+  },
+  {
+   "t": "mpp-cul-tribes",
+   "st": "mpp-cul-tribes-core",
+   "k": "mp.karma",
+   "d": "MEDIUM",
+   "q": "The Karma dance is performed mainly by which tribe?",
+   "o": [
+    "Gond",
+    "Bhil",
+    "Sahariya",
+    "Kol"
+   ],
+   "a": 0,
+   "e": "Karma is a major dance of the Gond (and Baiga) tribes, linked to the Karma festival.",
+   "qh": "करमा नृत्य मुख्य रूप से किस जनजाति द्वारा किया जाता है?",
+   "oh": [
+    "गोंड",
+    "भील",
+    "सहरिया",
+    "कोल"
+   ],
+   "eh": "करमा गोंड (और बैगा) जनजातियों का प्रमुख नृत्य है, जो करमा पर्व से जुड़ा है।"
+  },
+  {
+   "t": "mpp-cul-tribes",
+   "st": "mpp-cul-tribes-core",
+   "k": "mp.pesa",
+   "d": "MEDIUM",
+   "q": "The PESA Act, 1996 extends Panchayati Raj provisions to",
+   "o": [
+    "Union Territories",
+    "border districts",
+    "municipal areas",
+    "Fifth Schedule areas"
+   ],
+   "a": 3,
+   "e": "PESA extends Part IX to Scheduled (Fifth Schedule) Areas, giving Gram Sabhas special powers. Madhya Pradesh notified its PESA rules in 2022.",
+   "qh": "पेसा अधिनियम, 1996 पंचायती राज प्रावधानों को कहाँ तक विस्तारित करता है?",
+   "oh": [
+    "केंद्रशासित प्रदेश",
+    "सीमावर्ती ज़िले",
+    "नगरीय क्षेत्र",
+    "पाँचवीं अनुसूची क्षेत्र"
+   ],
+   "eh": "पेसा भाग IX को अनुसूचित (पाँचवीं अनुसूची) क्षेत्रों तक विस्तारित कर ग्राम सभाओं को विशेष अधिकार देता है। मप्र ने 2022 में पेसा नियम अधिसूचित किए।"
+  },
+  {
+   "t": "mpp-cul-heritage",
+   "st": "mpp-cul-heritage-core",
+   "k": "mp.khajuraho",
+   "d": "EASY",
+   "q": "The Khajuraho group of temples was built by the",
+   "o": [
+    "Pratiharas",
+    "Chandelas",
+    "Paramaras",
+    "Kalachuris"
+   ],
+   "a": 1,
+   "e": "The Chandela rulers built Khajuraho (Chhatarpur district) mainly between 950 and 1050 CE; it became a World Heritage Site in 1986.",
+   "qh": "खजुराहो मंदिर समूह का निर्माण किसने करवाया?",
+   "oh": [
+    "प्रतिहार",
+    "चंदेल",
+    "परमार",
+    "कलचुरि"
+   ],
+   "eh": "चंदेल शासकों ने खजुराहो (छतरपुर ज़िला) मुख्यतः 950-1050 ई. के बीच बनवाया; 1986 में यह विश्व धरोहर स्थल बना।"
+  },
+  {
+   "t": "mpp-cul-heritage",
+   "st": "mpp-cul-heritage-core",
+   "k": "mp.unesco",
+   "d": "MEDIUM",
+   "q": "Which of the following in Madhya Pradesh are UNESCO World Heritage Sites? 1. Khajuraho group of monuments 2. Buddhist monuments at Sanchi 3. Rock shelters of Bhimbetka 4. Mandu How many of the above are World Heritage Sites?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Khajuraho (1986), Sanchi (1989) and Bhimbetka (2003) are inscribed; Mandu is on the tentative list.",
+   "qh": "मध्यप्रदेश में निम्नलिखित में से कौन-से यूनेस्को विश्व धरोहर स्थल हैं? 1. खजुराहो स्मारक समूह 2. साँची के बौद्ध स्मारक 3. भीमबेटका के शैलाश्रय 4. मांडू उपर्युक्त में से कितने विश्व धरोहर स्थल हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "खजुराहो (1986), साँची (1989) और भीमबेटका (2003) अंकित हैं; मांडू अस्थायी सूची में है।"
+  },
+  {
+   "t": "mpp-cul-heritage",
+   "st": "mpp-cul-heritage-core",
+   "k": "mp.tansen",
+   "d": "EASY",
+   "q": "The Tansen Samaroh is held every year at",
+   "o": [
+    "Ujjain",
+    "Gwalior",
+    "Bhopal",
+    "Maihar"
+   ],
+   "a": 1,
+   "e": "The Tansen music festival is held at Tansen's tomb in Gwalior. Gwalior was named a UNESCO City of Music in 2023.",
+   "qh": "तानसेन समारोह प्रतिवर्ष कहाँ आयोजित होता है?",
+   "oh": [
+    "उज्जैन",
+    "ग्वालियर",
+    "भोपाल",
+    "मैहर"
+   ],
+   "eh": "तानसेन संगीत समारोह ग्वालियर में तानसेन की समाधि पर होता है। 2023 में ग्वालियर को यूनेस्को संगीत नगरी घोषित किया गया।"
+  },
+  {
+   "t": "mpp-cul-heritage",
+   "st": "mpp-cul-heritage-core",
+   "k": "mp.maihar",
+   "d": "MEDIUM",
+   "q": "Ustad Allauddin Khan, founder of the Maihar gharana, is associated with which instrument tradition?",
+   "o": [
+    "Tabla",
+    "Sarod",
+    "Santoor",
+    "Shehnai"
+   ],
+   "a": 1,
+   "e": "Allauddin Khan was a sarod master; his disciples included Ravi Shankar and Ali Akbar Khan.",
+   "qh": "मैहर घराने के संस्थापक उस्ताद अलाउद्दीन ख़ान किस वाद्य परंपरा से जुड़े हैं?",
+   "oh": [
+    "तबला",
+    "सरोद",
+    "संतूर",
+    "शहनाई"
+   ],
+   "eh": "अलाउद्दीन ख़ान सरोद के उस्ताद थे; उनके शिष्यों में रविशंकर और अली अकबर ख़ान थे।"
+  },
+  {
+   "t": "mpp-cul-heritage",
+   "st": "mpp-cul-heritage-core",
+   "k": "mp.kalidas",
+   "d": "MEDIUM",
+   "q": "The Kalidas Samaroh is organised every year at",
+   "o": [
+    "Khajuraho",
+    "Gwalior",
+    "Orchha",
+    "Ujjain"
+   ],
+   "a": 3,
+   "e": "The Akhil Bharatiya Kalidas Samaroh is held at Ujjain on Devprabodhini Ekadashi.",
+   "qh": "कालिदास समारोह प्रतिवर्ष कहाँ आयोजित होता है?",
+   "oh": [
+    "खजुराहो",
+    "ग्वालियर",
+    "ओरछा",
+    "उज्जैन"
+   ],
+   "eh": "अखिल भारतीय कालिदास समारोह देवप्रबोधिनी एकादशी पर उज्जैन में होता है।"
+  },
+  {
+   "t": "mpp-cul-heritage",
+   "st": "mpp-cul-heritage-core",
+   "k": "mp.mahakal",
+   "d": "EASY",
+   "q": "The Mahakaleshwar Jyotirlinga is located in",
+   "o": [
+    "Chitrakoot",
+    "Maheshwar",
+    "Omkareshwar",
+    "Ujjain"
+   ],
+   "a": 3,
+   "e": "Mahakaleshwar is in Ujjain on the Kshipra. Omkareshwar, on an island in the Narmada, is MP's other jyotirlinga.",
+   "qh": "महाकालेश्वर ज्योतिर्लिंग कहाँ स्थित है?",
+   "oh": [
+    "चित्रकूट",
+    "महेश्वर",
+    "ओंकारेश्वर",
+    "उज्जैन"
+   ],
+   "eh": "महाकालेश्वर क्षिप्रा तट पर उज्जैन में है। नर्मदा के द्वीप पर ओंकारेश्वर मप्र का दूसरा ज्योतिर्लिंग है।"
+  },
+  {
+   "t": "mpp-cul-heritage",
+   "st": "mpp-cul-heritage-core",
+   "k": "mp.sanchi",
+   "d": "MEDIUM",
+   "q": "The Great Stupa at Sanchi was originally commissioned by",
+   "o": [
+    "Harsha",
+    "Kanishka",
+    "Ashoka",
+    "Pushyamitra Shunga"
+   ],
+   "a": 2,
+   "e": "Ashoka built the original brick stupa in the 3rd century BCE; it was enlarged in stone in the Shunga period, with gateways added later.",
+   "qh": "साँची के महान स्तूप का मूल निर्माण किसने करवाया?",
+   "oh": [
+    "हर्ष",
+    "कनिष्क",
+    "अशोक",
+    "पुष्यमित्र शुंग"
+   ],
+   "eh": "अशोक ने तीसरी सदी ई.पू. में मूल ईंट का स्तूप बनवाया; शुंग काल में इसे पत्थर से बढ़ाया गया और बाद में तोरण जोड़े गए।"
+  },
+  {
+   "t": "mpp-cul-heritage",
+   "st": "mpp-cul-heritage-core",
+   "k": "mp.writers",
+   "d": "MEDIUM",
+   "q": "Which Hindi poet, born in Babai (now Makhan Nagar), wrote 'Pushp ki Abhilasha'?",
+   "o": [
+    "Subhadra Kumari Chauhan",
+    "Makhanlal Chaturvedi",
+    "Harishankar Parsai",
+    "Bhavani Prasad Mishra"
+   ],
+   "a": 1,
+   "e": "Makhanlal Chaturvedi, 'Ek Bharatiya Atma', was born in Babai, Narmadapuram district, renamed Makhan Nagar in his honour.",
+   "qh": "बाबई (अब माखन नगर) में जन्मे किस हिंदी कवि ने 'पुष्प की अभिलाषा' लिखी?",
+   "oh": [
+    "सुभद्रा कुमारी चौहान",
+    "माखनलाल चतुर्वेदी",
+    "हरिशंकर परसाई",
+    "भवानी प्रसाद मिश्र"
+   ],
+   "eh": "'एक भारतीय आत्मा' माखनलाल चतुर्वेदी का जन्म नर्मदापुरम ज़िले के बाबई में हुआ, जिसका नाम उनके सम्मान में माखन नगर रखा गया।"
+  },
+  {
+   "t": "mpp-cul-heritage",
+   "st": "mpp-cul-heritage-core",
+   "k": "mp.orchha",
+   "d": "MEDIUM",
+   "q": "The Ram Raja temple, where Lord Rama is worshipped as a king, is in",
+   "o": [
+    "Datia",
+    "Chitrakoot",
+    "Amarkantak",
+    "Orchha"
+   ],
+   "a": 3,
+   "e": "In Orchha (Niwari district), Rama is worshipped as king and given a guard of honour daily.",
+   "qh": "राम राजा मंदिर, जहाँ भगवान राम की पूजा राजा के रूप में होती है, कहाँ है?",
+   "oh": [
+    "दतिया",
+    "चित्रकूट",
+    "अमरकंटक",
+    "ओरछा"
+   ],
+   "eh": "ओरछा (निवाड़ी ज़िला) में राम की पूजा राजा के रूप में होती है और प्रतिदिन गार्ड ऑफ़ ऑनर दिया जाता है।"
+  },
+  {
+   "t": "mpp-cur-general",
+   "st": "mpp-cur-general-core",
+   "k": "current.days",
+   "d": "EASY",
+   "q": "National Voters' Day is observed on",
+   "o": [
+    "14 November",
+    "25 January",
+    "2 October",
+    "26 November"
+   ],
+   "a": 1,
+   "e": "National Voters' Day (since 2011) marks the founding of the Election Commission on 25 January 1950. 26 November is Constitution Day.",
+   "qh": "राष्ट्रीय मतदाता दिवस कब मनाया जाता है?",
+   "oh": [
+    "14 नवंबर",
+    "25 जनवरी",
+    "2 अक्टूबर",
+    "26 नवंबर"
+   ],
+   "eh": "राष्ट्रीय मतदाता दिवस (2011 से) 25 जनवरी 1950 को निर्वाचन आयोग की स्थापना की याद में है। 26 नवंबर संविधान दिवस है।"
+  },
+  {
+   "t": "mpp-cur-general",
+   "st": "mpp-cur-general-core",
+   "k": "current.awards",
+   "d": "MEDIUM",
+   "q": "The Bharat Ratna is India's",
+   "o": [
+    "highest gallantry award in war",
+    "highest civilian award",
+    "highest literary award",
+    "highest sports award"
+   ],
+   "a": 1,
+   "e": "Bharat Ratna is the highest civilian award. Param Vir Chakra is the highest wartime gallantry award; Jnanpith is a top literary award.",
+   "qh": "भारत रत्न भारत का",
+   "oh": [
+    "युद्धकाल का सर्वोच्च वीरता पुरस्कार है",
+    "सर्वोच्च नागरिक सम्मान है",
+    "सर्वोच्च साहित्यिक पुरस्कार है",
+    "सर्वोच्च खेल पुरस्कार है"
+   ],
+   "eh": "भारत रत्न सर्वोच्च नागरिक सम्मान है। परमवीर चक्र युद्धकाल का सर्वोच्च वीरता पुरस्कार और ज्ञानपीठ शीर्ष साहित्यिक पुरस्कार है।"
+  },
+  {
+   "t": "mpp-cur-general",
+   "st": "mpp-cur-general-core",
+   "k": "current.un",
+   "d": "EASY",
+   "q": "The headquarters of the United Nations is in",
+   "o": [
+    "Geneva",
+    "Paris",
+    "Vienna",
+    "New York"
+   ],
+   "a": 3,
+   "e": "UN headquarters is in New York; Geneva and Vienna host other UN offices.",
+   "qh": "संयुक्त राष्ट्र का मुख्यालय कहाँ है?",
+   "oh": [
+    "जिनेवा",
+    "पेरिस",
+    "वियना",
+    "न्यूयॉर्क"
+   ],
+   "eh": "UN मुख्यालय न्यूयॉर्क में है; जिनेवा और वियना में अन्य UN कार्यालय हैं।"
+  },
+  {
+   "t": "mpp-cur-general",
+   "st": "mpp-cur-general-core",
+   "k": "current.constitution-day",
+   "d": "EASY",
+   "q": "Constitution Day (Samvidhan Divas) in India is observed on",
+   "o": [
+    "26 January",
+    "2 October",
+    "26 November",
+    "15 August"
+   ],
+   "a": 2,
+   "e": "The Constitution was adopted on 26 November 1949; it came into force on 26 January 1950.",
+   "qh": "भारत में संविधान दिवस कब मनाया जाता है?",
+   "oh": [
+    "26 जनवरी",
+    "2 अक्टूबर",
+    "26 नवंबर",
+    "15 अगस्त"
+   ],
+   "eh": "संविधान 26 नवंबर 1949 को अंगीकृत हुआ और 26 जनवरी 1950 को लागू हुआ।"
+  },
+  {
+   "t": "mpp-cur-general",
+   "st": "mpp-cur-general-core",
+   "k": "current.g20",
+   "d": "MEDIUM",
+   "q": "India held the G20 presidency in",
+   "o": [
+    "2025",
+    "2021",
+    "2023",
+    "2019"
+   ],
+   "a": 2,
+   "e": "India held the G20 presidency from December 2022 to November 2023, with the summit in New Delhi in September 2023.",
+   "qh": "भारत ने G20 की अध्यक्षता कब की?",
+   "oh": [
+    "2025",
+    "2021",
+    "2023",
+    "2019"
+   ],
+   "eh": "भारत ने दिसंबर 2022 से नवंबर 2023 तक G20 की अध्यक्षता की; शिखर सम्मेलन सितंबर 2023 में नई दिल्ली में हुआ।"
+  },
+  {
+   "t": "mpp-cur-general",
+   "st": "mpp-cur-general-core",
+   "k": "current.world-env",
+   "d": "EASY",
+   "q": "World Environment Day is celebrated on",
+   "o": [
+    "16 September",
+    "5 June",
+    "1 December",
+    "22 March"
+   ],
+   "a": 1,
+   "e": "World Environment Day, led by UNEP, is on 5 June. 22 March is World Water Day.",
+   "qh": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
+   "oh": [
+    "16 सितंबर",
+    "5 जून",
+    "1 दिसंबर",
+    "22 मार्च"
+   ],
+   "eh": "UNEP के नेतृत्व में विश्व पर्यावरण दिवस 5 जून को है। 22 मार्च विश्व जल दिवस है।"
+  },
+  {
+   "t": "mpp-cur-general",
+   "st": "mpp-cur-general-core",
+   "k": "current.isro",
+   "d": "MEDIUM",
+   "q": "The headquarters of ISRO is in",
+   "o": [
+    "Thiruvananthapuram",
+    "Ahmedabad",
+    "Bengaluru",
+    "Sriharikota"
+   ],
+   "a": 2,
+   "e": "ISRO is headquartered in Bengaluru. Sriharikota is its launch centre.",
+   "qh": "इसरो का मुख्यालय कहाँ है?",
+   "oh": [
+    "तिरुवनंतपुरम",
+    "अहमदाबाद",
+    "बेंगलुरु",
+    "श्रीहरिकोटा"
+   ],
+   "eh": "इसरो का मुख्यालय बेंगलुरु में है। श्रीहरिकोटा इसका प्रक्षेपण केंद्र है।"
+  },
+  {
+   "t": "mpp-cur-general",
+   "st": "mpp-cur-general-core",
+   "k": "current.capital",
+   "d": "MEDIUM",
+   "q": "Which city hosts the Global Investors Summit of Madhya Pradesh in 2025, the first held in the state capital?",
+   "o": [
+    "Gwalior",
+    "Bhopal",
+    "Indore",
+    "Jabalpur"
+   ],
+   "a": 1,
+   "e": "The 2025 Global Investors Summit was held in Bhopal in February 2025; earlier editions were in Indore.",
+   "qh": "2025 में मध्यप्रदेश का ग्लोबल इन्वेस्टर्स समिट किस शहर में हुआ, जो पहली बार राज्य की राजधानी में आयोजित हुआ?",
+   "oh": [
+    "ग्वालियर",
+    "भोपाल",
+    "इंदौर",
+    "जबलपुर"
+   ],
+   "eh": "2025 का ग्लोबल इन्वेस्टर्स समिट फरवरी 2025 में भोपाल में हुआ; पहले के संस्करण इंदौर में हुए थे।"
+  },
+  {
+   "t": "mpp-cur-sports",
+   "st": "mpp-cur-sports-core",
+   "k": "sports.trophies",
+   "d": "MEDIUM",
+   "q": "The Ranji Trophy is associated with",
+   "o": [
+    "badminton",
+    "hockey",
+    "football",
+    "cricket"
+   ],
+   "a": 3,
+   "e": "The Ranji Trophy is India's first-class cricket championship. Madhya Pradesh won it for the first time in 2022.",
+   "qh": "रणजी ट्रॉफ़ी किस खेल से संबंधित है?",
+   "oh": [
+    "बैडमिंटन",
+    "हॉकी",
+    "फ़ुटबॉल",
+    "क्रिकेट"
+   ],
+   "eh": "रणजी ट्रॉफ़ी भारत की प्रथम श्रेणी क्रिकेट प्रतियोगिता है। मप्र ने 2022 में पहली बार इसे जीता।"
+  },
+  {
+   "t": "mpp-cur-sports",
+   "st": "mpp-cur-sports-core",
+   "k": "sports.mp",
+   "d": "MEDIUM",
+   "q": "Madhya Pradesh won the Ranji Trophy for the first time in 2022 by defeating",
+   "o": [
+    "Saurashtra",
+    "Bengal",
+    "Mumbai",
+    "Karnataka"
+   ],
+   "a": 2,
+   "e": "MP beat Mumbai in the 2022 final at Bengaluru by six wickets.",
+   "qh": "मध्यप्रदेश ने 2022 में किसे हराकर पहली बार रणजी ट्रॉफ़ी जीती?",
+   "oh": [
+    "सौराष्ट्र",
+    "बंगाल",
+    "मुंबई",
+    "कर्नाटक"
+   ],
+   "eh": "मप्र ने 2022 के फ़ाइनल में बेंगलुरु में मुंबई को छह विकेट से हराया।"
+  },
+  {
+   "t": "mpp-cur-sports",
+   "st": "mpp-cur-sports-core",
+   "k": "sports.olympics",
+   "d": "MEDIUM",
+   "q": "The 2028 Summer Olympic Games will be held in",
+   "o": [
+    "Tokyo",
+    "Brisbane",
+    "Los Angeles",
+    "Paris"
+   ],
+   "a": 2,
+   "e": "Los Angeles hosts in 2028 and Brisbane in 2032; Paris hosted in 2024.",
+   "qh": "2028 के ग्रीष्मकालीन ओलंपिक खेल कहाँ होंगे?",
+   "oh": [
+    "टोक्यो",
+    "ब्रिस्बेन",
+    "लॉस एंजेलिस",
+    "पेरिस"
+   ],
+   "eh": "2028 में लॉस एंजेलिस और 2032 में ब्रिस्बेन मेज़बान हैं; 2024 में पेरिस था।"
+  },
+  {
+   "t": "mpp-cur-sports",
+   "st": "mpp-cur-sports-core",
+   "k": "sports.khel-ratna",
+   "d": "EASY",
+   "q": "India's highest sporting honour is the",
+   "o": [
+    "Arjuna Award",
+    "Vikram Award",
+    "Major Dhyan Chand Khel Ratna Award",
+    "Dronacharya Award"
+   ],
+   "a": 2,
+   "e": "The Khel Ratna is the highest sports honour; the Dronacharya Award is for coaches. The Vikram Award is Madhya Pradesh's state sports award.",
+   "qh": "भारत का सर्वोच्च खेल सम्मान कौन-सा है?",
+   "oh": [
+    "अर्जुन पुरस्कार",
+    "विक्रम पुरस्कार",
+    "मेजर ध्यानचंद खेल रत्न पुरस्कार",
+    "द्रोणाचार्य पुरस्कार"
+   ],
+   "eh": "खेल रत्न सर्वोच्च खेल सम्मान है; द्रोणाचार्य पुरस्कार प्रशिक्षकों के लिए है। विक्रम पुरस्कार मप्र का राज्य खेल पुरस्कार है।"
+  },
+  {
+   "t": "mpp-pol-india",
+   "st": "mpp-pol-india-core",
+   "k": "polity.president-election",
+   "d": "MEDIUM",
+   "q": "Who administers the oath of office to the President of India?",
+   "o": [
+    "Vice-President",
+    "Speaker of the Lok Sabha",
+    "Chief Justice of India",
+    "Prime Minister"
+   ],
+   "a": 2,
+   "e": "Under Article 60, the Chief Justice of India (or in absence the senior-most judge of the Supreme Court) administers the oath.",
+   "qh": "भारत के राष्ट्रपति को पद की शपथ कौन दिलाता है?",
+   "oh": [
+    "उपराष्ट्रपति",
+    "लोकसभा अध्यक्ष",
+    "भारत के मुख्य न्यायाधीश",
+    "प्रधानमंत्री"
+   ],
+   "eh": "अनुच्छेद 60 के तहत भारत के मुख्य न्यायाधीश (या उनकी अनुपस्थिति में सर्वोच्च न्यायालय के वरिष्ठतम न्यायाधीश) शपथ दिलाते हैं।"
+  },
+  {
+   "t": "mpp-pol-india",
+   "st": "mpp-pol-india-core",
+   "k": "polity.rajya-sabha",
+   "d": "MEDIUM",
+   "q": "How many members can the President nominate to the Rajya Sabha?",
+   "o": [
+    "2",
+    "10",
+    "14",
+    "12"
+   ],
+   "a": 3,
+   "e": "Article 80 allows 12 nominated members with special knowledge of literature, science, art and social service.",
+   "qh": "राष्ट्रपति राज्यसभा में कितने सदस्य मनोनीत कर सकते हैं?",
+   "oh": [
+    "2",
+    "10",
+    "14",
+    "12"
+   ],
+   "eh": "अनुच्छेद 80 साहित्य, विज्ञान, कला और समाज सेवा के विशेष ज्ञान वाले 12 सदस्यों के मनोनयन की अनुमति देता है।"
+  },
+  {
+   "t": "mpp-pol-india",
+   "st": "mpp-pol-india-core",
+   "k": "polity.citizenship",
+   "d": "MEDIUM",
+   "q": "Which Part of the Constitution deals with citizenship?",
+   "o": [
+    "Part III",
+    "Part I",
+    "Part II",
+    "Part IV"
+   ],
+   "a": 2,
+   "e": "Part II (Articles 5 to 11) deals with citizenship. Part III is Fundamental Rights and Part IV the Directive Principles.",
+   "qh": "संविधान का कौन-सा भाग नागरिकता से संबंधित है?",
+   "oh": [
+    "भाग III",
+    "भाग I",
+    "भाग II",
+    "भाग IV"
+   ],
+   "eh": "भाग II (अनुच्छेद 5 से 11) नागरिकता से संबंधित है। भाग III मौलिक अधिकार और भाग IV नीति निदेशक तत्व हैं।"
+  },
+  {
+   "t": "mpp-pol-mp",
+   "st": "mpp-pol-mp-core",
+   "k": "mp.governor",
+   "d": "MEDIUM",
+   "q": "Who was the first Governor of Madhya Pradesh?",
+   "o": [
+    "Satyanarayan Sinha",
+    "K. C. Reddy",
+    "Hari Vinayak Pataskar",
+    "Dr. B. Pattabhi Sitaramayya"
+   ],
+   "a": 3,
+   "e": "Dr. Pattabhi Sitaramayya became MP's first Governor on 1 November 1956.",
+   "qh": "मध्यप्रदेश के पहले राज्यपाल कौन थे?",
+   "oh": [
+    "सत्यनारायण सिन्हा",
+    "के. सी. रेड्डी",
+    "हरि विनायक पाटस्कर",
+    "डॉ. बी. पट्टाभि सीतारमैया"
+   ],
+   "eh": "डॉ. पट्टाभि सीतारमैया 1 नवंबर 1956 को मप्र के पहले राज्यपाल बने।"
+  },
+  {
+   "t": "mpp-sci-general",
+   "st": "mpp-sci-general-core",
+   "k": "sci.optics",
+   "d": "MEDIUM",
+   "q": "Which lens is used to correct myopia (short-sightedness)?",
+   "o": [
+    "Bifocal lens only",
+    "Concave lens",
+    "Cylindrical lens",
+    "Convex lens"
+   ],
+   "a": 1,
+   "e": "In myopia the image forms in front of the retina; a diverging (concave) lens moves it back onto the retina.",
+   "qh": "निकट दृष्टि दोष (मायोपिया) को ठीक करने के लिए किस लेंस का उपयोग होता है?",
+   "oh": [
+    "केवल द्विफोकसी लेंस",
+    "अवतल लेंस",
+    "बेलनाकार लेंस",
+    "उत्तल लेंस"
+   ],
+   "eh": "निकट दृष्टि दोष में प्रतिबिंब रेटिना के आगे बनता है; अपसारी (अवतल) लेंस उसे रेटिना पर ले आता है।"
+  },
+  {
+   "t": "mpp-sci-general",
+   "st": "mpp-sci-general-core",
+   "k": "sci.photosynthesis",
+   "d": "EASY",
+   "q": "Which gas do green plants release during photosynthesis?",
+   "o": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Nitrogen",
+    "Hydrogen"
+   ],
+   "a": 1,
+   "e": "Plants take in CO2 and release O2; the oxygen comes from splitting water.",
+   "qh": "प्रकाश-संश्लेषण के दौरान हरे पौधे कौन-सी गैस छोड़ते हैं?",
+   "oh": [
+    "कार्बन डाइऑक्साइड",
+    "ऑक्सीजन",
+    "नाइट्रोजन",
+    "हाइड्रोजन"
+   ],
+   "eh": "पौधे CO2 लेते हैं और O2 छोड़ते हैं; ऑक्सीजन जल के विघटन से आती है।"
+  },
+  {
+   "t": "mpp-sci-env",
+   "st": "mpp-sci-env-core",
+   "k": "env.kuno",
+   "d": "MEDIUM",
+   "q": "Gandhi Sagar Wildlife Sanctuary, chosen as the second home for cheetahs in India, is in which districts?",
+   "o": [
+    "Raisen and Sehore",
+    "Sagar and Damoh",
+    "Mandsaur and Neemuch",
+    "Sheopur and Shivpuri"
+   ],
+   "a": 2,
+   "e": "Gandhi Sagar sanctuary lies in Mandsaur and Neemuch districts; cheetahs were released there in April 2025. Kuno is in Sheopur.",
+   "qh": "भारत में चीतों के दूसरे आवास के रूप में चुना गया गांधी सागर वन्यजीव अभयारण्य किन ज़िलों में है?",
+   "oh": [
+    "रायसेन और सीहोर",
+    "सागर और दमोह",
+    "मंदसौर और नीमच",
+    "श्योपुर और शिवपुरी"
+   ],
+   "eh": "गांधी सागर अभयारण्य मंदसौर और नीमच ज़िलों में है; अप्रैल 2025 में वहाँ चीते छोड़े गए। कूनो श्योपुर में है।"
+  },
+  {
+   "t": "mpp-eco-india",
+   "st": "mpp-eco-india-core",
+   "k": "eco.niti",
+   "d": "MEDIUM",
+   "q": "Who is the ex-officio Chairperson of NITI Aayog?",
+   "o": [
+    "RBI Governor",
+    "Prime Minister",
+    "Finance Minister",
+    "President"
+   ],
+   "a": 1,
+   "e": "The Prime Minister chairs NITI Aayog; a Vice-Chairperson runs it day to day.",
+   "qh": "नीति आयोग के पदेन अध्यक्ष कौन होते हैं?",
+   "oh": [
+    "RBI गवर्नर",
+    "प्रधानमंत्री",
+    "वित्त मंत्री",
+    "राष्ट्रपति"
+   ],
+   "eh": "प्रधानमंत्री नीति आयोग के अध्यक्ष हैं; उपाध्यक्ष दैनिक कार्य देखते हैं।"
+  }
+ ]
+}

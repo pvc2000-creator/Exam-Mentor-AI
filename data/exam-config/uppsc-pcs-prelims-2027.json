@@ -1,0 +1,296 @@
+{
+  "examCode": "UPPSC",
+  "examName": "UPPSC Combined State / Upper Subordinate Services (PCS) Preliminary Examination, General Studies I",
+  "examNameHi": "यूपीपीएससी सम्मिलित राज्य / प्रवर अधीनस्थ सेवा (पीसीएस) प्रारंभिक परीक्षा, सामान्य अध्ययन I",
+  "version": "2027.1",
+  "cycle": "PCS Prelims 2027",
+  "conductingBody": "Uttar Pradesh Public Service Commission (UPPSC), Prayagraj",
+  "verification": "SECONDARY_CONSISTENT",
+  "verificationNote": "Officially 150 questions for 200 marks in 2 hours with one-third negative marking. The app scores 1 per question (150) with -1/3, which gives the same ranking. CSAT (GS II) is qualifying at 33%. The official papers page (uppsc.up.nic.in) was down on 2026-12-25; the 2022, 2023 and 2026 papers were taken from published copies.",
+  "pattern": {
+    "mode": "Offline OMR, objective MCQ",
+    "totalQuestions": 150,
+    "totalMarks": 150,
+    "durationMinutes": 120,
+    "optionsPerQuestion": 4,
+    "marking": {
+      "correct": 1,
+      "incorrect": -0.3333333333333333,
+      "unanswered": 0
+    },
+    "negativeMarking": true,
+    "level": "Graduate level; since 2024 most questions are statement-based, assertion-reason or match-the-list.",
+    "languages": [
+      "HI",
+      "EN"
+    ]
+  },
+  "sections": [
+    {
+      "subjectId": "upp-history",
+      "name": "History",
+      "nameHi": "इतिहास",
+      "questions": 22,
+      "marks": 22
+    },
+    {
+      "subjectId": "upp-geography",
+      "name": "Geography",
+      "nameHi": "भूगोल",
+      "questions": 22,
+      "marks": 22
+    },
+    {
+      "subjectId": "upp-polity",
+      "name": "Polity",
+      "nameHi": "राजव्यवस्था",
+      "questions": 20,
+      "marks": 20
+    },
+    {
+      "subjectId": "upp-economy",
+      "name": "Economy",
+      "nameHi": "अर्थव्यवस्था",
+      "questions": 20,
+      "marks": 20
+    },
+    {
+      "subjectId": "upp-science",
+      "name": "Science and Environment",
+      "nameHi": "विज्ञान एवं पर्यावरण",
+      "questions": 26,
+      "marks": 26
+    },
+    {
+      "subjectId": "upp-up",
+      "name": "Uttar Pradesh Special",
+      "nameHi": "उत्तर प्रदेश विशेष",
+      "questions": 22,
+      "marks": 22
+    },
+    {
+      "subjectId": "upp-current",
+      "name": "Current Events",
+      "nameHi": "समसामयिकी",
+      "questions": 18,
+      "marks": 18
+    }
+  ],
+  "topicWeightsNote": "From a count of the 2022, 2023 and 2026 GS I papers. In 2026, about 45% of questions were statement-based, 22% match-the-list and 17% assertion-reason.",
+  "syllabus": [
+    {
+      "id": "upp-history",
+      "name": "History and National Movement",
+      "nameHi": "इतिहास एवं राष्ट्रीय आंदोलन",
+      "topics": [
+        {
+          "id": "upp-hist-ancient-medieval",
+          "name": "Ancient and Medieval India",
+          "nameHi": "प्राचीन एवं मध्यकालीन भारत",
+          "weight": 3,
+          "conceptNote": "Dynasties, religion, administration, culture.",
+          "subtopics": [
+            {
+              "id": "upp-hist-am-core",
+              "name": "Ancient and medieval",
+              "nameHi": "प्राचीन और मध्यकालीन"
+            }
+          ]
+        },
+        {
+          "id": "upp-hist-modern",
+          "name": "Modern India and the National Movement",
+          "nameHi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन",
+          "weight": 3,
+          "conceptNote": "1757 to 1947; frequent chronology and match-the-list questions.",
+          "subtopics": [
+            {
+              "id": "upp-hist-modern-core",
+              "name": "National movement",
+              "nameHi": "राष्ट्रीय आंदोलन"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upp-geography",
+      "name": "Indian and World Geography",
+      "nameHi": "भारत एवं विश्व का भूगोल",
+      "topics": [
+        {
+          "id": "upp-geo-world",
+          "name": "Physical and World Geography",
+          "nameHi": "भौतिक एवं विश्व भूगोल",
+          "weight": 3,
+          "conceptNote": "Landforms, climate, oceans, world places.",
+          "subtopics": [
+            {
+              "id": "upp-geo-world-core",
+              "name": "World",
+              "nameHi": "विश्व"
+            }
+          ]
+        },
+        {
+          "id": "upp-geo-india",
+          "name": "Geography of India",
+          "nameHi": "भारत का भूगोल",
+          "weight": 3,
+          "conceptNote": "Rivers, soils, crops, minerals, population.",
+          "subtopics": [
+            {
+              "id": "upp-geo-india-core",
+              "name": "India",
+              "nameHi": "भारत"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upp-polity",
+      "name": "Indian Polity and Governance",
+      "nameHi": "भारतीय राजव्यवस्था एवं शासन",
+      "topics": [
+        {
+          "id": "upp-pol-constitution",
+          "name": "Constitution and Polity",
+          "nameHi": "संविधान एवं राजव्यवस्था",
+          "weight": 4,
+          "conceptNote": "Articles, amendments, bodies, Panchayati Raj.",
+          "subtopics": [
+            {
+              "id": "upp-pol-constitution-core",
+              "name": "Constitution",
+              "nameHi": "संविधान"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upp-economy",
+      "name": "Economic and Social Development",
+      "nameHi": "आर्थिक एवं सामाजिक विकास",
+      "topics": [
+        {
+          "id": "upp-eco-general",
+          "name": "Indian Economy",
+          "nameHi": "भारतीय अर्थव्यवस्था",
+          "weight": 4,
+          "conceptNote": "Banking, fiscal, planning, social sector, schemes.",
+          "subtopics": [
+            {
+              "id": "upp-eco-general-core",
+              "name": "Economy",
+              "nameHi": "अर्थव्यवस्था"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upp-science",
+      "name": "General Science and Environment",
+      "nameHi": "सामान्य विज्ञान एवं पर्यावरण",
+      "topics": [
+        {
+          "id": "upp-sci-general",
+          "name": "General Science and Technology",
+          "nameHi": "सामान्य विज्ञान एवं प्रौद्योगिकी",
+          "weight": 3,
+          "conceptNote": "Physics, chemistry, biology, technology.",
+          "subtopics": [
+            {
+              "id": "upp-sci-general-core",
+              "name": "Science",
+              "nameHi": "विज्ञान"
+            }
+          ]
+        },
+        {
+          "id": "upp-sci-env",
+          "name": "Environment and Ecology",
+          "nameHi": "पर्यावरण एवं पारिस्थितिकी",
+          "weight": 2,
+          "conceptNote": "Biodiversity, climate change, conventions.",
+          "subtopics": [
+            {
+              "id": "upp-sci-env-core",
+              "name": "Environment",
+              "nameHi": "पर्यावरण"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upp-up",
+      "name": "Uttar Pradesh Special",
+      "nameHi": "उत्तर प्रदेश विशेष",
+      "topics": [
+        {
+          "id": "upp-up-general",
+          "name": "History, Geography, Economy and Culture of UP",
+          "nameHi": "उत्तर प्रदेश का इतिहास, भूगोल, अर्थव्यवस्था एवं संस्कृति",
+          "weight": 4,
+          "conceptNote": "Districts, rivers, minerals, dances, festivals, personalities, UP schemes. Usually 15 to 25 questions.",
+          "subtopics": [
+            {
+              "id": "upp-up-general-core",
+              "name": "UP special",
+              "nameHi": "उप्र विशेष"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "upp-current",
+      "name": "Current Events",
+      "nameHi": "समसामयिक घटनाएँ",
+      "topics": [
+        {
+          "id": "upp-cur-general",
+          "name": "National and International Current Events",
+          "nameHi": "राष्ट्रीय एवं अंतरराष्ट्रीय समसामयिकी",
+          "weight": 3,
+          "conceptNote": "Organisations, summits, awards, sports.",
+          "subtopics": [
+            {
+              "id": "upp-cur-general-core",
+              "name": "Current events",
+              "nameHi": "समसामयिकी"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "uppsc-qp",
+      "title": "UPPSC previous question papers page",
+      "url": "https://uppsc.up.nic.in/OuterPages/PreQuesPapers.aspx",
+      "organization": "UPPSC",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25",
+      "cycle": "2022-2026",
+      "verification": "OFFICIAL",
+      "notes": "Page unavailable on 2026-12-25."
+    },
+    {
+      "id": "uppsc-qp-copies",
+      "title": "Published copies of UPPSC Prelims GS I 2022, 2023, 2026",
+      "url": "https://www.drishtiias.com/state-pcs/up-pcs-prelims-2026-gs-paper-1-answer-key-solutions/print_manually",
+      "organization": "Drishti IAS (secondary)",
+      "publishedAt": null,
+      "accessedAt": "2026-12-25",
+      "cycle": "2022-2026",
+      "verification": "SECONDARY",
+      "notes": ""
+    }
+  ],
+  "conflicts": []
+}

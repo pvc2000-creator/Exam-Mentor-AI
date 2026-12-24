@@ -1,5 +1,6 @@
 /**
- * Seeds the exam configuration, syllabus taxonomy and the development question bank.
+ * Seeds the exam configurations, syllabus taxonomies and the development question bank for every exam
+ * (MP Constable plus UPSC, MPPSC, UPPSC, Railways and Banking; see EXAM_CONFIG_FILES).
  * Safe to run repeatedly: everything is upserted or de-duplicated by fingerprint.
  * Set SEED_AI_AUTHORED=false to skip the AI-authored set (it then arrives only via a reviewed sheet).
  * Past papers: the paper records are always added. The checked past-paper questions are added too when
@@ -8,7 +9,9 @@
  * Creates no user accounts (see scripts/create-admin.ts).
  */
 import { prisma } from "../src/lib/server/db";
-import { installExamConfig, loadConfigFile, lookupFromConfig } from "../src/lib/server/syllabus";
+import path from "node:path";
+import { installExamConfig, loadConfigFile, lookupFromConfig, EXAM_CONFIG_FILES } from "../src/lib/server/syllabus";
+import { examAuthoredFile, examAuthoredQuestions } from "../src/lib/questions/exam-bank";
 import { importQuestions } from "../src/lib/server/importer";
 import { authoredQuestions, templateQuestions, BANK_SOURCES } from "../src/lib/questions/bank";
 import { loadPyqQuestions, pyqFilePath, upsertPyqPapers, PYQ_PAPERS } from "../src/lib/questions/pyq";
@@ -39,7 +42,23 @@ async function main() {
       await prisma.paperRecord.update({ where: { id: paper.id }, data: { questionCount: count } });
     }
   }
+  // The other exams: config, then their own AI-authored set (original questions; never past-paper text).
+  const others: string[] = [];
+  for (const f of EXAM_CONFIG_FILES.slice(1)) {
+    const c = loadConfigFile(path.join(process.cwd(), "data/exam-config", f.config));
+    await installExamConfig(c, { activate: true });
+    if (!seedAuthored || !f.authored) { others.push(`${c.examCode}: config ${c.version}`); continue; }
+    const lk = lookupFromConfig(c);
+    const r = await importQuestions(
+      { questions: examAuthoredQuestions(examAuthoredFile(f.authored), (id) => lk.subjectOfTopic(id)), unresolved: [] },
+      lk,
+      { fileName: f.authored, format: "json", expectedOptions: c.pattern.optionsPerQuestion, examCode: c.examCode },
+    );
+    for (const i of r.items.filter((x) => x.status === "invalid")) console.log("  invalid:", f.authored, i.stem, i.issues.map((x) => x.code).join(","));
+    others.push(`${c.examCode}: config ${c.version}; ${r.created} created, ${r.duplicates} duplicates, ${r.invalid} invalid, ${r.flagged} flagged`);
+  }
   console.log(`Exam config ${cfg.version} installed and active.`);
+  for (const o of others) console.log(`Exam ${o}`);
   console.log(`Templates:   ${t.created} created, ${t.duplicates} duplicates, ${t.invalid} invalid, ${t.flagged} flagged.`);
   console.log(`Authored:    ${a.created} created, ${a.duplicates} duplicates, ${a.invalid} invalid, ${a.flagged} flagged.`);
   console.log(

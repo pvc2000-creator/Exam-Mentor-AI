@@ -6,6 +6,7 @@
 import { MY_PLAN } from "./my-plan";
 import type { MasteryState, Prisma } from "@prisma/client";
 import { prisma } from "./db";
+import { examCodeForUser } from "./syllabus";
 import { computeSkillState, type ResponseEvent, type SkillMetrics } from "../engine/mastery";
 import { DEFAULT_POLICY, type LearningPolicy } from "../engine/policy";
 import { summariseErrorPatterns, type ErrorCategoryT } from "../engine/errors";
@@ -172,7 +173,7 @@ export async function taggedMistakes(userId: string): Promise<MistakeRow[]> {
 
 export async function refreshRecommendations(userId: string, now = new Date(), attemptId?: string) {
   const [topics, states, totalAttempts, patterns, open, tagged] = await Promise.all([
-    prisma.topic.findMany({ select: { id: true, name: true, nameHi: true } }),
+    examCodeForUser(userId).then((code) => prisma.topic.findMany({ where: { subject: { exam: { code } } }, select: { id: true, name: true, nameHi: true } })),
     prisma.studentSkillState.findMany({ where: { userId, level: "TOPIC" } }),
     prisma.response.count({ where: { userId, scored: true } }),
     topicErrorPatterns(userId, new Date(now.getTime() - 60 * 86_400_000)),

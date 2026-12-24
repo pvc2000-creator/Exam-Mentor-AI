@@ -113,8 +113,9 @@ export const STRATEGIES: ExamStrategy[] = [
     sections: [{ name: "General Studies", nameHi: "सामान्य अध्ययन", questions: 150 }],
   },
   {
-    code: "MPPSC", paper: "Prelims, General Studies", paperHi: "प्रारंभिक, सामान्य अध्ययन", questions: 100, minutes: 120, options: 4, marking: { correct: 2, incorrect: 0 },
+    code: "MPPSC", paper: "Prelims, General Studies", paperHi: "प्रारंभिक, सामान्य अध्ययन", questions: 100, minutes: 120, options: 4, marking: { correct: 3, incorrect: -1 },
     sections: [{ name: "General Studies", nameHi: "सामान्य अध्ययन", questions: 100 }],
+    note: "From the 2026 paper MPPSC gives 3 marks per right answer and cuts 1 per wrong answer (300 marks).", noteHi: "2026 के पेपर से एमपीपीएससी हर सही उत्तर पर 3 अंक देता है और हर गलत उत्तर पर 1 अंक काटता है (300 अंक)।",
   },
   {
     code: "BANKING", paper: "IBPS PO Prelims", paperHi: "आईबीपीएस पीओ प्रारंभिक", questions: 100, minutes: 60, options: 5, marking: { correct: 1, incorrect: -0.25 }, sectionalMinutes: 20,

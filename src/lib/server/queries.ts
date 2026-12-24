@@ -2,8 +2,9 @@ import { prisma } from "./db";
 import { expireOverdue } from "./mocks";
 import type { MasteryStateT } from "../engine/mastery";
 
-export async function topicCatalog() {
-  const subjects = await prisma.subject.findMany({ orderBy: { sortOrder: "asc" }, include: { topics: { orderBy: { sortOrder: "asc" }, include: { subtopics: { orderBy: { sortOrder: "asc" } } } } } });
+/** Subjects, topics and labels. With an exam code, only that exam's syllabus; without, every exam's (for admin and name lookups). */
+export async function topicCatalog(examCode?: string) {
+  const subjects = await prisma.subject.findMany({ where: examCode ? { exam: { code: examCode } } : undefined, orderBy: { sortOrder: "asc" }, include: { topics: { orderBy: { sortOrder: "asc" }, include: { subtopics: { orderBy: { sortOrder: "asc" } } } } } });
   const topicName = new Map<string, string>();
   const topicNameHi = new Map<string, string>();
   const topicSubject = new Map<string, string>();
@@ -24,10 +25,10 @@ export async function topicCatalog() {
   return { subjects, topicName, topicNameHi, topicSubject, subtopicName, topicLabel, subjectLabel };
 }
 
-export async function getDashboard(userId: string) {
+export async function getDashboard(userId: string, examCode?: string) {
   await expireOverdue(userId);
   const [catalog, attempts, inProgress, states, agg, recs, recentWrong, milestones] = await Promise.all([
-    topicCatalog(),
+    topicCatalog(examCode),
     prisma.attempt.findMany({ where: { userId, status: { not: "IN_PROGRESS" } }, orderBy: { submittedAt: "desc" }, take: 20, include: { mockTest: { select: { type: true, title: true } } } }),
     prisma.attempt.findFirst({ where: { userId, status: "IN_PROGRESS" }, include: { mockTest: { select: { title: true } } }, orderBy: { startedAt: "desc" } }),
     prisma.studentSkillState.findMany({ where: { userId, level: "TOPIC" } }),
