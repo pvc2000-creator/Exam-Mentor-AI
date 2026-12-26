@@ -5,7 +5,8 @@
  *   npm run bank:apply-fixes              (dry run)
  *   npm run bank:apply-fixes -- --apply   (writes: updates content in place, ids kept; retires repeats)
  * A fix keeps the question id and recomputes its fingerprint. A retired repeat is set to REJECTED, so it
- * leaves new mocks while past attempts that used it still show it.
+ * leaves new mocks while past attempts that used it still show it. A held question is set to PENDING_REVIEW
+ * (left out of mocks) until a source confirms it.
  */
 import { prisma } from "../src/lib/server/db";
 import { loadBankFixes } from "../src/lib/questions/bank-fixes";
@@ -13,8 +14,8 @@ import { questionFingerprint } from "../src/lib/questions/fingerprint";
 
 async function main() {
   const apply = process.argv.includes("--apply");
-  const { fixes, retire } = loadBankFixes();
-  const ids = [...fixes.keys(), ...retire.keys()];
+  const { fixes, retire, hold } = loadBankFixes();
+  const ids = [...fixes.keys(), ...retire.keys(), ...hold.keys()];
   const rows = await prisma.question.findMany({ where: { id: { in: ids } }, select: { id: true, verificationStatus: true, examCode: true } });
   const have = new Map(rows.map((r) => [r.id, r]));
   const used = await prisma.response.groupBy({ by: ["questionId"], where: { questionId: { in: [...fixes.keys()] } }, _count: { _all: true } });
@@ -27,6 +28,8 @@ async function main() {
   }
   const retireHere = [...retire.keys()].filter((id) => have.has(id));
   console.log(`Retire (repeats): ${retire.size}; in this database: ${retireHere.length}`);
+  const holdHere = [...hold.keys()].filter((id) => have.has(id) && !retire.has(id));
+  console.log(`Hold (unconfirmed facts): ${hold.size}; in this database: ${holdHere.length}`);
 
   if (!apply) { console.log("Dry run: nothing written. Add --apply to write."); return; }
   let updated = 0, retired = 0;
@@ -43,7 +46,8 @@ async function main() {
   }
   const r = await prisma.question.updateMany({ where: { id: { in: retireHere }, verificationStatus: { not: "REJECTED" } }, data: { verificationStatus: "REJECTED", reviewNotes: "Retired: repeat of another question in the same exam (quality check 2026-12-26)" } });
   retired = r.count;
-  console.log(`Updated ${updated} questions, retired ${retired} repeats.`);
+  const h = await prisma.question.updateMany({ where: { id: { in: holdHere }, verificationStatus: { in: ["VERIFIED", "PROVISIONAL"] } }, data: { verificationStatus: "PENDING_REVIEW", reviewNotes: "Held out of mocks until a source confirms it (quality check 2026-12-26)" } });
+  console.log(`Updated ${updated} questions, retired ${retired} repeats, held ${h.count} unconfirmed questions.`);
 }
 
 main().catch((e) => { console.error(e); process.exitCode = 1; }).finally(() => prisma.$disconnect());
