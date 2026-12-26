@@ -1313,8 +1313,8 @@
    "id": "q_2c323f6f37d0400147b0",
    "exam": "MP Police Constable",
    "reason": "Wrong answer: SAIL was incorporated on 24 January 1973",
-   "stem": "स्टील अथॉरिटी ऑफ इंडिया लिमिटेड (SAIL) किस वर्ष स्थापित हुआ?",
-   "stemHi": null,
+   "stem": "In which year was the Steel Authority of India Limited (SAIL) set up?",
+   "stemHi": "स्टील अथॉरिटी ऑफ इंडिया लिमिटेड (SAIL) किस वर्ष स्थापित हुआ?",
    "options": [
     {
      "key": "A",
@@ -1334,8 +1334,8 @@
     }
    ],
    "correctOption": "C",
-   "explanation": "SAIL (स्टील अथॉरिटी ऑफ इंडिया लिमिटेड) 24 जनवरी 1973 को निगमित हुआ।",
-   "explanationHi": null,
+   "explanation": "SAIL (Steel Authority of India Limited) was incorporated on 24 January 1973.",
+   "explanationHi": "SAIL (स्टील अथॉरिटी ऑफ इंडिया लिमिटेड) 24 जनवरी 1973 को निगमित हुआ।",
    "difficulty": "HARD"
   },
   {
@@ -1375,29 +1375,33 @@
    "id": "q_37231ae37bbe55ecb493",
    "exam": "MP Police Constable",
    "reason": "Wrong fact: Sachin Chaturvedi is Vice-Chancellor of Nalanda University",
-   "stem": "बिहार की ऐतिहासिक 'नालंदा अंतरराष्ट्रीय विश्वविद्यालय' के नए कुलपति (Vice-Chancellor) के रूप में मध्य प्रदेश राज्य नीति एवं योजना आयोग के किस उपाध्यक्ष को नियुक्त किया गया है?",
-   "stemHi": null,
+   "stem": "Which Vice-Chairman of the Madhya Pradesh State Policy and Planning Commission has been appointed the new Vice-Chancellor of Bihar's historic 'Nalanda International University'?",
+   "stemHi": "बिहार की ऐतिहासिक 'नालंदा अंतरराष्ट्रीय विश्वविद्यालय' के नए कुलपति (Vice-Chancellor) के रूप में मध्य प्रदेश राज्य नीति एवं योजना आयोग के किस उपाध्यक्ष को नियुक्त किया गया है?",
    "options": [
     {
      "key": "A",
-     "text": "सचिन चतुर्वेदी"
+     "text": "Sachin Chaturvedi",
+     "textHi": "सचिन चतुर्वेदी"
     },
     {
      "key": "B",
-     "text": "मोहन यादव"
+     "text": "Mohan Yadav",
+     "textHi": "मोहन यादव"
     },
     {
      "key": "C",
-     "text": "कैलाश सत्यार्थी"
+     "text": "Kailash Satyarthi",
+     "textHi": "कैलाश सत्यार्थी"
     },
     {
      "key": "D",
-     "text": "नारायण व्यास"
+     "text": "Narayan Vyas",
+     "textHi": "नारायण व्यास"
     }
    ],
    "correctOption": "A",
-   "explanation": "नालंदा विश्वविद्यालय के नए कुलपति (Vice-Chancellor) सचिन चतुर्वेदी बने (मई 2025)। विश्वविद्यालय के कुलाधिपति (Chancellor) अरविंद पनगढ़िया हैं।",
-   "explanationHi": null,
+   "explanation": "Sachin Chaturvedi became the new Vice-Chancellor of Nalanda University (May 2025). The university's Chancellor is Arvind Panagariya.",
+   "explanationHi": "नालंदा विश्वविद्यालय के नए कुलपति (Vice-Chancellor) सचिन चतुर्वेदी बने (मई 2025)। विश्वविद्यालय के कुलाधिपति (Chancellor) अरविंद पनगढ़िया हैं।",
    "difficulty": "MEDIUM"
   },
   {
@@ -4734,6 +4738,21 @@
    "id": "q_27af02ce5825f28efcbd",
    "exam": "RRB NTPC CBT 1",
    "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_7f04288712f556cbe44b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_7228d0d9ac33c6db7525 in the same exam (found after English was added to the notes-GK questions)"
+  },
+  {
+   "id": "q_f288993f875a81432330",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_17577960f309fbafcf4c in the same exam (found after English was added to the notes-GK questions)"
+  },
+  {
+   "id": "q_2b82e82e8d3fbbe675e6",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_52db0b612f32729778eb in the same exam (found after English was added to the notes-GK questions)"
   }
  ]
 }
