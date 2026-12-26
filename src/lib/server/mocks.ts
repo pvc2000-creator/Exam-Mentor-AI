@@ -7,6 +7,8 @@ import type { MockType, Prisma } from "@prisma/client";
 import { prisma } from "./db";
 import { HttpError } from "./http";
 import { examCodeForUser, getActiveConfig } from "./syllabus";
+import { isStructuredStem, limitDirectQuestions } from "../engine/question-format";
+import { groupSets, keepSetsTogether, setTagOf, type SetTag } from "../engine/question-sets";
 import { recomputeProfile, loadEvents, taggedMistakes } from "./profile";
 import { pausedAt } from "./pause";
 import { allocateMock, type MockTypeT, type TopicProfile } from "../engine/allocation";
@@ -164,10 +166,31 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
     topicSubject,
   });
   const shortages = picked.shortages;
-  const selected = [
+  let selected = [
     ...retests.map((r) => ({ questionId: r.questionId, topicId: r.topicId, slotCategory: "MISTAKE_RETEST" as const, reason: r.reason, previouslySeen: r.previouslySeen })),
     ...picked.selected,
   ];
+  // Papers with a fixed format mix (UPPSC: about 13% direct) cap the direct share of a full mock.
+  let formatMix: { direct: number; swapped: number } | undefined;
+  if (type === "FULL_LENGTH" && cfg.pattern.maxDirectShare != null) {
+    const stems = await prisma.question.findMany({ where: { id: { in: pool.map((q) => q.id) } }, select: { id: true, stem: true } });
+    const direct = new Map(stems.map((s) => [s.id, !isStructuredStem(s.stem)]));
+    const r = limitDirectQuestions(selected, pool.map((q) => ({ id: q.id, topicId: q.topicId, subjectId: q.subjectId, direct: direct.get(q.id) ?? true })),
+      cfg.sections, cfg.pattern.maxDirectShare, (id) => (exposure.has(id) ? 1 : 0));
+    selected = r.selected.map((s) => ({ ...s, previouslySeen: s.slotCategory === "MISTAKE_RETEST" ? s.previouslySeen : exposure.has(s.questionId) }));
+    formatMix = { direct: r.direct, swapped: r.swapped };
+  }
+  // Puzzle and data sets are shown whole or not at all (see question-sets.ts).
+  const setRows = await prisma.question.findMany({ where: { id: { in: pool.map((q) => q.id) }, stem: { contains: " set " } }, select: { id: true, stem: true, topicId: true } });
+  const setTags = new Map<string, SetTag>();
+  for (const r of setRows) { const t = setTagOf(r.stem, r.topicId); if (t) setTags.set(r.id, t); }
+  if (setTags.size) {
+    selected = keepSetsTogether(selected, pool, setTags, {
+      rank: (id) => (exposure.has(id) ? 1 : 0) * 2 ** 31 + hashString(`${seed}:${id}`),
+      seen: (id) => exposure.has(id),
+      make: (base, q, reason, previouslySeen) => ({ ...base, questionId: q.id, topicId: q.topicId, reason, previouslySeen }),
+    });
+  }
   if (selected.length === 0) throw new HttpError(409, "Not enough eligible questions to build this mock.");
 
   // Order: full-length mocks follow the paper's section order; others are interleaved by seed.
@@ -182,6 +205,7 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
     }
     return hashString(`${seed}:${a.questionId}`) - hashString(`${seed}:${b.questionId}`);
   });
+  if (setTags.size) ordered.splice(0, ordered.length, ...groupSets(ordered, setTags));
 
   const diffDist = { EASY: 0, MEDIUM: 0, HARD: 0 } as Record<string, number>;
   for (const s of selected) diffDist[fullMap.get(s.questionId)!.difficulty]++;
@@ -197,7 +221,7 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
       allocation: slots as unknown as Prisma.InputJsonValue,
       selectionCriteria: {
         policyVersion: policy.version, examConfigVersion: cfg.version, eligibleStatuses: allowProvisional() ? ["VERIFIED", "PROVISIONAL"] : ["VERIFIED"],
-        requestedCount: count, mistakeRetests: retests.length, difficultyDistribution: diffDist, previouslySeen: selected.filter((s) => s.previouslySeen).length,
+        requestedCount: count, mistakeRetests: retests.length, ...(formatMix ? { directQuestions: formatMix.direct, directSwapped: formatMix.swapped } : {}), difficultyDistribution: diffDist, previouslySeen: selected.filter((s) => s.previouslySeen).length,
         sectionTotals: type === "FULL_LENGTH" ? cfg.sections.map((s) => ({ subjectId: s.subjectId, questions: s.questions })) : undefined,
       },
       shortages: shortages as unknown as Prisma.InputJsonValue,

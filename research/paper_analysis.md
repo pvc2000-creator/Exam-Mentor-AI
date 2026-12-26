@@ -1,5 +1,7 @@
 # Previous-year paper analysis
 
+> **Out of date (note added 2026-12-26).** This file was generated on 2026-10-19, before any real papers were available. On 2026-12-12, 14 real MP Police Constable papers (MPPEB 2022 and 2023 answer-key papers and the 2025 papers) were counted by hand, and the topic weights in `data/exam-config/mp-police-constable-2026.json` (see `topicWeightsNote`) come from that count. The papers themselves are kept off the public repository, so `npm run analyze:papers` still sees none. Trust the config, not the tables below.
+
 Generated 2026-10-19T10:58:27.763Z by `npm run analyze:papers`.
 
 **Reliability:** No verified previous-year papers are loaded, so topic weights come from the syllabus configuration only.

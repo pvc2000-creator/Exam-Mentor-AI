@@ -2,11 +2,11 @@
   "examCode": "BANKING",
   "examName": "IBPS PO Preliminary Examination",
   "examNameHi": "आईबीपीएस पीओ प्रारंभिक परीक्षा",
-  "version": "2026.1",
+  "version": "2026.2",
   "cycle": "IBPS PO 2026",
   "conductingBody": "Institute of Banking Personnel Selection (IBPS)",
   "verification": "SECONDARY_CONSISTENT",
-  "verificationNote": "IBPS does not publish past papers. Pattern from the IBPS PO 2025 notice as summarised in exam reviews: 100 questions, 60 minutes (20 per section, sectional timing), -0.25, five options. The app does not enforce sectional time yet. SBI PO and clerk exams are not covered yet.",
+  "verificationNote": "IBPS does not publish past papers. Pattern from the IBPS PO 2025 notice as summarised in exam reviews: 100 questions, 60 minutes (20 per section, sectional timing), -0.25, five options. From 2025 IBPS kept 35 questions each in Quant and Reasoning but gave Quant 30 marks and Reasoning 40 (exam reviews of the August 2025 paper; checked 2026-12-26). The app still scores +1/-0.25 per question, so these section marks are a guide only. The app does not enforce sectional time yet. SBI PO and clerk exams are not covered yet.",
   "pattern": {
     "mode": "Computer-based test, objective MCQ",
     "totalQuestions": 100,
@@ -39,14 +39,14 @@
       "name": "Quantitative Aptitude",
       "nameHi": "संख्यात्मक अभियोग्यता",
       "questions": 35,
-      "marks": 35
+      "marks": 30
     },
     {
       "subjectId": "ibps-reasoning",
       "name": "Reasoning Ability",
       "nameHi": "तर्कशक्ति",
       "questions": 35,
-      "marks": 35
+      "marks": 40
     }
   ],
   "topicWeightsNote": "From the 2025 shift reviews: Reasoning (puzzles 18, inequality 3, syllogism 3, blood relation 3, misc 8); English (RC 8, error 3-4, fillers 4-5, para jumble 5, word swap 4, word usage 3); Quant (DI 15, quadratic 5, approximation 5, arithmetic 10).",

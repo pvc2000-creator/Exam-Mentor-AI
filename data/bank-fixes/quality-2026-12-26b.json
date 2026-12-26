@@ -1,0 +1,1090 @@
+{
+ "meta": {
+  "created": "2026-12-26",
+  "source": "Smart lapi re-check of 2026-12-26; every changed fact looked up online first",
+  "rule": "A fix keeps the question ID. A retired question is marked REJECTED. A held question is kept out of mocks (PENDING_REVIEW) until a source confirms it. Nothing is deleted."
+ },
+ "fixes": [
+  {
+   "id": "q_fba3074ce1be4fd7015c",
+   "exam": "MP Police Constable",
+   "reason": "Outdated: General Dhiraj Seth became Chief of the Army Staff on 30 June 2026 (Ministry of Defence, newsonair)",
+   "stem": "Who took over as India's Chief of the Army Staff on 30 June 2026?",
+   "stemHi": "30 जून 2026 को भारत के थल सेनाध्यक्ष का पदभार किसने संभाला?",
+   "options": [
+    {
+     "key": "A",
+     "text": "General Dhiraj Seth",
+     "textHi": "जनरल धीरज सेठ"
+    },
+    {
+     "key": "B",
+     "text": "General Upendra Dwivedi",
+     "textHi": "जनरल उपेंद्र द्विवेदी"
+    },
+    {
+     "key": "C",
+     "text": "General Anil Chauhan",
+     "textHi": "जनरल अनिल चौहान"
+    },
+    {
+     "key": "D",
+     "text": "General Manoj Pande",
+     "textHi": "जनरल मनोज पांडे"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "General Dhiraj Seth took over as the 31st Chief of the Army Staff on 30 June 2026, succeeding General Upendra Dwivedi. (General N. S. Raja Subramani has been Chief of Defence Staff since 31 May 2026.)",
+   "explanationHi": "जनरल धीरज सेठ ने 30 जून 2026 को जनरल उपेंद्र द्विवेदी के बाद 31वें थल सेनाध्यक्ष का पदभार संभाला। (जनरल एन. एस. राजा सुब्रमणि 31 मई 2026 से चीफ़ ऑफ़ डिफ़ेंस स्टाफ़ हैं।)",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_d06b8cdd08a5720e0ee5",
+   "exam": "MP Police Constable",
+   "reason": "Outdated: the provisional estimate of 5 June 2026 puts FY 2025-26 real GDP growth at 7.7% (MoSPI, PIB 2269286)",
+   "stem": "According to the provisional estimates released in June 2026, what was India's real GDP growth for FY 2025-26?",
+   "stemHi": "जून 2026 में जारी अनंतिम अनुमानों के अनुसार वित्त वर्ष 2025-26 में भारत की वास्तविक GDP वृद्धि कितनी रही?",
+   "options": [
+    {
+     "key": "A",
+     "text": "7.7%"
+    },
+    {
+     "key": "B",
+     "text": "7.4%"
+    },
+    {
+     "key": "C",
+     "text": "8.1%"
+    },
+    {
+     "key": "D",
+     "text": "6.8%"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The National Statistics Office's provisional estimates of 5 June 2026 put real GDP growth for FY 2025-26 at 7.7%. The first advance estimate of January 2026 had said 7.4%.",
+   "explanationHi": "राष्ट्रीय सांख्यिकी कार्यालय के 5 जून 2026 के अनंतिम अनुमानों में 2025-26 की वास्तविक GDP वृद्धि 7.7% बताई गई। जनवरी 2026 के पहले अग्रिम अनुमान में यह 7.4% थी।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_9c76a938c6f984d469a7",
+   "exam": "MP Police Constable",
+   "reason": "Wrong answer: the state-level Yoga Day event on 21 June 2026 was at Garrison Ground, Jabalpur, with President Murmu (President's Secretariat, newsonair)",
+   "stem": "On International Yoga Day, 21 June 2026, where was Madhya Pradesh's state-level programme held, led by President Droupadi Murmu?",
+   "stemHi": "21 जून 2026 को अंतर्राष्ट्रीय योग दिवस पर राष्ट्रपति द्रौपदी मुर्मु की उपस्थिति में मध्य प्रदेश का राज्य स्तरीय कार्यक्रम कहाँ हुआ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ujjain",
+     "textHi": "उज्जैन"
+    },
+    {
+     "key": "B",
+     "text": "Bhopal",
+     "textHi": "भोपाल"
+    },
+    {
+     "key": "C",
+     "text": "Khajuraho",
+     "textHi": "खजुराहो"
+    },
+    {
+     "key": "D",
+     "text": "Jabalpur",
+     "textHi": "जबलपुर"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The state-level International Yoga Day programme of 21 June 2026 was held at Garrison Ground, Jabalpur, where President Droupadi Murmu did yoga with the Governor and the Chief Minister. (Khajuraho held a countdown event in May.)",
+   "explanationHi": "21 जून 2026 का राज्य स्तरीय अंतर्राष्ट्रीय योग दिवस कार्यक्रम जबलपुर के गैरिसन ग्राउंड में हुआ, जहाँ राष्ट्रपति द्रौपदी मुर्मु ने राज्यपाल और मुख्यमंत्री के साथ योग किया। (खजुराहो में मई में काउंटडाउन कार्यक्रम हुआ था।)",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_692fdbbadf85cd2b09cf",
+   "exam": "MP Police Constable",
+   "reason": "Wrong date: DRDO's stratospheric airship flew from Sheopur on 3 May 2025, not in 2026 (Ministry of Defence, newsonair 4 May 2025)",
+   "stem": "In May 2025, where in Madhya Pradesh did the Defence Research and Development Organisation (DRDO) carry out the maiden flight trial of its 'Stratospheric Airship Platform'?",
+   "stemHi": "मई 2025 में रक्षा अनुसंधान एवं विकास संगठन (DRDO) ने अपने 'स्ट्रेटोस्फेरिक एयरशिप प्लेटफ़ॉर्म' का पहला उड़ान परीक्षण मध्य प्रदेश में कहाँ किया?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sheopur",
+     "textHi": "श्योपुर"
+    },
+    {
+     "key": "B",
+     "text": "Shivpuri",
+     "textHi": "शिवपुरी"
+    },
+    {
+     "key": "C",
+     "text": "Gwalior",
+     "textHi": "ग्वालियर"
+    },
+    {
+     "key": "D",
+     "text": "Sagar",
+     "textHi": "सागर"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "DRDO carried out the maiden flight trial of the stratospheric airship from the Sheopur trial site on 3 May 2025. It reached about 17 km.",
+   "explanationHi": "DRDO ने 3 मई 2025 को श्योपुर परीक्षण स्थल से स्ट्रेटोस्फेरिक एयरशिप का पहला उड़ान परीक्षण किया। यह लगभग 17 किमी ऊँचाई तक पहुँचा।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_247c328ddc92da546378",
+   "exam": "MP Police Constable",
+   "reason": "Wrong answer: Karitalai is in Katni district (Census 2011 village records; Vijayraghavgarh tehsil)",
+   "stem": "In which district of Madhya Pradesh is Karitalai, known for its Kalachuri inscriptions?",
+   "stemHi": "कलचुरि अभिलेखों के लिए प्रसिद्ध कारीतलाई मध्य प्रदेश के किस ज़िले में है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Katni",
+     "textHi": "कटनी"
+    },
+    {
+     "key": "B",
+     "text": "Mandla",
+     "textHi": "मंडला"
+    },
+    {
+     "key": "C",
+     "text": "Sagar",
+     "textHi": "सागर"
+    },
+    {
+     "key": "D",
+     "text": "Jabalpur",
+     "textHi": "जबलपुर"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Karitalai is in Vijayraghavgarh tehsil of Katni district. (Katni was part of Jabalpur district until 1998, which is why older books say Jabalpur.)",
+   "explanationHi": "कारीतलाई कटनी ज़िले की विजयराघवगढ़ तहसील में है। (कटनी 1998 तक जबलपुर ज़िले का भाग था, इसलिए पुरानी किताबों में जबलपुर लिखा मिलता है।)",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_9ea62ec793aa228a0dd4",
+   "exam": "MP Police Constable",
+   "reason": "The English question printed the answer in brackets",
+   "stem": "Which one word stands for 'one who works for the welfare of others'?",
+   "stemHi": "'दूसरों की भलाई करने वाला' के लिए एक शब्द कौन-सा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "अभिमानी"
+    },
+    {
+     "key": "B",
+     "text": "स्वार्थी"
+    },
+    {
+     "key": "C",
+     "text": "परोपकारी"
+    },
+    {
+     "key": "D",
+     "text": "आलसी"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "परोपकारी means one who does good to others.",
+   "explanationHi": "परोपकारी = दूसरों का उपकार करने वाला।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_78d2f171575eb525f2e0",
+   "exam": "MP Police Constable",
+   "reason": "Vague: 'won big'. Dhurandhar won the most awards (14); Homebound won Best Film",
+   "stem": "Which film won the most awards at the Chetak Screen Awards 2026?",
+   "stemHi": "चेतक स्क्रीन अवार्ड्स 2026 में किस फ़िल्म ने सबसे ज़्यादा पुरस्कार जीते?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Homebound",
+     "textHi": "होमबाउंड"
+    },
+    {
+     "key": "B",
+     "text": "Dhurandhar",
+     "textHi": "धुरंधर"
+    },
+    {
+     "key": "C",
+     "text": "Haq",
+     "textHi": "हक़"
+    },
+    {
+     "key": "D",
+     "text": "Stolen",
+     "textHi": "स्टोलन"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "'Dhurandhar' won the most awards (14) at the Chetak Screen Awards 2026. (Best Film went to 'Homebound'.) (In the news: April 2026.)",
+   "explanationHi": "चेतक स्क्रीन अवार्ड्स 2026 में 'धुरंधर' ने सबसे ज़्यादा (14) पुरस्कार जीते। (सर्वश्रेष्ठ फ़िल्म 'होमबाउंड' रही।) (समाचार: अप्रैल 2026)",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_d27c7172318ba309190f",
+   "exam": "MP Police Constable",
+   "reason": "Key right; explanation now says the repo rate was raised to 6% on 4 December 2026 (RBI press release)",
+   "stem": "What was the repo rate after the RBI MPC meeting of August 2026?",
+   "stemHi": "अगस्त 2026 की RBI MPC बैठक के बाद रेपो दर क्या रही?",
+   "options": [
+    {
+     "key": "A",
+     "text": "5%"
+    },
+    {
+     "key": "B",
+     "text": "6.25%"
+    },
+    {
+     "key": "C",
+     "text": "5.5%"
+    },
+    {
+     "key": "D",
+     "text": "5.25%"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "After the RBI Monetary Policy Committee meeting of August 2026, the repo rate stood at 5.25%. (The RBI later raised it, to 5.50% in October and 6% on 4 December 2026.)",
+   "explanationHi": "अगस्त 2026 की RBI मौद्रिक नीति समिति बैठक के बाद रेपो दर 5.25% रही। (बाद में RBI ने इसे अक्टूबर में 5.50% और 4 दिसंबर 2026 को 6% कर दिया।)",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_ebded6dffb8c66997b50",
+   "exam": "MP Police Constable",
+   "reason": "80th was the January 2026 rank (81st in July 2026); the question now names the edition",
+   "stem": "What was India's rank in the January 2026 edition of the Henley Passport Index?",
+   "stemHi": "हेनले पासपोर्ट इंडेक्स के जनवरी 2026 संस्करण में भारत का स्थान क्या रहा?",
+   "options": [
+    {
+     "key": "A",
+     "text": "90th",
+     "textHi": "90वाँ"
+    },
+    {
+     "key": "B",
+     "text": "80th",
+     "textHi": "80वाँ"
+    },
+    {
+     "key": "C",
+     "text": "85th",
+     "textHi": "85वाँ"
+    },
+    {
+     "key": "D",
+     "text": "75th",
+     "textHi": "75वाँ"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "India ranked 80th in the Henley Passport Index of January 2026. (In the news: January 2026.)",
+   "explanationHi": "जनवरी 2026 के हेनले पासपोर्ट इंडेक्स में भारत 80वें स्थान पर रहा। (समाचार: जनवरी 2026)",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_1d3e751104697426964e",
+   "exam": "MP Police Constable",
+   "reason": "Said 'next', but General Raja Subramani took charge on 31 May 2026 (Ministry of Defence)",
+   "stem": "Who took charge as India's Chief of Defence Staff on 31 May 2026?",
+   "stemHi": "31 मई 2026 को भारत के चीफ़ ऑफ़ डिफ़ेंस स्टाफ़ (CDS) का पदभार किसने संभाला?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Manoj Pande",
+     "textHi": "मनोज पांडे"
+    },
+    {
+     "key": "B",
+     "text": "N. S. Raja Subramani",
+     "textHi": "एन. एस. राजा सुब्रमणि"
+    },
+    {
+     "key": "C",
+     "text": "Upendra Dwivedi",
+     "textHi": "उपेंद्र द्विवेदी"
+    },
+    {
+     "key": "D",
+     "text": "Anil Chauhan",
+     "textHi": "अनिल चौहान"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "General N. S. Raja Subramani took charge as India's third Chief of Defence Staff on 31 May 2026, after General Anil Chauhan.",
+   "explanationHi": "जनरल एन. एस. राजा सुब्रमणि ने 31 मई 2026 को जनरल अनिल चौहान के बाद भारत के तीसरे चीफ़ ऑफ़ डिफ़ेंस स्टाफ़ का पदभार संभाला।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_3ecfd2c71321c35e7fb6",
+   "exam": "MP Police Constable",
+   "reason": "Said 'next', but the new Navy chief took charge at the end of May 2026",
+   "stem": "Who became India's Chief of the Naval Staff at the end of May 2026?",
+   "stemHi": "मई 2026 के अंत में भारत का नौसेना प्रमुख कौन बना?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Vice Admiral Krishna Swaminathan",
+     "textHi": "वाइस एडमिरल कृष्णा स्वामीनाथन"
+    },
+    {
+     "key": "B",
+     "text": "Admiral R. Hari Kumar",
+     "textHi": "एडमिरल आर. हरि कुमार"
+    },
+    {
+     "key": "C",
+     "text": "Vice Admiral Sanjay Jasjit Singh",
+     "textHi": "वाइस एडमिरल संजय जसजीत सिंह"
+    },
+    {
+     "key": "D",
+     "text": "Admiral Dinesh K. Tripathi",
+     "textHi": "एडमिरल दिनेश के. त्रिपाठी"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Admiral Krishna Swaminathan became Chief of the Naval Staff at the end of May 2026, after Admiral Dinesh K. Tripathi.",
+   "explanationHi": "एडमिरल कृष्णा स्वामीनाथन मई 2026 के अंत में एडमिरल दिनेश के. त्रिपाठी के बाद नौसेना प्रमुख बने।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_839ee367dd9fa5c5d1c1",
+   "exam": "MP Police Constable",
+   "reason": "Said the rocket was moved for launch; it has since been launched. Now asks its name",
+   "stem": "What is the name of Skyroot Aerospace's first orbital rocket?",
+   "stemHi": "स्काईरूट एयरोस्पेस के पहले कक्षीय रॉकेट का नाम क्या है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Agnibaan",
+     "textHi": "अग्निबाण"
+    },
+    {
+     "key": "B",
+     "text": "Vikram-2",
+     "textHi": "विक्रम-2"
+    },
+    {
+     "key": "C",
+     "text": "Shavak",
+     "textHi": "शावक"
+    },
+    {
+     "key": "D",
+     "text": "Vikram-1",
+     "textHi": "विक्रम-1"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "Vikram-1 is Skyroot Aerospace's first orbital rocket. (Agnibaan belongs to Agnikul Cosmos.)",
+   "explanationHi": "विक्रम-1 स्काईरूट एयरोस्पेस का पहला कक्षीय रॉकेट है। (अग्निबाण अग्निकुल कॉसमॉस का है।)",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_f0ab6c5dcdf9cda77ecd",
+   "exam": "MP Police Constable",
+   "reason": "Sources disagree on the capacity (422 MW in the 2026 appraisal, 660 MW elsewhere); now asks the river",
+   "stem": "The Kishau multipurpose project, for which six states signed an agreement in September 2026, is on which river?",
+   "stemHi": "किशाऊ बहुउद्देशीय परियोजना, जिसके लिए छह राज्यों ने सितंबर 2026 में समझौता किया, किस नदी पर है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tons",
+     "textHi": "टोंस"
+    },
+    {
+     "key": "B",
+     "text": "Giri",
+     "textHi": "गिरि"
+    },
+    {
+     "key": "C",
+     "text": "Sutlej",
+     "textHi": "सतलुज"
+    },
+    {
+     "key": "D",
+     "text": "Ramganga",
+     "textHi": "रामगंगा"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The Kishau dam is on the Tons, a tributary of the Yamuna on the Uttarakhand–Himachal border. Six states signed the agreement on 15 September 2026.",
+   "explanationHi": "किशाऊ बाँध टोंस नदी पर है, जो उत्तराखंड–हिमाचल सीमा पर यमुना की सहायक नदी है। छह राज्यों ने 15 सितंबर 2026 को समझौता किया।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_4e92c198ef21ed617623",
+   "exam": "MP Police Constable",
+   "reason": "Key right; explanation now separates budget size from total expenditure (PRS)",
+   "stem": "What is the total size of the Madhya Pradesh Budget 2026-27, presented by Finance Minister Jagdish Devda on 18 February 2026?",
+   "stemHi": "वित्त मंत्री जगदीश देवड़ा द्वारा 18 फरवरी 2026 को पेश मध्य प्रदेश बजट 2026-27 का कुल आकार कितना है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "₹3,65,067 crore",
+     "textHi": "₹3,65,067 करोड़"
+    },
+    {
+     "key": "B",
+     "text": "₹4,21,032 crore",
+     "textHi": "₹4,21,032 करोड़"
+    },
+    {
+     "key": "C",
+     "text": "₹5,06,100 crore",
+     "textHi": "₹5,06,100 करोड़"
+    },
+    {
+     "key": "D",
+     "text": "₹4,38,317 crore",
+     "textHi": "₹4,38,317 करोड़"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The total size of the Madhya Pradesh Budget 2026-27 is ₹4,38,317 crore. (PRS gives total expenditure as ₹4,23,360 crore.)",
+   "explanationHi": "मध्य प्रदेश बजट 2026-27 का कुल आकार ₹4,38,317 करोड़ है। (PRS के अनुसार कुल व्यय ₹4,23,360 करोड़ है।)",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_fe2eeac5f593284e6b95",
+   "exam": "MP Police Constable",
+   "reason": "58% was the Madhya Pradesh state rate; the question said only 'government employees'",
+   "stem": "In March 2026, after a 3% rise, what did the Dearness Allowance (DA) of Madhya Pradesh government employees and pensioners become?",
+   "stemHi": "मार्च 2026 में मध्य प्रदेश सरकार के कर्मचारियों और पेंशनभोगियों का महंगाई भत्ता (DA) 3% बढ़ने के बाद कितना हो गया?",
+   "options": [
+    {
+     "key": "A",
+     "text": "55%"
+    },
+    {
+     "key": "B",
+     "text": "50%"
+    },
+    {
+     "key": "C",
+     "text": "46%"
+    },
+    {
+     "key": "D",
+     "text": "58%"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "After the 3% rise in March 2026, the DA of Madhya Pradesh government employees became 58%.",
+   "explanationHi": "मार्च 2026 में 3% वृद्धि के बाद मध्य प्रदेश सरकार के कर्मचारियों का महंगाई भत्ता 58% हुआ।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_6d619b9f63337ba9dff9",
+   "exam": "MP Police Constable",
+   "reason": "Mukhi reached adulthood in September 2025, not 2026",
+   "stem": "Which is the first India-born female cheetah at Kuno National Park to reach adulthood, completing 915 days in September 2025?",
+   "stemHi": "कूनो नेशनल पार्क में भारत में जन्मी वह पहली मादा चीता कौन सी है जिसने सितंबर 2025 में 915 दिन पूरे कर वयस्कता पाई?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mukhi",
+     "textHi": "मुखी"
+    },
+    {
+     "key": "B",
+     "text": "Aasha",
+     "textHi": "आशा"
+    },
+    {
+     "key": "C",
+     "text": "Jwala",
+     "textHi": "ज्वाला"
+    },
+    {
+     "key": "D",
+     "text": "Gamini",
+     "textHi": "गामिनी"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "'Mukhi', the first India-born female cheetah at Kuno, reached adulthood in September 2025.",
+   "explanationHi": "कूनो में भारत में जन्मी पहली मादा चीता 'मुखी' सितंबर 2025 में वयस्क हुई।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_f79953b6a1078142ba2c",
+   "exam": "MP Police Constable",
+   "reason": "Wrong answer: MP's GCC Policy 2025 was India's first dedicated GCC policy (GKToday, ETV Bharat, Feb 2025)",
+   "stem": "Madhya Pradesh became which state in the country to bring a dedicated Global Capability Centre (GCC) policy to attract R&D centres of foreign multinational companies?",
+   "stemHi": "विदेशी बहुराष्ट्रीय कंपनियों के अनुसंधान एवं विकास (R&D) केंद्रों को आकर्षित करने के लिए समर्पित ग्लोबल कैपेबिलिटी सेंटर (GCC) नीति लागू करने वाला मध्य प्रदेश देश का कौन सा राज्य बना है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "First",
+     "textHi": "पहला"
+    },
+    {
+     "key": "B",
+     "text": "Third",
+     "textHi": "तीसरा"
+    },
+    {
+     "key": "C",
+     "text": "Second",
+     "textHi": "दूसरा"
+    },
+    {
+     "key": "D",
+     "text": "Fifth",
+     "textHi": "पाँचवाँ"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "With its GCC Policy 2025 (February 2025), Madhya Pradesh became the first state in India to bring a dedicated Global Capability Centre policy.",
+   "explanationHi": "GCC नीति 2025 (फ़रवरी 2025) के साथ मध्य प्रदेश समर्पित ग्लोबल कैपेबिलिटी सेंटर नीति लाने वाला देश का पहला राज्य बना।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_32805438a28bf0c25f59",
+   "exam": "MP Police Constable",
+   "reason": "Wrong answer: Mission LiFE was introduced at COP26 (2021) and launched at Kevadia on 20 October 2022, not at COP27 (PIB 1869466)",
+   "stem": "Where did PM Modi launch Mission LiFE in October 2022, with the UN Secretary-General present?",
+   "stemHi": "प्रधानमंत्री मोदी ने अक्टूबर 2022 में संयुक्त राष्ट्र महासचिव की उपस्थिति में मिशन LiFE कहाँ शुरू किया?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Glasgow",
+     "textHi": "ग्लासगो"
+    },
+    {
+     "key": "B",
+     "text": "Ekta Nagar (Kevadia), Gujarat",
+     "textHi": "एकता नगर (केवडिया), गुजरात"
+    },
+    {
+     "key": "C",
+     "text": "Sharm el-Sheikh",
+     "textHi": "शर्म अल-शेख"
+    },
+    {
+     "key": "D",
+     "text": "New Delhi",
+     "textHi": "नई दिल्ली"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Mission LiFE was launched on 20 October 2022 at the Statue of Unity, Ekta Nagar (Kevadia), with UN Secretary-General Antonio Guterres. The idea was first given at COP26 in Glasgow (2021).",
+   "explanationHi": "मिशन LiFE 20 अक्टूबर 2022 को एकता नगर (केवडिया) में स्टैच्यू ऑफ़ यूनिटी पर संयुक्त राष्ट्र महासचिव एंतोनियो गुटेरेस की उपस्थिति में शुरू हुआ। इसका विचार पहली बार ग्लासगो में COP26 (2021) में दिया गया था।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_9a00b3d05458c89f4016",
+   "exam": "MP Police Constable",
+   "reason": "Wrong fact: Justice Revati Mohite-Dere is the second woman Chief Justice of Meghalaya HC (the first was Justice T. Meena Kumari, 2013) (Bar & Bench)",
+   "stem": "Who was sworn in as Chief Justice of the Meghalaya High Court in January 2026?",
+   "stemHi": "जनवरी 2026 में मेघालय उच्च न्यायालय के मुख्य न्यायाधीश के रूप में किसने शपथ ली?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Justice Hima Kohli",
+     "textHi": "न्यायमूर्ति हिमा कोहली"
+    },
+    {
+     "key": "B",
+     "text": "Justice Ranjana Desai",
+     "textHi": "न्यायमूर्ति रंजना देसाई"
+    },
+    {
+     "key": "C",
+     "text": "Justice Revati Mohite-Dere",
+     "textHi": "न्यायमूर्ति रेवती मोहिते-डेरे"
+    },
+    {
+     "key": "D",
+     "text": "Justice Indira Banerjee",
+     "textHi": "न्यायमूर्ति इंदिरा बनर्जी"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Justice Revati Mohite-Dere took oath as Chief Justice of the Meghalaya High Court on 10 January 2026. She is the second woman in the post, after Justice T. Meena Kumari (2013).",
+   "explanationHi": "न्यायमूर्ति रेवती मोहिते-डेरे ने 10 जनवरी 2026 को मेघालय उच्च न्यायालय के मुख्य न्यायाधीश पद की शपथ ली। वे इस पद पर दूसरी महिला हैं; पहली न्यायमूर्ति टी. मीना कुमारी (2013) थीं।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_cc1a277f558d2a87625c",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Repeat R3 of q_094ab2babf1b90bb4691 (same 1857 centres); rewritten with other centres",
+   "stem": "Consider the following pairs: (centre of the 1857 revolt : leader) 1. Delhi : Bahadur Shah II 2. Arrah (Jagdishpur) : Kunwar Singh 3. Faizabad : Maulvi Ahmadullah Shah 4. Gwalior : Begum Hazrat Mahal How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (1857 के विद्रोह का केंद्र : नेता) 1. दिल्ली : बहादुर शाह द्वितीय 2. आरा (जगदीशपुर) : कुँवर सिंह 3. फ़ैज़ाबाद : मौलवी अहमदुल्लाह शाह 4. ग्वालियर : बेगम हज़रत महल उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Three are correct. Begum Hazrat Mahal led at Lucknow, not Gwalior; at Gwalior the rising was joined by Tatya Tope and Rani Lakshmibai.",
+   "explanationHi": "तीन सही हैं। बेगम हज़रत महल ने लखनऊ में नेतृत्व किया, ग्वालियर में नहीं; ग्वालियर में तात्या टोपे और रानी लक्ष्मीबाई ने विद्रोह का नेतृत्व किया।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_80392e91b1d4f4cef983",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Repeat R5 of q_652feae50a39ae687c90 (same capitals); rewritten with other mahajanapadas",
+   "stem": "Consider the following statements about mahajanapadas and their capitals: 1. Anga had its capital at Champa. 2. Magadha had its capital at Rajagriha (Girivraja). 3. Gandhara had its capital at Taxila. 4. Chedi had its capital at Mathura. How many of the statements given above are correct?",
+   "stemHi": "महाजनपदों और उनकी राजधानियों के बारे में निम्नलिखित कथनों पर विचार कीजिए: 1. अंग की राजधानी चंपा थी। 2. मगध की राजधानी राजगृह (गिरिव्रज) थी। 3. गांधार की राजधानी तक्षशिला थी। 4. चेदि की राजधानी मथुरा थी। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Three are correct. Chedi's capital was Suktimati; Mathura was the capital of Surasena.",
+   "explanationHi": "तीन सही हैं। चेदि की राजधानी शुक्तिमती थी; मथुरा शूरसेन की राजधानी थी।",
+   "difficulty": "MEDIUM"
+  }
+ ],
+ "retire": [
+  {
+   "id": "q_f8f3fabc380f0b77877a",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Repeat of q_2e3d3b725ed6db960b47 in the same exam (Smart lapi re-check, group R1)"
+  },
+  {
+   "id": "q_c6d9a65ffca8005bf2f0",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Repeat of q_97336d24762b3b83aff6 in the same exam (Smart lapi re-check, group R2)"
+  },
+  {
+   "id": "q_55291198b20e7a1efffa",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Repeat of q_c2b0d5a8160ea87bfc63 in the same exam (Smart lapi re-check, group R4)"
+  },
+  {
+   "id": "q_9a9b3e1016cb0522750e",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Repeat of q_69ef67eb7f976ef98289 in the same exam (Smart lapi re-check, group R6)"
+  },
+  {
+   "id": "q_90de68defc9cacc5cb4c",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Repeat of q_075251d31fcc45200bbb in the same exam (Smart lapi re-check, group R7)"
+  },
+  {
+   "id": "q_2ba05e53597686e1340a",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_000477162dd95d24c34c in the same exam (Smart lapi re-check, group R8)"
+  },
+  {
+   "id": "q_9d3d8dd3af07abe3bd2b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_f707aa47ca516c4bcee3 in the same exam (Smart lapi re-check, group R9)"
+  },
+  {
+   "id": "q_2f159ce3040c2ec3374e",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_913fdf0edee5d15a2bb7 in the same exam (Smart lapi re-check, group R10)"
+  },
+  {
+   "id": "q_4a2b840b9c15589462ed",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_82120b9cad25b68cb2bc in the same exam (Smart lapi re-check, group R11)"
+  },
+  {
+   "id": "q_d01a0f43cf4eaa04b55a",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_3472bce935b47e6f31f9 in the same exam (Smart lapi re-check, group R12)"
+  },
+  {
+   "id": "q_0f882daec0ba07f91150",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_72104437547f49f9d44c in the same exam (Smart lapi re-check, group R13)"
+  },
+  {
+   "id": "q_56a9638a4f89ead09ec7",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_b9f5a3c3e8847acc7e9e in the same exam (Smart lapi re-check, group R14)"
+  },
+  {
+   "id": "q_647ab35446735a4b9e31",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_3448afb819111284bdbe in the same exam (Smart lapi re-check, group R15)"
+  },
+  {
+   "id": "q_ac556e7abc55d357331e",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_bf14aea9920299a7b96c in the same exam (Smart lapi re-check, group R16)"
+  },
+  {
+   "id": "q_b0e94d9514d5d971b890",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_111882405fb0aa97e0f9 in the same exam (Smart lapi re-check, group R17)"
+  },
+  {
+   "id": "q_c24050f3b56aba4344a6",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_111882405fb0aa97e0f9 in the same exam (Smart lapi re-check, group R17)"
+  },
+  {
+   "id": "q_7c9233f166fcd3f0e02e",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_30b8aaeff2faea08b511 in the same exam (Smart lapi re-check, group R18)"
+  },
+  {
+   "id": "q_f8395d75a3853ed84117",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_49d1ee61efd46f0c7f70 in the same exam (Smart lapi re-check, group R19)"
+  },
+  {
+   "id": "q_3a5231326e9667995ea9",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_4571b0dfd4c1a706deb0 in the same exam (Smart lapi re-check, group R20)"
+  },
+  {
+   "id": "q_3aefcfbbe7e57898921c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_20bd1197a30372d7f217 in the same exam (Smart lapi re-check, group R21)"
+  },
+  {
+   "id": "q_0d2bad409242b1d542df",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_238d176b4de9396ac588 in the same exam (Smart lapi re-check, group R22)"
+  },
+  {
+   "id": "q_a04f116814ebecbe7f24",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_52db0b612f32729778eb in the same exam (Smart lapi re-check, group R23)"
+  },
+  {
+   "id": "q_b6620e0e99d195496460",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_200579a4123a311bbaf7 in the same exam (Smart lapi re-check, group R24)"
+  }
+ ],
+ "hold": [
+  {
+   "id": "q_a07df1925db69f5af199",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_a595f7fe6097ea1e47bb",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_1f69fbb3d3996a04b18a",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_664d9214f8afbc6a2651",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_4990ed8d685ebedb9f6e",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_a003aea57dd67def21ec",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_6fa913046799e4b0c948",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_4832e59324da28050fa9",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_374cd4746acf6da7b089",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_feb8110ce91c84c0f7d8",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_74849a9179d85e51c585",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_043dcb46b6a2e7584cc0",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_d140a4ff1d82a1b2df0a",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_eeb06ee02f0497fe32ed",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_7bf85fb6b70a52901e53",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_97a103613fd75e4b3977",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_0250d040f766c8da687c",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_1efe17783e38611cd9db",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_43ec81e38b2ac10eb32d",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_a1e3079ae49fcb39401b",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_d83cd78ba26d8023cf66",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_be5e83074efd520bdf3d",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_7682120a819fcf735da8",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_f729e99bee53a8ca6b81",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_833020c6e01a5e5010fa",
+   "exam": "MP Police Constable",
+   "reason": "Searched by Smart lapi, no source found"
+  },
+  {
+   "id": "q_7d73af7ef61cd615386d",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi: His move to the Rajya Sabha was not seen"
+  },
+  {
+   "id": "q_2dc6ae5f8b9b11098694",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi: The shipyard was not seen"
+  },
+  {
+   "id": "q_d8fcca9667821c7e471f",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi: She starred in the match; the award was not seen"
+  },
+  {
+   "id": "q_c879aa9403f1fda78867",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi: The replaced policy was not seen"
+  },
+  {
+   "id": "q_a50691e208d7e1ef5631",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi: The number was not seen"
+  },
+  {
+   "id": "q_a84ce6cbc9eab6e8b866",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi: Part of the fact was seen"
+  },
+  {
+   "id": "q_19bd3abd8e515ff2b8cd",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi: Consistent, not every detail seen"
+  },
+  {
+   "id": "q_ad37e9e0b94026c7e04e",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi: Hyderabad was not seen"
+  },
+  {
+   "id": "q_55a81d80acbe4d2ba204",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi: The policy was found; the Kalam name was not seen"
+  },
+  {
+   "id": "q_1c3869c3b739dcf7b7d4",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi: Release of cheetahs there was seen; not every detail"
+  },
+  {
+   "id": "q_ba5a933b187467dba1b0",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_6d46d41ff00b13de133b",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_5ba1753923630a1b34e9",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_d156da567425931bcca9",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_af3b66a39f721c4f4d3b",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_67b5449bed169fc5dae5",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_d3c9f958d5ad62989aba",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_c5fa89e11dfa2d1c45ae",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_861ce040e3d0cbdc3c15",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_5172a50f46c623ecabbb",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_381b26570a876b803fb6",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_2557ee34440510bcaeb4",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_9d48ac49071831b4d479",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_65abef700d668dc921f3",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_b63c9559875d479f8e83",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_3a02224b65453615eca5",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_610148075dbaf78470e8",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_cde1628ed6f7b606e25c",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_ee2abbe6ba3a4368a528",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_2e9b468cae6491d59748",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_9cb5c388873c082b5fba",
+   "exam": "MP Police Constable",
+   "reason": "Not yet checked against a source; Claude is not sure of it"
+  },
+  {
+   "id": "q_6f99da4403ac7d83fe85",
+   "exam": "MP Police Constable",
+   "reason": "Problem found by Smart lapi (award was from the Ministry of External Affairs for passport verification); not yet re-checked"
+  }
+ ]
+}

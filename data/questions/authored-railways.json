@@ -4734,6 +4734,1616 @@
     "1913"
    ],
    "eh": "रमन को 1930 में रमन प्रभाव हेतु मिला; राष्ट्रीय विज्ञान दिवस (28 फ़रवरी) इसकी खोज का दिन है।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "EASY",
+   "q": "Which diagram best represents the relationship among: Vegetables, Potatoes, Fruits?",
+   "o": [
+    "Three circles one inside another",
+    "Three circles, each overlapping the other two",
+    "Two separate circles, both inside a third",
+    "One circle inside a second, with the third circle separate"
+   ],
+   "a": 3,
+   "e": "Potatoes are vegetables; fruits are a separate group.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: सब्ज़ियाँ, आलू, फल?",
+   "oh": [
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "तीन वृत्त, प्रत्येक बाकी दोनों को काटता हुआ",
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर",
+    "एक वृत्त दूसरे के भीतर, तीसरा वृत्त अलग"
+   ],
+   "eh": "आलू सब्ज़ी है; फल अलग समूह है।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "EASY",
+   "q": "Which diagram best represents the relationship among: Asia, India, Delhi?",
+   "o": [
+    "Three circles one inside another",
+    "One circle inside a second, with the third circle separate",
+    "One circle inside a second, and a third circle overlapping both",
+    "Two separate circles, both inside a third"
+   ],
+   "a": 0,
+   "e": "Delhi is in India, which is in Asia.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: एशिया, भारत, दिल्ली?",
+   "oh": [
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "एक वृत्त दूसरे के भीतर, तीसरा वृत्त अलग",
+    "एक वृत्त दूसरे के भीतर, और तीसरा वृत्त दोनों को काटता हुआ",
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर"
+   ],
+   "eh": "दिल्ली भारत में है और भारत एशिया में।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "MEDIUM",
+   "q": "Which diagram best represents the relationship among: India, Nepal, Asia?",
+   "o": [
+    "Three circles one inside another",
+    "Two overlapping circles, both inside a third",
+    "Two separate circles, both inside a third",
+    "Three separate circles"
+   ],
+   "a": 2,
+   "e": "India and Nepal are separate countries, both in Asia.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: भारत, नेपाल, एशिया?",
+   "oh": [
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "दो परस्पर काटते वृत्त, दोनों एक तीसरे के भीतर",
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर",
+    "तीन अलग-अलग वृत्त"
+   ],
+   "eh": "भारत और नेपाल अलग देश हैं, दोनों एशिया में।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "HARD",
+   "q": "Which diagram best represents the relationship among: Doctors, Women, Mothers?",
+   "o": [
+    "One circle inside a second, and a third circle overlapping both",
+    "Three circles one inside another",
+    "Three circles, each overlapping the other two",
+    "Two overlapping circles, both inside a third"
+   ],
+   "a": 0,
+   "e": "All mothers are women; some women and some mothers are doctors, and some doctors are neither.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: डॉक्टर, महिलाएँ, माताएँ?",
+   "oh": [
+    "एक वृत्त दूसरे के भीतर, और तीसरा वृत्त दोनों को काटता हुआ",
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "तीन वृत्त, प्रत्येक बाकी दोनों को काटता हुआ",
+    "दो परस्पर काटते वृत्त, दोनों एक तीसरे के भीतर"
+   ],
+   "eh": "सभी माताएँ महिलाएँ हैं; कुछ महिलाएँ और कुछ माताएँ डॉक्टर हैं, और कुछ डॉक्टर दोनों नहीं।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "MEDIUM",
+   "q": "Which diagram best represents the relationship among: Teachers, Singers, Dancers?",
+   "o": [
+    "One circle inside a second, and a third circle overlapping both",
+    "Three separate circles",
+    "Three circles, each overlapping the other two",
+    "Two separate circles, each overlapping a third"
+   ],
+   "a": 2,
+   "e": "A person can be any combination of the three.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: शिक्षक, गायक, नर्तक?",
+   "oh": [
+    "एक वृत्त दूसरे के भीतर, और तीसरा वृत्त दोनों को काटता हुआ",
+    "तीन अलग-अलग वृत्त",
+    "तीन वृत्त, प्रत्येक बाकी दोनों को काटता हुआ",
+    "दो अलग-अलग वृत्त, प्रत्येक एक तीसरे को काटता हुआ"
+   ],
+   "eh": "एक व्यक्ति तीनों का कोई भी मेल हो सकता है।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "HARD",
+   "q": "Which diagram best represents the relationship among: Males, Fathers, Brothers?",
+   "o": [
+    "Two separate circles, both inside a third",
+    "Three circles one inside another",
+    "Two overlapping circles, both inside a third",
+    "One circle inside a second, and a third circle overlapping both"
+   ],
+   "a": 2,
+   "e": "All fathers and all brothers are males, and a father can also be a brother.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: पुरुष, पिता, भाई?",
+   "oh": [
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर",
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "दो परस्पर काटते वृत्त, दोनों एक तीसरे के भीतर",
+    "एक वृत्त दूसरे के भीतर, और तीसरा वृत्त दोनों को काटता हुआ"
+   ],
+   "eh": "सभी पिता और सभी भाई पुरुष हैं, और एक पिता भाई भी हो सकता है।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "EASY",
+   "q": "Which diagram best represents the relationship among: Pen, Pencil, Eraser?",
+   "o": [
+    "Two separate circles, both inside a third",
+    "One circle inside a second, with the third circle separate",
+    "Three circles, each overlapping the other two",
+    "Three separate circles"
+   ],
+   "a": 3,
+   "e": "The three are different objects.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: पेन, पेंसिल, रबर?",
+   "oh": [
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर",
+    "एक वृत्त दूसरे के भीतर, तीसरा वृत्त अलग",
+    "तीन वृत्त, प्रत्येक बाकी दोनों को काटता हुआ",
+    "तीन अलग-अलग वृत्त"
+   ],
+   "eh": "तीनों अलग वस्तुएँ हैं।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "HARD",
+   "q": "Which diagram best represents the relationship among: Tall people, Indians, Europeans?",
+   "o": [
+    "Two separate circles, both inside a third",
+    "One circle inside a second, and a third circle overlapping both",
+    "Two separate circles, each overlapping a third",
+    "Three circles, each overlapping the other two"
+   ],
+   "a": 2,
+   "e": "No one is both Indian and European here, but some of each are tall.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: लंबे लोग, भारतीय, यूरोपीय?",
+   "oh": [
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर",
+    "एक वृत्त दूसरे के भीतर, और तीसरा वृत्त दोनों को काटता हुआ",
+    "दो अलग-अलग वृत्त, प्रत्येक एक तीसरे को काटता हुआ",
+    "तीन वृत्त, प्रत्येक बाकी दोनों को काटता हुआ"
+   ],
+   "eh": "यहाँ कोई भारतीय और यूरोपीय दोनों नहीं, पर दोनों में कुछ लंबे हैं।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "MEDIUM",
+   "q": "Which diagram best represents the relationship among: Hockey players, Cricket players, Sportspersons?",
+   "o": [
+    "Two separate circles, both inside a third",
+    "Three circles one inside another",
+    "Three circles, each overlapping the other two",
+    "Two overlapping circles, both inside a third"
+   ],
+   "a": 3,
+   "e": "Both are sportspersons, and one person can play both games.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: हॉकी खिलाड़ी, क्रिकेट खिलाड़ी, खिलाड़ी?",
+   "oh": [
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर",
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "तीन वृत्त, प्रत्येक बाकी दोनों को काटता हुआ",
+    "दो परस्पर काटते वृत्त, दोनों एक तीसरे के भीतर"
+   ],
+   "eh": "दोनों खिलाड़ी हैं, और एक व्यक्ति दोनों खेल सकता है।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "EASY",
+   "q": "Which diagram best represents the relationship among: Iron, Metals, Water?",
+   "o": [
+    "Three separate circles",
+    "One circle inside a second, and a third circle overlapping both",
+    "One circle inside a second, with the third circle separate",
+    "Three circles one inside another"
+   ],
+   "a": 2,
+   "e": "Iron is a metal; water is neither.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: लोहा, धातुएँ, पानी?",
+   "oh": [
+    "तीन अलग-अलग वृत्त",
+    "एक वृत्त दूसरे के भीतर, और तीसरा वृत्त दोनों को काटता हुआ",
+    "एक वृत्त दूसरे के भीतर, तीसरा वृत्त अलग",
+    "तीनों वृत्त एक-दूसरे के भीतर"
+   ],
+   "eh": "लोहा धातु है; पानी दोनों में नहीं।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "MEDIUM",
+   "q": "Which diagram best represents the relationship among: Rice, Wheat, Cereals?",
+   "o": [
+    "Three circles one inside another",
+    "One circle inside a second, with the third circle separate",
+    "Two overlapping circles, both inside a third",
+    "Two separate circles, both inside a third"
+   ],
+   "a": 3,
+   "e": "Rice and wheat are separate cereals.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: चावल, गेहूँ, अनाज?",
+   "oh": [
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "एक वृत्त दूसरे के भीतर, तीसरा वृत्त अलग",
+    "दो परस्पर काटते वृत्त, दोनों एक तीसरे के भीतर",
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर"
+   ],
+   "eh": "चावल और गेहूँ अलग-अलग अनाज हैं।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn-count",
+   "d": "MEDIUM",
+   "q": "In a group of 120 students, 70 like tea, 55 like coffee and 25 like both. How many like neither?",
+   "o": [
+    "25",
+    "30",
+    "20",
+    "15"
+   ],
+   "a": 2,
+   "e": "Tea or coffee = 70 + 55 − 25 = 100, so neither = 120 − 100 = 20.",
+   "qh": "120 विद्यार्थियों के समूह में 70 को चाय, 55 को कॉफ़ी और 25 को दोनों पसंद हैं। कितनों को दोनों में से कोई पसंद नहीं?",
+   "oh": [
+    "25",
+    "30",
+    "20",
+    "15"
+   ],
+   "eh": "चाय या कॉफ़ी = 70 + 55 − 25 = 100, अतः कोई नहीं = 120 − 100 = 20।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn-count",
+   "d": "MEDIUM",
+   "q": "Of 200 passengers, 130 carry a bag, 90 carry a suitcase and 30 carry neither. How many carry both?",
+   "o": [
+    "70",
+    "50",
+    "40",
+    "60"
+   ],
+   "a": 1,
+   "e": "At least one = 200 − 30 = 170, so both = 130 + 90 − 170 = 50.",
+   "qh": "200 यात्रियों में से 130 के पास बैग, 90 के पास सूटकेस है और 30 के पास दोनों में से कुछ नहीं। कितनों के पास दोनों हैं?",
+   "oh": [
+    "70",
+    "50",
+    "40",
+    "60"
+   ],
+   "eh": "कम से कम एक = 200 − 30 = 170, अतः दोनों = 130 + 90 − 170 = 50।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn-count",
+   "d": "HARD",
+   "q": "In a survey of 100 people, 60 read Hindi papers, 50 read English papers and 20 read both. How many read only English papers?",
+   "o": [
+    "40",
+    "50",
+    "20",
+    "30"
+   ],
+   "a": 3,
+   "e": "Only English = 50 − 20 = 30.",
+   "qh": "100 लोगों के सर्वेक्षण में 60 हिंदी, 50 अंग्रेज़ी अख़बार पढ़ते हैं और 20 दोनों पढ़ते हैं। कितने केवल अंग्रेज़ी अख़बार पढ़ते हैं?",
+   "oh": [
+    "40",
+    "50",
+    "20",
+    "30"
+   ],
+   "eh": "केवल अंग्रेज़ी = 50 − 20 = 30।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn-count",
+   "d": "HARD",
+   "q": "In a class, 40 students play cricket, 30 play football, 12 play both and 8 play neither. How many students are in the class?",
+   "o": [
+    "58",
+    "70",
+    "66",
+    "78"
+   ],
+   "a": 2,
+   "e": "At least one = 40 + 30 − 12 = 58; total = 58 + 8 = 66.",
+   "qh": "एक कक्षा में 40 विद्यार्थी क्रिकेट, 30 फ़ुटबॉल खेलते हैं, 12 दोनों खेलते हैं और 8 कोई नहीं। कक्षा में कितने विद्यार्थी हैं?",
+   "oh": [
+    "58",
+    "70",
+    "66",
+    "78"
+   ],
+   "eh": "कम से कम एक = 40 + 30 − 12 = 58; कुल = 58 + 8 = 66।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.vp",
+   "d": "EASY",
+   "q": "Who became the Vice-President of India in September 2025?",
+   "o": [
+    "Venkaiah Naidu",
+    "C. P. Radhakrishnan",
+    "Harivansh Narayan Singh",
+    "Om Birla"
+   ],
+   "a": 1,
+   "e": "C. P. Radhakrishnan won the election held after Jagdeep Dhankhar resigned in July 2025.",
+   "qh": "सितंबर 2025 में भारत के उपराष्ट्रपति कौन बने?",
+   "oh": [
+    "वेंकैया नायडू",
+    "सी. पी. राधाकृष्णन",
+    "हरिवंश नारायण सिंह",
+    "ओम बिरला"
+   ],
+   "eh": "जुलाई 2025 में जगदीप धनखड़ के इस्तीफ़े के बाद हुए चुनाव में सी. पी. राधाकृष्णन जीते।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.cji",
+   "d": "MEDIUM",
+   "q": "Who became the 53rd Chief Justice of India in November 2025?",
+   "o": [
+    "Justice B. R. Gavai",
+    "Justice Vikram Nath",
+    "Justice Surya Kant",
+    "Justice Sanjiv Khanna"
+   ],
+   "a": 2,
+   "e": "Justice Surya Kant succeeded Justice B. R. Gavai on 24 November 2025.",
+   "qh": "नवंबर 2025 में भारत के 53वें मुख्य न्यायाधीश कौन बने?",
+   "oh": [
+    "न्यायमूर्ति बी. आर. गवई",
+    "न्यायमूर्ति विक्रम नाथ",
+    "न्यायमूर्ति सूर्यकांत",
+    "न्यायमूर्ति संजीव खन्ना"
+   ],
+   "eh": "न्यायमूर्ति सूर्यकांत ने 24 नवंबर 2025 को न्यायमूर्ति बी. आर. गवई का स्थान लिया।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.wwc",
+   "d": "EASY",
+   "q": "India won the ICC Women's ODI World Cup 2025 by beating which team in the final?",
+   "o": [
+    "South Africa",
+    "England",
+    "Australia",
+    "New Zealand"
+   ],
+   "a": 0,
+   "e": "India beat South Africa in the final at Navi Mumbai on 2 November 2025.",
+   "qh": "भारत ने फ़ाइनल में किस टीम को हराकर ICC महिला वनडे विश्व कप 2025 जीता?",
+   "oh": [
+    "दक्षिण अफ़्रीका",
+    "इंग्लैंड",
+    "ऑस्ट्रेलिया",
+    "न्यूज़ीलैंड"
+   ],
+   "eh": "भारत ने 2 नवंबर 2025 को नवी मुंबई में फ़ाइनल में दक्षिण अफ़्रीका को हराया।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.axiom",
+   "d": "EASY",
+   "q": "Which Indian astronaut went to the International Space Station on the Axiom-4 mission in 2025?",
+   "o": [
+    "Prasanth Nair",
+    "Ajit Krishnan",
+    "Rakesh Sharma",
+    "Shubhanshu Shukla"
+   ],
+   "a": 3,
+   "e": "Group Captain Shubhanshu Shukla flew on Axiom-4 in June-July 2025.",
+   "qh": "2025 में एक्सिओम-4 मिशन से अंतरराष्ट्रीय अंतरिक्ष स्टेशन कौन भारतीय अंतरिक्ष यात्री गया?",
+   "oh": [
+    "प्रशांत नायर",
+    "अजीत कृष्णन",
+    "राकेश शर्मा",
+    "शुभांशु शुक्ला"
+   ],
+   "eh": "ग्रुप कैप्टन शुभांशु शुक्ला ने जून-जुलाई 2025 में एक्सिओम-4 से उड़ान भरी।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.sindoor",
+   "d": "MEDIUM",
+   "q": "Operation Sindoor, India's strikes on terror camps, was carried out in which month of 2025?",
+   "o": [
+    "March",
+    "May",
+    "June",
+    "August"
+   ],
+   "a": 1,
+   "e": "It began on 7 May 2025, after the Pahalgam attack of 22 April.",
+   "qh": "आतंकी ठिकानों पर भारत के हमले, ऑपरेशन सिंदूर, 2025 के किस महीने में किए गए?",
+   "oh": [
+    "मार्च",
+    "मई",
+    "जून",
+    "अगस्त"
+   ],
+   "eh": "यह 22 अप्रैल के पहलगाम हमले के बाद 7 मई 2025 को शुरू हुआ।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.jewar",
+   "d": "MEDIUM",
+   "q": "Noida International Airport, which began flights in June 2026, is in which district of Uttar Pradesh?",
+   "o": [
+    "Aligarh",
+    "Ghaziabad",
+    "Gautam Buddh Nagar",
+    "Bulandshahr"
+   ],
+   "a": 2,
+   "e": "The airport is at Jewar in Gautam Buddh Nagar district.",
+   "qh": "जून 2026 में उड़ानें शुरू करने वाला नोएडा अंतरराष्ट्रीय हवाई अड्डा उत्तर प्रदेश के किस ज़िले में है?",
+   "oh": [
+    "अलीगढ़",
+    "ग़ाज़ियाबाद",
+    "गौतम बुद्ध नगर",
+    "बुलंदशहर"
+   ],
+   "eh": "हवाई अड्डा गौतम बुद्ध नगर ज़िले के जेवर में है।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.kuno",
+   "d": "MEDIUM",
+   "q": "In which national park were nine cheetah cubs born in two litters, as announced in November 2026?",
+   "o": [
+    "Kanha",
+    "Bandhavgarh",
+    "Panna",
+    "Kuno"
+   ],
+   "a": 3,
+   "e": "The cubs were born at Kuno National Park, taking India's count to 62.",
+   "qh": "नवंबर 2026 में घोषित दो समूहों में नौ चीता शावक किस राष्ट्रीय उद्यान में जन्मे?",
+   "oh": [
+    "कान्हा",
+    "बांधवगढ़",
+    "पन्ना",
+    "कूनो"
+   ],
+   "eh": "शावक कूनो राष्ट्रीय उद्यान में जन्मे, जिससे भारत में संख्या 62 हुई।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.core-base",
+   "d": "HARD",
+   "q": "What is the base year of the revised Index of Core Industries released in July 2026?",
+   "o": [
+    "2022-23",
+    "2011-12",
+    "2017-18",
+    "2020-21"
+   ],
+   "a": 0,
+   "e": "The revised index uses 2022-23 as base year and covers nine industries, adding iron ore.",
+   "qh": "जुलाई 2026 में जारी संशोधित प्रमुख उद्योग सूचकांक का आधार वर्ष क्या है?",
+   "oh": [
+    "2022-23",
+    "2011-12",
+    "2017-18",
+    "2020-21"
+   ],
+   "eh": "संशोधित सूचकांक का आधार वर्ष 2022-23 है और इसमें लौह अयस्क जोड़कर नौ उद्योग हैं।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.vbgramg",
+   "d": "MEDIUM",
+   "q": "Which law replaced MGNREGA from 1 July 2026?",
+   "o": [
+    "PM Rozgar Act",
+    "VB-G RAM G Act",
+    "Gram Swaraj Act",
+    "Rural Wages Guarantee Act"
+   ],
+   "a": 1,
+   "e": "The Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act raised the guarantee to 125 days.",
+   "qh": "1 जुलाई 2026 से मनरेगा का स्थान किस क़ानून ने लिया?",
+   "oh": [
+    "पीएम रोज़गार अधिनियम",
+    "VB-G RAM G अधिनियम",
+    "ग्राम स्वराज अधिनियम",
+    "ग्रामीण मज़दूरी गारंटी अधिनियम"
+   ],
+   "eh": "विकसित भारत रोज़गार एवं आजीविका गारंटी मिशन (ग्रामीण) अधिनियम ने गारंटी 125 दिन की।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.kumbh",
+   "d": "EASY",
+   "q": "Where was the Maha Kumbh of 2025 held?",
+   "o": [
+    "Ujjain",
+    "Prayagraj",
+    "Nashik",
+    "Haridwar"
+   ],
+   "a": 1,
+   "e": "It was held at Prayagraj from 13 January to 26 February 2025.",
+   "qh": "2025 का महाकुंभ कहाँ आयोजित हुआ?",
+   "oh": [
+    "उज्जैन",
+    "प्रयागराज",
+    "नासिक",
+    "हरिद्वार"
+   ],
+   "eh": "यह 13 जनवरी से 26 फरवरी 2025 तक प्रयागराज में हुआ।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.gst",
+   "d": "MEDIUM",
+   "q": "From 22 September 2025, most goods fall in which two main GST slabs?",
+   "o": [
+    "5% and 12%",
+    "5% and 18%",
+    "12% and 28%",
+    "18% and 28%"
+   ],
+   "a": 1,
+   "e": "The 12% and 28% slabs were removed for most goods; a 40% rate applies to a few luxury and sin goods.",
+   "qh": "22 सितंबर 2025 से अधिकांश वस्तुएँ GST की किन दो मुख्य दरों में हैं?",
+   "oh": [
+    "5% and 12%",
+    "5% and 18%",
+    "12% and 28%",
+    "18% and 28%"
+   ],
+   "eh": "अधिकांश वस्तुओं के लिए 12% और 28% दरें हटाई गईं; कुछ विलासिता और हानिकारक वस्तुओं पर 40% दर है।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.indus",
+   "d": "MEDIUM",
+   "q": "Which treaty did India place in abeyance in April 2025?",
+   "o": [
+    "Simla Agreement",
+    "Ganga Waters Treaty",
+    "Indus Waters Treaty",
+    "Tashkent Declaration"
+   ],
+   "a": 2,
+   "e": "India held the Indus Waters Treaty in abeyance after the Pahalgam attack.",
+   "qh": "भारत ने अप्रैल 2025 में किस संधि को स्थगित रखा?",
+   "oh": [
+    "शिमला समझौता",
+    "गंगा जल संधि",
+    "सिंधु जल संधि",
+    "ताशकंद घोषणा"
+   ],
+   "eh": "पहलगाम हमले के बाद भारत ने सिंधु जल संधि को स्थगित रखा।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.fc16",
+   "d": "MEDIUM",
+   "q": "Who chairs the 16th Finance Commission?",
+   "o": [
+    "Arvind Panagariya",
+    "Raghuram Rajan",
+    "N. K. Singh",
+    "Y. V. Reddy"
+   ],
+   "a": 0,
+   "e": "Arvind Panagariya chairs the 16th Finance Commission, covering 2026-27 to 2030-31.",
+   "qh": "16वें वित्त आयोग के अध्यक्ष कौन हैं?",
+   "oh": [
+    "अरविंद पनगढ़िया",
+    "रघुराम राजन",
+    "एन. के. सिंह",
+    "वाई. वी. रेड्डी"
+   ],
+   "eh": "अरविंद पनगढ़िया 16वें वित्त आयोग (2026-27 से 2030-31) के अध्यक्ष हैं।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.da63",
+   "d": "MEDIUM",
+   "q": "From 1 July 2026, central government employees get Dearness Allowance at what rate of basic pay?",
+   "o": [
+    "60%",
+    "63%",
+    "58%",
+    "66%"
+   ],
+   "a": 1,
+   "e": "The Cabinet approved a rise from 60% to 63% in October 2026, effective 1 July 2026.",
+   "qh": "1 जुलाई 2026 से केंद्रीय कर्मचारियों को मूल वेतन के किस दर से महँगाई भत्ता मिलता है?",
+   "oh": [
+    "60%",
+    "63%",
+    "58%",
+    "66%"
+   ],
+   "eh": "मंत्रिमंडल ने अक्टूबर 2026 में 60% से 63% की वृद्धि मंज़ूर की, 1 जुलाई 2026 से प्रभावी।"
+  },
+  {
+   "t": "ntpc-ga-science",
+   "st": "ntpc-ga-science-core",
+   "k": "sci.c-unit-power",
+   "d": "EASY",
+   "q": "The SI unit of power is",
+   "o": [
+    "joule",
+    "newton",
+    "watt",
+    "ampere"
+   ],
+   "a": 2,
+   "e": "Power is measured in watts (joules per second).",
+   "qh": "शक्ति का SI मात्रक क्या है?",
+   "oh": [
+    "जूल",
+    "न्यूटन",
+    "वाट",
+    "ऐम्पियर"
+   ],
+   "eh": "शक्ति वाट (जूल प्रति सेकंड) में मापी जाती है।"
+  },
+  {
+   "t": "ntpc-ga-science",
+   "st": "ntpc-ga-science-core",
+   "k": "sci.c-rickets",
+   "d": "EASY",
+   "q": "Rickets in children is caused by the deficiency of",
+   "o": [
+    "Vitamin K",
+    "Vitamin D",
+    "Vitamin C",
+    "Vitamin B1"
+   ],
+   "a": 1,
+   "e": "Lack of vitamin D weakens bones and causes rickets.",
+   "qh": "बच्चों में रिकेट्स किसकी कमी से होता है?",
+   "oh": [
+    "विटामिन K",
+    "विटामिन D",
+    "विटामिन C",
+    "विटामिन B1"
+   ],
+   "eh": "विटामिन D की कमी से हड्डियाँ कमज़ोर होती हैं और रिकेट्स होता है।"
+  },
+  {
+   "t": "ntpc-ga-science",
+   "st": "ntpc-ga-science-core",
+   "k": "sci.c-insulin",
+   "d": "EASY",
+   "q": "Insulin is produced by the",
+   "o": [
+    "liver",
+    "thyroid gland",
+    "kidney",
+    "pancreas"
+   ],
+   "a": 3,
+   "e": "Beta cells in the islets of Langerhans of the pancreas make insulin.",
+   "qh": "इंसुलिन किसके द्वारा बनाया जाता है?",
+   "oh": [
+    "यकृत",
+    "थायरॉइड ग्रंथि",
+    "वृक्क",
+    "अग्न्याशय"
+   ],
+   "eh": "अग्न्याशय के लैंगरहैंस द्वीपों की बीटा कोशिकाएँ इंसुलिन बनाती हैं।"
+  },
+  {
+   "t": "ntpc-ga-science",
+   "st": "ntpc-ga-science-core",
+   "k": "sci.c-dry-ice",
+   "d": "MEDIUM",
+   "q": "Dry ice is the solid form of",
+   "o": [
+    "carbon dioxide",
+    "nitrogen",
+    "water",
+    "ammonia"
+   ],
+   "a": 0,
+   "e": "Dry ice is solid CO₂; it sublimes directly into gas.",
+   "qh": "शुष्क बर्फ़ (ड्राई आइस) किसका ठोस रूप है?",
+   "oh": [
+    "कार्बन डाइऑक्साइड",
+    "नाइट्रोजन",
+    "जल",
+    "अमोनिया"
+   ],
+   "eh": "शुष्क बर्फ़ ठोस CO₂ है; यह सीधे गैस में उर्ध्वपातित होती है।"
+  },
+  {
+   "t": "ntpc-ga-science",
+   "st": "ntpc-ga-science-core",
+   "k": "sci.c-brass",
+   "d": "MEDIUM",
+   "q": "Brass is an alloy of",
+   "o": [
+    "aluminium and copper",
+    "copper and zinc",
+    "copper and tin",
+    "iron and carbon"
+   ],
+   "a": 1,
+   "e": "Brass is copper with zinc; bronze is copper with tin.",
+   "qh": "पीतल किसकी मिश्रधातु है?",
+   "oh": [
+    "ऐल्युमिनियम और ताँबा",
+    "ताँबा और जस्ता",
+    "ताँबा और टिन",
+    "लोहा और कार्बन"
+   ],
+   "eh": "पीतल ताँबा और जस्ता है; काँसा ताँबा और टिन है।"
+  },
+  {
+   "t": "ntpc-ga-science",
+   "st": "ntpc-ga-science-core",
+   "k": "sci.c-largest-gland",
+   "d": "EASY",
+   "q": "The largest gland in the human body is the",
+   "o": [
+    "pancreas",
+    "thyroid",
+    "pituitary",
+    "liver"
+   ],
+   "a": 3,
+   "e": "The liver is the largest gland.",
+   "qh": "मानव शरीर की सबसे बड़ी ग्रंथि कौन-सी है?",
+   "oh": [
+    "अग्न्याशय",
+    "थायरॉइड",
+    "पीयूष ग्रंथि",
+    "यकृत"
+   ],
+   "eh": "यकृत सबसे बड़ी ग्रंथि है।"
+  },
+  {
+   "t": "ntpc-ga-science",
+   "st": "ntpc-ga-science-core",
+   "k": "sci.c-sound-vacuum",
+   "d": "EASY",
+   "q": "Sound cannot travel through",
+   "o": [
+    "water",
+    "steel",
+    "vacuum",
+    "air"
+   ],
+   "a": 2,
+   "e": "Sound needs a medium; it cannot pass through a vacuum.",
+   "qh": "ध्वनि किसमें से नहीं चल सकती?",
+   "oh": [
+    "जल",
+    "इस्पात",
+    "निर्वात",
+    "वायु"
+   ],
+   "eh": "ध्वनि को माध्यम चाहिए; यह निर्वात से नहीं गुज़र सकती।"
+  },
+  {
+   "t": "ntpc-ga-science",
+   "st": "ntpc-ga-science-core",
+   "k": "sci.c-kwh",
+   "d": "MEDIUM",
+   "q": "A 1000 W heater runs for 3 hours. The energy used is",
+   "o": [
+    "3000 kWh",
+    "0.3 kWh",
+    "3 kWh",
+    "30 kWh"
+   ],
+   "a": 2,
+   "e": "Energy = power × time = 1 kW × 3 h = 3 kWh (3 units).",
+   "qh": "1000 W का हीटर 3 घंटे चलता है। उपयोग हुई ऊर्जा कितनी है?",
+   "oh": [
+    "3000 kWh",
+    "0.3 kWh",
+    "3 kWh",
+    "30 kWh"
+   ],
+   "eh": "ऊर्जा = शक्ति × समय = 1 kW × 3 h = 3 kWh (3 यूनिट)।"
+  },
+  {
+   "t": "ntpc-ga-science",
+   "st": "ntpc-ga-science-core",
+   "k": "sci.c-noble-gas",
+   "d": "MEDIUM",
+   "q": "Which of the following is a noble gas?",
+   "o": [
+    "Nitrogen",
+    "Chlorine",
+    "Argon",
+    "Hydrogen"
+   ],
+   "a": 2,
+   "e": "Argon is in group 18 with helium, neon, krypton, xenon and radon.",
+   "qh": "निम्नलिखित में से कौन-सी उत्कृष्ट (अक्रिय) गैस है?",
+   "oh": [
+    "नाइट्रोजन",
+    "क्लोरीन",
+    "आर्गन",
+    "हाइड्रोजन"
+   ],
+   "eh": "आर्गन हीलियम, नियॉन, क्रिप्टॉन, ज़ेनॉन और रेडॉन के साथ समूह 18 में है।"
+  },
+  {
+   "t": "ntpc-ga-science",
+   "st": "ntpc-ga-science-core",
+   "k": "sci.c-cpu",
+   "d": "EASY",
+   "q": "Which part of a computer is called its 'brain'?",
+   "o": [
+    "Hard disk",
+    "Monitor",
+    "Keyboard",
+    "CPU"
+   ],
+   "a": 3,
+   "e": "The central processing unit carries out instructions.",
+   "qh": "कंप्यूटर के किस भाग को उसका 'मस्तिष्क' कहा जाता है?",
+   "oh": [
+    "हार्ड डिस्क",
+    "मॉनिटर",
+    "कीबोर्ड",
+    "CPU"
+   ],
+   "eh": "केंद्रीय प्रसंस्करण इकाई निर्देशों का पालन करती है।"
+  },
+  {
+   "t": "ntpc-ga-history",
+   "st": "ntpc-ga-history-core",
+   "k": "his.c-buddha-sermon",
+   "d": "EASY",
+   "q": "The Buddha gave his first sermon at",
+   "o": [
+    "Sarnath",
+    "Lumbini",
+    "Bodh Gaya",
+    "Kushinagar"
+   ],
+   "a": 0,
+   "e": "Enlightenment at Bodh Gaya, first sermon at Sarnath, death at Kushinagar, birth at Lumbini.",
+   "qh": "बुद्ध ने अपना पहला उपदेश कहाँ दिया?",
+   "oh": [
+    "सारनाथ",
+    "लुंबिनी",
+    "बोधगया",
+    "कुशीनगर"
+   ],
+   "eh": "बोधगया में ज्ञान, सारनाथ में पहला उपदेश, कुशीनगर में महापरिनिर्वाण, लुंबिनी में जन्म।"
+  },
+  {
+   "t": "ntpc-ga-history",
+   "st": "ntpc-ga-history-core",
+   "k": "his.c-plassey",
+   "d": "MEDIUM",
+   "q": "The Battle of Plassey (1757) was fought between the East India Company and",
+   "o": [
+    "Tipu Sultan",
+    "Shuja-ud-Daulah",
+    "Mir Qasim",
+    "Siraj-ud-Daulah"
+   ],
+   "a": 3,
+   "e": "Robert Clive defeated Siraj-ud-Daulah, Nawab of Bengal, at Plassey.",
+   "qh": "प्लासी का युद्ध (1757) ईस्ट इंडिया कंपनी और किसके बीच हुआ?",
+   "oh": [
+    "टीपू सुल्तान",
+    "शुजाउद्दौला",
+    "मीर क़ासिम",
+    "सिराजुद्दौला"
+   ],
+   "eh": "रॉबर्ट क्लाइव ने बंगाल के नवाब सिराजुद्दौला को प्लासी में हराया।"
+  },
+  {
+   "t": "ntpc-ga-history",
+   "st": "ntpc-ga-history-core",
+   "k": "his.c-qutub",
+   "d": "MEDIUM",
+   "q": "Who began the construction of the Qutub Minar?",
+   "o": [
+    "Qutb-ud-din Aibak",
+    "Alauddin Khalji",
+    "Firoz Shah Tughlaq",
+    "Iltutmish"
+   ],
+   "a": 0,
+   "e": "Aibak began it; Iltutmish completed the upper storeys.",
+   "qh": "क़ुतुब मीनार का निर्माण किसने शुरू कराया?",
+   "oh": [
+    "क़ुतुबुद्दीन ऐबक",
+    "अलाउद्दीन ख़िलजी",
+    "फ़ीरोज़ शाह तुग़लक़",
+    "इल्तुतमिश"
+   ],
+   "eh": "ऐबक ने इसे शुरू कराया; इल्तुतमिश ने ऊपरी मंज़िलें पूरी कराईं।"
+  },
+  {
+   "t": "ntpc-ga-history",
+   "st": "ntpc-ga-history-core",
+   "k": "his.c-quit-india",
+   "d": "EASY",
+   "q": "In which year did the Congress launch the Quit India Movement?",
+   "o": [
+    "1942",
+    "1920",
+    "1930",
+    "1947"
+   ],
+   "a": 0,
+   "e": "It began on 8 August 1942 at the Bombay session of the Congress.",
+   "qh": "कांग्रेस ने भारत छोड़ो आंदोलन किस वर्ष शुरू किया?",
+   "oh": [
+    "1942",
+    "1920",
+    "1930",
+    "1947"
+   ],
+   "eh": "यह 8 अगस्त 1942 को कांग्रेस के बंबई अधिवेशन में शुरू हुआ।"
+  },
+  {
+   "t": "ntpc-ga-history",
+   "st": "ntpc-ga-history-core",
+   "k": "his.c-partition-bengal",
+   "d": "MEDIUM",
+   "q": "The Partition of Bengal (1905) was announced by",
+   "o": [
+    "Lord Ripon",
+    "Lord Minto",
+    "Lord Curzon",
+    "Lord Dalhousie"
+   ],
+   "a": 2,
+   "e": "Viceroy Lord Curzon partitioned Bengal in 1905; it was annulled in 1911.",
+   "qh": "बंगाल विभाजन (1905) की घोषणा किसने की?",
+   "oh": [
+    "लॉर्ड रिपन",
+    "लॉर्ड मिंटो",
+    "लॉर्ड कर्ज़न",
+    "लॉर्ड डलहौज़ी"
+   ],
+   "eh": "वायसराय लॉर्ड कर्ज़न ने 1905 में बंगाल विभाजन किया; 1911 में इसे रद्द किया गया।"
+  },
+  {
+   "t": "ntpc-ga-history",
+   "st": "ntpc-ga-history-core",
+   "k": "his.c-akbar-capital",
+   "d": "MEDIUM",
+   "q": "Akbar built which city as his capital near Agra?",
+   "o": [
+    "Daulatabad",
+    "Tughlaqabad",
+    "Shahjahanabad",
+    "Fatehpur Sikri"
+   ],
+   "a": 3,
+   "e": "Fatehpur Sikri, with the Buland Darwaza, was built by Akbar.",
+   "qh": "अकबर ने आगरा के पास किस नगर को अपनी राजधानी के रूप में बसाया?",
+   "oh": [
+    "दौलताबाद",
+    "तुग़लक़ाबाद",
+    "शाहजहानाबाद",
+    "फ़तेहपुर सीकरी"
+   ],
+   "eh": "बुलंद दरवाज़े वाला फ़तेहपुर सीकरी अकबर ने बसाया।"
+  },
+  {
+   "t": "ntpc-ga-history",
+   "st": "ntpc-ga-history-core",
+   "k": "his.c-azad-hind",
+   "d": "MEDIUM",
+   "q": "The Azad Hind Fauj (INA) was led in Southeast Asia by",
+   "o": [
+    "Lala Lajpat Rai",
+    "Bhagat Singh",
+    "Subhas Chandra Bose",
+    "Chandrashekhar Azad"
+   ],
+   "a": 2,
+   "e": "Netaji Subhas Chandra Bose led the INA from 1943.",
+   "qh": "दक्षिण-पूर्व एशिया में आज़ाद हिंद फ़ौज का नेतृत्व किसने किया?",
+   "oh": [
+    "लाला लाजपत राय",
+    "भगत सिंह",
+    "सुभाष चंद्र बोस",
+    "चंद्रशेखर आज़ाद"
+   ],
+   "eh": "नेताजी सुभाष चंद्र बोस ने 1943 से INA का नेतृत्व किया।"
+  },
+  {
+   "t": "ntpc-ga-history",
+   "st": "ntpc-ga-history-core",
+   "k": "his.c-non-coop",
+   "d": "MEDIUM",
+   "q": "The Non-Cooperation Movement was called off after the incident at",
+   "o": [
+    "Jallianwala Bagh",
+    "Champaran",
+    "Kakori",
+    "Chauri Chaura"
+   ],
+   "a": 3,
+   "e": "Gandhi withdrew it in February 1922 after violence at Chauri Chaura (Gorakhpur).",
+   "qh": "असहयोग आंदोलन किस घटना के बाद वापस लिया गया?",
+   "oh": [
+    "जलियाँवाला बाग़",
+    "चंपारण",
+    "काकोरी",
+    "चौरी चौरा"
+   ],
+   "eh": "चौरी चौरा (गोरखपुर) की हिंसा के बाद गांधीजी ने फ़रवरी 1922 में इसे वापस लिया।"
+  },
+  {
+   "t": "ntpc-ga-geography",
+   "st": "ntpc-ga-geography-core",
+   "k": "geo.c-southern-tip",
+   "d": "MEDIUM",
+   "q": "The southernmost point of India is",
+   "o": [
+    "Kanyakumari",
+    "Rameswaram",
+    "Indira Point",
+    "Port Blair"
+   ],
+   "a": 2,
+   "e": "Indira Point on Great Nicobar is the southernmost point; Kanyakumari is the southern tip of the mainland.",
+   "qh": "भारत का सबसे दक्षिणी बिंदु कौन-सा है?",
+   "oh": [
+    "कन्याकुमारी",
+    "रामेश्वरम",
+    "इंदिरा पॉइंट",
+    "पोर्ट ब्लेयर"
+   ],
+   "eh": "ग्रेट निकोबार का इंदिरा पॉइंट सबसे दक्षिणी बिंदु है; कन्याकुमारी मुख्य भूमि का दक्षिणी छोर है।"
+  },
+  {
+   "t": "ntpc-ga-geography",
+   "st": "ntpc-ga-geography-core",
+   "k": "geo.c-loktak",
+   "d": "MEDIUM",
+   "q": "Loktak Lake is in",
+   "o": [
+    "Meghalaya",
+    "Manipur",
+    "Tripura",
+    "Assam"
+   ],
+   "a": 1,
+   "e": "Loktak in Manipur is known for its floating phumdis and Keibul Lamjao National Park.",
+   "qh": "लोकटक झील कहाँ है?",
+   "oh": [
+    "मेघालय",
+    "मणिपुर",
+    "त्रिपुरा",
+    "असम"
+   ],
+   "eh": "मणिपुर की लोकटक झील तैरते फुमदी और केबुल लामजाओ राष्ट्रीय उद्यान के लिए प्रसिद्ध है।"
+  },
+  {
+   "t": "ntpc-ga-geography",
+   "st": "ntpc-ga-geography-core",
+   "k": "geo.c-sunderbans",
+   "d": "EASY",
+   "q": "The Sundarbans delta is formed by the Ganga and the",
+   "o": [
+    "Godavari",
+    "Mahanadi",
+    "Brahmaputra",
+    "Yamuna"
+   ],
+   "a": 2,
+   "e": "The Ganga–Brahmaputra delta is the largest delta in the world.",
+   "qh": "सुंदरबन डेल्टा गंगा और किस नदी से बनता है?",
+   "oh": [
+    "गोदावरी",
+    "महानदी",
+    "ब्रह्मपुत्र",
+    "यमुना"
+   ],
+   "eh": "गंगा–ब्रह्मपुत्र डेल्टा विश्व का सबसे बड़ा डेल्टा है।"
+  },
+  {
+   "t": "ntpc-ga-geography",
+   "st": "ntpc-ga-geography-core",
+   "k": "geo.c-palk",
+   "d": "MEDIUM",
+   "q": "The Palk Strait separates India from",
+   "o": [
+    "Sri Lanka",
+    "Indonesia",
+    "Maldives",
+    "Myanmar"
+   ],
+   "a": 0,
+   "e": "The Palk Strait lies between Tamil Nadu and northern Sri Lanka.",
+   "qh": "पाक जलडमरूमध्य भारत को किससे अलग करता है?",
+   "oh": [
+    "श्रीलंका",
+    "इंडोनेशिया",
+    "मालदीव",
+    "म्यांमार"
+   ],
+   "eh": "पाक जलडमरूमध्य तमिलनाडु और उत्तरी श्रीलंका के बीच है।"
+  },
+  {
+   "t": "ntpc-ga-geography",
+   "st": "ntpc-ga-geography-core",
+   "k": "geo.c-smallest-state",
+   "d": "EASY",
+   "q": "The smallest state of India by area is",
+   "o": [
+    "Nagaland",
+    "Sikkim",
+    "Goa",
+    "Tripura"
+   ],
+   "a": 2,
+   "e": "Goa is the smallest state by area; Sikkim is the least populous.",
+   "qh": "क्षेत्रफल में भारत का सबसे छोटा राज्य कौन-सा है?",
+   "oh": [
+    "नागालैंड",
+    "सिक्किम",
+    "गोवा",
+    "त्रिपुरा"
+   ],
+   "eh": "क्षेत्रफल में गोवा सबसे छोटा राज्य है; जनसंख्या में सिक्किम सबसे छोटा।"
+  },
+  {
+   "t": "ntpc-ga-geography",
+   "st": "ntpc-ga-geography-core",
+   "k": "geo.c-mawsynram",
+   "d": "MEDIUM",
+   "q": "Mawsynram, one of the wettest places on Earth, is in",
+   "o": [
+    "Arunachal Pradesh",
+    "Meghalaya",
+    "Kerala",
+    "Assam"
+   ],
+   "a": 1,
+   "e": "Mawsynram is in the Khasi Hills of Meghalaya, near Cherrapunji (Sohra).",
+   "qh": "पृथ्वी के सबसे अधिक वर्षा वाले स्थानों में से एक मौसिनराम कहाँ है?",
+   "oh": [
+    "अरुणाचल प्रदेश",
+    "मेघालय",
+    "केरल",
+    "असम"
+   ],
+   "eh": "मौसिनराम मेघालय की खासी पहाड़ियों में चेरापूंजी (सोहरा) के पास है।"
+  },
+  {
+   "t": "ntpc-ga-geography",
+   "st": "ntpc-ga-geography-core",
+   "k": "geo.c-sahara",
+   "d": "EASY",
+   "q": "The largest hot desert in the world is the",
+   "o": [
+    "Kalahari",
+    "Thar",
+    "Gobi",
+    "Sahara"
+   ],
+   "a": 3,
+   "e": "The Sahara in North Africa is the largest hot desert.",
+   "qh": "विश्व का सबसे बड़ा गर्म मरुस्थल कौन-सा है?",
+   "oh": [
+    "कालाहारी",
+    "थार",
+    "गोबी",
+    "सहारा"
+   ],
+   "eh": "उत्तरी अफ़्रीका का सहारा सबसे बड़ा गर्म मरुस्थल है।"
+  },
+  {
+   "t": "ntpc-ga-geography",
+   "st": "ntpc-ga-geography-core",
+   "k": "geo.c-rly-hq",
+   "d": "MEDIUM",
+   "q": "The headquarters of the Northern Railway zone is at",
+   "o": [
+    "Lucknow",
+    "Gorakhpur",
+    "New Delhi",
+    "Jaipur"
+   ],
+   "a": 2,
+   "e": "Northern Railway: New Delhi (Baroda House). North Eastern: Gorakhpur; North Western: Jaipur.",
+   "qh": "उत्तर रेलवे ज़ोन का मुख्यालय कहाँ है?",
+   "oh": [
+    "लखनऊ",
+    "गोरखपुर",
+    "नई दिल्ली",
+    "जयपुर"
+   ],
+   "eh": "उत्तर रेलवे: नई दिल्ली (बड़ौदा हाउस)। पूर्वोत्तर: गोरखपुर; उत्तर पश्चिम: जयपुर।"
+  },
+  {
+   "t": "ntpc-ga-polity",
+   "st": "ntpc-ga-polity-core",
+   "k": "pol.c-part-iii",
+   "d": "MEDIUM",
+   "q": "Which part of the Constitution deals with Fundamental Rights?",
+   "o": [
+    "Part III",
+    "Part V",
+    "Part II",
+    "Part IV"
+   ],
+   "a": 0,
+   "e": "Part III (Articles 12–35) contains Fundamental Rights; Part IV has the Directive Principles.",
+   "qh": "संविधान का कौन-सा भाग मौलिक अधिकारों से संबंधित है?",
+   "oh": [
+    "भाग III",
+    "भाग V",
+    "भाग II",
+    "भाग IV"
+   ],
+   "eh": "भाग III (अनुच्छेद 12–35) में मौलिक अधिकार हैं; भाग IV में नीति-निदेशक तत्व।"
+  },
+  {
+   "t": "ntpc-ga-polity",
+   "st": "ntpc-ga-polity-core",
+   "k": "pol.c-president-age",
+   "d": "EASY",
+   "q": "The minimum age to become President of India is",
+   "o": [
+    "25 years",
+    "40 years",
+    "30 years",
+    "35 years"
+   ],
+   "a": 3,
+   "e": "Article 58 sets 35 years.",
+   "qh": "भारत का राष्ट्रपति बनने की न्यूनतम आयु क्या है?",
+   "oh": [
+    "25 years",
+    "40 years",
+    "30 years",
+    "35 years"
+   ],
+   "eh": "अनुच्छेद 58 में 35 वर्ष निर्धारित है।"
+  },
+  {
+   "t": "ntpc-ga-polity",
+   "st": "ntpc-ga-polity-core",
+   "k": "pol.c-lok-sabha-speaker",
+   "d": "EASY",
+   "q": "The presiding officer of the Lok Sabha is the",
+   "o": [
+    "Vice-President",
+    "President",
+    "Prime Minister",
+    "Speaker"
+   ],
+   "a": 3,
+   "e": "The Speaker presides over the Lok Sabha; the Vice-President chairs the Rajya Sabha.",
+   "qh": "लोकसभा का पीठासीन अधिकारी कौन होता है?",
+   "oh": [
+    "उपराष्ट्रपति",
+    "राष्ट्रपति",
+    "प्रधानमंत्री",
+    "अध्यक्ष (स्पीकर)"
+   ],
+   "eh": "लोकसभा की अध्यक्षता स्पीकर करते हैं; राज्यसभा की उपराष्ट्रपति।"
+  },
+  {
+   "t": "ntpc-ga-polity",
+   "st": "ntpc-ga-polity-core",
+   "k": "pol.c-emergency",
+   "d": "MEDIUM",
+   "q": "A national emergency is proclaimed under Article",
+   "o": [
+    "352",
+    "360",
+    "356",
+    "370"
+   ],
+   "a": 0,
+   "e": "Article 352: national emergency; 356: President's rule in a state; 360: financial emergency.",
+   "qh": "राष्ट्रीय आपातकाल किस अनुच्छेद के अंतर्गत घोषित होता है?",
+   "oh": [
+    "352",
+    "360",
+    "356",
+    "370"
+   ],
+   "eh": "अनुच्छेद 352: राष्ट्रीय आपातकाल; 356: राज्य में राष्ट्रपति शासन; 360: वित्तीय आपातकाल।"
+  },
+  {
+   "t": "ntpc-ga-polity",
+   "st": "ntpc-ga-polity-core",
+   "k": "pol.c-writ",
+   "d": "MEDIUM",
+   "q": "Which writ is issued to produce a detained person before the court?",
+   "o": [
+    "Mandamus",
+    "Quo warranto",
+    "Habeas corpus",
+    "Certiorari"
+   ],
+   "a": 2,
+   "e": "Habeas corpus means 'to have the body'; it protects against unlawful detention.",
+   "qh": "किसी बंदी व्यक्ति को न्यायालय के सामने प्रस्तुत करने के लिए कौन-सी रिट जारी होती है?",
+   "oh": [
+    "परमादेश",
+    "अधिकार पृच्छा",
+    "बंदी प्रत्यक्षीकरण",
+    "उत्प्रेषण"
+   ],
+   "eh": "बंदी प्रत्यक्षीकरण अवैध हिरासत से सुरक्षा देता है।"
+  },
+  {
+   "t": "ntpc-ga-polity",
+   "st": "ntpc-ga-polity-core",
+   "k": "pol.c-cag",
+   "d": "MEDIUM",
+   "q": "The Comptroller and Auditor General of India is appointed by the",
+   "o": [
+    "Chief Justice of India",
+    "President",
+    "Parliament",
+    "Prime Minister"
+   ],
+   "a": 1,
+   "e": "Article 148: the President appoints the CAG.",
+   "qh": "भारत के नियंत्रक एवं महालेखा परीक्षक की नियुक्ति कौन करता है?",
+   "oh": [
+    "भारत के मुख्य न्यायाधीश",
+    "राष्ट्रपति",
+    "संसद",
+    "प्रधानमंत्री"
+   ],
+   "eh": "अनुच्छेद 148: राष्ट्रपति CAG की नियुक्ति करते हैं।"
+  },
+  {
+   "t": "ntpc-ga-polity",
+   "st": "ntpc-ga-polity-core",
+   "k": "pol.c-lok-sabha-term",
+   "d": "EASY",
+   "q": "The normal term of the Lok Sabha is",
+   "o": [
+    "6 years",
+    "2 years",
+    "4 years",
+    "5 years"
+   ],
+   "a": 3,
+   "e": "Article 83: five years from its first meeting, unless dissolved earlier.",
+   "qh": "लोकसभा का सामान्य कार्यकाल कितना होता है?",
+   "oh": [
+    "6 years",
+    "2 years",
+    "4 years",
+    "5 years"
+   ],
+   "eh": "अनुच्छेद 83: पहली बैठक से पाँच वर्ष, यदि पहले भंग न हो।"
+  },
+  {
+   "t": "ntpc-ga-static",
+   "st": "ntpc-ga-static-core",
+   "k": "st.c-national-animal",
+   "d": "EASY",
+   "q": "The national animal of India is the",
+   "o": [
+    "lion",
+    "leopard",
+    "elephant",
+    "tiger"
+   ],
+   "a": 3,
+   "e": "The Bengal tiger is the national animal; the elephant is the national heritage animal.",
+   "qh": "भारत का राष्ट्रीय पशु कौन-सा है?",
+   "oh": [
+    "शेर",
+    "तेंदुआ",
+    "हाथी",
+    "बाघ"
+   ],
+   "eh": "बंगाल टाइगर राष्ट्रीय पशु है; हाथी राष्ट्रीय धरोहर पशु है।"
+  },
+  {
+   "t": "ntpc-ga-static",
+   "st": "ntpc-ga-static-core",
+   "k": "st.c-bharatanatyam",
+   "d": "EASY",
+   "q": "Bharatanatyam is a classical dance of",
+   "o": [
+    "Andhra Pradesh",
+    "Odisha",
+    "Tamil Nadu",
+    "Kerala"
+   ],
+   "a": 2,
+   "e": "Bharatanatyam: Tamil Nadu; Kathakali: Kerala; Odissi: Odisha; Kuchipudi: Andhra Pradesh.",
+   "qh": "भरतनाट्यम किस राज्य का शास्त्रीय नृत्य है?",
+   "oh": [
+    "आंध्र प्रदेश",
+    "ओडिशा",
+    "तमिलनाडु",
+    "केरल"
+   ],
+   "eh": "भरतनाट्यम: तमिलनाडु; कथकली: केरल; ओडिसी: ओडिशा; कुचिपुड़ी: आंध्र प्रदेश।"
+  },
+  {
+   "t": "ntpc-ga-static",
+   "st": "ntpc-ga-static-core",
+   "k": "st.c-gitanjali",
+   "d": "EASY",
+   "q": "'Gitanjali' was written by",
+   "o": [
+    "Rabindranath Tagore",
+    "Sarojini Naidu",
+    "Premchand",
+    "Bankim Chandra Chattopadhyay"
+   ],
+   "a": 0,
+   "e": "Tagore won the Nobel Prize in Literature in 1913 for Gitanjali.",
+   "qh": "'गीतांजलि' की रचना किसने की?",
+   "oh": [
+    "रवींद्रनाथ टैगोर",
+    "सरोजिनी नायडू",
+    "प्रेमचंद",
+    "बंकिम चंद्र चट्टोपाध्याय"
+   ],
+   "eh": "टैगोर को 1913 में गीतांजलि के लिए साहित्य का नोबेल मिला।"
+  },
+  {
+   "t": "ntpc-ga-static",
+   "st": "ntpc-ga-static-core",
+   "k": "st.c-cricket-players",
+   "d": "EASY",
+   "q": "How many players does each side field in a cricket match?",
+   "o": [
+    "9",
+    "10",
+    "12",
+    "11"
+   ],
+   "a": 3,
+   "e": "Each side fields eleven players.",
+   "qh": "क्रिकेट मैच में प्रत्येक पक्ष के कितने खिलाड़ी मैदान में होते हैं?",
+   "oh": [
+    "9",
+    "10",
+    "12",
+    "11"
+   ],
+   "eh": "प्रत्येक पक्ष के ग्यारह खिलाड़ी होते हैं।"
+  },
+  {
+   "t": "ntpc-ga-static",
+   "st": "ntpc-ga-static-core",
+   "k": "st.c-khel-ratna",
+   "d": "MEDIUM",
+   "q": "Which is the highest sporting award given by the Government of India?",
+   "o": [
+    "Arjuna Award",
+    "Dronacharya Award",
+    "Major Dhyan Chand Khel Ratna",
+    "Padma Shri"
+   ],
+   "a": 2,
+   "e": "The Khel Ratna, renamed after Major Dhyan Chand in 2021, is the highest sporting honour.",
+   "qh": "भारत सरकार द्वारा दिया जाने वाला सर्वोच्च खेल पुरस्कार कौन-सा है?",
+   "oh": [
+    "अर्जुन पुरस्कार",
+    "द्रोणाचार्य पुरस्कार",
+    "मेजर ध्यानचंद खेल रत्न",
+    "पद्म श्री"
+   ],
+   "eh": "2021 में मेजर ध्यानचंद के नाम पर रखा गया खेल रत्न सर्वोच्च खेल सम्मान है।"
+  },
+  {
+   "t": "ntpc-ga-static",
+   "st": "ntpc-ga-static-core",
+   "k": "st.c-pongal",
+   "d": "EASY",
+   "q": "Pongal is mainly celebrated in",
+   "o": [
+    "Punjab",
+    "Gujarat",
+    "Assam",
+    "Tamil Nadu"
+   ],
+   "a": 3,
+   "e": "Pongal is the harvest festival of Tamil Nadu; Lohri is Punjab's, Bihu Assam's.",
+   "qh": "पोंगल मुख्य रूप से कहाँ मनाया जाता है?",
+   "oh": [
+    "पंजाब",
+    "गुजरात",
+    "असम",
+    "तमिलनाडु"
+   ],
+   "eh": "पोंगल तमिलनाडु का फ़सल उत्सव है; लोहड़ी पंजाब का, बिहू असम का।"
+  },
+  {
+   "t": "ntpc-ga-static",
+   "st": "ntpc-ga-static-core",
+   "k": "st.c-rbi-hq",
+   "d": "EASY",
+   "q": "The headquarters of the Reserve Bank of India is in",
+   "o": [
+    "Kolkata",
+    "Chennai",
+    "Mumbai",
+    "New Delhi"
+   ],
+   "a": 2,
+   "e": "The RBI was set up in 1935 and moved its central office to Mumbai in 1937.",
+   "qh": "भारतीय रिज़र्व बैंक का मुख्यालय कहाँ है?",
+   "oh": [
+    "कोलकाता",
+    "चेन्नई",
+    "मुंबई",
+    "नई दिल्ली"
+   ],
+   "eh": "RBI 1935 में स्थापित हुआ और 1937 में उसका केंद्रीय कार्यालय मुंबई गया।"
+  },
+  {
+   "t": "ntpc-ga-static",
+   "st": "ntpc-ga-static-core",
+   "k": "st.c-icf",
+   "d": "MEDIUM",
+   "q": "The Integral Coach Factory of Indian Railways is located at",
+   "o": [
+    "Chennai (Perambur)",
+    "Kapurthala",
+    "Varanasi",
+    "Chittaranjan"
+   ],
+   "a": 0,
+   "e": "ICF is at Perambur, Chennai; Rail Coach Factory at Kapurthala; Banaras Locomotive Works at Varanasi; Chittaranjan Locomotive Works in West Bengal.",
+   "qh": "भारतीय रेल की इंटीग्रल कोच फ़ैक्टरी कहाँ स्थित है?",
+   "oh": [
+    "चेन्नई (पेरम्बूर)",
+    "कपूरथला",
+    "वाराणसी",
+    "चित्तरंजन"
+   ],
+   "eh": "ICF पेरम्बूर, चेन्नई में; रेल कोच फ़ैक्टरी कपूरथला में; बनारस रेल इंजन कारख़ाना वाराणसी में; चित्तरंजन रेल इंजन कारख़ाना पश्चिम बंगाल में।"
   }
  ]
 }

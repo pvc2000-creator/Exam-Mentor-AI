@@ -18,6 +18,8 @@ export type VerificationMethodT = "DETERMINISTIC_COMPUTATION" | "HUMAN_REVIEW" |
 
 /** Canonical in-memory question record used by importers, templates and validators. */
 export interface QuestionInput {
+  /** Fixed question id; when absent it is derived from the content fingerprint. Set for fixed questions so the id survives a content change. */
+  id?: string;
   subjectId: string;
   topicId: string;
   subtopicId?: string | null;

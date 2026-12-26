@@ -81,7 +81,8 @@ describe("admin import and review", () => {
     fd2.set("file", new File([JSON.stringify(raw)], "cfg.json", { type: "application/json" }));
     const ok = await json(await syllabusRoute(new Request("http://localhost/api/admin/syllabus", { method: "POST", body: fd2 })));
     expect(ok.body).toMatchObject({ version: raw.version, activated: false });
-    const active = await prisma.syllabusVersion.findMany({ where: { isActive: true } });
+    // Every exam has its own active syllabus; only MP Constable's must be unchanged by the upload.
+    const active = await prisma.syllabusVersion.findMany({ where: { isActive: true, exam: { code: raw.examCode } } });
     expect(active).toHaveLength(1);
     expect(active[0].version).not.toBe(raw.version);
   });

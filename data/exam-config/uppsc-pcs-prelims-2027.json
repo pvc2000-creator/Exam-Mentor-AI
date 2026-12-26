@@ -2,7 +2,7 @@
   "examCode": "UPPSC",
   "examName": "UPPSC Combined State / Upper Subordinate Services (PCS) Preliminary Examination, General Studies I",
   "examNameHi": "यूपीपीएससी सम्मिलित राज्य / प्रवर अधीनस्थ सेवा (पीसीएस) प्रारंभिक परीक्षा, सामान्य अध्ययन I",
-  "version": "2027.1",
+  "version": "2027.2",
   "cycle": "PCS Prelims 2027",
   "conductingBody": "Uttar Pradesh Public Service Commission (UPPSC), Prayagraj",
   "verification": "SECONDARY_CONSISTENT",
@@ -23,7 +23,9 @@
     "languages": [
       "HI",
       "EN"
-    ]
+    ],
+    "maxDirectShare": 0.13,
+    "maxDirectShareNote": "About 13% of the 2026 GS I paper was direct one-fact questions (count by the Smart lapi quality check, 2026-12-26; our own count gave about 15%). A full mock takes at most round(section size x 0.13) direct questions per section."
   },
   "sections": [
     {

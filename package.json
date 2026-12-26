@@ -19,6 +19,7 @@
     "review:export": "tsx scripts/review-export.ts",
     "review:import": "tsx scripts/review-import.ts",
     "bank:add-english": "tsx scripts/add-english.ts",
+    "bank:apply-fixes": "tsx scripts/apply-bank-fixes.ts",
     "analyze:papers": "tsx scripts/analyze-papers.ts",
     "report:quality": "tsx scripts/data-quality-report.ts",
     "simulate:learners": "tsx scripts/simulate-learners.ts",

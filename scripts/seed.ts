@@ -10,8 +10,9 @@
  */
 import { prisma } from "../src/lib/server/db";
 import path from "node:path";
-import { installExamConfig, loadConfigFile, lookupFromConfig, EXAM_CONFIG_FILES } from "../src/lib/server/syllabus";
+import { installExamConfig, loadConfigFile, lookupFromConfig, EXAM_CONFIG_FILES, MP_AUTHORED_FILE } from "../src/lib/server/syllabus";
 import { examAuthoredFile, examAuthoredQuestions } from "../src/lib/questions/exam-bank";
+import { applyBankFixes } from "../src/lib/questions/bank-fixes";
 import { importQuestions } from "../src/lib/server/importer";
 import { authoredQuestions, templateQuestions, BANK_SOURCES } from "../src/lib/questions/bank";
 import { loadPyqQuestions, pyqFilePath, upsertPyqPapers, PYQ_PAPERS } from "../src/lib/questions/pyq";
@@ -26,13 +27,22 @@ async function main() {
   await upsertPyqPapers(prisma);
 
   const variants = Number(process.env.SEED_VARIANTS ?? 14);
-  const t = await importQuestions({ questions: templateQuestions(variants), unresolved: [] }, lookup, { fileName: "templates", format: "template" });
+  const t = await importQuestions({ questions: applyBankFixes(templateQuestions(variants)), unresolved: [] }, lookup, { fileName: "templates", format: "template" });
   // SEED_AI_AUTHORED=false keeps the unreviewed AI-authored set out of this database; those questions then
   // enter only through a reviewed sheet (npm run review:import).
   const seedAuthored = (process.env.SEED_AI_AUTHORED ?? "true") !== "false";
   const a = seedAuthored
-    ? await importQuestions({ questions: authoredQuestions((id) => lookup.subjectOfTopic(id)), unresolved: [] }, lookup, { fileName: "authored-gk-science.json", format: "json" })
+    ? await importQuestions({ questions: applyBankFixes(authoredQuestions((id) => lookup.subjectOfTopic(id))), unresolved: [] }, lookup, { fileName: "authored-gk-science.json", format: "json" })
     : none;
+  // Topics the templates do not cover (picture reasoning, assumptions, emotional intelligence, decision making, word meaning).
+  if (seedAuthored) {
+    const m = await importQuestions(
+      { questions: applyBankFixes(examAuthoredQuestions(examAuthoredFile(MP_AUTHORED_FILE), (id) => lookup.subjectOfTopic(id))), unresolved: [] },
+      lookup,
+      { fileName: MP_AUTHORED_FILE, format: "json", expectedOptions: cfg.pattern.optionsPerQuestion, examCode: cfg.examCode },
+    );
+    console.log(`MP Constable extra topics: ${m.created} created, ${m.duplicates} duplicates, ${m.invalid} invalid.`);
+  }
   const seedPyq = (process.env.SEED_PYQ ?? "true") !== "false";
   const pyq = seedPyq ? loadPyqQuestions() : [];
   const p = pyq.length ? await importQuestions({ questions: pyq, unresolved: [] }, lookup, { fileName: "past-papers", format: "json" }) : none;
@@ -50,7 +60,7 @@ async function main() {
     if (!seedAuthored || !f.authored) { others.push(`${c.examCode}: config ${c.version}`); continue; }
     const lk = lookupFromConfig(c);
     const r = await importQuestions(
-      { questions: examAuthoredQuestions(examAuthoredFile(f.authored), (id) => lk.subjectOfTopic(id)), unresolved: [] },
+      { questions: applyBankFixes(examAuthoredQuestions(examAuthoredFile(f.authored), (id) => lk.subjectOfTopic(id))), unresolved: [] },
       lk,
       { fileName: f.authored, format: "json", expectedOptions: c.pattern.optionsPerQuestion, examCode: c.examCode },
     );

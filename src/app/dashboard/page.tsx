@@ -17,8 +17,16 @@ import { UpdatesDrawer, type RailNews } from "@/components/DashboardParts";
 import { testTitle } from "@/lib/labels";
 import { getLang } from "@/lib/server/lang";
 import { tr } from "@/lib/i18n";
+import { getActiveConfig } from "@/lib/server/syllabus";
 
 export const metadata = { title: "Dashboard · ExamMentor AI" };
+
+// The full mock's length comes from the student's own exam (Banking is 60 minutes, Railways 90).
+function paperTime(min: number, lang: "en" | "hi") {
+  const h = Math.floor(min / 60), m = min % 60;
+  if (lang === "hi") return [h === 1 ? "1 घंटा" : h ? `${h} घंटे` : "", m ? `${m} मिनट` : ""].filter(Boolean).join(" ");
+  return [h ? `${h} hr${h > 1 ? "s" : ""}` : "", m ? `${m} min` : ""].filter(Boolean).join(" ");
+}
 
 
 export default async function Dashboard({ searchParams }: { searchParams: Promise<{ welcome?: string }> }) {
@@ -26,6 +34,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   const exam = examByCode(user.targetExam);
   if (!exam?.open) redirect("/exams");
   const d = await getDashboard(user.id, exam.code);
+  const { config: paper } = await getActiveConfig(exam.code);
   const [pendingReview, news, mistakes, lang, startingDone, perf, board, plan] = await Promise.all([
     prisma.attempt.findFirst({ where: { userId: user.id, status: { not: "IN_PROGRESS" }, reviewCompletedAt: null }, orderBy: { submittedAt: "desc" }, select: { id: true, mockTest: { select: { title: true, type: true } } } }),
     latestNews(10),
@@ -73,7 +82,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
   }));
 
   const tiles = [
-    { href: "/mocks?type=FULL_LENGTH", label: t("Full length mock", "पूरा मॉक टेस्ट"), sub: t("100 Qs · 2 hrs, like the real exam", "100 प्रश्न · 2 घंटे, असली परीक्षा जैसा"), icon: Trophy, tint: "from-accent-400 to-accent-600" },
+    { href: "/mocks?type=FULL_LENGTH", label: t("Full length mock", "पूरा मॉक टेस्ट"), sub: t(`${paper.pattern.totalQuestions} Qs · ${paperTime(paper.pattern.durationMinutes, "en")}, like the real exam`, `${paper.pattern.totalQuestions} प्रश्न · ${paperTime(paper.pattern.durationMinutes, "hi")}, असली परीक्षा जैसा`), icon: Trophy, tint: "from-accent-400 to-accent-600" },
     { href: "/mocks?type=TOPIC_PRACTICE", label: t("Topic practice", "टॉपिक प्रैक्टिस"), sub: t("One topic, 5 to 60 Qs", "एक टॉपिक, 5 से 60 प्रश्न"), icon: Target, tint: "from-pink-400 to-rose-600" },
     { href: "/mocks?type=ADAPTIVE_WEAKNESS", label: t("Practise old mistakes", "पुरानी गलतियों का अभ्यास"), sub: t("Fix what went wrong", "जो गलत हुआ, उसे ठीक करें"), icon: RotateCcw, tint: "from-amber-400 to-orange-600" },
     { href: "/results", label: t("My results", "मेरे रिज़ल्ट"), sub: fresh ? t("After your first test", "पहले टेस्ट के बाद") : t(`${d.attempts.length} ${d.attempts.length === 1 ? "test" : "tests"}`, `${d.attempts.length} टेस्ट`), icon: ClipboardList, tint: "from-violet-400 to-violet-700" },

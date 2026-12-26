@@ -18,6 +18,9 @@ export const EXAM_CONFIG_FILES: Array<{ config: string; authored?: string }> = [
   { config: "ibps-po-prelims-2026.json", authored: "authored-banking.json" },
 ];
 
+/** MP Constable's own AI-authored set for topics the template bank does not cover (added after the 2026-12-26 quality check). */
+export const MP_AUTHORED_FILE = "authored-mp-constable.json";
+
 /** The exam a student is preparing for (their chosen exam if open, otherwise MP Constable). */
 export async function examCodeForUser(userId: string): Promise<string> {
   const u = await prisma.user.findUnique({ where: { id: userId }, select: { targetExam: true } });

@@ -1,0 +1,4758 @@
+{
+ "meta": {
+  "created": "2026-12-26",
+  "source": "Smart lapi quality check of 11,534 questions; each factual claim re-checked online before changing an answer",
+  "rule": "A fix replaces a question's content but keeps its question ID. A retired question is marked REJECTED so it leaves mocks; nothing is deleted."
+ },
+ "fixes": [
+  {
+   "id": "q_1383e7b933747a66c42f",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Outdated: Index of Core Industries revised July 2026 (base 2022-23, nine industries, electricity highest weight)",
+   "stem": "Consider the following statements: Statement-I: In the revised Index of Core Industries released in July 2026, iron ore was added, taking the number of core industries to nine. Statement-II: In the revised Index of Core Industries, electricity has the highest weight. Which one of the following is correct in respect of the above statements?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: जुलाई 2026 में जारी संशोधित प्रमुख उद्योग सूचकांक में लौह अयस्क जोड़ा गया, जिससे प्रमुख उद्योगों की संख्या नौ हो गई। कथन-II: संशोधित प्रमुख उद्योग सूचकांक में बिजली का भार सबसे अधिक है। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+     "textHi": "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है"
+    },
+    {
+     "key": "B",
+     "text": "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+     "textHi": "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता"
+    },
+    {
+     "key": "C",
+     "text": "Statement-I is correct but Statement-II is incorrect",
+     "textHi": "कथन-I सही है परंतु कथन-II गलत है"
+    },
+    {
+     "key": "D",
+     "text": "Statement-I is incorrect but Statement-II is correct",
+     "textHi": "कथन-I गलत है परंतु कथन-II सही है"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Both are correct. The revised index (base year 2022-23, released by DPIIT on 20 July 2026) added iron ore, making nine industries, and electricity now has the highest weight, ahead of refinery products. The weight of electricity does not explain why iron ore was added.",
+   "explanationHi": "दोनों सही हैं। संशोधित सूचकांक (आधार वर्ष 2022-23, DPIIT द्वारा 20 जुलाई 2026 को जारी) में लौह अयस्क जोड़ा गया, जिससे नौ उद्योग हो गए, और अब बिजली का भार सबसे अधिक है, रिफ़ाइनरी उत्पादों से आगे। बिजली का भार लौह अयस्क जोड़े जाने की व्याख्या नहीं करता।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_f6d40c614a5925d068c6",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Outdated explanation: SFB priority-sector target cut to 60% (RBI, 20 June 2025)",
+   "stem": "Consider the following statements: 1. Small Finance Banks must lend a large share of their credit to the priority sector. 2. Payments Banks can issue credit cards. Which of the statements given above is/are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. लघु वित्त बैंकों को अपने ऋण का बड़ा हिस्सा प्राथमिकता क्षेत्र को देना होता है। 2. भुगतान बैंक क्रेडिट कार्ड जारी कर सकते हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 only",
+     "textHi": "केवल 1"
+    },
+    {
+     "key": "B",
+     "text": "2 only",
+     "textHi": "केवल 2"
+    },
+    {
+     "key": "C",
+     "text": "Both 1 and 2",
+     "textHi": "1 और 2 दोनों"
+    },
+    {
+     "key": "D",
+     "text": "Neither 1 nor 2",
+     "textHi": "न तो 1 और न ही 2"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Statement 1 is correct: since FY 2025-26 Small Finance Banks must lend 60% of adjusted net bank credit to the priority sector (cut from 75% by the RBI in June 2025). Statement 2 is wrong: Payments Banks cannot lend and cannot issue credit cards.",
+   "explanationHi": "कथन 1 सही है: वित्त वर्ष 2025-26 से लघु वित्त बैंकों को समायोजित निवल बैंक ऋण का 60% प्राथमिकता क्षेत्र को देना होता है (RBI ने जून 2025 में इसे 75% से घटाया)। कथन 2 गलत है: भुगतान बैंक ऋण नहीं दे सकते और क्रेडिट कार्ड जारी नहीं कर सकते।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_90de68defc9cacc5cb4c",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Outdated: VB-G RAM G Act replaced MGNREGA on 1 July 2026 (125 days)",
+   "stem": "The VB-G RAM G Act, which replaced MGNREGA from 1 July 2026, guarantees how many days of wage employment per rural household in a financial year?",
+   "stemHi": "1 जुलाई 2026 से मनरेगा का स्थान लेने वाला VB-G RAM G अधिनियम प्रति ग्रामीण परिवार एक वित्त वर्ष में कितने दिनों के मज़दूरी रोज़गार की गारंटी देता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "150 days",
+     "textHi": "150 दिन"
+    },
+    {
+     "key": "B",
+     "text": "100 days",
+     "textHi": "100 दिन"
+    },
+    {
+     "key": "C",
+     "text": "125 days",
+     "textHi": "125 दिन"
+    },
+    {
+     "key": "D",
+     "text": "200 days",
+     "textHi": "200 दिन"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act came into force on 1 July 2026 and repealed MGNREGA. It raises the guarantee from 100 to 125 days of unskilled manual work a year.",
+   "explanationHi": "विकसित भारत रोज़गार एवं आजीविका गारंटी मिशन (ग्रामीण) अधिनियम 1 जुलाई 2026 से लागू हुआ और मनरेगा निरस्त हो गया। इसमें गारंटी 100 से बढ़ाकर वर्ष में 125 दिन के अकुशल शारीरिक काम की कर दी गई।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_9a9b3e1016cb0522750e",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Outdated: Noida International Airport began commercial flights on 15 June 2026",
+   "stem": "Noida International Airport, which began commercial flights in June 2026, is located at",
+   "stemHi": "जून 2026 में व्यावसायिक उड़ानें शुरू करने वाला नोएडा अंतरराष्ट्रीय हवाई अड्डा कहाँ स्थित है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Dadri",
+     "textHi": "दादरी"
+    },
+    {
+     "key": "B",
+     "text": "Jewar",
+     "textHi": "जेवर"
+    },
+    {
+     "key": "C",
+     "text": "Khurja",
+     "textHi": "खुर्जा"
+    },
+    {
+     "key": "D",
+     "text": "Hindon",
+     "textHi": "हिंडन"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Noida International Airport is at Jewar in Gautam Buddh Nagar district. Its first commercial flight landed on 15 June 2026.",
+   "explanationHi": "नोएडा अंतरराष्ट्रीय हवाई अड्डा गौतम बुद्ध नगर ज़िले के जेवर में है। इसकी पहली व्यावसायिक उड़ान 15 जून 2026 को उतरी।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_87163aaaeec6a54154d1",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Wrong answer: Godavari is the longest river entirely within India",
+   "stem": "The longest river flowing entirely within India is",
+   "stemHi": "पूर्णतः भारत में बहने वाली सबसे लंबी नदी कौन-सी है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Yamuna",
+     "textHi": "यमुना"
+    },
+    {
+     "key": "B",
+     "text": "Narmada",
+     "textHi": "नर्मदा"
+    },
+    {
+     "key": "C",
+     "text": "Ganga",
+     "textHi": "गंगा"
+    },
+    {
+     "key": "D",
+     "text": "Godavari",
+     "textHi": "गोदावरी"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The Godavari (about 1,465 km) is the longest river that flows entirely within India. The Ganga is longer, but its lower course flows through Bangladesh.",
+   "explanationHi": "गोदावरी (लगभग 1,465 किमी) पूरी तरह भारत में बहने वाली सबसे लंबी नदी है। गंगा अधिक लंबी है, पर उसका निचला भाग बांग्लादेश से होकर बहता है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_150617cd9dd37a9887a3",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Unclear puzzle: list all six people",
+   "stem": "Six people Q, R, S, T, V and W sit in a row facing north. V sits at the extreme left end. T and W are not neighbours. W sits immediately to the right of S. T and Q are not neighbours. Two people sit between T and Q, and T is to the left of Q. Two people sit between V and S, and V is to the left of S. Who sits immediately to the right of T?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V सबसे बाएँ छोर पर बैठा है। T और W पड़ोसी नहीं हैं। W, S के ठीक दाएँ बैठा है। T और Q पड़ोसी नहीं हैं। T और Q के बीच दो व्यक्ति बैठे हैं और T, Q के बाईं ओर है। V और S के बीच दो व्यक्ति बैठे हैं और V, S के बाईं ओर है। T के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "W"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "S"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: V, R, T, S, W, Q. So the answer is S.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, R, T, S, W, Q। अतः उत्तर S है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_911388445216017ecee1",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Outdated: Odisha has the largest coal resources (1 April 2025 inventory)",
+   "stem": "As per the coal inventory of 1 April 2025, which state has the largest coal resources in India?",
+   "stemHi": "1 अप्रैल 2025 की कोयला सूची के अनुसार भारत में सबसे अधिक कोयला संसाधन किस राज्य में हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Odisha",
+     "textHi": "ओडिशा"
+    },
+    {
+     "key": "B",
+     "text": "Jharkhand",
+     "textHi": "झारखंड"
+    },
+    {
+     "key": "C",
+     "text": "Chhattisgarh",
+     "textHi": "छत्तीसगढ़"
+    },
+    {
+     "key": "D",
+     "text": "West Bengal",
+     "textHi": "पश्चिम बंगाल"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Odisha has about 101 billion tonnes of coal resources, ahead of Jharkhand (about 93 billion tonnes), as on 1 April 2025 (Ministry of Coal). Older books list Jharkhand first.",
+   "explanationHi": "1 अप्रैल 2025 (कोयला मंत्रालय) के अनुसार ओडिशा में लगभग 101 अरब टन कोयला संसाधन हैं, झारखंड (लगभग 93 अरब टन) से अधिक। पुरानी किताबों में झारखंड पहले लिखा है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_e59a75a1ee7f31600598",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Wrong explanation and level: 3^20 is a multiple of 9",
+   "stem": "What is the remainder when 3^20 is divided by 9?",
+   "stemHi": "3^20 को 9 से भाग देने पर शेषफल क्या होगा?",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "1"
+    },
+    {
+     "key": "D",
+     "text": "0"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "3^20 = 9 × 3^18, so it is a multiple of 9 and the remainder is 0.",
+   "explanationHi": "3^20 = 9 × 3^18, इसलिए यह 9 का गुणज है और शेषफल 0 है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_bc5de4f85b7f8c77db48",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: list all six people",
+   "stem": "Six people P, Q, R, S, V and W sit in a row facing north. R sits immediately to the right of V. W and V are not neighbours. S and W are not neighbours. Only one person sits between W and Q, and Q is to the right of W. Two people sit between Q and R, and Q is to the left of R. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R, V के ठीक दाएँ बैठा है। W और V पड़ोसी नहीं हैं। S और W पड़ोसी नहीं हैं। W और Q के बीच केवल एक व्यक्ति बैठा है और Q, W के दाईं ओर है। Q और R के बीच दो व्यक्ति बैठे हैं और Q, R के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "V"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "W"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: W, P, Q, S, V, R. So the answer is P.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, P, Q, S, V, R। अतः उत्तर P है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_1c09a1c07c56fe4b1407",
+   "exam": "MP Police Constable",
+   "reason": "River offered as its own tributary",
+   "stem": "Which of these is a tributary of the Chambal?",
+   "stemHi": "इनमें से कौन सी चंबल की सहायक नदी है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tapti",
+     "textHi": "ताप्ती"
+    },
+    {
+     "key": "B",
+     "text": "Sindh",
+     "textHi": "सिंध"
+    },
+    {
+     "key": "C",
+     "text": "Ken",
+     "textHi": "केन"
+    },
+    {
+     "key": "D",
+     "text": "Kshipra",
+     "textHi": "क्षिप्रा"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "Kshipra joins the Chambal.",
+   "explanationHi": "क्षिप्रा चंबल में मिलती है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_e29109b86c5ffcf07c4e",
+   "exam": "MP Police Constable",
+   "reason": "River offered as its own tributary",
+   "stem": "Which of these is a tributary of the Son?",
+   "stemHi": "इनमें से कौन सी सोन की सहायक नदी है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Mahi",
+     "textHi": "माही"
+    },
+    {
+     "key": "B",
+     "text": "Dhasan",
+     "textHi": "धसान"
+    },
+    {
+     "key": "C",
+     "text": "Betwa",
+     "textHi": "बेतवा"
+    },
+    {
+     "key": "D",
+     "text": "Johila",
+     "textHi": "जोहिला"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "Johila joins the Son.",
+   "explanationHi": "जोहिला सोन में मिलती है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_ab0c3dd4304ea23045fb",
+   "exam": "MP Police Constable",
+   "reason": "Garbled wording; 'weak bones and teeth' also arguable",
+   "stem": "Excess of fluoride in drinking water causes:",
+   "stemHi": "पीने के पानी में फ्लोराइड की अधिकता से क्या होता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fluorosis",
+     "textHi": "फ्लोरोसिस"
+    },
+    {
+     "key": "B",
+     "text": "Anaemia",
+     "textHi": "एनीमिया (रक्ताल्पता)"
+    },
+    {
+     "key": "C",
+     "text": "Kwashiorkor",
+     "textHi": "क्वाशिओरकोर"
+    },
+    {
+     "key": "D",
+     "text": "Night blindness",
+     "textHi": "रतौंधी"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Too much fluoride in drinking water causes fluorosis, which stains teeth and stiffens bones.",
+   "explanationHi": "पीने के पानी में फ्लोराइड की अधिकता से फ्लोरोसिस होता है, जिससे दाँतों पर धब्बे पड़ते हैं और हड्डियाँ अकड़ जाती हैं।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_115f8117bec1e66c2a81",
+   "exam": "MP Police Constable",
+   "reason": "Correct option missing: the conclusions are a complementary pair, so 'Either I or II' is the answer",
+   "stem": "Statements: Some hills are doctors. All doctors are trees. Conclusions: I. All hills are trees. II. Some hills are not trees. Which conclusion(s) follow?",
+   "stemHi": "कथन: कुछ पहाड़ियाँ डॉक्टर हैं। सभी डॉक्टर पेड़ हैं। निष्कर्ष: I. सभी पहाड़ियाँ पेड़ हैं। II. कुछ पहाड़ियाँ पेड़ नहीं हैं। कौन सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Neither I nor II follows",
+     "textHi": "न I और न II अनुसरण करता है"
+    },
+    {
+     "key": "B",
+     "text": "Only II follows",
+     "textHi": "केवल II अनुसरण करता है"
+    },
+    {
+     "key": "C",
+     "text": "Either I or II follows",
+     "textHi": "या तो I या II अनुसरण करता है"
+    },
+    {
+     "key": "D",
+     "text": "Only I follows",
+     "textHi": "केवल I अनुसरण करता है"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Neither conclusion is certain on its own, but the two conclusions are about the same two groups and one of them must be true (they are a complementary pair: 'All' with 'Some ... not', or 'No' with 'Some'). So the answer is 'Either I or II follows'.",
+   "explanationHi": "कोई भी निष्कर्ष अकेले निश्चित नहीं है, पर दोनों निष्कर्ष उन्हीं दो समूहों के बारे में हैं और इनमें से एक अवश्य सत्य होगा (ये पूरक युग्म हैं: 'सभी' के साथ 'कुछ ... नहीं', या 'कोई नहीं' के साथ 'कुछ')। इसलिए उत्तर 'या तो I या II अनुसरण करता है' है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_1217c960512c149f2666",
+   "exam": "MP Police Constable",
+   "reason": "Correct option missing: the conclusions are a complementary pair, so 'Either I or II' is the answer",
+   "stem": "Statements: No rivers are chairs. No chairs are pens. Conclusions: I. Some pens are not rivers. II. All pens are rivers. Which conclusion(s) follow?",
+   "stemHi": "कथन: कोई नदियाँ कुर्सियाँ नहीं है। कोई कुर्सियाँ कलम नहीं है। निष्कर्ष: I. कुछ कलम नदियाँ नहीं हैं। II. सभी कलम नदियाँ हैं। कौन सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only II follows",
+     "textHi": "केवल II अनुसरण करता है"
+    },
+    {
+     "key": "B",
+     "text": "Either I or II follows",
+     "textHi": "या तो I या II अनुसरण करता है"
+    },
+    {
+     "key": "C",
+     "text": "Only I follows",
+     "textHi": "केवल I अनुसरण करता है"
+    },
+    {
+     "key": "D",
+     "text": "Neither I nor II follows",
+     "textHi": "न I और न II अनुसरण करता है"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Neither conclusion is certain on its own, but the two conclusions are about the same two groups and one of them must be true (they are a complementary pair: 'All' with 'Some ... not', or 'No' with 'Some'). So the answer is 'Either I or II follows'.",
+   "explanationHi": "कोई भी निष्कर्ष अकेले निश्चित नहीं है, पर दोनों निष्कर्ष उन्हीं दो समूहों के बारे में हैं और इनमें से एक अवश्य सत्य होगा (ये पूरक युग्म हैं: 'सभी' के साथ 'कुछ ... नहीं', या 'कोई नहीं' के साथ 'कुछ')। इसलिए उत्तर 'या तो I या II अनुसरण करता है' है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_31cbf688603f5a814039",
+   "exam": "MP Police Constable",
+   "reason": "Correct option missing: the conclusions are a complementary pair, so 'Either I or II' is the answer",
+   "stem": "Statements: No students are pens. No pens are rivers. Conclusions: I. No students are rivers. II. Some students are rivers. Which conclusion(s) follow?",
+   "stemHi": "कथन: कोई छात्र कलम नहीं है। कोई कलम नदियाँ नहीं है। निष्कर्ष: I. कोई छात्र नदियाँ नहीं है। II. कुछ छात्र नदियाँ हैं। कौन सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only II follows",
+     "textHi": "केवल II अनुसरण करता है"
+    },
+    {
+     "key": "B",
+     "text": "Neither I nor II follows",
+     "textHi": "न I और न II अनुसरण करता है"
+    },
+    {
+     "key": "C",
+     "text": "Either I or II follows",
+     "textHi": "या तो I या II अनुसरण करता है"
+    },
+    {
+     "key": "D",
+     "text": "Only I follows",
+     "textHi": "केवल I अनुसरण करता है"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Neither conclusion is certain on its own, but the two conclusions are about the same two groups and one of them must be true (they are a complementary pair: 'All' with 'Some ... not', or 'No' with 'Some'). So the answer is 'Either I or II follows'.",
+   "explanationHi": "कोई भी निष्कर्ष अकेले निश्चित नहीं है, पर दोनों निष्कर्ष उन्हीं दो समूहों के बारे में हैं और इनमें से एक अवश्य सत्य होगा (ये पूरक युग्म हैं: 'सभी' के साथ 'कुछ ... नहीं', या 'कोई नहीं' के साथ 'कुछ')। इसलिए उत्तर 'या तो I या II अनुसरण करता है' है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_40f90512b838dd37b87a",
+   "exam": "MP Police Constable",
+   "reason": "Correct option missing: the conclusions are a complementary pair, so 'Either I or II' is the answer",
+   "stem": "Statements: Some cats are teachers. Some teachers are pens. Conclusions: I. All pens are teachers. II. Some pens are not teachers. Which conclusion(s) follow?",
+   "stemHi": "कथन: कुछ बिल्लियाँ शिक्षक हैं। कुछ शिक्षक कलम हैं। निष्कर्ष: I. सभी कलम शिक्षक हैं। II. कुछ कलम शिक्षक नहीं हैं। कौन सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Either I or II follows",
+     "textHi": "या तो I या II अनुसरण करता है"
+    },
+    {
+     "key": "B",
+     "text": "Only I follows",
+     "textHi": "केवल I अनुसरण करता है"
+    },
+    {
+     "key": "C",
+     "text": "Neither I nor II follows",
+     "textHi": "न I और न II अनुसरण करता है"
+    },
+    {
+     "key": "D",
+     "text": "Only II follows",
+     "textHi": "केवल II अनुसरण करता है"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Neither conclusion is certain on its own, but the two conclusions are about the same two groups and one of them must be true (they are a complementary pair: 'All' with 'Some ... not', or 'No' with 'Some'). So the answer is 'Either I or II follows'.",
+   "explanationHi": "कोई भी निष्कर्ष अकेले निश्चित नहीं है, पर दोनों निष्कर्ष उन्हीं दो समूहों के बारे में हैं और इनमें से एक अवश्य सत्य होगा (ये पूरक युग्म हैं: 'सभी' के साथ 'कुछ ... नहीं', या 'कोई नहीं' के साथ 'कुछ')। इसलिए उत्तर 'या तो I या II अनुसरण करता है' है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_64a8a1a66d7d916503df",
+   "exam": "MP Police Constable",
+   "reason": "Correct option missing: the conclusions are a complementary pair, so 'Either I or II' is the answer",
+   "stem": "Statements: All stones are trees. Some trees are hills. Conclusions: I. Some hills are not trees. II. All hills are trees. Which conclusion(s) follow?",
+   "stemHi": "कथन: सभी पत्थर पेड़ हैं। कुछ पेड़ पहाड़ियाँ हैं। निष्कर्ष: I. कुछ पहाड़ियाँ पेड़ नहीं हैं। II. सभी पहाड़ियाँ पेड़ हैं। कौन सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only I follows",
+     "textHi": "केवल I अनुसरण करता है"
+    },
+    {
+     "key": "B",
+     "text": "Either I or II follows",
+     "textHi": "या तो I या II अनुसरण करता है"
+    },
+    {
+     "key": "C",
+     "text": "Neither I nor II follows",
+     "textHi": "न I और न II अनुसरण करता है"
+    },
+    {
+     "key": "D",
+     "text": "Only II follows",
+     "textHi": "केवल II अनुसरण करता है"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Neither conclusion is certain on its own, but the two conclusions are about the same two groups and one of them must be true (they are a complementary pair: 'All' with 'Some ... not', or 'No' with 'Some'). So the answer is 'Either I or II follows'.",
+   "explanationHi": "कोई भी निष्कर्ष अकेले निश्चित नहीं है, पर दोनों निष्कर्ष उन्हीं दो समूहों के बारे में हैं और इनमें से एक अवश्य सत्य होगा (ये पूरक युग्म हैं: 'सभी' के साथ 'कुछ ... नहीं', या 'कोई नहीं' के साथ 'कुछ')। इसलिए उत्तर 'या तो I या II अनुसरण करता है' है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_a314ccda35d44ab9c71e",
+   "exam": "MP Police Constable",
+   "reason": "Correct option missing: the conclusions are a complementary pair, so 'Either I or II' is the answer",
+   "stem": "Statements: No rings are birds. All birds are dogs. Conclusions: I. No dogs are rings. II. Some dogs are rings. Which conclusion(s) follow?",
+   "stemHi": "कथन: कोई अँगूठियाँ पक्षी नहीं है। सभी पक्षी कुत्ते हैं। निष्कर्ष: I. कोई कुत्ते अँगूठियाँ नहीं है। II. कुछ कुत्ते अँगूठियाँ हैं। कौन सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only I follows",
+     "textHi": "केवल I अनुसरण करता है"
+    },
+    {
+     "key": "B",
+     "text": "Either I or II follows",
+     "textHi": "या तो I या II अनुसरण करता है"
+    },
+    {
+     "key": "C",
+     "text": "Only II follows",
+     "textHi": "केवल II अनुसरण करता है"
+    },
+    {
+     "key": "D",
+     "text": "Neither I nor II follows",
+     "textHi": "न I और न II अनुसरण करता है"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Neither conclusion is certain on its own, but the two conclusions are about the same two groups and one of them must be true (they are a complementary pair: 'All' with 'Some ... not', or 'No' with 'Some'). So the answer is 'Either I or II follows'.",
+   "explanationHi": "कोई भी निष्कर्ष अकेले निश्चित नहीं है, पर दोनों निष्कर्ष उन्हीं दो समूहों के बारे में हैं और इनमें से एक अवश्य सत्य होगा (ये पूरक युग्म हैं: 'सभी' के साथ 'कुछ ... नहीं', या 'कोई नहीं' के साथ 'कुछ')। इसलिए उत्तर 'या तो I या II अनुसरण करता है' है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_a3fe6c59ed4f229b71c5",
+   "exam": "MP Police Constable",
+   "reason": "Correct option missing: the conclusions are a complementary pair, so 'Either I or II' is the answer",
+   "stem": "Statements: No books are trees. No trees are birds. Conclusions: I. No birds are books. II. Some birds are books. Which conclusion(s) follow?",
+   "stemHi": "कथन: कोई किताबें पेड़ नहीं है। कोई पेड़ पक्षी नहीं है। निष्कर्ष: I. कोई पक्षी किताबें नहीं है। II. कुछ पक्षी किताबें हैं। कौन सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only II follows",
+     "textHi": "केवल II अनुसरण करता है"
+    },
+    {
+     "key": "B",
+     "text": "Either I or II follows",
+     "textHi": "या तो I या II अनुसरण करता है"
+    },
+    {
+     "key": "C",
+     "text": "Only I follows",
+     "textHi": "केवल I अनुसरण करता है"
+    },
+    {
+     "key": "D",
+     "text": "Neither I nor II follows",
+     "textHi": "न I और न II अनुसरण करता है"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Neither conclusion is certain on its own, but the two conclusions are about the same two groups and one of them must be true (they are a complementary pair: 'All' with 'Some ... not', or 'No' with 'Some'). So the answer is 'Either I or II follows'.",
+   "explanationHi": "कोई भी निष्कर्ष अकेले निश्चित नहीं है, पर दोनों निष्कर्ष उन्हीं दो समूहों के बारे में हैं और इनमें से एक अवश्य सत्य होगा (ये पूरक युग्म हैं: 'सभी' के साथ 'कुछ ... नहीं', या 'कोई नहीं' के साथ 'कुछ')। इसलिए उत्तर 'या तो I या II अनुसरण करता है' है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_ba46e9962bcdfaad32d8",
+   "exam": "MP Police Constable",
+   "reason": "Correct option missing: the conclusions are a complementary pair, so 'Either I or II' is the answer",
+   "stem": "Statements: Some buses are doctors. Some doctors are trees. Conclusions: I. Some buses are not trees. II. All buses are trees. Which conclusion(s) follow?",
+   "stemHi": "कथन: कुछ बसें डॉक्टर हैं। कुछ डॉक्टर पेड़ हैं। निष्कर्ष: I. कुछ बसें पेड़ नहीं हैं। II. सभी बसें पेड़ हैं। कौन सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Either I or II follows",
+     "textHi": "या तो I या II अनुसरण करता है"
+    },
+    {
+     "key": "B",
+     "text": "Only I follows",
+     "textHi": "केवल I अनुसरण करता है"
+    },
+    {
+     "key": "C",
+     "text": "Neither I nor II follows",
+     "textHi": "न I और न II अनुसरण करता है"
+    },
+    {
+     "key": "D",
+     "text": "Only II follows",
+     "textHi": "केवल II अनुसरण करता है"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Neither conclusion is certain on its own, but the two conclusions are about the same two groups and one of them must be true (they are a complementary pair: 'All' with 'Some ... not', or 'No' with 'Some'). So the answer is 'Either I or II follows'.",
+   "explanationHi": "कोई भी निष्कर्ष अकेले निश्चित नहीं है, पर दोनों निष्कर्ष उन्हीं दो समूहों के बारे में हैं और इनमें से एक अवश्य सत्य होगा (ये पूरक युग्म हैं: 'सभी' के साथ 'कुछ ... नहीं', या 'कोई नहीं' के साथ 'कुछ')। इसलिए उत्तर 'या तो I या II अनुसरण करता है' है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_d9cda6574f6a9dc218ca",
+   "exam": "MP Police Constable",
+   "reason": "Correct option missing: the conclusions are a complementary pair, so 'Either I or II' is the answer",
+   "stem": "Statements: All cats are pens. No pens are stones. Conclusions: I. All pens are cats. II. Some pens are not cats. Which conclusion(s) follow?",
+   "stemHi": "कथन: सभी बिल्लियाँ कलम हैं। कोई कलम पत्थर नहीं है। निष्कर्ष: I. सभी कलम बिल्लियाँ हैं। II. कुछ कलम बिल्लियाँ नहीं हैं। कौन सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only I follows",
+     "textHi": "केवल I अनुसरण करता है"
+    },
+    {
+     "key": "B",
+     "text": "Either I or II follows",
+     "textHi": "या तो I या II अनुसरण करता है"
+    },
+    {
+     "key": "C",
+     "text": "Only II follows",
+     "textHi": "केवल II अनुसरण करता है"
+    },
+    {
+     "key": "D",
+     "text": "Neither I nor II follows",
+     "textHi": "न I और न II अनुसरण करता है"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Neither conclusion is certain on its own, but the two conclusions are about the same two groups and one of them must be true (they are a complementary pair: 'All' with 'Some ... not', or 'No' with 'Some'). So the answer is 'Either I or II follows'.",
+   "explanationHi": "कोई भी निष्कर्ष अकेले निश्चित नहीं है, पर दोनों निष्कर्ष उन्हीं दो समूहों के बारे में हैं और इनमें से एक अवश्य सत्य होगा (ये पूरक युग्म हैं: 'सभी' के साथ 'कुछ ... नहीं', या 'कोई नहीं' के साथ 'कुछ')। इसलिए उत्तर 'या तो I या II अनुसरण करता है' है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_ed669f6c2df65bd2c494",
+   "exam": "MP Police Constable",
+   "reason": "Correct option missing: the conclusions are a complementary pair, so 'Either I or II' is the answer",
+   "stem": "Statements: All buses are books. Some books are pens. Conclusions: I. No pens are buses. II. Some pens are buses. Which conclusion(s) follow?",
+   "stemHi": "कथन: सभी बसें किताबें हैं। कुछ किताबें कलम हैं। निष्कर्ष: I. कोई कलम बसें नहीं है। II. कुछ कलम बसें हैं। कौन सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Either I or II follows",
+     "textHi": "या तो I या II अनुसरण करता है"
+    },
+    {
+     "key": "B",
+     "text": "Only I follows",
+     "textHi": "केवल I अनुसरण करता है"
+    },
+    {
+     "key": "C",
+     "text": "Neither I nor II follows",
+     "textHi": "न I और न II अनुसरण करता है"
+    },
+    {
+     "key": "D",
+     "text": "Only II follows",
+     "textHi": "केवल II अनुसरण करता है"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Neither conclusion is certain on its own, but the two conclusions are about the same two groups and one of them must be true (they are a complementary pair: 'All' with 'Some ... not', or 'No' with 'Some'). So the answer is 'Either I or II follows'.",
+   "explanationHi": "कोई भी निष्कर्ष अकेले निश्चित नहीं है, पर दोनों निष्कर्ष उन्हीं दो समूहों के बारे में हैं और इनमें से एक अवश्य सत्य होगा (ये पूरक युग्म हैं: 'सभी' के साथ 'कुछ ... नहीं', या 'कोई नहीं' के साथ 'कुछ')। इसलिए उत्तर 'या तो I या II अनुसरण करता है' है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_ed19f62d1b6ad2469b89",
+   "exam": "MP Police Constable",
+   "reason": "Correct option missing: Q ≤ V means either V > Q or V = Q",
+   "stem": "Statement: T > Q ≤ U = V. Conclusions: I. V > Q II. V = Q. Which is definitely true?",
+   "stemHi": "कथन: T > Q ≤ U = V। निष्कर्ष: I. V > Q II. V = Q। कौन सा निश्चित रूप से सत्य है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Neither I nor II is true",
+     "textHi": "न I और न II सत्य है"
+    },
+    {
+     "key": "B",
+     "text": "Only I is true",
+     "textHi": "केवल I सत्य है"
+    },
+    {
+     "key": "C",
+     "text": "Only II is true",
+     "textHi": "केवल II सत्य है"
+    },
+    {
+     "key": "D",
+     "text": "Either I or II is true",
+     "textHi": "या तो I या II सत्य है"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "From Q ≤ U = V we get Q ≤ V. So either V > Q or V = Q, but we cannot say which. The answer is 'Either I or II is true'.",
+   "explanationHi": "Q ≤ U = V से Q ≤ V मिलता है। अतः या तो V > Q या V = Q, पर कौन-सा, यह नहीं कह सकते। उत्तर 'या तो I या II सत्य है' है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_885cd92aa2bed72d30f1",
+   "exam": "MP Police Constable",
+   "reason": "Outdated: VB-G RAM G Act replaced MGNREGA on 1 July 2026",
+   "stem": "The MGNREGA Act of 2005, replaced on 1 July 2026, guaranteed how many days of work a year to a rural household?",
+   "stemHi": "1 जुलाई 2026 को बदले गए मनरेगा अधिनियम, 2005 में ग्रामीण परिवार को वर्ष में कितने दिन के काम की गारंटी थी?",
+   "options": [
+    {
+     "key": "A",
+     "text": "100 days",
+     "textHi": "100 दिन"
+    },
+    {
+     "key": "B",
+     "text": "50 days",
+     "textHi": "50 दिन"
+    },
+    {
+     "key": "C",
+     "text": "200 days",
+     "textHi": "200 दिन"
+    },
+    {
+     "key": "D",
+     "text": "150 days",
+     "textHi": "150 दिन"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "MGNREGA guaranteed 100 days of work a year. From 1 July 2026 the VB-G RAM G Act replaced it and raised the guarantee to 125 days.",
+   "explanationHi": "मनरेगा में वर्ष में 100 दिन के काम की गारंटी थी। 1 जुलाई 2026 से VB-G RAM G अधिनियम ने इसका स्थान लिया और गारंटी 125 दिन कर दी।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_affd29d16dd75c068e82",
+   "exam": "MP Police Constable",
+   "reason": "Outdated: DA raised to 63% from 1 July 2026",
+   "stem": "From 1 July 2026, the Dearness Allowance for central government employees was raised to what?",
+   "stemHi": "1 जुलाई 2026 से केंद्रीय सरकारी कर्मचारियों का महँगाई भत्ता बढ़ाकर कितना किया गया?",
+   "options": [
+    {
+     "key": "A",
+     "text": "60%"
+    },
+    {
+     "key": "B",
+     "text": "65%"
+    },
+    {
+     "key": "C",
+     "text": "58%"
+    },
+    {
+     "key": "D",
+     "text": "63%"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The Union Cabinet approved a 3-point rise in October 2026, taking DA from 60% to 63% of basic pay with effect from 1 July 2026. (DA had been 60% from January 2026.)",
+   "explanationHi": "केंद्रीय मंत्रिमंडल ने अक्टूबर 2026 में 3 अंक की वृद्धि मंज़ूर की, जिससे 1 जुलाई 2026 से महँगाई भत्ता मूल वेतन के 60% से 63% हो गया। (जनवरी 2026 से यह 60% था।)",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_01932ac31a7da4b045ff",
+   "exam": "MP Police Constable",
+   "reason": "Two correct options (Pneumonia also affects the lungs)",
+   "stem": "Which disease mainly affects the Lungs (airways)?",
+   "stemHi": "कौन सा रोग मुख्य रूप से फेफड़े (श्वास नली) को प्रभावित करता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Typhoid",
+     "textHi": "टाइफ़ाइड"
+    },
+    {
+     "key": "B",
+     "text": "Cataract",
+     "textHi": "मोतियाबिंद"
+    },
+    {
+     "key": "C",
+     "text": "Asthma",
+     "textHi": "दमा (अस्थमा)"
+    },
+    {
+     "key": "D",
+     "text": "Jaundice",
+     "textHi": "पीलिया"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Asthma affects the Lungs (airways).",
+   "explanationHi": "दमा (अस्थमा) फेफड़े (श्वास नली) को प्रभावित करता है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_11c3f62ff595d0951f21",
+   "exam": "MP Police Constable",
+   "reason": "Two options say the same thing",
+   "stem": "Asthma mainly affects the:",
+   "stemHi": "दमा (अस्थमा) मुख्य रूप से किस अंग को प्रभावित करता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Liver",
+     "textHi": "यकृत (लीवर)"
+    },
+    {
+     "key": "B",
+     "text": "Kidneys",
+     "textHi": "गुर्दे"
+    },
+    {
+     "key": "C",
+     "text": "Lungs (airways)",
+     "textHi": "फेफड़े (श्वास नली)"
+    },
+    {
+     "key": "D",
+     "text": "Brain and spinal cord covering",
+     "textHi": "मस्तिष्क और मेरुरज्जु का आवरण"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Asthma affects the Lungs (airways).",
+   "explanationHi": "दमा (अस्थमा) फेफड़े (श्वास नली) को प्रभावित करता है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_560629c2429ed281eb05",
+   "exam": "MP Police Constable",
+   "reason": "Two options say the same thing",
+   "stem": "Pneumonia mainly affects the:",
+   "stemHi": "निमोनिया मुख्य रूप से किस अंग को प्रभावित करता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Lungs",
+     "textHi": "फेफड़े"
+    },
+    {
+     "key": "B",
+     "text": "Brain and spinal cord covering",
+     "textHi": "मस्तिष्क और मेरुरज्जु का आवरण"
+    },
+    {
+     "key": "C",
+     "text": "Kidneys",
+     "textHi": "गुर्दे"
+    },
+    {
+     "key": "D",
+     "text": "Joints",
+     "textHi": "जोड़"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Pneumonia affects the Lungs.",
+   "explanationHi": "निमोनिया फेफड़े को प्रभावित करता है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_bfe9b0b9fdcaa887df43",
+   "exam": "MP Police Constable",
+   "reason": "Two correct options (Asthma also affects the lungs)",
+   "stem": "Which disease mainly affects the Lungs?",
+   "stemHi": "कौन सा रोग मुख्य रूप से फेफड़े को प्रभावित करता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pneumonia",
+     "textHi": "निमोनिया"
+    },
+    {
+     "key": "B",
+     "text": "Meningitis",
+     "textHi": "मेनिनजाइटिस"
+    },
+    {
+     "key": "C",
+     "text": "Cataract",
+     "textHi": "मोतियाबिंद"
+    },
+    {
+     "key": "D",
+     "text": "Jaundice",
+     "textHi": "पीलिया"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Pneumonia affects the Lungs.",
+   "explanationHi": "निमोनिया फेफड़े को प्रभावित करता है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_b536b2305c7a4624c036",
+   "exam": "MP Police Constable",
+   "reason": "Two options name the same person",
+   "stem": "Who gave/wrote 'Give me blood, I will give you freedom'?",
+   "stemHi": "'तुम मुझे खून दो, मैं तुम्हें आज़ादी दूँगा' किसने दिया/लिखा?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Bankim Chandra Chattopadhyay",
+     "textHi": "बंकिम चंद्र चट्टोपाध्याय"
+    },
+    {
+     "key": "B",
+     "text": "Subhas Chandra Bose",
+     "textHi": "सुभाष चंद्र बोस"
+    },
+    {
+     "key": "C",
+     "text": "Bhagat Singh",
+     "textHi": "भगत सिंह"
+    },
+    {
+     "key": "D",
+     "text": "Lal Bahadur Shastri",
+     "textHi": "लाल बहादुर शास्त्री"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "'Give me blood, I will give you freedom': Subhas Chandra Bose.",
+   "explanationHi": "'तुम मुझे खून दो, मैं तुम्हें आज़ादी दूँगा': सुभाष चंद्र बोस।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_bd55063310c9bcd80751",
+   "exam": "MP Police Constable",
+   "reason": "Two overlapping options",
+   "stem": "Bhagoria dance is linked with:",
+   "stemHi": "भगोरिया नृत्य किससे जुड़ा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Jangarh Singh Shyam",
+     "textHi": "जनगढ़ सिंह श्याम"
+    },
+    {
+     "key": "B",
+     "text": "Baiga tribe",
+     "textHi": "बैगा जनजाति"
+    },
+    {
+     "key": "C",
+     "text": "Bhil tribe",
+     "textHi": "भील जनजाति"
+    },
+    {
+     "key": "D",
+     "text": "Bundelkhand",
+     "textHi": "बुंदेलखंड"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Bhagoria dance: Bhil tribe.",
+   "explanationHi": "भगोरिया नृत्य: भील जनजाति।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_2aede0a007596c81afb9",
+   "exam": "MP Police Constable",
+   "reason": "Two true pairs",
+   "stem": "Which pair (person – place) is correctly matched? Items: Dr. B.R. Ambedkar, Harishankar Parsai, Kishore Kumar, Tantya Bhil",
+   "stemHi": "कौन सा युग्म (व्यक्ति – स्थान) सही सुमेलित है? (डॉ. बी.आर. अंबेडकर, हरिशंकर परसाई, किशोर कुमार, टंट्या भील)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tantya Bhil – Mhow, Indore (born)",
+     "textHi": "टंट्या भील – महू, इंदौर (जन्म)"
+    },
+    {
+     "key": "B",
+     "text": "Dr. B.R. Ambedkar – Khandwa",
+     "textHi": "डॉ. बी.आर. अंबेडकर – खंडवा"
+    },
+    {
+     "key": "C",
+     "text": "Harishankar Parsai – Jamani, Narmadapuram (born)",
+     "textHi": "हरिशंकर परसाई – जमानी, नर्मदापुरम (जन्म)"
+    },
+    {
+     "key": "D",
+     "text": "Kishore Kumar – Ujjain",
+     "textHi": "किशोर कुमार – उज्जैन"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Correct pair: Harishankar Parsai – Jamani, Narmadapuram (born). The other three are wrong; their right matches are: Tantya Bhil – Khandwa (Nimar); Dr. B.R. Ambedkar – Mhow, Indore (born); Kishore Kumar – Khandwa.",
+   "explanationHi": "सही युग्म: हरिशंकर परसाई – जमानी, नर्मदापुरम (जन्म)। बाकी तीन गलत हैं; उनके सही मिलान: टंट्या भील – खंडवा (निमाड़); डॉ. बी.आर. अंबेडकर – महू, इंदौर (जन्म); किशोर कुमार – खंडवा।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_77497cc6234daae05ca0",
+   "exam": "MP Police Constable",
+   "reason": "Two true pairs (Pithora painting is linked with the Bhil)",
+   "stem": "Which pair (art – linked with) is correctly matched? Items: Bhagoria dance, Gond painting, Matki dance, Pithora painting",
+   "stemHi": "कौन सा युग्म (कला – संबंधित) सही सुमेलित है? (भगोरिया नृत्य, गोंड चित्रकला, मटकी नृत्य, पिथौरा चित्रकला)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Gond painting – Bhil and Bhilala tribes",
+     "textHi": "गोंड चित्रकला – भील और भिलाला जनजाति"
+    },
+    {
+     "key": "B",
+     "text": "Bhagoria dance – Jangarh Singh Shyam",
+     "textHi": "भगोरिया नृत्य – जनगढ़ सिंह श्याम"
+    },
+    {
+     "key": "C",
+     "text": "Matki dance – Malwa",
+     "textHi": "मटकी नृत्य – मालवा"
+    },
+    {
+     "key": "D",
+     "text": "Pithora painting – Bundelkhand",
+     "textHi": "पिथौरा चित्रकला – बुंदेलखंड"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Correct pair: Matki dance – Malwa. The other three are wrong; their right matches are: Gond painting – Jangarh Singh Shyam; Pithora painting – Bhil and Bhilala tribes; Bhagoria dance – Bhil tribe.",
+   "explanationHi": "सही युग्म: मटकी नृत्य – मालवा। बाकी तीन गलत हैं; उनके सही मिलान: गोंड चित्रकला – जनगढ़ सिंह श्याम; पिथौरा चित्रकला – भील और भिलाला जनजाति; भगोरिया नृत्य – भील जनजाति।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_8b90afc90c2844d8e493",
+   "exam": "MP Police Constable",
+   "reason": "Two true pairs (Pithora painting is linked with the Bhil)",
+   "stem": "Which pair (art – linked with) is correctly matched? Items: Bhagoria dance, Gammat (folk theatre), Maach (folk theatre), Pithora painting",
+   "stemHi": "कौन सा युग्म (कला – संबंधित) सही सुमेलित है? (भगोरिया नृत्य, गम्मत (लोक नाट्य), माच (लोक नाट्य), पिथौरा चित्रकला)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Maach (folk theatre) – Malwa",
+     "textHi": "माच (लोक नाट्य) – मालवा"
+    },
+    {
+     "key": "B",
+     "text": "Pithora painting – Baghelkhand",
+     "textHi": "पिथौरा चित्रकला – बघेलखंड"
+    },
+    {
+     "key": "C",
+     "text": "Bhagoria dance – Nimar",
+     "textHi": "भगोरिया नृत्य – निमाड़"
+    },
+    {
+     "key": "D",
+     "text": "Gammat (folk theatre) – Bhil and Bhilala tribes",
+     "textHi": "गम्मत (लोक नाट्य) – भील और भिलाला जनजाति"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Correct pair: Maach (folk theatre) – Malwa. The other three are wrong; their right matches are: Bhagoria dance – Bhil tribe; Gammat (folk theatre) – Nimar; Pithora painting – Bhil and Bhilala tribes.",
+   "explanationHi": "सही युग्म: माच (लोक नाट्य) – मालवा। बाकी तीन गलत हैं; उनके सही मिलान: भगोरिया नृत्य – भील जनजाति; गम्मत (लोक नाट्य) – निमाड़; पिथौरा चित्रकला – भील और भिलाला जनजाति।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_ac34f699cc0560802bcb",
+   "exam": "MP Police Constable",
+   "reason": "Two true pairs (Pithora painting is linked with the Bhil)",
+   "stem": "Which pair (art – linked with) is correctly matched? Items: Bhagoria dance, Gond painting, Karma dance, Pithora painting",
+   "stemHi": "कौन सा युग्म (कला – संबंधित) सही सुमेलित है? (भगोरिया नृत्य, गोंड चित्रकला, करमा नृत्य, पिथौरा चित्रकला)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Pithora painting – Nimar",
+     "textHi": "पिथौरा चित्रकला – निमाड़"
+    },
+    {
+     "key": "B",
+     "text": "Bhagoria dance – Gond and Baiga tribes",
+     "textHi": "भगोरिया नृत्य – गोंड और बैगा जनजाति"
+    },
+    {
+     "key": "C",
+     "text": "Gond painting – Jangarh Singh Shyam",
+     "textHi": "गोंड चित्रकला – जनगढ़ सिंह श्याम"
+    },
+    {
+     "key": "D",
+     "text": "Karma dance – Bhil and Bhilala tribes",
+     "textHi": "करमा नृत्य – भील और भिलाला जनजाति"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Correct pair: Gond painting – Jangarh Singh Shyam. The other three are wrong; their right matches are: Karma dance – Gond and Baiga tribes; Pithora painting – Bhil and Bhilala tribes; Bhagoria dance – Bhil tribe.",
+   "explanationHi": "सही युग्म: गोंड चित्रकला – जनगढ़ सिंह श्याम। बाकी तीन गलत हैं; उनके सही मिलान: करमा नृत्य – गोंड और बैगा जनजाति; पिथौरा चित्रकला – भील और भिलाला जनजाति; भगोरिया नृत्य – भील जनजाति।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_ba190f87576c2142c10f",
+   "exam": "MP Police Constable",
+   "reason": "Two true pairs (Lata Mangeshkar was born in Indore)",
+   "stem": "Which pair (person – place) is correctly matched? Items: Lata Mangeshkar, Syed Mushtaq Ali, Ustad Alauddin Khan, Varahamihira",
+   "stemHi": "कौन सा युग्म (व्यक्ति – स्थान) सही सुमेलित है? (लता मंगेशकर, सैयद मुश्ताक अली, उस्ताद अलाउद्दीन खाँ, वराहमिहिर)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Syed Mushtaq Ali – Ujjain",
+     "textHi": "सैयद मुश्ताक अली – उज्जैन"
+    },
+    {
+     "key": "B",
+     "text": "Lata Mangeshkar – Gwalior",
+     "textHi": "लता मंगेशकर – ग्वालियर"
+    },
+    {
+     "key": "C",
+     "text": "Ustad Alauddin Khan – Maihar",
+     "textHi": "उस्ताद अलाउद्दीन खाँ – मैहर"
+    },
+    {
+     "key": "D",
+     "text": "Varahamihira – Indore (born)",
+     "textHi": "वराहमिहिर – इंदौर (जन्म)"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Correct pair: Ustad Alauddin Khan – Maihar. The other three are wrong; their right matches are: Lata Mangeshkar – Indore (born); Syed Mushtaq Ali – Indore; Varahamihira – Ujjain.",
+   "explanationHi": "सही युग्म: उस्ताद अलाउद्दीन खाँ – मैहर। बाकी तीन गलत हैं; उनके सही मिलान: लता मंगेशकर – इंदौर (जन्म); सैयद मुश्ताक अली – इंदौर; वराहमिहिर – उज्जैन।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_e7612fd3fb3cf3a0bb40",
+   "exam": "MP Police Constable",
+   "reason": "Two true pairs (Lata Mangeshkar was born in Indore)",
+   "stem": "Which pair (person – place) is correctly matched? Items: Kailash Satyarthi, Lata Mangeshkar, Syed Mushtaq Ali, Tantya Bhil",
+   "stemHi": "कौन सा युग्म (व्यक्ति – स्थान) सही सुमेलित है? (कैलाश सत्यार्थी, लता मंगेशकर, सैयद मुश्ताक अली, टंट्या भील)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Tantya Bhil – Khandwa (Nimar)",
+     "textHi": "टंट्या भील – खंडवा (निमाड़)"
+    },
+    {
+     "key": "B",
+     "text": "Syed Mushtaq Ali – Vidisha (born)",
+     "textHi": "सैयद मुश्ताक अली – विदिशा (जन्म)"
+    },
+    {
+     "key": "C",
+     "text": "Kailash Satyarthi – Indore (born)",
+     "textHi": "कैलाश सत्यार्थी – इंदौर (जन्म)"
+    },
+    {
+     "key": "D",
+     "text": "Lata Mangeshkar – Ujjain",
+     "textHi": "लता मंगेशकर – उज्जैन"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Correct pair: Tantya Bhil – Khandwa (Nimar). The other three are wrong; their right matches are: Lata Mangeshkar – Indore (born); Syed Mushtaq Ali – Indore; Kailash Satyarthi – Vidisha (born).",
+   "explanationHi": "सही युग्म: टंट्या भील – खंडवा (निमाड़)। बाकी तीन गलत हैं; उनके सही मिलान: लता मंगेशकर – इंदौर (जन्म); सैयद मुश्ताक अली – इंदौर; कैलाश सत्यार्थी – विदिशा (जन्म)।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_c6beabda662eb81d5cb2",
+   "exam": "MP Police Constable",
+   "reason": "Two true pairs (Vajpayee was born in Gwalior)",
+   "stem": "Which pair (person – place) is correctly matched? Items: Atal Bihari Vajpayee, Chandrashekhar Azad, Kailash Satyarthi, Tansen",
+   "stemHi": "कौन सा युग्म (व्यक्ति – स्थान) सही सुमेलित है? (अटल बिहारी वाजपेयी, चंद्रशेखर आज़ाद, कैलाश सत्यार्थी, तानसेन)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Atal Bihari Vajpayee – Ujjain",
+     "textHi": "अटल बिहारी वाजपेयी – उज्जैन"
+    },
+    {
+     "key": "B",
+     "text": "Kailash Satyarthi – Gwalior (born)",
+     "textHi": "कैलाश सत्यार्थी – ग्वालियर (जन्म)"
+    },
+    {
+     "key": "C",
+     "text": "Tansen – Vidisha (born)",
+     "textHi": "तानसेन – विदिशा (जन्म)"
+    },
+    {
+     "key": "D",
+     "text": "Chandrashekhar Azad – Bhabra, Alirajpur (born)",
+     "textHi": "चंद्रशेखर आज़ाद – भाबरा, अलीराजपुर (जन्म)"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "Correct pair: Chandrashekhar Azad – Bhabra, Alirajpur (born). The other three are wrong; their right matches are: Kailash Satyarthi – Vidisha (born); Atal Bihari Vajpayee – Gwalior (born); Tansen – Gwalior.",
+   "explanationHi": "सही युग्म: चंद्रशेखर आज़ाद – भाबरा, अलीराजपुर (जन्म)। बाकी तीन गलत हैं; उनके सही मिलान: कैलाश सत्यार्थी – विदिशा (जन्म); अटल बिहारी वाजपेयी – ग्वालियर (जन्म); तानसेन – ग्वालियर।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_d61ce2c9db45c874c90d",
+   "exam": "MP Police Constable",
+   "reason": "Two true pairs (Syed Mushtaq Ali was born in Indore)",
+   "stem": "Which pair (person – place) is correctly matched? Items: Kishore Kumar, Kumar Gandharva, Lata Mangeshkar, Syed Mushtaq Ali",
+   "stemHi": "कौन सा युग्म (व्यक्ति – स्थान) सही सुमेलित है? (किशोर कुमार, कुमार गंधर्व, लता मंगेशकर, सैयद मुश्ताक अली)",
+   "options": [
+    {
+     "key": "A",
+     "text": "Kumar Gandharva – Indore",
+     "textHi": "कुमार गंधर्व – इंदौर"
+    },
+    {
+     "key": "B",
+     "text": "Syed Mushtaq Ali – Sagar",
+     "textHi": "सैयद मुश्ताक अली – सागर"
+    },
+    {
+     "key": "C",
+     "text": "Lata Mangeshkar – Dewas",
+     "textHi": "लता मंगेशकर – देवास"
+    },
+    {
+     "key": "D",
+     "text": "Kishore Kumar – Khandwa",
+     "textHi": "किशोर कुमार – खंडवा"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "Correct pair: Kishore Kumar – Khandwa. The other three are wrong; their right matches are: Lata Mangeshkar – Indore (born); Kumar Gandharva – Dewas; Syed Mushtaq Ali – Indore.",
+   "explanationHi": "सही युग्म: किशोर कुमार – खंडवा। बाकी तीन गलत हैं; उनके सही मिलान: लता मंगेशकर – इंदौर (जन्म); कुमार गंधर्व – देवास; सैयद मुश्ताक अली – इंदौर।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_d41d1ad4459f12989116",
+   "exam": "MP Police Constable",
+   "reason": "Two counts offered for late 2026; anchored to the 26 November 2026 government figure",
+   "stem": "On 26 November 2026, after two new litters at Kuno, the government said India's cheetah count had reached what?",
+   "stemHi": "26 नवंबर 2026 को कूनो में दो नए शावक-समूहों के बाद सरकार ने बताया कि भारत में चीतों की संख्या कितनी हो गई?",
+   "options": [
+    {
+     "key": "A",
+     "text": "58"
+    },
+    {
+     "key": "B",
+     "text": "54"
+    },
+    {
+     "key": "C",
+     "text": "70"
+    },
+    {
+     "key": "D",
+     "text": "62"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "Nine cubs in two litters at Kuno took India's cheetah count to 62, the government said on 26 November 2026. A litter of four in early December took it higher still.",
+   "explanationHi": "सरकार ने 26 नवंबर 2026 को बताया कि कूनो में दो समूहों में नौ शावकों के जन्म से भारत में चीतों की संख्या 62 हो गई। दिसंबर की शुरुआत में चार शावकों के जन्म से यह और बढ़ी।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_2c323f6f37d0400147b0",
+   "exam": "MP Police Constable",
+   "reason": "Wrong answer: SAIL was incorporated on 24 January 1973",
+   "stem": "In which year was the Steel Authority of India Limited (SAIL) set up?",
+   "stemHi": "स्टील अथॉरिटी ऑफ इंडिया लिमिटेड (SAIL) किस वर्ष स्थापित हुआ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1984"
+    },
+    {
+     "key": "B",
+     "text": "1990"
+    },
+    {
+     "key": "C",
+     "text": "1973"
+    },
+    {
+     "key": "D",
+     "text": "1964"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "SAIL (Steel Authority of India Limited) was incorporated on 24 January 1973.",
+   "explanationHi": "SAIL (स्टील अथॉरिटी ऑफ इंडिया लिमिटेड) 24 जनवरी 1973 को निगमित हुआ।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_f7079dbd0c608510cc48",
+   "exam": "MP Police Constable",
+   "reason": "Ambiguous wording: 'flowing within India' can mean entirely within India (Godavari)",
+   "stem": "Which is the longest river of India?",
+   "stemHi": "भारत की सबसे लंबी नदी कौन-सी है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Godavari",
+     "textHi": "गोदावरी"
+    },
+    {
+     "key": "B",
+     "text": "Ganga",
+     "textHi": "गंगा"
+    },
+    {
+     "key": "C",
+     "text": "Narmada",
+     "textHi": "नर्मदा"
+    },
+    {
+     "key": "D",
+     "text": "Yamuna",
+     "textHi": "यमुना"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The Ganga is the longest river of India. The Godavari is the longest river that flows entirely within India and the longest of peninsular India.",
+   "explanationHi": "गंगा भारत की सबसे लंबी नदी है। गोदावरी पूरी तरह भारत में बहने वाली और प्रायद्वीपीय भारत की सबसे लंबी नदी है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_37231ae37bbe55ecb493",
+   "exam": "MP Police Constable",
+   "reason": "Wrong fact: Sachin Chaturvedi is Vice-Chancellor of Nalanda University",
+   "stem": "Which Vice-Chairman of the Madhya Pradesh State Policy and Planning Commission has been appointed the new Vice-Chancellor of Bihar's historic 'Nalanda International University'?",
+   "stemHi": "बिहार की ऐतिहासिक 'नालंदा अंतरराष्ट्रीय विश्वविद्यालय' के नए कुलपति (Vice-Chancellor) के रूप में मध्य प्रदेश राज्य नीति एवं योजना आयोग के किस उपाध्यक्ष को नियुक्त किया गया है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sachin Chaturvedi",
+     "textHi": "सचिन चतुर्वेदी"
+    },
+    {
+     "key": "B",
+     "text": "Mohan Yadav",
+     "textHi": "मोहन यादव"
+    },
+    {
+     "key": "C",
+     "text": "Kailash Satyarthi",
+     "textHi": "कैलाश सत्यार्थी"
+    },
+    {
+     "key": "D",
+     "text": "Narayan Vyas",
+     "textHi": "नारायण व्यास"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Sachin Chaturvedi became the new Vice-Chancellor of Nalanda University (May 2025). The university's Chancellor is Arvind Panagariya.",
+   "explanationHi": "नालंदा विश्वविद्यालय के नए कुलपति (Vice-Chancellor) सचिन चतुर्वेदी बने (मई 2025)। विश्वविद्यालय के कुलाधिपति (Chancellor) अरविंद पनगढ़िया हैं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_89771e0fb69dfba57448",
+   "exam": "MP Police Constable",
+   "reason": "Wrong fact: the Kirti Chakra was awarded in 1996",
+   "stem": "Major General Sunil Kumar Razdan, who died in August 2026, had received which gallantry award in 1996?",
+   "stemHi": "अगस्त 2026 में दिवंगत हुए मेजर जनरल सुनील कुमार रज़दान को 1996 में कौन सा वीरता पुरस्कार मिला था?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Ashoka Chakra",
+     "textHi": "अशोक चक्र"
+    },
+    {
+     "key": "B",
+     "text": "Kirti Chakra",
+     "textHi": "कीर्ति चक्र"
+    },
+    {
+     "key": "C",
+     "text": "Param Vir Chakra",
+     "textHi": "परमवीर चक्र"
+    },
+    {
+     "key": "D",
+     "text": "Vir Chakra",
+     "textHi": "वीर चक्र"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Maj Gen Sunil Kumar Razdan received the Kirti Chakra in 1996 for a 1994 operation in South Kashmir. He was India's first wheelchair-bound two-star officer and died on 13 August 2026.",
+   "explanationHi": "मेजर जनरल सुनील कुमार रज़दान को दक्षिण कश्मीर में 1994 के एक अभियान के लिए 1996 में कीर्ति चक्र मिला था। वे भारत के पहले व्हीलचेयर पर रहने वाले टू-स्टार अधिकारी थे और 13 अगस्त 2026 को उनका निधन हुआ।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_1936269331bd486ce2a2",
+   "exam": "MP Police Constable",
+   "reason": "Wrong premise: light-year, knot, fathom and decibel are not SI units",
+   "stem": "Consider these statements: 1. A common unit of Distance between stars is Light-year. 2. The SI unit of Pressure is Mole. Which of them is/are correct?",
+   "stemHi": "इन कथनों पर विचार कीजिए: 1. तारों के बीच की दूरी का एक प्रचलित मात्रक प्रकाश वर्ष है। 2. दाब का SI मात्रक मोल है। इनमें से कौन सा/से कथन सही है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only 1",
+     "textHi": "केवल 1"
+    },
+    {
+     "key": "B",
+     "text": "Only 2",
+     "textHi": "केवल 2"
+    },
+    {
+     "key": "C",
+     "text": "Both 1 and 2",
+     "textHi": "1 और 2 दोनों"
+    },
+    {
+     "key": "D",
+     "text": "Neither 1 nor 2",
+     "textHi": "न तो 1, न ही 2"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Statement 1 is correct: A common unit of Distance between stars is Light-year. Statement 2 is wrong: The SI unit of Pressure is Pascal. (Light-year is not an SI unit.)",
+   "explanationHi": "कथन 1 सही है: तारों के बीच की दूरी का एक प्रचलित मात्रक प्रकाश वर्ष है। कथन 2 गलत है: दाब का SI मात्रक पास्कल है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_31551be2ac126c9fe080",
+   "exam": "MP Police Constable",
+   "reason": "Wrong premise: light-year, knot, fathom and decibel are not SI units",
+   "stem": "Which unit is commonly used for Loudness of sound?",
+   "stemHi": "ध्वनि की प्रबलता का एक प्रचलित मात्रक क्या है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fathom",
+     "textHi": "फैदम"
+    },
+    {
+     "key": "B",
+     "text": "Farad",
+     "textHi": "फैरड"
+    },
+    {
+     "key": "C",
+     "text": "Ampere",
+     "textHi": "एम्पियर"
+    },
+    {
+     "key": "D",
+     "text": "Decibel",
+     "textHi": "डेसिबल"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The unit of Loudness of sound is Decibel. (Decibel is not an SI unit.)",
+   "explanationHi": "ध्वनि की प्रबलता का मात्रक डेसिबल है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_49e60fde1056df9f3e3b",
+   "exam": "MP Police Constable",
+   "reason": "Wrong premise: light-year, knot, fathom and decibel are not SI units",
+   "stem": "Which unit is commonly used for Speed of ships?",
+   "stemHi": "जहाज़ों की गति का एक प्रचलित मात्रक क्या है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Light-year",
+     "textHi": "प्रकाश वर्ष"
+    },
+    {
+     "key": "B",
+     "text": "Knot",
+     "textHi": "नॉट"
+    },
+    {
+     "key": "C",
+     "text": "Mole",
+     "textHi": "मोल"
+    },
+    {
+     "key": "D",
+     "text": "Dioptre",
+     "textHi": "डायोप्टर"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The unit of Speed of ships is Knot. (Knot is not an SI unit.)",
+   "explanationHi": "जहाज़ों की गति का मात्रक नॉट है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_56adf4a803a218c373f6",
+   "exam": "MP Police Constable",
+   "reason": "Wrong premise: light-year, knot, fathom and decibel are not SI units",
+   "stem": "Which unit is commonly used for Distance between stars?",
+   "stemHi": "तारों के बीच की दूरी का एक प्रचलित मात्रक क्या है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Light-year",
+     "textHi": "प्रकाश वर्ष"
+    },
+    {
+     "key": "B",
+     "text": "Henry",
+     "textHi": "हेनरी"
+    },
+    {
+     "key": "C",
+     "text": "Decibel",
+     "textHi": "डेसिबल"
+    },
+    {
+     "key": "D",
+     "text": "Kilogram",
+     "textHi": "किलोग्राम"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The unit of Distance between stars is Light-year. (Light-year is not an SI unit.)",
+   "explanationHi": "तारों के बीच की दूरी का मात्रक प्रकाश वर्ष है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_8c05d7f30267b2ae14e6",
+   "exam": "MP Police Constable",
+   "reason": "Wrong premise: light-year, knot, fathom and decibel are not SI units",
+   "stem": "Consider these statements: 1. A common unit of Speed of ships is Knot. 2. The SI unit of Electrical capacitance is Farad. Which of them is/are correct?",
+   "stemHi": "इन कथनों पर विचार कीजिए: 1. जहाज़ों की गति का एक प्रचलित मात्रक नॉट है। 2. विद्युत धारिता का SI मात्रक फैरड है। इनमें से कौन सा/से कथन सही है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only 1",
+     "textHi": "केवल 1"
+    },
+    {
+     "key": "B",
+     "text": "Only 2",
+     "textHi": "केवल 2"
+    },
+    {
+     "key": "C",
+     "text": "Both 1 and 2",
+     "textHi": "1 और 2 दोनों"
+    },
+    {
+     "key": "D",
+     "text": "Neither 1 nor 2",
+     "textHi": "न तो 1, न ही 2"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Statement 1 is correct: A common unit of Speed of ships is Knot. Statement 2 is correct: The SI unit of Electrical capacitance is Farad. (Knot is not an SI unit.)",
+   "explanationHi": "कथन 1 सही है: जहाज़ों की गति का एक प्रचलित मात्रक नॉट है। कथन 2 सही है: विद्युत धारिता का SI मात्रक फैरड है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_c9acce566b3705d0cfe9",
+   "exam": "MP Police Constable",
+   "reason": "Wrong premise: light-year, knot, fathom and decibel are not SI units",
+   "stem": "Which unit is commonly used for Depth of the sea?",
+   "stemHi": "समुद्र की गहराई का एक प्रचलित मात्रक क्या है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fathom",
+     "textHi": "फैदम"
+    },
+    {
+     "key": "B",
+     "text": "Watt",
+     "textHi": "वाट"
+    },
+    {
+     "key": "C",
+     "text": "Candela",
+     "textHi": "कैंडेला"
+    },
+    {
+     "key": "D",
+     "text": "Farad",
+     "textHi": "फैरड"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The unit of Depth of the sea is Fathom. (Fathom is not an SI unit.)",
+   "explanationHi": "समुद्र की गहराई का मात्रक फैदम है।",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_ded8dfd7e013343bc864",
+   "exam": "MP Police Constable",
+   "reason": "Wrong premise: light-year, knot, fathom and decibel are not SI units",
+   "stem": "Consider these statements: 1. A common unit of Distance between stars is Light-year. 2. The SI unit of Work / Energy is Henry. Which of them is/are correct?",
+   "stemHi": "इन कथनों पर विचार कीजिए: 1. तारों के बीच की दूरी का एक प्रचलित मात्रक प्रकाश वर्ष है। 2. कार्य / ऊर्जा का SI मात्रक हेनरी है। इनमें से कौन सा/से कथन सही है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only 1",
+     "textHi": "केवल 1"
+    },
+    {
+     "key": "B",
+     "text": "Only 2",
+     "textHi": "केवल 2"
+    },
+    {
+     "key": "C",
+     "text": "Both 1 and 2",
+     "textHi": "1 और 2 दोनों"
+    },
+    {
+     "key": "D",
+     "text": "Neither 1 nor 2",
+     "textHi": "न तो 1, न ही 2"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Statement 1 is correct: A common unit of Distance between stars is Light-year. Statement 2 is wrong: The SI unit of Work / Energy is Joule. (Light-year is not an SI unit.)",
+   "explanationHi": "कथन 1 सही है: तारों के बीच की दूरी का एक प्रचलित मात्रक प्रकाश वर्ष है। कथन 2 गलत है: कार्य / ऊर्जा का SI मात्रक जूल है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_dfabb15db3176076fcad",
+   "exam": "MP Police Constable",
+   "reason": "Wrong premise: light-year, knot, fathom and decibel are not SI units",
+   "stem": "Consider these statements: 1. A common unit of Loudness of sound is Decibel. 2. The SI unit of Luminous intensity is Candela. Which of them is/are correct?",
+   "stemHi": "इन कथनों पर विचार कीजिए: 1. ध्वनि की प्रबलता का एक प्रचलित मात्रक डेसिबल है। 2. ज्योति तीव्रता का SI मात्रक कैंडेला है। इनमें से कौन सा/से कथन सही है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only 1",
+     "textHi": "केवल 1"
+    },
+    {
+     "key": "B",
+     "text": "Only 2",
+     "textHi": "केवल 2"
+    },
+    {
+     "key": "C",
+     "text": "Both 1 and 2",
+     "textHi": "1 और 2 दोनों"
+    },
+    {
+     "key": "D",
+     "text": "Neither 1 nor 2",
+     "textHi": "न तो 1, न ही 2"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Statement 1 is correct: A common unit of Loudness of sound is Decibel. Statement 2 is correct: The SI unit of Luminous intensity is Candela. (Decibel is not an SI unit.)",
+   "explanationHi": "कथन 1 सही है: ध्वनि की प्रबलता का एक प्रचलित मात्रक डेसिबल है। कथन 2 सही है: ज्योति तीव्रता का SI मात्रक कैंडेला है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_fb5895f067b334555f3b",
+   "exam": "MP Police Constable",
+   "reason": "Wrong premise: light-year, knot, fathom and decibel are not SI units",
+   "stem": "Consider these statements: 1. A common unit of Loudness of sound is Decibel. 2. The SI unit of Magnetic flux is Dioptre. Which of them is/are correct?",
+   "stemHi": "इन कथनों पर विचार कीजिए: 1. ध्वनि की प्रबलता का एक प्रचलित मात्रक डेसिबल है। 2. चुंबकीय फ्लक्स का SI मात्रक डायोप्टर है। इनमें से कौन सा/से कथन सही है/हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only 1",
+     "textHi": "केवल 1"
+    },
+    {
+     "key": "B",
+     "text": "Only 2",
+     "textHi": "केवल 2"
+    },
+    {
+     "key": "C",
+     "text": "Both 1 and 2",
+     "textHi": "1 और 2 दोनों"
+    },
+    {
+     "key": "D",
+     "text": "Neither 1 nor 2",
+     "textHi": "न तो 1, न ही 2"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Statement 1 is correct: A common unit of Loudness of sound is Decibel. Statement 2 is wrong: The SI unit of Magnetic flux is Weber. (Decibel is not an SI unit.)",
+   "explanationHi": "कथन 1 सही है: ध्वनि की प्रबलता का एक प्रचलित मात्रक डेसिबल है। कथन 2 गलत है: चुंबकीय फ्लक्स का SI मात्रक वेबर है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_a997ca80a8e173f69028",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, T, V and W sit in a row facing north. W and R are not neighbours. Only one person sits between V and T, and T is to the right of V. W and V are not neighbours. Q sits immediately to the right of W. P and T are not neighbours. P sits immediately to the right of Q. Only one person sits between Q and V, and V is to the right of Q. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और R पड़ोसी नहीं हैं। V और T के बीच केवल एक व्यक्ति बैठा है और T, V के दाईं ओर है। W और V पड़ोसी नहीं हैं। Q, W के ठीक दाएँ बैठा है। P और T पड़ोसी नहीं हैं। P, Q के ठीक दाएँ बैठा है। Q और V के बीच केवल एक व्यक्ति बैठा है और V, Q के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Q"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "T"
+    },
+    {
+     "key": "E",
+     "text": "V"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: W, Q, P, V, R, T. So the answer is Q.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, Q, P, V, R, T। अतः उत्तर Q है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_e3549e4164b577d2a994",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, T and V sit in a row facing north. P and S are not neighbours. Only one person sits between Q and R, and R is to the right of Q. T and Q are not neighbours. Only one person sits between R and S, and S is to the right of R. Only one person sits between P and V, and V is to the right of P. R sits immediately to the right of P. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और V उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। P और S पड़ोसी नहीं हैं। Q और R के बीच केवल एक व्यक्ति बैठा है और R, Q के दाईं ओर है। T और Q पड़ोसी नहीं हैं। R और S के बीच केवल एक व्यक्ति बैठा है और S, R के दाईं ओर है। P और V के बीच केवल एक व्यक्ति बैठा है और V, P के दाईं ओर है। R, P के ठीक दाएँ बैठा है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "V"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: Q, P, R, V, S, T. So the answer is P.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: Q, P, R, V, S, T। अतः उत्तर P है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_c09cad8f4e88cc808edf",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, T, U and W sit in a row facing north. Two people sit between T and S, and T is to the left of S. S does not sit at either end. W and Q are not neighbours. S and Q are not neighbours. U sits immediately to the right of T. T and Q are not neighbours. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, U और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। T और S के बीच दो व्यक्ति बैठे हैं और T, S के बाईं ओर है। S किसी भी छोर पर नहीं बैठा है। W और Q पड़ोसी नहीं हैं। S और Q पड़ोसी नहीं हैं। U, T के ठीक दाएँ बैठा है। T और Q पड़ोसी नहीं हैं। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "U"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "S"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: T, U, W, S, R, Q. So the answer is U.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, U, W, S, R, Q। अतः उत्तर U है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5bec8d863d495973bc3f",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, U, V and W sit in a row facing north. R does not sit at either end. V does not sit at either end. Q sits at the extreme right end. W and S are not neighbours. Two people sit between V and U, and V is to the left of U. Two people sit between S and W, and S is to the left of W. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति Q, R, S, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R किसी भी छोर पर नहीं बैठा है। V किसी भी छोर पर नहीं बैठा है। Q सबसे दाएँ छोर पर बैठा है। W और S पड़ोसी नहीं हैं। V और U के बीच दो व्यक्ति बैठे हैं और V, U के बाईं ओर है। S और W के बीच दो व्यक्ति बैठे हैं और S, W के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "V"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: S, V, R, W, U, Q. So the answer is V.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: S, V, R, W, U, Q। अतः उत्तर V है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_64b7695b526f341c1fbd",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, S, T, U and W sit in a row facing north. W sits at the extreme left end. Two people sit between T and U, and T is to the left of U. P sits immediately to the right of Q. S sits at the extreme right end. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, S, T, U और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W सबसे बाएँ छोर पर बैठा है। T और U के बीच दो व्यक्ति बैठे हैं और T, U के बाईं ओर है। P, Q के ठीक दाएँ बैठा है। S सबसे दाएँ छोर पर बैठा है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "W"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: W, T, Q, P, U, S. So the answer is T.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, T, Q, P, U, S। अतः उत्तर T है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_31054ba6edf06e1e782d",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, S, T, U and V sit in a row facing north. Two people sit between V and S, and V is to the left of S. Two people sit between T and P, and T is to the left of P. P and Q are not neighbours. U sits immediately to the right of P. P and S are not neighbours. Who sits at the extreme right end?",
+   "stemHi": "छह व्यक्ति P, Q, S, T, U और V उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V और S के बीच दो व्यक्ति बैठे हैं और V, S के बाईं ओर है। T और P के बीच दो व्यक्ति बैठे हैं और T, P के बाईं ओर है। P और Q पड़ोसी नहीं हैं। U, P के ठीक दाएँ बैठा है। P और S पड़ोसी नहीं हैं। सबसे दाएँ छोर पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "U"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues fix one order from left to right: T, Q, V, P, U, S. So the answer is S.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, Q, V, P, U, S। अतः उत्तर S है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_489a5c25337f6253740d",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, T, U and V sit in a row facing north. Only one person sits between V and U, and U is to the right of V. S and T are not neighbours. Q and U are not neighbours. Two people sit between S and U, and S is to the left of U. T and Q are not neighbours. T sits immediately to the right of U. Who sits immediately to the left of R?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, U और V उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V और U के बीच केवल एक व्यक्ति बैठा है और U, V के दाईं ओर है। S और T पड़ोसी नहीं हैं। Q और U पड़ोसी नहीं हैं। S और U के बीच दो व्यक्ति बैठे हैं और S, U के बाईं ओर है। T और Q पड़ोसी नहीं हैं। T, U के ठीक दाएँ बैठा है। R के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "U"
+    },
+    {
+     "key": "E",
+     "text": "S"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: Q, S, V, R, U, T. So the answer is V.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: Q, S, V, R, U, T। अतः उत्तर V है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_4ad570602dd3ef865bda",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, S, T, U, V and W sit in a row facing north. Only one person sits between W and Q, and Q is to the right of W. Q sits immediately to the right of U. W does not sit at either end. T and W are not neighbours. Two people sit between W and S, and W is to the left of S. T sits at the extreme right end. Who sits immediately to the right of U?",
+   "stemHi": "छह व्यक्ति Q, S, T, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और Q के बीच केवल एक व्यक्ति बैठा है और Q, W के दाईं ओर है। Q, U के ठीक दाएँ बैठा है। W किसी भी छोर पर नहीं बैठा है। T और W पड़ोसी नहीं हैं। W और S के बीच दो व्यक्ति बैठे हैं और W, S के बाईं ओर है। T सबसे दाएँ छोर पर बैठा है। U के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: V, W, U, Q, S, T. So the answer is Q.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, W, U, Q, S, T। अतः उत्तर Q है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_42d83feead93c95eed1a",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, U, V and W sit in a row facing north. W does not sit at either end. Two people sit between W and Q, and W is to the left of Q. P sits immediately to the right of R. U sits at the extreme left end. Two people sit between U and P, and U is to the left of P. Who sits immediately to the right of R?",
+   "stemHi": "छह व्यक्ति P, Q, R, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W किसी भी छोर पर नहीं बैठा है। W और Q के बीच दो व्यक्ति बैठे हैं और W, Q के बाईं ओर है। P, R के ठीक दाएँ बैठा है। U सबसे बाएँ छोर पर बैठा है। U और P के बीच दो व्यक्ति बैठे हैं और U, P के बाईं ओर है। R के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P"
+    },
+    {
+     "key": "B",
+     "text": "U"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "V"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: U, W, R, P, Q, V. So the answer is P.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, W, R, P, Q, V। अतः उत्तर P है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_86b9e57c99670bc555b5",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, R, S, T, U and V sit in a row facing north. R and P are not neighbours. P sits immediately to the right of U. Two people sit between U and T, and U is to the left of T. V and T are not neighbours. Only one person sits between R and P, and P is to the right of R. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, R, S, T, U और V उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R और P पड़ोसी नहीं हैं। P, U के ठीक दाएँ बैठा है। U और T के बीच दो व्यक्ति बैठे हैं और U, T के बाईं ओर है। V और T पड़ोसी नहीं हैं। R और P के बीच केवल एक व्यक्ति बैठा है और P, R के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: V, R, U, P, S, T. So the answer is R.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, R, U, P, S, T। अतः उत्तर R है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_4eaf8ae37f5c03e24f4e",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, R, S, T, V and W sit in a row facing north. S and W are not neighbours. Only one person sits between S and T, and T is to the right of S. P does not sit at either end. T and W are not neighbours. T does not sit at either end. V and T are not neighbours. W sits immediately to the right of P. Only one person sits between P and V, and V is to the right of P. Who sits immediately to the left of P?",
+   "stemHi": "छह व्यक्ति P, R, S, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S और W पड़ोसी नहीं हैं। S और T के बीच केवल एक व्यक्ति बैठा है और T, S के दाईं ओर है। P किसी भी छोर पर नहीं बैठा है। T और W पड़ोसी नहीं हैं। T किसी भी छोर पर नहीं बैठा है। V और T पड़ोसी नहीं हैं। W, P के ठीक दाएँ बैठा है। P और V के बीच केवल एक व्यक्ति बैठा है और V, P के दाईं ओर है। P के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "V"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: S, R, T, P, W, V. So the answer is T.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: S, R, T, P, W, V। अतः उत्तर T है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_eca0e596f4683624c598",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, T, U, V and W sit in a row facing north. Q and V are not neighbours. Q and P are not neighbours. Only one person sits between P and T, and T is to the right of P. U sits immediately to the right of T. Only one person sits between U and W, and W is to the right of U. Who sits at the extreme right end?",
+   "stemHi": "छह व्यक्ति P, Q, T, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। Q और V पड़ोसी नहीं हैं। Q और P पड़ोसी नहीं हैं। P और T के बीच केवल एक व्यक्ति बैठा है और T, P के दाईं ओर है। U, T के ठीक दाएँ बैठा है। U और W के बीच केवल एक व्यक्ति बैठा है और W, U के दाईं ओर है। सबसे दाएँ छोर पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: P, V, T, U, Q, W. So the answer is W.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: P, V, T, U, Q, W। अतः उत्तर W है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_a91eed5f9e477237b586",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, T, U, V and W sit in a row facing north. R and W are not neighbours. Two people sit between Q and R, and Q is to the left of R. Only one person sits between T and R, and R is to the right of T. Q does not sit at either end. V and Q are not neighbours. Only one person sits between Q and V, and V is to the right of Q. U sits at the extreme right end. Who sits at the extreme right end?",
+   "stemHi": "छह व्यक्ति Q, R, T, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R और W पड़ोसी नहीं हैं। Q और R के बीच दो व्यक्ति बैठे हैं और Q, R के बाईं ओर है। T और R के बीच केवल एक व्यक्ति बैठा है और R, T के दाईं ओर है। Q किसी भी छोर पर नहीं बैठा है। V और Q पड़ोसी नहीं हैं। Q और V के बीच केवल एक व्यक्ति बैठा है और V, Q के दाईं ओर है। U सबसे दाएँ छोर पर बैठा है। सबसे दाएँ छोर पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "U"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: W, Q, T, V, R, U. So the answer is U.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, Q, T, V, R, U। अतः उत्तर U है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_f7f7ffc150d6ede9cc37",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, T, U and W sit in a row facing north. T and W are not neighbours. S sits immediately to the right of W. Two people sit between T and S, and T is to the left of S. U sits at the extreme left end. Q and S are not neighbours. W sits immediately to the right of Q. R sits immediately to the right of U. Who sits immediately to the left of Q?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, U और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। T और W पड़ोसी नहीं हैं। S, W के ठीक दाएँ बैठा है। T और S के बीच दो व्यक्ति बैठे हैं और T, S के बाईं ओर है। U सबसे बाएँ छोर पर बैठा है। Q और S पड़ोसी नहीं हैं। W, Q के ठीक दाएँ बैठा है। R, U के ठीक दाएँ बैठा है। Q के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "R"
+    },
+    {
+     "key": "D",
+     "text": "U"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: U, R, T, Q, W, S. So the answer is T.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, R, T, Q, W, S। अतः उत्तर T है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_17fadd1767d5f4bc143b",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, U and W sit in a row facing north. R sits immediately to the right of W. R and P are not neighbours. W and Q are not neighbours. W and P are not neighbours. U sits immediately to the right of P. U sits at the extreme right end. Two people sit between S and U, and S is to the left of U. Who sits immediately to the right of S?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, U और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R, W के ठीक दाएँ बैठा है। R और P पड़ोसी नहीं हैं। W और Q पड़ोसी नहीं हैं। W और P पड़ोसी नहीं हैं। U, P के ठीक दाएँ बैठा है। U सबसे दाएँ छोर पर बैठा है। S और U के बीच दो व्यक्ति बैठे हैं और S, U के बाईं ओर है। S के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "W"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues fix one order from left to right: W, R, S, Q, P, U. So the answer is Q.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, R, S, Q, P, U। अतः उत्तर Q है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_b513543ff70536f619be",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, T, V and W sit in a row facing north. W sits immediately to the right of Q. Two people sit between V and W, and V is to the left of W. V and R are not neighbours. P sits immediately to the right of V. V does not sit at either end. Only one person sits between Q and R, and R is to the right of Q. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W, Q के ठीक दाएँ बैठा है। V और W के बीच दो व्यक्ति बैठे हैं और V, W के बाईं ओर है। V और R पड़ोसी नहीं हैं। P, V के ठीक दाएँ बैठा है। V किसी भी छोर पर नहीं बैठा है। Q और R के बीच केवल एक व्यक्ति बैठा है और R, Q के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Q"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "V"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: T, V, P, Q, W, R. So the answer is V.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, V, P, Q, W, R। अतः उत्तर V है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5701c47d646fd4370c1e",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, T and U sit in a row facing north. U and Q are not neighbours. R and P are not neighbours. R and S are not neighbours. Q sits immediately to the right of S. T sits at the extreme left end. Two people sit between U and R, and U is to the left of R. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और U उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। U और Q पड़ोसी नहीं हैं। R और P पड़ोसी नहीं हैं। R और S पड़ोसी नहीं हैं। Q, S के ठीक दाएँ बैठा है। T सबसे बाएँ छोर पर बैठा है। U और R के बीच दो व्यक्ति बैठे हैं और U, R के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P"
+    },
+    {
+     "key": "B",
+     "text": "U"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "Q"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: T, P, U, S, Q, R. So the answer is P.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, P, U, S, Q, R। अतः उत्तर P है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_70f07e24097e04e52feb",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, V and W sit in a row facing north. W and R are not neighbours. Two people sit between V and Q, and V is to the left of Q. S does not sit at either end. Q and R are not neighbours. Only one person sits between S and W, and W is to the right of S. V sits immediately to the right of P. Who sits at the extreme right end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और R पड़ोसी नहीं हैं। V और Q के बीच दो व्यक्ति बैठे हैं और V, Q के बाईं ओर है। S किसी भी छोर पर नहीं बैठा है। Q और R पड़ोसी नहीं हैं। S और W के बीच केवल एक व्यक्ति बैठा है और W, S के दाईं ओर है। V, P के ठीक दाएँ बैठा है। सबसे दाएँ छोर पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "V"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: P, V, R, S, Q, W. So the answer is W.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: P, V, R, S, Q, W। अतः उत्तर W है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_bd92dce2689842e13a95",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, T and W sit in a row facing north. W and T are not neighbours. W sits immediately to the right of Q. Only one person sits between T and Q, and Q is to the right of T. S and T are not neighbours. T sits immediately to the right of R. S sits at the extreme right end. Who sits immediately to the right of P?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और T पड़ोसी नहीं हैं। W, Q के ठीक दाएँ बैठा है। T और Q के बीच केवल एक व्यक्ति बैठा है और Q, T के दाईं ओर है। S और T पड़ोसी नहीं हैं। T, R के ठीक दाएँ बैठा है। S सबसे दाएँ छोर पर बैठा है। P के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "P"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: R, T, P, Q, W, S. So the answer is Q.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: R, T, P, Q, W, S। अतः उत्तर Q है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_390e12bdb09937724e5a",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, U, V and W sit in a row facing north. V sits immediately to the right of Q. Q sits immediately to the right of R. V does not sit at either end. P sits immediately to the right of W. V and W are not neighbours. Two people sit between P and V, and P is to the left of V. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V, Q के ठीक दाएँ बैठा है। Q, R के ठीक दाएँ बैठा है। V किसी भी छोर पर नहीं बैठा है। P, W के ठीक दाएँ बैठा है। V और W पड़ोसी नहीं हैं। P और V के बीच दो व्यक्ति बैठे हैं और P, V के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "V"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: W, P, R, Q, V, U. So the answer is P.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, P, R, Q, V, U। अतः उत्तर P है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_03e99b11620cd2f3244f",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, T and W sit in a row facing north. Q does not sit at either end. R and T are not neighbours. P does not sit at either end. W and Q are not neighbours. Only one person sits between Q and T, and T is to the right of Q. Q sits immediately to the right of R. Only one person sits between R and P, and P is to the right of R. R and S are not neighbours. T and W are not neighbours. R does not sit at either end. S sits at the extreme left end. Who sits immediately to the left of Q?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। Q किसी भी छोर पर नहीं बैठा है। R और T पड़ोसी नहीं हैं। P किसी भी छोर पर नहीं बैठा है। W और Q पड़ोसी नहीं हैं। Q और T के बीच केवल एक व्यक्ति बैठा है और T, Q के दाईं ओर है। Q, R के ठीक दाएँ बैठा है। R और P के बीच केवल एक व्यक्ति बैठा है और P, R के दाईं ओर है। R और S पड़ोसी नहीं हैं। T और W पड़ोसी नहीं हैं। R किसी भी छोर पर नहीं बैठा है। S सबसे बाएँ छोर पर बैठा है। Q के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "W"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "Q"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: S, W, R, Q, P, T. So the answer is R.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: S, W, R, Q, P, T। अतः उत्तर R है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5bebb98f1b2a063e16a8",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, T, V and W sit in a row facing north. W and Q are not neighbours. V and S are not neighbours. S sits immediately to the right of Q. T sits at the extreme left end. R does not sit at either end. T and Q are not neighbours. W and S are not neighbours. Two people sit between W and Q, and W is to the left of Q. Q sits immediately to the right of V. Who sits immediately to the right of R?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और Q पड़ोसी नहीं हैं। V और S पड़ोसी नहीं हैं। S, Q के ठीक दाएँ बैठा है। T सबसे बाएँ छोर पर बैठा है। R किसी भी छोर पर नहीं बैठा है। T और Q पड़ोसी नहीं हैं। W और S पड़ोसी नहीं हैं। W और Q के बीच दो व्यक्ति बैठे हैं और W, Q के बाईं ओर है। Q, V के ठीक दाएँ बैठा है। R के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "W"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "V"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: T, W, R, V, Q, S. So the answer is V.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, W, R, V, Q, S। अतः उत्तर V है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_2409c2e98c282f51b10f",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, T and U sit in a row facing north. S and R are not neighbours. Two people sit between R and S, and R is to the left of S. Only one person sits between Q and S, and S is to the right of Q. Q and P are not neighbours. Only one person sits between T and P, and P is to the right of T. Two people sit between U and T, and U is to the left of T. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और U उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S और R पड़ोसी नहीं हैं। R और S के बीच दो व्यक्ति बैठे हैं और R, S के बाईं ओर है। Q और S के बीच केवल एक व्यक्ति बैठा है और S, Q के दाईं ओर है। Q और P पड़ोसी नहीं हैं। T और P के बीच केवल एक व्यक्ति बैठा है और P, T के दाईं ओर है। U और T के बीच दो व्यक्ति बैठे हैं और U, T के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "S"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: U, R, Q, T, S, P. So the answer is R.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, R, Q, T, S, P। अतः उत्तर R है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_55c37ffd402765a329df",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, S, T, V and W sit in a row facing north. Two people sit between P and S, and P is to the left of S. T sits at the extreme right end. Q and S are not neighbours. Q does not sit at either end. Only one person sits between V and W, and W is to the right of V. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, S, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। P और S के बीच दो व्यक्ति बैठे हैं और P, S के बाईं ओर है। T सबसे दाएँ छोर पर बैठा है। Q और S पड़ोसी नहीं हैं। Q किसी भी छोर पर नहीं बैठा है। V और W के बीच केवल एक व्यक्ति बैठा है और W, V के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: P, Q, V, S, W, T. So the answer is Q.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: P, Q, V, S, W, T। अतः उत्तर Q है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_ae742334711b2cb09742",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, S, T, U, V and W sit in a row facing north. S sits immediately to the right of W. T and U are not neighbours. P sits immediately to the right of S. Only one person sits between V and W, and W is to the right of V. T sits immediately to the right of P. Who sits immediately to the right of W?",
+   "stemHi": "छह व्यक्ति P, S, T, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S, W के ठीक दाएँ बैठा है। T और U पड़ोसी नहीं हैं। P, S के ठीक दाएँ बैठा है। V और W के बीच केवल एक व्यक्ति बैठा है और W, V के दाईं ओर है। T, P के ठीक दाएँ बैठा है। W के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "V"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "S"
+    },
+    {
+     "key": "E",
+     "text": "U"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: V, U, W, S, P, T. So the answer is S.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, U, W, S, P, T। अतः उत्तर S है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5a0f8111351626a88e8f",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, T, V and W sit in a row facing north. Two people sit between R and Q, and R is to the left of Q. Q and W are not neighbours. T and W are not neighbours. T sits immediately to the right of Q. Two people sit between V and S, and V is to the left of S. S sits at the extreme right end. Who sits immediately to the right of V?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R और Q के बीच दो व्यक्ति बैठे हैं और R, Q के बाईं ओर है। Q और W पड़ोसी नहीं हैं। T और W पड़ोसी नहीं हैं। T, Q के ठीक दाएँ बैठा है। V और S के बीच दो व्यक्ति बैठे हैं और V, S के बाईं ओर है। S सबसे दाएँ छोर पर बैठा है। V के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues fix one order from left to right: R, W, V, Q, T, S. So the answer is Q.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: R, W, V, Q, T, S। अतः उत्तर Q है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_a9bd3072de10cf918be4",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, T and W sit in a row facing north. S and P are not neighbours. T and P are not neighbours. W and R are not neighbours. Q and S are not neighbours. Only one person sits between R and Q, and Q is to the right of R. W and P are not neighbours. T sits immediately to the right of Q. W and T are not neighbours. Only one person sits between S and P, and P is to the right of S. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S और P पड़ोसी नहीं हैं। T और P पड़ोसी नहीं हैं। W और R पड़ोसी नहीं हैं। Q और S पड़ोसी नहीं हैं। R और Q के बीच केवल एक व्यक्ति बैठा है और Q, R के दाईं ओर है। W और P पड़ोसी नहीं हैं। T, Q के ठीक दाएँ बैठा है। W और T पड़ोसी नहीं हैं। S और P के बीच केवल एक व्यक्ति बैठा है और P, S के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "P"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "S"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: W, S, R, P, Q, T. So the answer is S.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, S, R, P, Q, T। अतः उत्तर S है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_8ce7e7b2250f6ccfdae2",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, U, V and W sit in a row facing north. U and S are not neighbours. W and R are not neighbours. Q sits at the extreme right end. Only one person sits between U and S, and S is to the right of U. Only one person sits between W and V, and V is to the right of W. Q sits immediately to the right of R. W sits immediately to the right of U. Who sits immediately to the left of V?",
+   "stemHi": "छह व्यक्ति Q, R, S, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। U और S पड़ोसी नहीं हैं। W और R पड़ोसी नहीं हैं। Q सबसे दाएँ छोर पर बैठा है। U और S के बीच केवल एक व्यक्ति बैठा है और S, U के दाईं ओर है। W और V के बीच केवल एक व्यक्ति बैठा है और V, W के दाईं ओर है। Q, R के ठीक दाएँ बैठा है। W, U के ठीक दाएँ बैठा है। V के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "W"
+    },
+    {
+     "key": "B",
+     "text": "V"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "U"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues fix one order from left to right: U, W, S, V, R, Q. So the answer is S.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, W, S, V, R, Q। अतः उत्तर S है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_14737bf0836f0c66ebeb",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. Rayleigh scattering is stronger for shorter wavelengths of light. 2. The sky looks red at sunrise because red light is scattered the most. 3. To an astronaut above the atmosphere, the sky looks dark. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. रेले प्रकीर्णन प्रकाश की छोटी तरंगदैर्ध्य के लिए अधिक प्रबल होता है। 2. सूर्योदय के समय आकाश लाल दिखता है क्योंकि लाल प्रकाश सबसे अधिक प्रकीर्णित होता है। 3. वायुमंडल के ऊपर अंतरिक्ष यात्री को आकाश काला दिखता है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "1 and 3 are correct. Red is scattered the least; at sunrise light crosses more air, so most blue is scattered away and red reaches us. Without air there is no scattering, so space looks dark.",
+   "explanationHi": "1 और 3 सही हैं। लाल सबसे कम प्रकीर्णित होता है; सूर्योदय पर प्रकाश अधिक वायु पार करता है, नीला बिखर जाता है और लाल हम तक पहुँचता है। वायु न होने पर प्रकीर्णन नहीं होता, अतः अंतरिक्ष काला दिखता है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_18295f8a75bd39fb73ab",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. Habeas corpus can be issued against private individuals as well as public authorities. 2. A writ of quo warranto can be sought only by the person aggrieved. 3. Under Article 226, a High Court can issue writs for purposes other than enforcing Fundamental Rights. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. बंदी प्रत्यक्षीकरण निजी व्यक्तियों और सार्वजनिक प्राधिकारियों दोनों के विरुद्ध जारी हो सकता है। 2. अधिकार पृच्छा रिट केवल पीड़ित व्यक्ति ही माँग सकता है। 3. अनुच्छेद 226 के अंतर्गत उच्च न्यायालय मौलिक अधिकारों के अतिरिक्त अन्य उद्देश्यों के लिए भी रिट जारी कर सकता है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "1 and 3 are correct. Quo warranto can be sought by any interested person, not only an aggrieved one. Article 226 lets High Courts issue writs 'for any other purpose' too.",
+   "explanationHi": "1 और 3 सही हैं। अधिकार पृच्छा कोई भी इच्छुक व्यक्ति माँग सकता है, केवल पीड़ित नहीं। अनुच्छेद 226 उच्च न्यायालयों को 'किसी अन्य उद्देश्य' के लिए भी रिट जारी करने देता है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_27c818443f297e91edfb",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. Keibul Lamjao National Park lies on Loktak Lake. 2. It is the main natural home of the sangai (brow-antlered deer). 3. The floating masses of vegetation on Loktak Lake are called phumdis. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. केबुल लामजाओ राष्ट्रीय उद्यान लोकटक झील पर स्थित है। 2. यह संगाई (भौंह-सींग वाला हिरण) का मुख्य प्राकृतिक आवास है। 3. लोकटक झील पर तैरते वनस्पति-पुंजों को फुमदी कहते हैं। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "All three are correct. The park in Manipur floats on phumdis and protects the sangai, Manipur's state animal.",
+   "explanationHi": "तीनों सही हैं। मणिपुर का यह उद्यान फुमदियों पर तैरता है और राज्य पशु संगाई की रक्षा करता है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_2896ecd29ff2c7486ea3",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. Black soil is rich in lime, iron and magnesia but poor in nitrogen and phosphorus. 2. Black soil develops deep cracks in the dry season, which helps it get aerated. 3. Black soil of the Deccan formed mainly from the weathering of granite and gneiss. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. काली मिट्टी चूना, लोहा और मैग्नीशिया में समृद्ध पर नाइट्रोजन और फ़ॉस्फ़ोरस में कम होती है। 2. शुष्क मौसम में काली मिट्टी में गहरी दरारें पड़ती हैं, जिससे उसमें वायु पहुँचती है। 3. दक्कन की काली मिट्टी मुख्यतः ग्रेनाइट और नीस के अपक्षय से बनी है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "1 and 2 are correct. The regur of the Deccan formed from basaltic lava (Deccan Traps), not granite; its moisture retention suits cotton.",
+   "explanationHi": "1 और 2 सही हैं। दक्कन की रेगुर बेसाल्टी लावा (दक्कन ट्रैप) से बनी है, ग्रेनाइट से नहीं; नमी रोकने की क्षमता इसे कपास के लिए उपयुक्त बनाती है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_300a31e322b0a6e8ae48",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. 'October heat' occurs during the retreat of the south-west monsoon. 2. It results from high temperature combined with high humidity. 3. It is caused mainly by western disturbances bringing hot winds. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. 'अक्टूबर की गर्मी' दक्षिण-पश्चिम मानसून के लौटने के दौरान होती है। 2. यह उच्च तापमान और उच्च आर्द्रता के मेल से होती है। 3. यह मुख्यतः गर्म पवनें लाने वाले पश्चिमी विक्षोभों से होती है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "1 and 2 are correct. After the rains, clear skies and moist ground make days hot and humid. Western disturbances bring winter rain to north-west India.",
+   "explanationHi": "1 और 2 सही हैं। वर्षा के बाद साफ़ आकाश और नम भूमि से दिन गर्म और उमस भरे होते हैं। पश्चिमी विक्षोभ उत्तर-पश्चिम भारत में शीतकालीन वर्षा लाते हैं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_4201ed69597c24841747",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. A qubit can exist in a superposition of 0 and 1. 2. Two qubits can be entangled, so that measuring one tells us about the other. 3. Superconducting quantum computers work at room temperature without cooling. Which of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. एक क्यूबिट 0 और 1 की अध्यारोपित अवस्था में रह सकता है। 2. दो क्यूबिट उलझे (एंटैंगल्ड) हो सकते हैं, जिससे एक को मापने पर दूसरे के बारे में पता चलता है। 3. अतिचालक क्वांटम कंप्यूटर बिना शीतलन के कमरे के तापमान पर काम करते हैं। उपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 and 2 only",
+     "textHi": "केवल 1 और 2"
+    },
+    {
+     "key": "B",
+     "text": "2 and 3 only",
+     "textHi": "केवल 2 और 3"
+    },
+    {
+     "key": "C",
+     "text": "1 and 3 only",
+     "textHi": "केवल 1 और 3"
+    },
+    {
+     "key": "D",
+     "text": "1, 2 and 3",
+     "textHi": "1, 2 और 3"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "1 and 2 are correct. Superconducting qubits must be cooled close to absolute zero.",
+   "explanationHi": "1 और 2 सही हैं। अतिचालक क्यूबिट को परम शून्य के निकट ठंडा करना पड़ता है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_46f86e1e7d8ddb2b65d2",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. The Monetary Policy Committee has six members, three of them from the RBI. 2. The RBI Governor has a casting vote when there is a tie. 3. The inflation target is fixed by the Monetary Policy Committee itself. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. मौद्रिक नीति समिति में छह सदस्य हैं, जिनमें से तीन RBI से हैं। 2. मत बराबर होने पर RBI गवर्नर का निर्णायक मत होता है। 3. मुद्रास्फीति लक्ष्य स्वयं मौद्रिक नीति समिति तय करती है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "1 and 2 are correct. The target (4% CPI, band 2-6%) is set by the Central Government in consultation with the RBI under Section 45ZA of the RBI Act.",
+   "explanationHi": "1 और 2 सही हैं। लक्ष्य (4% CPI, दायरा 2-6%) RBI अधिनियम की धारा 45ZA के अंतर्गत केंद्र सरकार RBI से परामर्श कर तय करती है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_6088e96326eae8b8174b",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following pairs: (strait : water bodies it joins) 1. Hormuz : Persian Gulf and Gulf of Oman 2. Bab-el-Mandeb : Red Sea and Gulf of Aden 3. Bosphorus : Black Sea and Sea of Marmara 4. Malacca : Andaman Sea and Java Sea. How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (जलडमरूमध्य : जिन जल-निकायों को जोड़ता है) 1. होर्मुज़ : फ़ारस की खाड़ी और ओमान की खाड़ी 2. बाब-अल-मंदेब : लाल सागर और अदन की खाड़ी 3. बोस्फ़ोरस : काला सागर और मरमरा सागर 4. मलक्का : अंडमान सागर और जावा सागर। उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The first three are correct. The Strait of Malacca joins the Andaman Sea with the South China Sea.",
+   "explanationHi": "पहले तीन सही हैं। मलक्का जलडमरूमध्य अंडमान सागर को दक्षिण चीन सागर से जोड़ता है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_a18504c10cf993a70042",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following pairs: (vitamin : deficiency disease) 1. Vitamin C : Scurvy 2. Vitamin D : Rickets 3. Vitamin B1 : Night blindness 4. Vitamin B3 : Pellagra. How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (विटामिन : कमी से होने वाला रोग) 1. विटामिन C : स्कर्वी 2. विटामिन D : रिकेट्स 3. विटामिन B1 : रतौंधी 4. विटामिन B3 : पेलाग्रा। उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Three pairs are correct. Lack of vitamin B1 (thiamine) causes beriberi; night blindness is due to lack of vitamin A.",
+   "explanationHi": "तीन युग्म सही हैं। विटामिन B1 (थायमिन) की कमी से बेरी-बेरी होता है; रतौंधी विटामिन A की कमी से होती है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_be939e0fee8e1161d398",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. The Kuroshio is a warm current in the north-west Pacific. 2. The Benguela and Humboldt currents are cold currents along the western coasts of continents. 3. Where the Labrador current meets the Gulf Stream near Newfoundland, fog and rich fishing grounds result. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. कुरोशियो उत्तर-पश्चिमी प्रशांत की एक गर्म धारा है। 2. बेंगुएला और हम्बोल्ट धाराएँ महाद्वीपों के पश्चिमी तटों के साथ ठंडी धाराएँ हैं। 3. जहाँ न्यूफ़ाउंडलैंड के पास लैब्राडोर धारा गल्फ़ स्ट्रीम से मिलती है, वहाँ कोहरा और समृद्ध मत्स्य क्षेत्र बनते हैं। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "All three are correct. The meeting of cold and warm water off Newfoundland forms the Grand Banks.",
+   "explanationHi": "तीनों सही हैं। न्यूफ़ाउंडलैंड के पास ठंडे और गर्म जल के मिलने से ग्रैंड बैंक्स बनते हैं।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_c9e61cef9f7487deac31",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. El Niño involves abnormal warming of the central and eastern equatorial Pacific. 2. During El Niño, the Walker circulation weakens. 3. Every El Niño year has been a drought year in India. Which of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. एल नीनो में मध्य और पूर्वी विषुवतीय प्रशांत का असामान्य रूप से गर्म होना शामिल है। 2. एल नीनो के दौरान वॉकर परिसंचरण कमज़ोर पड़ता है। 3. भारत में हर एल नीनो वर्ष सूखे का वर्ष रहा है। उपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 and 2 only",
+     "textHi": "केवल 1 और 2"
+    },
+    {
+     "key": "B",
+     "text": "2 and 3 only",
+     "textHi": "केवल 2 और 3"
+    },
+    {
+     "key": "C",
+     "text": "1 and 3 only",
+     "textHi": "केवल 1 और 3"
+    },
+    {
+     "key": "D",
+     "text": "1, 2 and 3",
+     "textHi": "1, 2 और 3"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "1 and 2 are correct. El Niño often weakens the Indian monsoon, but not always; 1997 was a strong El Niño with normal rainfall, partly because of a positive Indian Ocean Dipole.",
+   "explanationHi": "1 और 2 सही हैं। एल नीनो अक्सर भारतीय मानसून को कमज़ोर करता है, पर हमेशा नहीं; 1997 के प्रबल एल नीनो में भी वर्षा सामान्य रही, आंशिक रूप से धनात्मक हिंद महासागर द्विध्रुव के कारण।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_d0cd44fd0861272ce6d3",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. The Bijak is a collection of the verses of Kabir. 2. Some verses of Kabir are included in the Guru Granth Sahib. 3. Kabir composed his verses mainly in Sanskrit. Which of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. बीजक कबीर की वाणियों का संग्रह है। 2. कबीर की कुछ वाणियाँ गुरु ग्रंथ साहिब में सम्मिलित हैं। 3. कबीर ने अपनी वाणियाँ मुख्यतः संस्कृत में रचीं। उपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 and 2 only",
+     "textHi": "केवल 1 और 2"
+    },
+    {
+     "key": "B",
+     "text": "2 and 3 only",
+     "textHi": "केवल 2 और 3"
+    },
+    {
+     "key": "C",
+     "text": "1 and 3 only",
+     "textHi": "केवल 1 और 3"
+    },
+    {
+     "key": "D",
+     "text": "1, 2 and 3",
+     "textHi": "1, 2 और 3"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "1 and 2 are correct. Kabir wrote in a mixed spoken Hindi (sadhukkadi), not Sanskrit.",
+   "explanationHi": "1 और 2 सही हैं। कबीर ने संस्कृत नहीं, मिश्रित बोलचाल की हिंदी (सधुक्कड़ी) में रचना की।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_d26088a4e9d8af2ec35b",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. Antibiotics are effective against viral infections such as the common cold. 2. Overuse of antibiotics contributes to antimicrobial resistance. 3. Penicillin acts by blocking the making of the bacterial cell wall, which human cells lack. Which of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. एंटीबायोटिक सामान्य ज़ुकाम जैसे वायरल संक्रमणों के विरुद्ध प्रभावी हैं। 2. एंटीबायोटिक के अति-उपयोग से रोगाणुरोधी प्रतिरोध बढ़ता है। 3. पेनिसिलिन जीवाणु कोशिका भित्ति के निर्माण को रोककर काम करता है, जो मानव कोशिकाओं में नहीं होती। उपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 and 2 only",
+     "textHi": "केवल 1 और 2"
+    },
+    {
+     "key": "B",
+     "text": "2 and 3 only",
+     "textHi": "केवल 2 और 3"
+    },
+    {
+     "key": "C",
+     "text": "1 and 3 only",
+     "textHi": "केवल 1 और 3"
+    },
+    {
+     "key": "D",
+     "text": "1, 2 and 3",
+     "textHi": "1, 2 और 3"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "2 and 3 are correct. Antibiotics act on bacteria, not viruses.",
+   "explanationHi": "2 और 3 सही हैं। एंटीबायोटिक जीवाणुओं पर काम करते हैं, वायरस पर नहीं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_f2220010a26b45eaf46b",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following pairs: (gas : property) 1. Hydrogen sulphide : smell of rotten eggs 2. Methane : main component of natural gas 3. Nitrous oxide : laughing gas 4. Carbon monoxide : turns lime water milky. How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (गैस : गुण) 1. हाइड्रोजन सल्फ़ाइड : सड़े अंडे की गंध 2. मीथेन : प्राकृतिक गैस का मुख्य घटक 3. नाइट्रस ऑक्साइड : हँसाने वाली गैस 4. कार्बन मोनोऑक्साइड : चूने के पानी को दूधिया करती है। उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Three pairs are correct. Carbon dioxide, not carbon monoxide, turns lime water milky.",
+   "explanationHi": "तीन युग्म सही हैं। चूने के पानी को कार्बन डाइऑक्साइड दूधिया करती है, कार्बन मोनोऑक्साइड नहीं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_f277341e289de8f89fed",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following pairs: (grassland : region) 1. Pampas : Argentina 2. Steppes : Eurasia 3. Downs : Australia 4. Prairies : North America. How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (घास का मैदान : क्षेत्र) 1. पंपास : अर्जेंटीना 2. स्टेपी : यूरेशिया 3. डाउंस : ऑस्ट्रेलिया 4. प्रेयरी : उत्तरी अमेरिका। उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "All four are correct temperate grasslands.",
+   "explanationHi": "चारों सही शीतोष्ण घास के मैदान हैं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_f50f3ee8af5256ce124a",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "With reference to President's Rule in a State, consider the following statements: 1. It is imposed under Article 356. 2. The proclamation must be approved by both Houses of Parliament within two months. 3. Once approved, it can be extended without any upper limit, six months at a time. 4. Continuing it beyond one year needs a national emergency in force and an Election Commission certificate. How many of the statements given above are correct?",
+   "stemHi": "किसी राज्य में राष्ट्रपति शासन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. यह अनुच्छेद 356 के अंतर्गत लगाया जाता है। 2. उद्घोषणा को दो महीने के भीतर संसद के दोनों सदनों से अनुमोदित होना चाहिए। 3. अनुमोदन के बाद इसे बिना किसी ऊपरी सीमा के, छह-छह महीने के लिए बढ़ाया जा सकता है। 4. इसे एक वर्ष से आगे जारी रखने के लिए राष्ट्रीय आपातकाल लागू होना और निर्वाचन आयोग का प्रमाण-पत्र आवश्यक है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Three are correct. The maximum is three years; beyond one year the 44th Amendment conditions apply.",
+   "explanationHi": "तीन सही हैं। अधिकतम अवधि तीन वर्ष है; एक वर्ष से आगे 44वें संशोधन की शर्तें लागू होती हैं।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_fa7a7546ccc717f016c3",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following bodies: 1. Finance Commission 2. Central Vigilance Commission 3. National Human Rights Commission 4. GST Council. How many of the above are constitutional bodies?",
+   "stemHi": "निम्नलिखित निकायों पर विचार कीजिए: 1. वित्त आयोग 2. केंद्रीय सतर्कता आयोग 3. राष्ट्रीय मानवाधिकार आयोग 4. GST परिषद। उपर्युक्त में से कितने संवैधानिक निकाय हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Two are constitutional: the Finance Commission (Article 280) and the GST Council (Article 279A). The CVC (2003 Act) and the NHRC (1993 Act) are statutory.",
+   "explanationHi": "दो संवैधानिक हैं: वित्त आयोग (अनुच्छेद 280) और GST परिषद (अनुच्छेद 279A)। CVC (2003 अधिनियम) और NHRC (1993 अधिनियम) सांविधिक हैं।",
+   "difficulty": "HARD"
+  }
+ ],
+ "retire": [
+  {
+   "id": "q_f513c460f2eff08b0587",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a3dccb785be413134dd9",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_aa59a528e309a787c944",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a200a72f470184f1c4c5",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_df7f75bd4751ba116ec6",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c6638c19f087e8310984",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c74d04f422da47a0635a",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_452fede1ec9e55669a58",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_be55423e65c385f1aca4",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_47663d07b618e1bbf2b1",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_d05f3304361a04b4f17f",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_8fc99a5a5b8f1720b97f",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e306cea78b051a172e44",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c020ef1eb63b78083d2f",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_dec3cf3831f77c6be27c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_74b6e234df775ef4e390",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b53a0b9ac8abee5c04dd",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_955c395913f3949bd9a1",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_cad50b267b854a43b214",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_d8d8d74e7582a4d827de",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b53341526acae6a6e48b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ce552222ddb611f17bb9",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_d2fe69dadc061129f24c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_6488dae599a48ea41b29",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_584cc56f67f2ca9f2aac",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_8c881a773bc8d7c978eb",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a7f4b3b551207000e769",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_8dc2f44cf04d72f8dcc7",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_7efd5ad1a155f65d73d5",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_4b3d001b37bc11ceebb7",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_38fd2ae711871bb7964d",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_8509771d02f74d0090d8",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_8206e8bb4f8bb5e5a4b6",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_72e8558f45088338a9f5",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_37deaf868905988a7bd3",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f6726d7449f8af75a5e7",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_63c7b5b3db0514551c91",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_32a8a741053c8ea0bfb4",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_5f3a218de8a41f2db92d",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a08397d8a19c83661efe",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_4527d026ada614307eb5",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c82e8fa594e9cae68b98",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_3f8d1d8dd6672f60e521",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_cb72641ea4e0b0e130cd",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ced82e03ce29e2062794",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_927ea6a5ac313123ee9d",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a7bd4511f8b5007600cf",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_951c6f63fcb3f5fb5d36",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e2de3e2a72eefd850bc8",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_7302fba28257cf6b3cd9",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a9d9d2da6a25289241a5",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_df1c8c647133d7cc4997",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e54cb4a86edcf7da3d4b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a915ff906dafe975f6ed",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_eecf24c88ce515b11727",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b49a8a859fc89eb1336e",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ebddaddbb49152dd8611",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_8744d78c3f5017287a5b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a4a6202047f38e9cdebe",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_da8e4ac29dcc37bb80e8",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_1e594e7ac40a73e70039",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f539ef479e1bd2b7731c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_eae32f7e34c31f3ec5a6",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_1b02af34a11ebed495d2",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f8d88073bbeac02e1e3b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_3ec67b318dc708408d4e",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_98c0d88885ab43f6d4ce",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_5cbeae4cd361023c4ffa",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f664ea8e23a4bf32042b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_4e63de3c5ece6e520db3",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_9ed72e2f5175f439c3b3",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ba0a6d3d4ad89c9724ae",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_bac35cf57997514c6456",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_9a768008a9c682647cc6",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f17f798200df9e331f80",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a70d9e2a4deb62389722",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_7cc972865aea94914270",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ef3b14387b4abb01111d",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e4bce2d51d6a55692dd1",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b02b15a1bdbac9b49415",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_8efaca46a847ee58e5ec",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c0a251adca418683ba21",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ddfba48a01bbd7835933",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_9904c84586472b2d2240",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c9cf09c9550dd6282389",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_d5fb844b43793a45b643",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ea791f6d047b6e7461fd",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_aed62668ea065b3e9dda",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_6dea858395e61023f7db",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b4e1226096c290259a44",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e7ae949eed076f4912c3",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_da6ba49c67b7bc681e83",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ab9dd33969b66c9cf153",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_6f1f6d003f9e09c72c9b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_71ca038cb477ca7f37ac",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_bf549a9857ebf1be98a5",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e7cf49583dfeae7fec86",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_bd8c5c176cdfbeba4da9",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_5e5e5a3805d12026f6b1",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_89fd52a9725bcd1f906f",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b32d58a8a284509ac860",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_bd46f112b41c65e3ed8c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c4576fb8e66689c7d23a",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a0d9f9e096ea30f17674",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b2d0a27963cbd105868b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_af6ae29611cbbb648b61",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_865ec8a6a72904701409",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_d76712daa1e344f169be",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f5e8e2e4e139fc7c2b42",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_3f9a254a0571fa7a0cdd",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ec3ea83e69ad56d805a1",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f422eaaf08080af4c69e",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_9b196bd3029be4dc783c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_5a6600f4a703cc30fc40",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_bced985747d6d9de1e19",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_4187f2c951bac98b5559",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f9a8105b77d85e96a73a",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_6a8aa86932a1a2e3bc88",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_902268b1143b71dcd22b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b40b094e4c1477426c84",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_9a9246cb96e5e32e52f3",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_af614bc59b5dbc5a769f",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a4b4cba9c147ad615f8a",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e05ba7ee294ce181c447",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_deb73a44d7910948b73f",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_571713b25f79983985e7",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_48debbcc588fd78feeba",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_75543595731ede537e20",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_dc583a797ee7ca1795c8",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_9d62e618dc74d3a37417",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_3a588486d2990077170a",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_715c00a2874baf0576a4",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_37e32a011472dbe4c121",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_644c18e4f92c736f8f0e",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_7633e5ae46adb98dd299",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_dd0d3090251d36e3ea62",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c16ae6b027de6d373979",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f57db640b2ab71399f65",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_74b484284040b89577eb",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_6574300f859866b724bc",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_7898db525e7dc21925cb",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_cbe9ef9165e3027df550",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_90db1d785c7332410dac",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_fc95e549731a763c019c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f5ea1b430300b5883b93",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_bf7c05e4e2ba7269e74c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b49599dcc73ce86a0976",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_7fb0fb07317e5da54551",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ee8888afb64fc24652ec",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ecbe50eb594267099499",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ffc7473a6e7c866a4354",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_fc656c62a1fb89140d46",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e868b4b93c07ddcd72d0",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_755a1ebba1c0c230d700",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_fcbaeef5efcb9bde0d5d",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_bdad6b3c3a9ac14e78e6",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f144b1eac28b57c3165f",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_99b974e99c07dd2bd2f3",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_d42e5af68dfebe6a3d71",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e0ef10891116631cd2a7",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c191f926578efbd0e526",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_d128e71db3007ff81493",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b1898f7813553ea9080e",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f49d616eae36705d2684",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f0ea8a5881c6b148251f",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a40dee43f1015b475771",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a8eb5f1146ab3b6f67c9",
+   "exam": "IBPS PO Prelims",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ee6846f6dde0eacb28fe",
+   "exam": "IBPS PO Prelims",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_26e343049b09f902d359",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_3d358eb6ad26f81b67a5",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_7e6b51ca8e61c2d111fb",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b20f2e72b30dbea60a3f",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_bb22b8e08b91936d60c7",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e893aac55ac3316c8bd9",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_4b3d456030e97717b9c4",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_7ffc4b15703b5173b7ff",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ba63675fd2bd4198250c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_d1a244979c327dafdf57",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_d43437a31dd6669935bf",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_986e0363131920574109",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a29c1969d57589bf6b31",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b21a7b4caa9fb6de1a3c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_cdc3864f52bfd74ebb49",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f747d070281acd69aa87",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_7859eafd70c1429cb839",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_952d96aad3f04efbfe83",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c64ac37320804b7a71b4",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_de86248408c19504244c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_eec4928f6f1ea441dc99",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_55de908deb8f8159582b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_88e905369242dda846d0",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ae5f6a8a7cbcd89dd957",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_dd8eca88d9a4a22ade82",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_feb890d17e02d492c033",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_55b50fefecb486e90daa",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_880943daf243bc45407a",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a01b7cd90f6ca0d865bd",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b7756451cb0b5a23f1e2",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e0da0f6baa58e7ce5ecb",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_23b8baee67a5c9fee105",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_45b54f533dc7d3855242",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_56f2edd7d9685cfe9708",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_9fc999687bce4e708d64",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_4baeb964a982a834623b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_5f5c79acb7257f81be16",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_697dea46ef06c7fa8342",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f55d8a2dec37e1a0b57c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_73df4c8bdca3f1b36e67",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_8f88ad0b71f9f860c66b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_94ccdc43cff21f4706d0",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c19d1db433e96381cdd8",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_2c9be0cee8779da8e515",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_6f2acea35f1414fc43b6",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_bc907860232bf777742c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c3eaf8d2c8a02df9006e",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_20cc2538a5eb9edde2f2",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_7050357724fe489ae1f3",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_be5edeab352d0a5fa62c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_fe36b2638a63d2fd1761",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a48f8afa9236415f9c17",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_dcc59f9e6be281350a3d",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f5addfbf3d0f9b52e50a",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_78c03cf5ffcd626975e5",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e033db663e6499379bb7",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f1e4b60e9d81ecc5ca89",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_874b2d321911cd651a6a",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c61c92a2c6f5c87cc5ce",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f039c24f2bf572780400",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_37073773941bf14811fd",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_8417ebc124fb1dd6a92d",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b7814df6306fe60628b4",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_47da1486356fd43df5af",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_67e256153bc2320cdce1",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_77fa48409771c41e49db",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_3b65be7c0386c30137d7",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_705c55eb7cd6eb43662b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_935a13f905ea8b7342ad",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_d4f3df68302266ff80b1",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f643c38ef0ea297b07ec",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_9f5615f28bd4a45b5a35",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ac20773ee1decc4bd64f",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a8edb32e973dd31d6b3a",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c6810138205eac0dbb6f",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c8554e67459943b6cb84",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f4f12027cb7634edee9d",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_39abc7778b1919dd5c88",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c38dad0d6297b48e09e9",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_8ff9a11a97141d1f20c5",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c2070431e3640ded0dac",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_de8eaa8cd40a17d5418f",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f3a612c8e28e9c36ec16",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_23893227fb268f283ff7",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_757da58c3f73fb6821d9",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a8111859a66588d8d6a8",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ea1f2b69f9d053155b34",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_bfaf5275cff4a300a4fd",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f0fd8303991387a372ad",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_400074baf75d4a705a60",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_fb560e41999881f4472e",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_56fb446a959b4f8d6632",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_950811d71bd58bdb5562",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_9971b5c357503d1cd54c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c7ab65cdeffe597d7c06",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_db2c2a99804682d00db3",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_12b3455b600c71060a70",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_d257014efffc5702ccdd",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b5bbecff923e7cc77519",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_afb34df53eb003d71e7d",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_64c0230cb9c14378128c",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_6a117622dc33286810b0",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e20539ad3386a9a213e2",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_830c49a36bf16bce9bfd",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_dd100626478f4f1db249",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c8b5c04edc9725029d7e",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_d1314f01b22b232a8972",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_fcddc9730c1a889188dc",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_752779ebe50cdefbe35e",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f583c0580b3cd0953ef2",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e8eceb5acb0a7a40ea27",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_3a563fae356dfb657557",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_56ae26dcff2c6a5e7d39",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_da7b453fa267049ea544",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_8059023b06c502945619",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_c2cd96fa3353fd5103cd",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_fac46aec607f172c42d9",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_eac75486ab824073ed65",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_5936dacdd61261748c88",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_f167411935685e6376e7",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ba433bc94eb97ffec2ef",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_951a542417c380467e83",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_9bed0b4f3848d47af77a",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_a98ca73f372539c42a5d",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_ac188bfa0e7903fb1302",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_4762fb2117cca21eb33a",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_9891290eb4c03492cedf",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_3389930c1d139337a1f9",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e3d8247f6c33d0e7a8f6",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e71c2602b086a69bd407",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b714577cf439870bbb58",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_3c21788d7a2395bf4881",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_fafb455ed08a0c531582",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_899762453d834e5ddf1d",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e4ae2d5f7ea65c0a15d6",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_e6e279adf25be08fbdb3",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_b44e1d53026ae0b14b9e",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_27af02ce5825f28efcbd",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Repeat of another question in the same exam (Smart lapi duplicate check, 2026-12-26)"
+  },
+  {
+   "id": "q_7f04288712f556cbe44b",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_7228d0d9ac33c6db7525 in the same exam (found after English was added to the notes-GK questions)"
+  },
+  {
+   "id": "q_f288993f875a81432330",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_17577960f309fbafcf4c in the same exam (found after English was added to the notes-GK questions)"
+  },
+  {
+   "id": "q_2b82e82e8d3fbbe675e6",
+   "exam": "MP Police Constable",
+   "reason": "Repeat of q_52db0b612f32729778eb in the same exam (found after English was added to the notes-GK questions)"
+  }
+ ]
+}

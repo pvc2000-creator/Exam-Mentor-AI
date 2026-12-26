@@ -44,6 +44,9 @@ export const examConfigSchema = z
       level: z.string().optional(),
       languages: z.array(z.enum(["HI", "EN"])).min(1),
       languageNote: z.string().optional(),
+      /** Most of a full-length mock that may be direct one-fact questions (the rest statement, pair, match or assertion items). */
+      maxDirectShare: z.number().min(0).max(1).optional(),
+      maxDirectShareNote: z.string().optional(),
     }),
     sections: z
       .array(
