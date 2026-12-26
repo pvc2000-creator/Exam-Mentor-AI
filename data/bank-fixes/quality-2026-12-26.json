@@ -2641,6 +2641,567 @@
    "explanation": "The clues fix one order from left to right: U, W, S, V, R, Q. So the answer is S.",
    "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, W, S, V, R, Q। अतः उत्तर S है।",
    "difficulty": "HARD"
+  },
+  {
+   "id": "q_14737bf0836f0c66ebeb",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. Rayleigh scattering is stronger for shorter wavelengths of light. 2. The sky looks red at sunrise because red light is scattered the most. 3. To an astronaut above the atmosphere, the sky looks dark. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. रेले प्रकीर्णन प्रकाश की छोटी तरंगदैर्ध्य के लिए अधिक प्रबल होता है। 2. सूर्योदय के समय आकाश लाल दिखता है क्योंकि लाल प्रकाश सबसे अधिक प्रकीर्णित होता है। 3. वायुमंडल के ऊपर अंतरिक्ष यात्री को आकाश काला दिखता है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "1 and 3 are correct. Red is scattered the least; at sunrise light crosses more air, so most blue is scattered away and red reaches us. Without air there is no scattering, so space looks dark.",
+   "explanationHi": "1 और 3 सही हैं। लाल सबसे कम प्रकीर्णित होता है; सूर्योदय पर प्रकाश अधिक वायु पार करता है, नीला बिखर जाता है और लाल हम तक पहुँचता है। वायु न होने पर प्रकीर्णन नहीं होता, अतः अंतरिक्ष काला दिखता है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_18295f8a75bd39fb73ab",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. Habeas corpus can be issued against private individuals as well as public authorities. 2. A writ of quo warranto can be sought only by the person aggrieved. 3. Under Article 226, a High Court can issue writs for purposes other than enforcing Fundamental Rights. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. बंदी प्रत्यक्षीकरण निजी व्यक्तियों और सार्वजनिक प्राधिकारियों दोनों के विरुद्ध जारी हो सकता है। 2. अधिकार पृच्छा रिट केवल पीड़ित व्यक्ति ही माँग सकता है। 3. अनुच्छेद 226 के अंतर्गत उच्च न्यायालय मौलिक अधिकारों के अतिरिक्त अन्य उद्देश्यों के लिए भी रिट जारी कर सकता है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "1 and 3 are correct. Quo warranto can be sought by any interested person, not only an aggrieved one. Article 226 lets High Courts issue writs 'for any other purpose' too.",
+   "explanationHi": "1 और 3 सही हैं। अधिकार पृच्छा कोई भी इच्छुक व्यक्ति माँग सकता है, केवल पीड़ित नहीं। अनुच्छेद 226 उच्च न्यायालयों को 'किसी अन्य उद्देश्य' के लिए भी रिट जारी करने देता है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_27c818443f297e91edfb",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. Keibul Lamjao National Park lies on Loktak Lake. 2. It is the main natural home of the sangai (brow-antlered deer). 3. The floating masses of vegetation on Loktak Lake are called phumdis. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. केबुल लामजाओ राष्ट्रीय उद्यान लोकटक झील पर स्थित है। 2. यह संगाई (भौंह-सींग वाला हिरण) का मुख्य प्राकृतिक आवास है। 3. लोकटक झील पर तैरते वनस्पति-पुंजों को फुमदी कहते हैं। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "All three are correct. The park in Manipur floats on phumdis and protects the sangai, Manipur's state animal.",
+   "explanationHi": "तीनों सही हैं। मणिपुर का यह उद्यान फुमदियों पर तैरता है और राज्य पशु संगाई की रक्षा करता है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_2896ecd29ff2c7486ea3",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. Black soil is rich in lime, iron and magnesia but poor in nitrogen and phosphorus. 2. Black soil develops deep cracks in the dry season, which helps it get aerated. 3. Black soil of the Deccan formed mainly from the weathering of granite and gneiss. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. काली मिट्टी चूना, लोहा और मैग्नीशिया में समृद्ध पर नाइट्रोजन और फ़ॉस्फ़ोरस में कम होती है। 2. शुष्क मौसम में काली मिट्टी में गहरी दरारें पड़ती हैं, जिससे उसमें वायु पहुँचती है। 3. दक्कन की काली मिट्टी मुख्यतः ग्रेनाइट और नीस के अपक्षय से बनी है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "1 and 2 are correct. The regur of the Deccan formed from basaltic lava (Deccan Traps), not granite; its moisture retention suits cotton.",
+   "explanationHi": "1 और 2 सही हैं। दक्कन की रेगुर बेसाल्टी लावा (दक्कन ट्रैप) से बनी है, ग्रेनाइट से नहीं; नमी रोकने की क्षमता इसे कपास के लिए उपयुक्त बनाती है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_300a31e322b0a6e8ae48",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. 'October heat' occurs during the retreat of the south-west monsoon. 2. It results from high temperature combined with high humidity. 3. It is caused mainly by western disturbances bringing hot winds. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. 'अक्टूबर की गर्मी' दक्षिण-पश्चिम मानसून के लौटने के दौरान होती है। 2. यह उच्च तापमान और उच्च आर्द्रता के मेल से होती है। 3. यह मुख्यतः गर्म पवनें लाने वाले पश्चिमी विक्षोभों से होती है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "1 and 2 are correct. After the rains, clear skies and moist ground make days hot and humid. Western disturbances bring winter rain to north-west India.",
+   "explanationHi": "1 और 2 सही हैं। वर्षा के बाद साफ़ आकाश और नम भूमि से दिन गर्म और उमस भरे होते हैं। पश्चिमी विक्षोभ उत्तर-पश्चिम भारत में शीतकालीन वर्षा लाते हैं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_4201ed69597c24841747",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. A qubit can exist in a superposition of 0 and 1. 2. Two qubits can be entangled, so that measuring one tells us about the other. 3. Superconducting quantum computers work at room temperature without cooling. Which of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. एक क्यूबिट 0 और 1 की अध्यारोपित अवस्था में रह सकता है। 2. दो क्यूबिट उलझे (एंटैंगल्ड) हो सकते हैं, जिससे एक को मापने पर दूसरे के बारे में पता चलता है। 3. अतिचालक क्वांटम कंप्यूटर बिना शीतलन के कमरे के तापमान पर काम करते हैं। उपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 and 2 only",
+     "textHi": "केवल 1 और 2"
+    },
+    {
+     "key": "B",
+     "text": "2 and 3 only",
+     "textHi": "केवल 2 और 3"
+    },
+    {
+     "key": "C",
+     "text": "1 and 3 only",
+     "textHi": "केवल 1 और 3"
+    },
+    {
+     "key": "D",
+     "text": "1, 2 and 3",
+     "textHi": "1, 2 और 3"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "1 and 2 are correct. Superconducting qubits must be cooled close to absolute zero.",
+   "explanationHi": "1 और 2 सही हैं। अतिचालक क्यूबिट को परम शून्य के निकट ठंडा करना पड़ता है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_46f86e1e7d8ddb2b65d2",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. The Monetary Policy Committee has six members, three of them from the RBI. 2. The RBI Governor has a casting vote when there is a tie. 3. The inflation target is fixed by the Monetary Policy Committee itself. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. मौद्रिक नीति समिति में छह सदस्य हैं, जिनमें से तीन RBI से हैं। 2. मत बराबर होने पर RBI गवर्नर का निर्णायक मत होता है। 3. मुद्रास्फीति लक्ष्य स्वयं मौद्रिक नीति समिति तय करती है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "1 and 2 are correct. The target (4% CPI, band 2-6%) is set by the Central Government in consultation with the RBI under Section 45ZA of the RBI Act.",
+   "explanationHi": "1 और 2 सही हैं। लक्ष्य (4% CPI, दायरा 2-6%) RBI अधिनियम की धारा 45ZA के अंतर्गत केंद्र सरकार RBI से परामर्श कर तय करती है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_6088e96326eae8b8174b",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following pairs: (strait : water bodies it joins) 1. Hormuz : Persian Gulf and Gulf of Oman 2. Bab-el-Mandeb : Red Sea and Gulf of Aden 3. Bosphorus : Black Sea and Sea of Marmara 4. Malacca : Andaman Sea and Java Sea. How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (जलडमरूमध्य : जिन जल-निकायों को जोड़ता है) 1. होर्मुज़ : फ़ारस की खाड़ी और ओमान की खाड़ी 2. बाब-अल-मंदेब : लाल सागर और अदन की खाड़ी 3. बोस्फ़ोरस : काला सागर और मरमरा सागर 4. मलक्का : अंडमान सागर और जावा सागर। उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The first three are correct. The Strait of Malacca joins the Andaman Sea with the South China Sea.",
+   "explanationHi": "पहले तीन सही हैं। मलक्का जलडमरूमध्य अंडमान सागर को दक्षिण चीन सागर से जोड़ता है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_a18504c10cf993a70042",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following pairs: (vitamin : deficiency disease) 1. Vitamin C : Scurvy 2. Vitamin D : Rickets 3. Vitamin B1 : Night blindness 4. Vitamin B3 : Pellagra. How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (विटामिन : कमी से होने वाला रोग) 1. विटामिन C : स्कर्वी 2. विटामिन D : रिकेट्स 3. विटामिन B1 : रतौंधी 4. विटामिन B3 : पेलाग्रा। उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Three pairs are correct. Lack of vitamin B1 (thiamine) causes beriberi; night blindness is due to lack of vitamin A.",
+   "explanationHi": "तीन युग्म सही हैं। विटामिन B1 (थायमिन) की कमी से बेरी-बेरी होता है; रतौंधी विटामिन A की कमी से होती है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_be939e0fee8e1161d398",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. The Kuroshio is a warm current in the north-west Pacific. 2. The Benguela and Humboldt currents are cold currents along the western coasts of continents. 3. Where the Labrador current meets the Gulf Stream near Newfoundland, fog and rich fishing grounds result. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. कुरोशियो उत्तर-पश्चिमी प्रशांत की एक गर्म धारा है। 2. बेंगुएला और हम्बोल्ट धाराएँ महाद्वीपों के पश्चिमी तटों के साथ ठंडी धाराएँ हैं। 3. जहाँ न्यूफ़ाउंडलैंड के पास लैब्राडोर धारा गल्फ़ स्ट्रीम से मिलती है, वहाँ कोहरा और समृद्ध मत्स्य क्षेत्र बनते हैं। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "All three",
+     "textHi": "सभी तीन"
+    },
+    {
+     "key": "D",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "All three are correct. The meeting of cold and warm water off Newfoundland forms the Grand Banks.",
+   "explanationHi": "तीनों सही हैं। न्यूफ़ाउंडलैंड के पास ठंडे और गर्म जल के मिलने से ग्रैंड बैंक्स बनते हैं।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_c9e61cef9f7487deac31",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. El Niño involves abnormal warming of the central and eastern equatorial Pacific. 2. During El Niño, the Walker circulation weakens. 3. Every El Niño year has been a drought year in India. Which of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. एल नीनो में मध्य और पूर्वी विषुवतीय प्रशांत का असामान्य रूप से गर्म होना शामिल है। 2. एल नीनो के दौरान वॉकर परिसंचरण कमज़ोर पड़ता है। 3. भारत में हर एल नीनो वर्ष सूखे का वर्ष रहा है। उपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 and 2 only",
+     "textHi": "केवल 1 और 2"
+    },
+    {
+     "key": "B",
+     "text": "2 and 3 only",
+     "textHi": "केवल 2 और 3"
+    },
+    {
+     "key": "C",
+     "text": "1 and 3 only",
+     "textHi": "केवल 1 और 3"
+    },
+    {
+     "key": "D",
+     "text": "1, 2 and 3",
+     "textHi": "1, 2 और 3"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "1 and 2 are correct. El Niño often weakens the Indian monsoon, but not always; 1997 was a strong El Niño with normal rainfall, partly because of a positive Indian Ocean Dipole.",
+   "explanationHi": "1 और 2 सही हैं। एल नीनो अक्सर भारतीय मानसून को कमज़ोर करता है, पर हमेशा नहीं; 1997 के प्रबल एल नीनो में भी वर्षा सामान्य रही, आंशिक रूप से धनात्मक हिंद महासागर द्विध्रुव के कारण।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_d0cd44fd0861272ce6d3",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. The Bijak is a collection of the verses of Kabir. 2. Some verses of Kabir are included in the Guru Granth Sahib. 3. Kabir composed his verses mainly in Sanskrit. Which of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. बीजक कबीर की वाणियों का संग्रह है। 2. कबीर की कुछ वाणियाँ गुरु ग्रंथ साहिब में सम्मिलित हैं। 3. कबीर ने अपनी वाणियाँ मुख्यतः संस्कृत में रचीं। उपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 and 2 only",
+     "textHi": "केवल 1 और 2"
+    },
+    {
+     "key": "B",
+     "text": "2 and 3 only",
+     "textHi": "केवल 2 और 3"
+    },
+    {
+     "key": "C",
+     "text": "1 and 3 only",
+     "textHi": "केवल 1 और 3"
+    },
+    {
+     "key": "D",
+     "text": "1, 2 and 3",
+     "textHi": "1, 2 और 3"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "1 and 2 are correct. Kabir wrote in a mixed spoken Hindi (sadhukkadi), not Sanskrit.",
+   "explanationHi": "1 और 2 सही हैं। कबीर ने संस्कृत नहीं, मिश्रित बोलचाल की हिंदी (सधुक्कड़ी) में रचना की।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_d26088a4e9d8af2ec35b",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following statements: 1. Antibiotics are effective against viral infections such as the common cold. 2. Overuse of antibiotics contributes to antimicrobial resistance. 3. Penicillin acts by blocking the making of the bacterial cell wall, which human cells lack. Which of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. एंटीबायोटिक सामान्य ज़ुकाम जैसे वायरल संक्रमणों के विरुद्ध प्रभावी हैं। 2. एंटीबायोटिक के अति-उपयोग से रोगाणुरोधी प्रतिरोध बढ़ता है। 3. पेनिसिलिन जीवाणु कोशिका भित्ति के निर्माण को रोककर काम करता है, जो मानव कोशिकाओं में नहीं होती। उपर्युक्त कथनों में से कौन-से सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 and 2 only",
+     "textHi": "केवल 1 और 2"
+    },
+    {
+     "key": "B",
+     "text": "2 and 3 only",
+     "textHi": "केवल 2 और 3"
+    },
+    {
+     "key": "C",
+     "text": "1 and 3 only",
+     "textHi": "केवल 1 और 3"
+    },
+    {
+     "key": "D",
+     "text": "1, 2 and 3",
+     "textHi": "1, 2 और 3"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "2 and 3 are correct. Antibiotics act on bacteria, not viruses.",
+   "explanationHi": "2 और 3 सही हैं। एंटीबायोटिक जीवाणुओं पर काम करते हैं, वायरस पर नहीं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_f2220010a26b45eaf46b",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following pairs: (gas : property) 1. Hydrogen sulphide : smell of rotten eggs 2. Methane : main component of natural gas 3. Nitrous oxide : laughing gas 4. Carbon monoxide : turns lime water milky. How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (गैस : गुण) 1. हाइड्रोजन सल्फ़ाइड : सड़े अंडे की गंध 2. मीथेन : प्राकृतिक गैस का मुख्य घटक 3. नाइट्रस ऑक्साइड : हँसाने वाली गैस 4. कार्बन मोनोऑक्साइड : चूने के पानी को दूधिया करती है। उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Three pairs are correct. Carbon dioxide, not carbon monoxide, turns lime water milky.",
+   "explanationHi": "तीन युग्म सही हैं। चूने के पानी को कार्बन डाइऑक्साइड दूधिया करती है, कार्बन मोनोऑक्साइड नहीं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_f277341e289de8f89fed",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following pairs: (grassland : region) 1. Pampas : Argentina 2. Steppes : Eurasia 3. Downs : Australia 4. Prairies : North America. How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (घास का मैदान : क्षेत्र) 1. पंपास : अर्जेंटीना 2. स्टेपी : यूरेशिया 3. डाउंस : ऑस्ट्रेलिया 4. प्रेयरी : उत्तरी अमेरिका। उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "All four are correct temperate grasslands.",
+   "explanationHi": "चारों सही शीतोष्ण घास के मैदान हैं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_f50f3ee8af5256ce124a",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "With reference to President's Rule in a State, consider the following statements: 1. It is imposed under Article 356. 2. The proclamation must be approved by both Houses of Parliament within two months. 3. Once approved, it can be extended without any upper limit, six months at a time. 4. Continuing it beyond one year needs a national emergency in force and an Election Commission certificate. How many of the statements given above are correct?",
+   "stemHi": "किसी राज्य में राष्ट्रपति शासन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए: 1. यह अनुच्छेद 356 के अंतर्गत लगाया जाता है। 2. उद्घोषणा को दो महीने के भीतर संसद के दोनों सदनों से अनुमोदित होना चाहिए। 3. अनुमोदन के बाद इसे बिना किसी ऊपरी सीमा के, छह-छह महीने के लिए बढ़ाया जा सकता है। 4. इसे एक वर्ष से आगे जारी रखने के लिए राष्ट्रीय आपातकाल लागू होना और निर्वाचन आयोग का प्रमाण-पत्र आवश्यक है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Three are correct. The maximum is three years; beyond one year the 44th Amendment conditions apply.",
+   "explanationHi": "तीन सही हैं। अधिकतम अवधि तीन वर्ष है; एक वर्ष से आगे 44वें संशोधन की शर्तें लागू होती हैं।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_fa7a7546ccc717f016c3",
+   "exam": "UPSC CSE Prelims GS-I",
+   "reason": "Below exam level: rewritten in the statement format UPSC now uses",
+   "stem": "Consider the following bodies: 1. Finance Commission 2. Central Vigilance Commission 3. National Human Rights Commission 4. GST Council. How many of the above are constitutional bodies?",
+   "stemHi": "निम्नलिखित निकायों पर विचार कीजिए: 1. वित्त आयोग 2. केंद्रीय सतर्कता आयोग 3. राष्ट्रीय मानवाधिकार आयोग 4. GST परिषद। उपर्युक्त में से कितने संवैधानिक निकाय हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Two are constitutional: the Finance Commission (Article 280) and the GST Council (Article 279A). The CVC (2003 Act) and the NHRC (1993 Act) are statutory.",
+   "explanationHi": "दो संवैधानिक हैं: वित्त आयोग (अनुच्छेद 280) और GST परिषद (अनुच्छेद 279A)। CVC (2003 अधिनियम) और NHRC (1993 अधिनियम) सांविधिक हैं।",
+   "difficulty": "HARD"
   }
  ],
  "retire": [
