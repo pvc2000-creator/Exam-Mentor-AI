@@ -2139,6 +2139,2390 @@
    "explanation": "Relation: organ : work. Heart → Pumping blood, so Nose → Smelling. Short trick: Say the first pair in one sentence, then use the same sentence for the second.",
    "explanationHi": "संबंध: हृदय → रक्त पंप करना, इसलिए नाक → सूँघना। शॉर्ट ट्रिक: पहले जोड़े का संबंध एक वाक्य में बोलें, वही वाक्य दूसरे पर लगाएँ।",
    "difficulty": "EASY"
+  },
+  {
+   "id": "q_eeeed805233026e03164",
+   "exam": "IBPS PO Prelims",
+   "reason": "Too easy: one clue gave the answer directly; the question now needs the full arrangement (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 13, question 5 of 5] Six boxes P, Q, R, S, T and U are placed one above another in a single stack. Position 1 is the bottom and position 6 is the top. Each box contains a different fruit among Apples, Mangoes, Grapes, Oranges, Bananas and Guavas. 1 box is placed between R and the box containing Oranges. P is placed immediately above U. 2 boxes are placed between U and the box containing Mangoes. 1 box is placed between S and the box containing Guavas. Q is placed immediately above the box containing Apples. 1 box is placed between P and the box containing Grapes. The box containing Oranges is placed immediately above Q. U is at an even-numbered position from the bottom. Question: Which box is placed immediately below the box containing Guavas?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 13, प्रश्न 5/5] छह बॉक्स P, Q, R, S, T, U एक के ऊपर एक, एक ही ढेर में रखे हैं। स्थान 1 सबसे नीचे और स्थान 6 सबसे ऊपर है। प्रत्येक बॉक्स में सेब, आम, अंगूर, संतरे, केले, अमरूद में से अलग फल है। R और संतरे वाले बॉक्स के बीच 1 बॉक्स रखा है। P, U के ठीक ऊपर रखा है। U और आम वाले बॉक्स के बीच 2 बॉक्स रखे हैं। S और अमरूद वाले बॉक्स के बीच 1 बॉक्स रखा है। Q, सेब वाले बॉक्स के ठीक ऊपर रखा है। P और अंगूर वाले बॉक्स के बीच 1 बॉक्स रखा है। संतरे वाला बॉक्स, Q के ठीक ऊपर रखा है। U नीचे से सम संख्या वाले स्थान पर है। प्रश्न: अमरूद वाले बॉक्स के ठीक नीचे कौन-सा बॉक्स रखा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "Q"
+    },
+    {
+     "key": "E",
+     "text": "S"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues allow only one arrangement. From top to bottom: T (Oranges), Q (Mangoes), R (Apples), P (Guavas), U (Bananas), S (Grapes). So the answer is U, which is option C.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। ऊपर से नीचे: T (संतरे), Q (आम), R (सेब), P (अमरूद), U (केले), S (अंगूर)। अतः उत्तर U है, जो विकल्प C है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_d3991f3392367f2fae2c",
+   "exam": "IBPS PO Prelims",
+   "reason": "Too easy: one clue gave the answer directly; the question now needs the full arrangement (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 15, question 5 of 5] Six boxes A, B, C, D, E and F are placed one above another in a single stack. Position 1 is the bottom and position 6 is the top. Each box contains a different fruit among Apples, Mangoes, Grapes, Oranges, Bananas and Guavas. A is placed somewhere above E. D does not contain Mangoes. 2 boxes are placed between E and the box containing Oranges. 1 box is placed between F and the box containing Grapes. The box containing Apples is placed immediately above C. 2 boxes are placed between D and F. E does not contain Grapes. 1 box is placed between B and the box containing Bananas. E is placed immediately above the box containing Bananas. Question: Which box is placed immediately below the box containing Guavas?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 15, प्रश्न 5/5] छह बॉक्स A, B, C, D, E, F एक के ऊपर एक, एक ही ढेर में रखे हैं। स्थान 1 सबसे नीचे और स्थान 6 सबसे ऊपर है। प्रत्येक बॉक्स में सेब, आम, अंगूर, संतरे, केले, अमरूद में से अलग फल है। A, E से कहीं ऊपर रखा है। D में आम नहीं हैं। E और संतरे वाले बॉक्स के बीच 2 बॉक्स रखे हैं। F और अंगूर वाले बॉक्स के बीच 1 बॉक्स रखा है। सेब वाला बॉक्स, C के ठीक ऊपर रखा है। D और F के बीच 2 बॉक्स रखे हैं। E में अंगूर नहीं हैं। B और केले वाले बॉक्स के बीच 1 बॉक्स रखा है। E, केले वाले बॉक्स के ठीक ऊपर रखा है। प्रश्न: अमरूद वाले बॉक्स के ठीक नीचे कौन-सा बॉक्स रखा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "C"
+    },
+    {
+     "key": "B",
+     "text": "None",
+     "textHi": "कोई नहीं"
+    },
+    {
+     "key": "C",
+     "text": "E"
+    },
+    {
+     "key": "D",
+     "text": "B"
+    },
+    {
+     "key": "E",
+     "text": "A"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues allow only one arrangement. From top to bottom: A (Apples), C (Oranges), D (Guavas), B (Grapes), E (Mangoes), F (Bananas). So the answer is B, which is option D.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। ऊपर से नीचे: A (सेब), C (संतरे), D (अमरूद), B (अंगूर), E (आम), F (केले)। अतः उत्तर B है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_e539b3f5c5334aa0b42d",
+   "exam": "IBPS PO Prelims",
+   "reason": "Too easy: one clue gave the answer directly; the question now needs the full arrangement (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 19, question 2 of 5] Ten people sit in two parallel rows of five each, so that each person faces exactly one person of the other row. P, Q, R, S and T sit in Row 1 and face south. A, B, C, D and E sit in Row 2 and face north. R sits diagonally opposite E. S sits at one of the ends of the row. Q sits in the middle of the row. P faces B. P sits to the immediate right of T. E does not sit at either end of the row. D sits second to the right of A. Question: Who sits second to the right of B?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 19, प्रश्न 2/5] दस व्यक्ति पाँच-पाँच की दो समानांतर पंक्तियों में इस प्रकार बैठे हैं कि प्रत्येक व्यक्ति का मुख दूसरी पंक्ति के ठीक एक व्यक्ति की ओर है। P, Q, R, S और T पंक्ति 1 में बैठे हैं और उनका मुख दक्षिण की ओर है। A, B, C, D और E पंक्ति 2 में बैठे हैं और उनका मुख उत्तर की ओर है। R, E के तिरछे सामने बैठा है। S पंक्ति के किसी एक सिरे पर बैठा है। Q पंक्ति के बीच में बैठा है। P का मुख B की ओर है। P, T के ठीक दाईं ओर बैठा है। E पंक्ति के किसी भी सिरे पर नहीं बैठा है। D, A के दाईं ओर दूसरे स्थान पर बैठा है। प्रश्न: B के दाईं ओर दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "C"
+    },
+    {
+     "key": "B",
+     "text": "A"
+    },
+    {
+     "key": "C",
+     "text": "E"
+    },
+    {
+     "key": "D",
+     "text": "D"
+    },
+    {
+     "key": "E",
+     "text": "B"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues allow only one arrangement. From west to east, Row 1 (facing south): P, T, Q, R, S; Row 2 (facing north): B, A, E, D, C. Each person faces the one in the same position of the other row. So the answer is E, which is option C.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। पश्चिम से पूर्व, पंक्ति 1 (दक्षिण की ओर मुख): P, T, Q, R, S; पंक्ति 2 (उत्तर की ओर मुख): B, A, E, D, C। प्रत्येक व्यक्ति दूसरी पंक्ति में उसी स्थान वाले के सामने है। अतः उत्तर E है, जो विकल्प C है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_03e99b11620cd2f3244f",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, R, S, T and W sit in a row facing north. Q does not sit at either end. R and T are not neighbours. P does not sit at either end. W and Q are not neighbours. Only one person sits between Q and T, and T is to the right of Q. Q sits immediately to the right of R. Only one person sits between R and P, and P is to the right of R. R and S are not neighbours. T and W are not neighbours. R does not sit at either end. S sits at the extreme left end. Who sits immediately to the left of Q?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। Q किसी भी छोर पर नहीं बैठा है। R और T पड़ोसी नहीं हैं। P किसी भी छोर पर नहीं बैठा है। W और Q पड़ोसी नहीं हैं। Q और T के बीच केवल एक व्यक्ति बैठा है और T, Q के दाईं ओर है। Q, R के ठीक दाएँ बैठा है। R और P के बीच केवल एक व्यक्ति बैठा है और P, R के दाईं ओर है। R और S पड़ोसी नहीं हैं। T और W पड़ोसी नहीं हैं। R किसी भी छोर पर नहीं बैठा है। S सबसे बाएँ छोर पर बैठा है। Q के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "W"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "Q"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: S, W, R, Q, P, T. So the answer is R, which is option E.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: S, W, R, Q, P, T। अतः उत्तर R है, जो विकल्प E है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_09e39a70496bf81f56f0",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. E sits opposite H. E and G are not neighbours. B sits second to the right of A. E and F are not neighbours. D sits third to the right of G. H sits third to the right of C. A sits third to the right of F. H sits second to the right of F. Who sits second to the left of H?",
+   "stemHi": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। E, H के ठीक सामने बैठा है। E और G पड़ोसी नहीं हैं। B, A के दाएँ दूसरे स्थान पर बैठा है। E और F पड़ोसी नहीं हैं। D, G के दाएँ तीसरे स्थान पर बैठा है। H, C के दाएँ तीसरे स्थान पर बैठा है। A, F के दाएँ तीसरे स्थान पर बैठा है। H, F के दाएँ दूसरे स्थान पर बैठा है। H के बाएँ दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "F"
+    },
+    {
+     "key": "B",
+     "text": "G"
+    },
+    {
+     "key": "C",
+     "text": "A"
+    },
+    {
+     "key": "D",
+     "text": "E"
+    },
+    {
+     "key": "E",
+     "text": "D"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Going round to the right from H: H, A, D, B, E, C, F, G. So the answer is F, which is option A.",
+   "explanationHi": "H से दाईं ओर घूमते हुए: H, A, D, B, E, C, F, G। अतः उत्तर F है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_0fbf9f1c39b59429e705",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Five people J, K, L, M and N live on five floors of a building, numbered 1 (bottom) to 5 (top), one on each floor. Each likes a different fruit: Apple, Banana, Mango, Guava or Papaya. The one who likes Banana lives immediately above K. The one who likes Apple lives immediately above the one who likes Mango. J lives immediately above K. L lives on the bottom floor. M lives immediately above N. The one who likes Papaya lives immediately above the one who likes Banana. The one who likes Banana lives immediately above the one who likes Apple. Who likes Banana?",
+   "stemHi": "पाँच व्यक्ति J, K, L, M और N एक इमारत की पाँच मंज़िलों पर रहते हैं, जो 1 (सबसे नीचे) से 5 (सबसे ऊपर) तक हैं, हर मंज़िल पर एक। प्रत्येक को अलग फल पसंद है: सेब, केला, आम, अमरूद या पपीता। जिसे केला पसंद है वह K के ठीक ऊपर रहता है। जिसे सेब पसंद है वह आम पसंद करने वाले के ठीक ऊपर रहता है। J, K के ठीक ऊपर रहता है। L सबसे नीचे की मंज़िल पर रहता है। M, N के ठीक ऊपर रहता है। जिसे पपीता पसंद है वह केला पसंद करने वाले के ठीक ऊपर रहता है। जिसे केला पसंद है वह सेब पसंद करने वाले के ठीक ऊपर रहता है। केला किसे पसंद है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "M"
+    },
+    {
+     "key": "B",
+     "text": "J"
+    },
+    {
+     "key": "C",
+     "text": "N"
+    },
+    {
+     "key": "D",
+     "text": "K"
+    },
+    {
+     "key": "E",
+     "text": "L"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one arrangement, top to bottom: floor 5: M (Guava); floor 4: N (Papaya); floor 3: J (Banana); floor 2: K (Apple); floor 1: L (Mango). So the answer is J, which is option B.",
+   "explanationHi": "सुराग एक ही व्यवस्था तय करते हैं, ऊपर से नीचे: मंज़िल 5: M (अमरूद); मंज़िल 4: N (पपीता); मंज़िल 3: J (केला); मंज़िल 2: K (सेब); मंज़िल 1: L (आम)। अतः उत्तर J है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_17fadd1767d5f4bc143b",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, R, S, U and W sit in a row facing north. R sits immediately to the right of W. R and P are not neighbours. W and Q are not neighbours. W and P are not neighbours. U sits immediately to the right of P. U sits at the extreme right end. Two people sit between S and U, and S is to the left of U. Who sits immediately to the right of S?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, U और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R, W के ठीक दाएँ बैठा है। R और P पड़ोसी नहीं हैं। W और Q पड़ोसी नहीं हैं। W और P पड़ोसी नहीं हैं। U, P के ठीक दाएँ बैठा है। U सबसे दाएँ छोर पर बैठा है। S और U के बीच दो व्यक्ति बैठे हैं और S, U के बाईं ओर है। S के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "W"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues fix one order from left to right: W, R, S, Q, P, U. So the answer is Q, which is option C.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, R, S, Q, P, U। अतः उत्तर Q है, जो विकल्प C है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_180d4ce4a9f58ebd8c2e",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 5, question 5 of 5] Six people J, K, L, M, N and O each have a meeting on a different day of one week, from Monday to Saturday. Each of them is from a different city among Pune, Agra, Surat, Kochi, Patna and Indore. The one from Surat has a meeting on the day immediately after N. 2 meetings are held between those of K and the one from Pune. 1 meeting is held between those of O and the one from Agra. K has a meeting on the day immediately after O. 2 meetings are held between those of L and N. J has a meeting on Saturday. 2 meetings are held between those of L and the one from Patna. 1 meeting is held between those of J and the one from Kochi. Question: Whose meeting is on the day immediately after that of the one from Agra?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 5, प्रश्न 5/5] छह व्यक्तियों J, K, L, M, N, O की एक ही सप्ताह में सोमवार से शनिवार तक अलग-अलग दिन बैठक है। प्रत्येक पुणे, आगरा, सूरत, कोच्चि, पटना, इंदौर में से अलग शहर से है। सूरत वाले की बैठक, N की बैठक के ठीक अगले दिन है। K और पुणे वाले की बैठकों के बीच 2 बैठकें होती हैं। O और आगरा वाले की बैठकों के बीच 1 बैठक होती है। K की बैठक, O की बैठक के ठीक अगले दिन है। L और N की बैठकों के बीच 2 बैठकें होती हैं। J की बैठक शनिवार को है। L और पटना वाले की बैठकों के बीच 2 बैठकें होती हैं। J और कोच्चि वाले की बैठकों के बीच 1 बैठक होती है। प्रश्न: आगरा वाले की बैठक के ठीक अगले दिन किसकी बैठक है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "M"
+    },
+    {
+     "key": "B",
+     "text": "O"
+    },
+    {
+     "key": "C",
+     "text": "K"
+    },
+    {
+     "key": "D",
+     "text": "No one",
+     "textHi": "कोई नहीं"
+    },
+    {
+     "key": "E",
+     "text": "J"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues allow only one arrangement. Monday: M (Pune); Tuesday: N (Patna); Wednesday: O (Surat); Thursday: K (Kochi); Friday: L (Agra); Saturday: J (Indore). So the answer is J, which is option E.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। सोमवार: M (पुणे); मंगलवार: N (पटना); बुधवार: O (सूरत); गुरुवार: K (कोच्चि); शुक्रवार: L (आगरा); शनिवार: J (इंदौर)। अतः उत्तर J है, जो विकल्प E है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_1c0a2b133c343883128b",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 20, question 1 of 5] Ten people sit in two parallel rows of five each, so that each person faces exactly one person of the other row. P, Q, R, S and T sit in Row 1 and face south. A, B, C, D and E sit in Row 2 and face north. Two people sit between Q and R. R sits to the immediate right of S. R faces C. C sits to the immediate right of E. T sits diagonally opposite B. Q faces B. C sits second to the left of A. Question: Who faces P?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 20, प्रश्न 1/5] दस व्यक्ति पाँच-पाँच की दो समानांतर पंक्तियों में इस प्रकार बैठे हैं कि प्रत्येक व्यक्ति का मुख दूसरी पंक्ति के ठीक एक व्यक्ति की ओर है। P, Q, R, S और T पंक्ति 1 में बैठे हैं और उनका मुख दक्षिण की ओर है। A, B, C, D और E पंक्ति 2 में बैठे हैं और उनका मुख उत्तर की ओर है। Q और R के बीच दो व्यक्ति बैठे हैं। R, S के ठीक दाईं ओर बैठा है। R का मुख C की ओर है। C, E के ठीक दाईं ओर बैठा है। T, B के तिरछे सामने बैठा है। Q का मुख B की ओर है। C, A के बाईं ओर दूसरे स्थान पर बैठा है। प्रश्न: P के सामने कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "C"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "E"
+    },
+    {
+     "key": "E",
+     "text": "B"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues allow only one arrangement. From west to east, Row 1 (facing south): P, R, S, T, Q; Row 2 (facing north): E, C, D, A, B. Each person faces the one in the same position of the other row. So the answer is E, which is option D.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। पश्चिम से पूर्व, पंक्ति 1 (दक्षिण की ओर मुख): P, R, S, T, Q; पंक्ति 2 (उत्तर की ओर मुख): E, C, D, A, B। प्रत्येक व्यक्ति दूसरी पंक्ति में उसी स्थान वाले के सामने है। अतः उत्तर E है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_1c340ba767135994c8aa",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 18, question 2 of 5] Six people P, Q, R, S, T and U were born in six different months of the same year (2026), from January to June, one in each month. Each has a different profession among Doctor, Teacher, Lawyer, Engineer, Banker and Pilot. 2 people were born between U and the Banker. The Teacher was born in the month immediately after T. 2 people were born between Q and the Teacher. S is not a Pilot. S was born in the month immediately after R. S was born in June. R was born in the month immediately after the Banker. 2 people were born between T and the Lawyer. 1 person was born between R and the Engineer. Question: Who was born in April?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 18, प्रश्न 2/5] छह व्यक्तियों P, Q, R, S, T, U का जन्म एक ही वर्ष (2026) के जनवरी से जून तक के छह अलग-अलग महीनों में हुआ, हर महीने में एक का। प्रत्येक का पेशा डॉक्टर, शिक्षक, वकील, इंजीनियर, बैंकर, पायलट में से अलग है। U और बैंकर के बीच 2 व्यक्तियों का जन्म हुआ। शिक्षक का जन्म, T के जन्म के ठीक अगले महीने में हुआ। Q और शिक्षक के बीच 2 व्यक्तियों का जन्म हुआ। S पायलट नहीं है। S का जन्म, R के जन्म के ठीक अगले महीने में हुआ। S का जन्म जून में हुआ। R का जन्म, बैंकर के जन्म के ठीक अगले महीने में हुआ। T और वकील के बीच 2 व्यक्तियों का जन्म हुआ। R और इंजीनियर के बीच 1 व्यक्ति का जन्म हुआ। प्रश्न: अप्रैल में किसका जन्म हुआ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "U"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues allow only one arrangement. January: U (Lawyer); February: Q (Pilot); March: P (Engineer); April: T (Banker); May: R (Teacher); June: S (Doctor). So the answer is T, which is option A.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। जनवरी: U (वकील); फ़रवरी: Q (पायलट); मार्च: P (इंजीनियर); अप्रैल: T (बैंकर); मई: R (शिक्षक); जून: S (डॉक्टर)। अतः उत्तर T है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_1c878e7ae62e5c64a796",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 19, question 1 of 5] Ten people sit in two parallel rows of five each, so that each person faces exactly one person of the other row. P, Q, R, S and T sit in Row 1 and face south. A, B, C, D and E sit in Row 2 and face north. R sits diagonally opposite E. S sits at one of the ends of the row. Q sits in the middle of the row. P faces B. P sits to the immediate right of T. E does not sit at either end of the row. D sits second to the right of A. Question: Who faces T?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 19, प्रश्न 1/5] दस व्यक्ति पाँच-पाँच की दो समानांतर पंक्तियों में इस प्रकार बैठे हैं कि प्रत्येक व्यक्ति का मुख दूसरी पंक्ति के ठीक एक व्यक्ति की ओर है। P, Q, R, S और T पंक्ति 1 में बैठे हैं और उनका मुख दक्षिण की ओर है। A, B, C, D और E पंक्ति 2 में बैठे हैं और उनका मुख उत्तर की ओर है। R, E के तिरछे सामने बैठा है। S पंक्ति के किसी एक सिरे पर बैठा है। Q पंक्ति के बीच में बैठा है। P का मुख B की ओर है। P, T के ठीक दाईं ओर बैठा है। E पंक्ति के किसी भी सिरे पर नहीं बैठा है। D, A के दाईं ओर दूसरे स्थान पर बैठा है। प्रश्न: T के सामने कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "E"
+    },
+    {
+     "key": "B",
+     "text": "B"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "A"
+    },
+    {
+     "key": "E",
+     "text": "D"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues allow only one arrangement. From west to east, Row 1 (facing south): P, T, Q, R, S; Row 2 (facing north): B, A, E, D, C. Each person faces the one in the same position of the other row. So the answer is A, which is option D.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। पश्चिम से पूर्व, पंक्ति 1 (दक्षिण की ओर मुख): P, T, Q, R, S; पंक्ति 2 (उत्तर की ओर मुख): B, A, E, D, C। प्रत्येक व्यक्ति दूसरी पंक्ति में उसी स्थान वाले के सामने है। अतः उत्तर A है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_224d4cb2c279d9616f19",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 19, question 4 of 5] Ten people sit in two parallel rows of five each, so that each person faces exactly one person of the other row. P, Q, R, S and T sit in Row 1 and face south. A, B, C, D and E sit in Row 2 and face north. R sits diagonally opposite E. S sits at one of the ends of the row. Q sits in the middle of the row. P faces B. P sits to the immediate right of T. E does not sit at either end of the row. D sits second to the right of A. Question: Who faces the person who sits to the immediate left of D?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 19, प्रश्न 4/5] दस व्यक्ति पाँच-पाँच की दो समानांतर पंक्तियों में इस प्रकार बैठे हैं कि प्रत्येक व्यक्ति का मुख दूसरी पंक्ति के ठीक एक व्यक्ति की ओर है। P, Q, R, S और T पंक्ति 1 में बैठे हैं और उनका मुख दक्षिण की ओर है। A, B, C, D और E पंक्ति 2 में बैठे हैं और उनका मुख उत्तर की ओर है। R, E के तिरछे सामने बैठा है। S पंक्ति के किसी एक सिरे पर बैठा है। Q पंक्ति के बीच में बैठा है। P का मुख B की ओर है। P, T के ठीक दाईं ओर बैठा है। E पंक्ति के किसी भी सिरे पर नहीं बैठा है। D, A के दाईं ओर दूसरे स्थान पर बैठा है। प्रश्न: D के ठीक बाईं ओर बैठे व्यक्ति के सामने कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "B"
+    },
+    {
+     "key": "C",
+     "text": "E"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues allow only one arrangement. From west to east, Row 1 (facing south): P, T, Q, R, S; Row 2 (facing north): B, A, E, D, C. Each person faces the one in the same position of the other row. So the answer is Q, which is option E.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। पश्चिम से पूर्व, पंक्ति 1 (दक्षिण की ओर मुख): P, T, Q, R, S; पंक्ति 2 (उत्तर की ओर मुख): B, A, E, D, C। प्रत्येक व्यक्ति दूसरी पंक्ति में उसी स्थान वाले के सामने है। अतः उत्तर Q है, जो विकल्प E है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_2409c2e98c282f51b10f",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, R, S, T and U sit in a row facing north. S and R are not neighbours. Two people sit between R and S, and R is to the left of S. Only one person sits between Q and S, and S is to the right of Q. Q and P are not neighbours. Only one person sits between T and P, and P is to the right of T. Two people sit between U and T, and U is to the left of T. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और U उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S और R पड़ोसी नहीं हैं। R और S के बीच दो व्यक्ति बैठे हैं और R, S के बाईं ओर है। Q और S के बीच केवल एक व्यक्ति बैठा है और S, Q के दाईं ओर है। Q और P पड़ोसी नहीं हैं। T और P के बीच केवल एक व्यक्ति बैठा है और P, T के दाईं ओर है। U और T के बीच दो व्यक्ति बैठे हैं और U, T के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "S"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: U, R, Q, T, S, P. So the answer is R, which is option D.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, R, Q, T, S, P। अतः उत्तर R है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_2d4c891bde16270bb6b3",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 9, question 1 of 5] Seven people P, Q, R, S, T, V and W sit in a straight row. Some of them face north and the others face south. P and V face the same direction. P sits to the immediate right of R. R sits at one of the ends of the row. Q sits to the immediate right of T. 2 people sit between R and T. T sits second to the right of W. P faces north. T sits to the immediate right of S. S sits second to the right of Q. S sits third to the left of P. Question: Who sits second to the left of Q?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 9, प्रश्न 1/5] सात व्यक्ति P, Q, R, S, T, V और W एक सीधी पंक्ति में बैठे हैं। उनमें से कुछ का मुख उत्तर की ओर और शेष का दक्षिण की ओर है। P और V का मुख एक ही दिशा में है। P, R के ठीक दाईं ओर बैठा है। R पंक्ति के किसी एक सिरे पर बैठा है। Q, T के ठीक दाईं ओर बैठा है। R और T के बीच 2 व्यक्ति बैठे हैं। T, W के दाईं ओर दूसरे स्थान पर बैठा है। P का मुख उत्तर की ओर है। T, S के ठीक दाईं ओर बैठा है। S, Q के दाईं ओर दूसरे स्थान पर बैठा है। S, P के बाईं ओर तीसरे स्थान पर बैठा है। प्रश्न: Q के बाईं ओर दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "W"
+    },
+    {
+     "key": "C",
+     "text": "P"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues allow only one arrangement. From left to right as seen from the north side: V (N), W (N), S (N), T (N), Q (S), P (N), R (S) (N = faces north, S = faces south). So the answer is R, which is option D.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। उत्तर की ओर से देखने पर बाएँ से दाएँ: V (उ), W (उ), S (उ), T (उ), Q (द), P (उ), R (द) (उ = उत्तर की ओर मुख, द = दक्षिण की ओर मुख)। अतः उत्तर R है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_2eb3c8305d1934702c08",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 4, question 5 of 5] Six people J, K, L, M, N and O live on the six floors of a building, one on each floor. The ground floor is floor 1 and the top floor is floor 6. Each likes a different colour among Red, Blue, Green, Pink, White and Black. 2 people live between N and the one who likes Red. 1 person lives between J and M. J lives immediately above the one who likes Black. 1 person lives between O and the one who likes White. L lives immediately above the one who likes Pink. J lives on an odd-numbered floor. 2 people live between K and the one who likes Green. J lives immediately above N. Question: Who lives immediately above the one who likes Green?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 4, प्रश्न 5/5] छह व्यक्ति J, K, L, M, N, O एक इमारत की छह मंज़िलों पर रहते हैं, हर मंज़िल पर एक। सबसे नीचे की मंज़िल 1 और सबसे ऊपर की मंज़िल 6 है। प्रत्येक को लाल, नीला, हरा, गुलाबी, सफ़ेद, काला में से अलग रंग पसंद है। N और लाल पसंद करने वाले के बीच 2 व्यक्ति रहते हैं। J और M के बीच 1 व्यक्ति रहता है। J, काला पसंद करने वाले के ठीक ऊपर रहता है। O और सफ़ेद पसंद करने वाले के बीच 1 व्यक्ति रहता है। L, गुलाबी पसंद करने वाले के ठीक ऊपर रहता है। J विषम संख्या वाली मंज़िल पर रहता है। K और हरा पसंद करने वाले के बीच 2 व्यक्ति रहते हैं। J, N के ठीक ऊपर रहता है। प्रश्न: हरा पसंद करने वाले के ठीक ऊपर कौन रहता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "L"
+    },
+    {
+     "key": "B",
+     "text": "K"
+    },
+    {
+     "key": "C",
+     "text": "O"
+    },
+    {
+     "key": "D",
+     "text": "J"
+    },
+    {
+     "key": "E",
+     "text": "No one",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues allow only one arrangement. floor 6: K (White); floor 5: L (Red); floor 4: O (Pink); floor 3: J (Green); floor 2: N (Black); floor 1: M (Blue). So the answer is O, which is option C.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। मंज़िल 6: K (सफ़ेद); मंज़िल 5: L (लाल); मंज़िल 4: O (गुलाबी); मंज़िल 3: J (हरा); मंज़िल 2: N (काला); मंज़िल 1: M (नीला)। अतः उत्तर O है, जो विकल्प C है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_31054ba6edf06e1e782d",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, S, T, U and V sit in a row facing north. Two people sit between V and S, and V is to the left of S. Two people sit between T and P, and T is to the left of P. P and Q are not neighbours. U sits immediately to the right of P. P and S are not neighbours. Who sits at the extreme right end?",
+   "stemHi": "छह व्यक्ति P, Q, S, T, U और V उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V और S के बीच दो व्यक्ति बैठे हैं और V, S के बाईं ओर है। T और P के बीच दो व्यक्ति बैठे हैं और T, P के बाईं ओर है। P और Q पड़ोसी नहीं हैं। U, P के ठीक दाएँ बैठा है। P और S पड़ोसी नहीं हैं। सबसे दाएँ छोर पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "U"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues fix one order from left to right: T, Q, V, P, U, S. So the answer is S, which is option C.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, Q, V, P, U, S। अतः उत्तर S है, जो विकल्प C है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_33cb0a2c9f3ea41bea7b",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. D sits second to the left of G. B sits third to the right of C. G and H are not neighbours. A and C are not neighbours. C and H are not neighbours. D sits third to the left of F. B and F are not neighbours. Who sits third to the right of A?",
+   "stemHi": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। D, G के बाएँ दूसरे स्थान पर बैठा है। B, C के दाएँ तीसरे स्थान पर बैठा है। G और H पड़ोसी नहीं हैं। A और C पड़ोसी नहीं हैं। C और H पड़ोसी नहीं हैं। D, F के बाएँ तीसरे स्थान पर बैठा है। B और F पड़ोसी नहीं हैं। A के दाएँ तीसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "F"
+    },
+    {
+     "key": "B",
+     "text": "D"
+    },
+    {
+     "key": "C",
+     "text": "B"
+    },
+    {
+     "key": "D",
+     "text": "E"
+    },
+    {
+     "key": "E",
+     "text": "C"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "Going round to the right from E: E, H, B, D, A, G, F, C. So the answer is C, which is option E.",
+   "explanationHi": "E से दाईं ओर घूमते हुए: E, H, B, D, A, G, F, C। अतः उत्तर C है, जो विकल्प E है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_37fcb00a567903e3f0c6",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 10, question 1 of 5] Seven people P, Q, R, S, T, V and W sit in a straight row. Some of them face north and the others face south. Q and R face opposite directions. P sits third to the right of V. V sits second to the right of S. P sits second to the left of T. W faces south. 4 people sit between Q and S. S sits to the immediate left of P. R and W face the same direction. Q sits to the immediate right of R. Question: Who sits second to the left of W?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 10, प्रश्न 1/5] सात व्यक्ति P, Q, R, S, T, V और W एक सीधी पंक्ति में बैठे हैं। उनमें से कुछ का मुख उत्तर की ओर और शेष का दक्षिण की ओर है। Q और R का मुख विपरीत दिशाओं में है। P, V के दाईं ओर तीसरे स्थान पर बैठा है। V, S के दाईं ओर दूसरे स्थान पर बैठा है। P, T के बाईं ओर दूसरे स्थान पर बैठा है। W का मुख दक्षिण की ओर है। Q और S के बीच 4 व्यक्ति बैठे हैं। S, P के ठीक बाईं ओर बैठा है। R और W का मुख एक ही दिशा में है। Q, R के ठीक दाईं ओर बैठा है। प्रश्न: W के बाईं ओर दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "V"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues allow only one arrangement. From left to right as seen from the north side: Q (N), R (S), W (S), V (N), T (S), S (S), P (N) (N = faces north, S = faces south). So the answer is T, which is option E.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। उत्तर की ओर से देखने पर बाएँ से दाएँ: Q (उ), R (द), W (द), V (उ), T (द), S (द), P (उ) (उ = उत्तर की ओर मुख, द = दक्षिण की ओर मुख)। अतः उत्तर T है, जो विकल्प E है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_389af4fd6f947e7afb93",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 3, question 5 of 5] Six people J, K, L, M, N and O live on the six floors of a building, one on each floor. The ground floor is floor 1 and the top floor is floor 6. Each likes a different colour among Red, Blue, Green, Pink, White and Black. 1 person lives between J and the one who likes Black. 2 people live between K and the one who likes White. M lives immediately above K. J does not like Red. The one who likes Blue lives immediately above J. 3 people live between J and O. N lives immediately above the one who likes Pink. N does not like Blue. Question: Who lives immediately above the one who likes Green?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 3, प्रश्न 5/5] छह व्यक्ति J, K, L, M, N, O एक इमारत की छह मंज़िलों पर रहते हैं, हर मंज़िल पर एक। सबसे नीचे की मंज़िल 1 और सबसे ऊपर की मंज़िल 6 है। प्रत्येक को लाल, नीला, हरा, गुलाबी, सफ़ेद, काला में से अलग रंग पसंद है। J और काला पसंद करने वाले के बीच 1 व्यक्ति रहता है। K और सफ़ेद पसंद करने वाले के बीच 2 व्यक्ति रहते हैं। M, K के ठीक ऊपर रहता है। J को लाल पसंद नहीं है। नीला पसंद करने वाला, J के ठीक ऊपर रहता है। J और O के बीच 3 व्यक्ति रहते हैं। N, गुलाबी पसंद करने वाले के ठीक ऊपर रहता है। N को नीला पसंद नहीं है। प्रश्न: हरा पसंद करने वाले के ठीक ऊपर कौन रहता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "N"
+    },
+    {
+     "key": "B",
+     "text": "M"
+    },
+    {
+     "key": "C",
+     "text": "No one",
+     "textHi": "कोई नहीं"
+    },
+    {
+     "key": "D",
+     "text": "L"
+    },
+    {
+     "key": "E",
+     "text": "J"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues allow only one arrangement. floor 6: N (White); floor 5: O (Pink); floor 4: M (Red); floor 3: K (Black); floor 2: L (Blue); floor 1: J (Green). So the answer is L, which is option D.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। मंज़िल 6: N (सफ़ेद); मंज़िल 5: O (गुलाबी); मंज़िल 4: M (लाल); मंज़िल 3: K (काला); मंज़िल 2: L (नीला); मंज़िल 1: J (हरा)। अतः उत्तर L है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_390e12bdb09937724e5a",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, R, U, V and W sit in a row facing north. V sits immediately to the right of Q. Q sits immediately to the right of R. V does not sit at either end. P sits immediately to the right of W. V and W are not neighbours. Two people sit between P and V, and P is to the left of V. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V, Q के ठीक दाएँ बैठा है। Q, R के ठीक दाएँ बैठा है। V किसी भी छोर पर नहीं बैठा है। P, W के ठीक दाएँ बैठा है। V और W पड़ोसी नहीं हैं। P और V के बीच दो व्यक्ति बैठे हैं और P, V के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "V"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: W, P, R, Q, V, U. So the answer is P, which is option E.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, P, R, Q, V, U। अतः उत्तर P है, जो विकल्प E है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_3a9b41ae21e5d2444fcc",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 4, question 2 of 5] Six people J, K, L, M, N and O live on the six floors of a building, one on each floor. The ground floor is floor 1 and the top floor is floor 6. Each likes a different colour among Red, Blue, Green, Pink, White and Black. 2 people live between N and the one who likes Red. 1 person lives between J and M. J lives immediately above the one who likes Black. 1 person lives between O and the one who likes White. L lives immediately above the one who likes Pink. J lives on an odd-numbered floor. 2 people live between K and the one who likes Green. J lives immediately above N. Question: Who lives on floor 4?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 4, प्रश्न 2/5] छह व्यक्ति J, K, L, M, N, O एक इमारत की छह मंज़िलों पर रहते हैं, हर मंज़िल पर एक। सबसे नीचे की मंज़िल 1 और सबसे ऊपर की मंज़िल 6 है। प्रत्येक को लाल, नीला, हरा, गुलाबी, सफ़ेद, काला में से अलग रंग पसंद है। N और लाल पसंद करने वाले के बीच 2 व्यक्ति रहते हैं। J और M के बीच 1 व्यक्ति रहता है। J, काला पसंद करने वाले के ठीक ऊपर रहता है। O और सफ़ेद पसंद करने वाले के बीच 1 व्यक्ति रहता है। L, गुलाबी पसंद करने वाले के ठीक ऊपर रहता है। J विषम संख्या वाली मंज़िल पर रहता है। K और हरा पसंद करने वाले के बीच 2 व्यक्ति रहते हैं। J, N के ठीक ऊपर रहता है। प्रश्न: मंज़िल 4 पर कौन रहता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "O"
+    },
+    {
+     "key": "B",
+     "text": "K"
+    },
+    {
+     "key": "C",
+     "text": "L"
+    },
+    {
+     "key": "D",
+     "text": "J"
+    },
+    {
+     "key": "E",
+     "text": "M"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues allow only one arrangement. floor 6: K (White); floor 5: L (Red); floor 4: O (Pink); floor 3: J (Green); floor 2: N (Black); floor 1: M (Blue). So the answer is O, which is option A.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। मंज़िल 6: K (सफ़ेद); मंज़िल 5: L (लाल); मंज़िल 4: O (गुलाबी); मंज़िल 3: J (हरा); मंज़िल 2: N (काला); मंज़िल 1: M (नीला)। अतः उत्तर O है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_42d83feead93c95eed1a",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, R, U, V and W sit in a row facing north. W does not sit at either end. Two people sit between W and Q, and W is to the left of Q. P sits immediately to the right of R. U sits at the extreme left end. Two people sit between U and P, and U is to the left of P. Who sits immediately to the right of R?",
+   "stemHi": "छह व्यक्ति P, Q, R, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W किसी भी छोर पर नहीं बैठा है। W और Q के बीच दो व्यक्ति बैठे हैं और W, Q के बाईं ओर है। P, R के ठीक दाएँ बैठा है। U सबसे बाएँ छोर पर बैठा है। U और P के बीच दो व्यक्ति बैठे हैं और U, P के बाईं ओर है। R के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P"
+    },
+    {
+     "key": "B",
+     "text": "U"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "V"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: U, W, R, P, Q, V. So the answer is P, which is option A.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, W, R, P, Q, V। अतः उत्तर P है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_489a5c25337f6253740d",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people Q, R, S, T, U and V sit in a row facing north. Only one person sits between V and U, and U is to the right of V. S and T are not neighbours. Q and U are not neighbours. Two people sit between S and U, and S is to the left of U. T and Q are not neighbours. T sits immediately to the right of U. Who sits immediately to the left of R?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, U और V उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V और U के बीच केवल एक व्यक्ति बैठा है और U, V के दाईं ओर है। S और T पड़ोसी नहीं हैं। Q और U पड़ोसी नहीं हैं। S और U के बीच दो व्यक्ति बैठे हैं और S, U के बाईं ओर है। T और Q पड़ोसी नहीं हैं। T, U के ठीक दाएँ बैठा है। R के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "U"
+    },
+    {
+     "key": "E",
+     "text": "S"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: Q, S, V, R, U, T. So the answer is V, which is option A.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: Q, S, V, R, U, T। अतः उत्तर V है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_4ad570602dd3ef865bda",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people Q, S, T, U, V and W sit in a row facing north. Only one person sits between W and Q, and Q is to the right of W. Q sits immediately to the right of U. W does not sit at either end. T and W are not neighbours. Two people sit between W and S, and W is to the left of S. T sits at the extreme right end. Who sits immediately to the right of U?",
+   "stemHi": "छह व्यक्ति Q, S, T, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और Q के बीच केवल एक व्यक्ति बैठा है और Q, W के दाईं ओर है। Q, U के ठीक दाएँ बैठा है। W किसी भी छोर पर नहीं बैठा है। T और W पड़ोसी नहीं हैं। W और S के बीच दो व्यक्ति बैठे हैं और W, S के बाईं ओर है। T सबसे दाएँ छोर पर बैठा है। U के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: V, W, U, Q, S, T. So the answer is Q, which is option E.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, W, U, Q, S, T। अतः उत्तर Q है, जो विकल्प E है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_4b6a46feb11eb421e50a",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. H sits second to the right of A. C and F are not neighbours. F sits second to the left of D. B sits third to the right of D. A sits third to the right of G. G sits second to the right of C. F sits second to the right of G. Who sits second to the left of D?",
+   "stemHi": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। H, A के दाएँ दूसरे स्थान पर बैठा है। C और F पड़ोसी नहीं हैं। F, D के बाएँ दूसरे स्थान पर बैठा है। B, D के दाएँ तीसरे स्थान पर बैठा है। A, G के दाएँ तीसरे स्थान पर बैठा है। G, C के दाएँ दूसरे स्थान पर बैठा है। F, G के दाएँ दूसरे स्थान पर बैठा है। D के बाएँ दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "E"
+    },
+    {
+     "key": "B",
+     "text": "A"
+    },
+    {
+     "key": "C",
+     "text": "C"
+    },
+    {
+     "key": "D",
+     "text": "B"
+    },
+    {
+     "key": "E",
+     "text": "F"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "Going round to the right from H: H, C, B, G, E, F, A, D. So the answer is F, which is option E.",
+   "explanationHi": "H से दाईं ओर घूमते हुए: H, C, B, G, E, F, A, D। अतः उत्तर F है, जो विकल्प E है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_4eaf8ae37f5c03e24f4e",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, R, S, T, V and W sit in a row facing north. S and W are not neighbours. Only one person sits between S and T, and T is to the right of S. P does not sit at either end. T and W are not neighbours. T does not sit at either end. V and T are not neighbours. W sits immediately to the right of P. Only one person sits between P and V, and V is to the right of P. Who sits immediately to the left of P?",
+   "stemHi": "छह व्यक्ति P, R, S, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S और W पड़ोसी नहीं हैं। S और T के बीच केवल एक व्यक्ति बैठा है और T, S के दाईं ओर है। P किसी भी छोर पर नहीं बैठा है। T और W पड़ोसी नहीं हैं। T किसी भी छोर पर नहीं बैठा है। V और T पड़ोसी नहीं हैं। W, P के ठीक दाएँ बैठा है। P और V के बीच केवल एक व्यक्ति बैठा है और V, P के दाईं ओर है। P के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "V"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: S, R, T, P, W, V. So the answer is T, which is option A.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: S, R, T, P, W, V। अतः उत्तर T है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_4f43dc7079122876e8b6",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 3, question 2 of 5] Six people J, K, L, M, N and O live on the six floors of a building, one on each floor. The ground floor is floor 1 and the top floor is floor 6. Each likes a different colour among Red, Blue, Green, Pink, White and Black. 1 person lives between J and the one who likes Black. 2 people live between K and the one who likes White. M lives immediately above K. J does not like Red. The one who likes Blue lives immediately above J. 3 people live between J and O. N lives immediately above the one who likes Pink. N does not like Blue. Question: Who lives on floor 2?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 3, प्रश्न 2/5] छह व्यक्ति J, K, L, M, N, O एक इमारत की छह मंज़िलों पर रहते हैं, हर मंज़िल पर एक। सबसे नीचे की मंज़िल 1 और सबसे ऊपर की मंज़िल 6 है। प्रत्येक को लाल, नीला, हरा, गुलाबी, सफ़ेद, काला में से अलग रंग पसंद है। J और काला पसंद करने वाले के बीच 1 व्यक्ति रहता है। K और सफ़ेद पसंद करने वाले के बीच 2 व्यक्ति रहते हैं। M, K के ठीक ऊपर रहता है। J को लाल पसंद नहीं है। नीला पसंद करने वाला, J के ठीक ऊपर रहता है। J और O के बीच 3 व्यक्ति रहते हैं। N, गुलाबी पसंद करने वाले के ठीक ऊपर रहता है। N को नीला पसंद नहीं है। प्रश्न: मंज़िल 2 पर कौन रहता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "L"
+    },
+    {
+     "key": "B",
+     "text": "J"
+    },
+    {
+     "key": "C",
+     "text": "O"
+    },
+    {
+     "key": "D",
+     "text": "K"
+    },
+    {
+     "key": "E",
+     "text": "N"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues allow only one arrangement. floor 6: N (White); floor 5: O (Pink); floor 4: M (Red); floor 3: K (Black); floor 2: L (Blue); floor 1: J (Green). So the answer is L, which is option A.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। मंज़िल 6: N (सफ़ेद); मंज़िल 5: O (गुलाबी); मंज़िल 4: M (लाल); मंज़िल 3: K (काला); मंज़िल 2: L (नीला); मंज़िल 1: J (हरा)। अतः उत्तर L है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_55c37ffd402765a329df",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, S, T, V and W sit in a row facing north. Two people sit between P and S, and P is to the left of S. T sits at the extreme right end. Q and S are not neighbours. Q does not sit at either end. Only one person sits between V and W, and W is to the right of V. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, S, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। P और S के बीच दो व्यक्ति बैठे हैं और P, S के बाईं ओर है। T सबसे दाएँ छोर पर बैठा है। Q और S पड़ोसी नहीं हैं। Q किसी भी छोर पर नहीं बैठा है। V और W के बीच केवल एक व्यक्ति बैठा है और W, V के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: P, Q, V, S, W, T. So the answer is Q, which is option B.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: P, Q, V, S, W, T। अतः उत्तर Q है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5701c47d646fd4370c1e",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, R, S, T and U sit in a row facing north. U and Q are not neighbours. R and P are not neighbours. R and S are not neighbours. Q sits immediately to the right of S. T sits at the extreme left end. Two people sit between U and R, and U is to the left of R. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और U उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। U और Q पड़ोसी नहीं हैं। R और P पड़ोसी नहीं हैं। R और S पड़ोसी नहीं हैं। Q, S के ठीक दाएँ बैठा है। T सबसे बाएँ छोर पर बैठा है। U और R के बीच दो व्यक्ति बैठे हैं और U, R के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P"
+    },
+    {
+     "key": "B",
+     "text": "U"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "Q"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: T, P, U, S, Q, R. So the answer is P, which is option A.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, P, U, S, Q, R। अतः उत्तर P है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5a67e5b1e2febcc86384",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. G sits second to the right of H. E sits immediately to the right of H. B sits third to the left of C. G sits immediately to the left of B. A sits second to the left of D. Who sits opposite B?",
+   "stemHi": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। G, H के दाएँ दूसरे स्थान पर बैठा है। E, H के ठीक दाएँ बैठा है। B, C के बाएँ तीसरे स्थान पर बैठा है। G, B के ठीक बाएँ बैठा है। A, D के बाएँ दूसरे स्थान पर बैठा है। B के ठीक सामने कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "F"
+    },
+    {
+     "key": "B",
+     "text": "C"
+    },
+    {
+     "key": "C",
+     "text": "G"
+    },
+    {
+     "key": "D",
+     "text": "A"
+    },
+    {
+     "key": "E",
+     "text": "D"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "Going round to the right from E: E, G, B, F, A, C, D, H. So the answer is D, which is option E.",
+   "explanationHi": "E से दाईं ओर घूमते हुए: E, G, B, F, A, C, D, H। अतः उत्तर D है, जो विकल्प E है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5bebb98f1b2a063e16a8",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people Q, R, S, T, V and W sit in a row facing north. W and Q are not neighbours. V and S are not neighbours. S sits immediately to the right of Q. T sits at the extreme left end. R does not sit at either end. T and Q are not neighbours. W and S are not neighbours. Two people sit between W and Q, and W is to the left of Q. Q sits immediately to the right of V. Who sits immediately to the right of R?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और Q पड़ोसी नहीं हैं। V और S पड़ोसी नहीं हैं। S, Q के ठीक दाएँ बैठा है। T सबसे बाएँ छोर पर बैठा है। R किसी भी छोर पर नहीं बैठा है। T और Q पड़ोसी नहीं हैं। W और S पड़ोसी नहीं हैं। W और Q के बीच दो व्यक्ति बैठे हैं और W, Q के बाईं ओर है। Q, V के ठीक दाएँ बैठा है। R के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "W"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "V"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: T, W, R, V, Q, S. So the answer is V, which is option D.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, W, R, V, Q, S। अतः उत्तर V है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5bec8d863d495973bc3f",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people Q, R, S, U, V and W sit in a row facing north. R does not sit at either end. V does not sit at either end. Q sits at the extreme right end. W and S are not neighbours. Two people sit between V and U, and V is to the left of U. Two people sit between S and W, and S is to the left of W. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति Q, R, S, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R किसी भी छोर पर नहीं बैठा है। V किसी भी छोर पर नहीं बैठा है। Q सबसे दाएँ छोर पर बैठा है। W और S पड़ोसी नहीं हैं। V और U के बीच दो व्यक्ति बैठे हैं और V, U के बाईं ओर है। S और W के बीच दो व्यक्ति बैठे हैं और S, W के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "V"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: S, V, R, W, U, Q. So the answer is V, which is option B.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: S, V, R, W, U, Q। अतः उत्तर V है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5eee21bf16f71e057f69",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 8, question 5 of 5] Six people J, K, L, M, N and O each have a meeting on a different day of one week, from Monday to Saturday. Each of them is from a different city among Pune, Agra, Surat, Kochi, Patna and Indore. 1 meeting is held between those of L and the one from Pune. The one from Kochi has a meeting on the day immediately after M. 1 meeting is held between those of M and the one from Indore. The one from Patna has a meeting on Monday. 1 meeting is held between those of L and M. N has a meeting on Monday, Wednesday or Friday. N has a meeting on the day immediately after O. J has a meeting on the day immediately after M. L is not from Surat. 1 meeting is held between those of M and the one from Surat. Question: Whose meeting is on the day immediately after that of the one from Agra?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 8, प्रश्न 5/5] छह व्यक्तियों J, K, L, M, N, O की एक ही सप्ताह में सोमवार से शनिवार तक अलग-अलग दिन बैठक है। प्रत्येक पुणे, आगरा, सूरत, कोच्चि, पटना, इंदौर में से अलग शहर से है। L और पुणे वाले की बैठकों के बीच 1 बैठक होती है। कोच्चि वाले की बैठक, M की बैठक के ठीक अगले दिन है। M और इंदौर वाले की बैठकों के बीच 1 बैठक होती है। पटना वाले की बैठक सोमवार को है। L और M की बैठकों के बीच 1 बैठक होती है। N की बैठक सोमवार, बुधवार या शुक्रवार को है। N की बैठक, O की बैठक के ठीक अगले दिन है। J की बैठक, M की बैठक के ठीक अगले दिन है। L सूरत से नहीं है। M और सूरत वाले की बैठकों के बीच 1 बैठक होती है। प्रश्न: आगरा वाले की बैठक के ठीक अगले दिन किसकी बैठक है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "O"
+    },
+    {
+     "key": "B",
+     "text": "M"
+    },
+    {
+     "key": "C",
+     "text": "N"
+    },
+    {
+     "key": "D",
+     "text": "K"
+    },
+    {
+     "key": "E",
+     "text": "L"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues allow only one arrangement. Monday: K (Patna); Tuesday: O (Surat); Wednesday: N (Agra); Thursday: M (Pune); Friday: J (Kochi); Saturday: L (Indore). So the answer is M, which is option B.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। सोमवार: K (पटना); मंगलवार: O (सूरत); बुधवार: N (आगरा); गुरुवार: M (पुणे); शुक्रवार: J (कोच्चि); शनिवार: L (इंदौर)। अतः उत्तर M है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_64b7695b526f341c1fbd",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, S, T, U and W sit in a row facing north. W sits at the extreme left end. Two people sit between T and U, and T is to the left of U. P sits immediately to the right of Q. S sits at the extreme right end. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, S, T, U और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W सबसे बाएँ छोर पर बैठा है। T और U के बीच दो व्यक्ति बैठे हैं और T, U के बाईं ओर है। P, Q के ठीक दाएँ बैठा है। S सबसे दाएँ छोर पर बैठा है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "W"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: W, T, Q, P, U, S. So the answer is T, which is option E.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, T, Q, P, U, S। अतः उत्तर T है, जो विकल्प E है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_66d9fac5a1df8e6d2467",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. D sits third to the right of G. G sits second to the left of A. C sits immediately to the left of A. C sits third to the left of B. C and D are not neighbours. E sits third to the right of A. D sits third to the left of F. Who sits opposite D?",
+   "stemHi": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। D, G के दाएँ तीसरे स्थान पर बैठा है। G, A के बाएँ दूसरे स्थान पर बैठा है। C, A के ठीक बाएँ बैठा है। C, B के बाएँ तीसरे स्थान पर बैठा है। C और D पड़ोसी नहीं हैं। E, A के दाएँ तीसरे स्थान पर बैठा है। D, F के बाएँ तीसरे स्थान पर बैठा है। D के ठीक सामने कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "A"
+    },
+    {
+     "key": "B",
+     "text": "F"
+    },
+    {
+     "key": "C",
+     "text": "G"
+    },
+    {
+     "key": "D",
+     "text": "H"
+    },
+    {
+     "key": "E",
+     "text": "B"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "Going round to the right from F: F, H, G, C, A, D, B, E. So the answer is H, which is option D.",
+   "explanationHi": "F से दाईं ओर घूमते हुए: F, H, G, C, A, D, B, E। अतः उत्तर H है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_671b751c3a8bf83b9773",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 17, question 2 of 5] Six people J, K, L, M, N and O were born in six different months of the same year (2026), from January to June, one in each month. Each has a different profession among Doctor, Teacher, Lawyer, Engineer, Banker and Pilot. The Teacher was born in January. 3 people were born between K and M. 1 person was born between L and O. 2 people were born between M and the Lawyer. The Engineer was born in the month immediately after L. M was born in the month immediately after the Banker. 2 people were born between O and the Pilot. 1 person was born between N and O. Question: Who was born in May?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 17, प्रश्न 2/5] छह व्यक्तियों J, K, L, M, N, O का जन्म एक ही वर्ष (2026) के जनवरी से जून तक के छह अलग-अलग महीनों में हुआ, हर महीने में एक का। प्रत्येक का पेशा डॉक्टर, शिक्षक, वकील, इंजीनियर, बैंकर, पायलट में से अलग है। शिक्षक का जन्म जनवरी में हुआ। K और M के बीच 3 व्यक्तियों का जन्म हुआ। L और O के बीच 1 व्यक्ति का जन्म हुआ। M और वकील के बीच 2 व्यक्तियों का जन्म हुआ। इंजीनियर का जन्म, L के जन्म के ठीक अगले महीने में हुआ। M का जन्म, बैंकर के जन्म के ठीक अगले महीने में हुआ। O और पायलट के बीच 2 व्यक्तियों का जन्म हुआ। N और O के बीच 1 व्यक्ति का जन्म हुआ। प्रश्न: मई में किसका जन्म हुआ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "O"
+    },
+    {
+     "key": "B",
+     "text": "K"
+    },
+    {
+     "key": "C",
+     "text": "M"
+    },
+    {
+     "key": "D",
+     "text": "N"
+    },
+    {
+     "key": "E",
+     "text": "J"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues allow only one arrangement. January: L (Teacher); February: K (Engineer); March: O (Lawyer); April: J (Doctor); May: N (Banker); June: M (Pilot). So the answer is N, which is option D.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। जनवरी: L (शिक्षक); फ़रवरी: K (इंजीनियर); मार्च: O (वकील); अप्रैल: J (डॉक्टर); मई: N (बैंकर); जून: M (पायलट)। अतः उत्तर N है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_70f07e24097e04e52feb",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, R, S, V and W sit in a row facing north. W and R are not neighbours. Two people sit between V and Q, and V is to the left of Q. S does not sit at either end. Q and R are not neighbours. Only one person sits between S and W, and W is to the right of S. V sits immediately to the right of P. Who sits at the extreme right end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और R पड़ोसी नहीं हैं। V और Q के बीच दो व्यक्ति बैठे हैं और V, Q के बाईं ओर है। S किसी भी छोर पर नहीं बैठा है। Q और R पड़ोसी नहीं हैं। S और W के बीच केवल एक व्यक्ति बैठा है और W, S के दाईं ओर है। V, P के ठीक दाएँ बैठा है। सबसे दाएँ छोर पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "V"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: P, V, R, S, Q, W. So the answer is W, which is option D.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: P, V, R, S, Q, W। अतः उत्तर W है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_71ca884e42b7c183d5b4",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 2, question 5 of 5] Six people P, Q, R, S, T and U live on the six floors of a building, one on each floor. The ground floor is floor 1 and the top floor is floor 6. Each likes a different colour among Red, Blue, Green, Pink, White and Black. 1 person lives between R and the one who likes White. The one who likes Red lives immediately above R. R lives immediately above U. 1 person lives between S and the one who likes Blue. T lives on the top floor. P lives somewhere above S. The one who likes Pink lives on the bottom floor. S lives immediately above the one who likes Black. Q does not like Blue. 2 people live between S and T. Question: Who lives immediately above the one who likes Pink?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 2, प्रश्न 5/5] छह व्यक्ति P, Q, R, S, T, U एक इमारत की छह मंज़िलों पर रहते हैं, हर मंज़िल पर एक। सबसे नीचे की मंज़िल 1 और सबसे ऊपर की मंज़िल 6 है। प्रत्येक को लाल, नीला, हरा, गुलाबी, सफ़ेद, काला में से अलग रंग पसंद है। R और सफ़ेद पसंद करने वाले के बीच 1 व्यक्ति रहता है। लाल पसंद करने वाला, R के ठीक ऊपर रहता है। R, U के ठीक ऊपर रहता है। S और नीला पसंद करने वाले के बीच 1 व्यक्ति रहता है। T सबसे ऊपर की मंज़िल पर रहता है। P, S से कहीं ऊपर रहता है। गुलाबी पसंद करने वाला सबसे नीचे की मंज़िल पर रहता है। S, काला पसंद करने वाले के ठीक ऊपर रहता है। Q को नीला पसंद नहीं है। S और T के बीच 2 व्यक्ति रहते हैं। प्रश्न: गुलाबी पसंद करने वाले के ठीक ऊपर कौन रहता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "U"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues allow only one arrangement. floor 6: T (Green); floor 5: P (Blue); floor 4: Q (White); floor 3: S (Red); floor 2: R (Black); floor 1: U (Pink). So the answer is R, which is option B.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। मंज़िल 6: T (हरा); मंज़िल 5: P (नीला); मंज़िल 4: Q (सफ़ेद); मंज़िल 3: S (लाल); मंज़िल 2: R (काला); मंज़िल 1: U (गुलाबी)। अतः उत्तर R है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_77dc133c6431119a638c",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 16, question 2 of 5] Six people J, K, L, M, N and O were born in six different months of the same year (2026), from January to June, one in each month. Each has a different profession among Doctor, Teacher, Lawyer, Engineer, Banker and Pilot. 1 person was born between K and the Pilot. K was born in the month immediately after L. O was born in the month immediately after N. 1 person was born between M and the Teacher. The Doctor was born in the month immediately after K. 1 person was born between K and the Banker. The Banker was born in the month immediately after M. The Engineer was born in June. Question: Who was born in April?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 16, प्रश्न 2/5] छह व्यक्तियों J, K, L, M, N, O का जन्म एक ही वर्ष (2026) के जनवरी से जून तक के छह अलग-अलग महीनों में हुआ, हर महीने में एक का। प्रत्येक का पेशा डॉक्टर, शिक्षक, वकील, इंजीनियर, बैंकर, पायलट में से अलग है। K और पायलट के बीच 1 व्यक्ति का जन्म हुआ। K का जन्म, L के जन्म के ठीक अगले महीने में हुआ। O का जन्म, N के जन्म के ठीक अगले महीने में हुआ। M और शिक्षक के बीच 1 व्यक्ति का जन्म हुआ। डॉक्टर का जन्म, K के जन्म के ठीक अगले महीने में हुआ। K और बैंकर के बीच 1 व्यक्ति का जन्म हुआ। बैंकर का जन्म, M के जन्म के ठीक अगले महीने में हुआ। इंजीनियर का जन्म जून में हुआ। प्रश्न: अप्रैल में किसका जन्म हुआ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "O"
+    },
+    {
+     "key": "B",
+     "text": "M"
+    },
+    {
+     "key": "C",
+     "text": "L"
+    },
+    {
+     "key": "D",
+     "text": "J"
+    },
+    {
+     "key": "E",
+     "text": "K"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues allow only one arrangement. January: J (Pilot); February: L (Teacher); March: K (Lawyer); April: M (Doctor); May: N (Banker); June: O (Engineer). So the answer is M, which is option B.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। जनवरी: J (पायलट); फ़रवरी: L (शिक्षक); मार्च: K (वकील); अप्रैल: M (डॉक्टर); मई: N (बैंकर); जून: O (इंजीनियर)। अतः उत्तर M है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_7eaad9b56358bb0f7cd5",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 18, question 5 of 5] Six people P, Q, R, S, T and U were born in six different months of the same year (2026), from January to June, one in each month. Each has a different profession among Doctor, Teacher, Lawyer, Engineer, Banker and Pilot. 2 people were born between U and the Banker. The Teacher was born in the month immediately after T. 2 people were born between Q and the Teacher. S is not a Pilot. S was born in the month immediately after R. S was born in June. R was born in the month immediately after the Banker. 2 people were born between T and the Lawyer. 1 person was born between R and the Engineer. Question: Who was born in the month immediately after the Engineer?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 18, प्रश्न 5/5] छह व्यक्तियों P, Q, R, S, T, U का जन्म एक ही वर्ष (2026) के जनवरी से जून तक के छह अलग-अलग महीनों में हुआ, हर महीने में एक का। प्रत्येक का पेशा डॉक्टर, शिक्षक, वकील, इंजीनियर, बैंकर, पायलट में से अलग है। U और बैंकर के बीच 2 व्यक्तियों का जन्म हुआ। शिक्षक का जन्म, T के जन्म के ठीक अगले महीने में हुआ। Q और शिक्षक के बीच 2 व्यक्तियों का जन्म हुआ। S पायलट नहीं है। S का जन्म, R के जन्म के ठीक अगले महीने में हुआ। S का जन्म जून में हुआ। R का जन्म, बैंकर के जन्म के ठीक अगले महीने में हुआ। T और वकील के बीच 2 व्यक्तियों का जन्म हुआ। R और इंजीनियर के बीच 1 व्यक्ति का जन्म हुआ। प्रश्न: इंजीनियर के जन्म के ठीक अगले महीने में किसका जन्म हुआ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Q"
+    },
+    {
+     "key": "B",
+     "text": "No one",
+     "textHi": "कोई नहीं"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "S"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues allow only one arrangement. January: U (Lawyer); February: Q (Pilot); March: P (Engineer); April: T (Banker); May: R (Teacher); June: S (Doctor). So the answer is T, which is option C.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। जनवरी: U (वकील); फ़रवरी: Q (पायलट); मार्च: P (इंजीनियर); अप्रैल: T (बैंकर); मई: R (शिक्षक); जून: S (डॉक्टर)। अतः उत्तर T है, जो विकल्प C है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_7ebb04ea463ec42f73b9",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 14, question 2 of 5] Six boxes A, B, C, D, E and F are placed one above another in a single stack. Position 1 is the bottom and position 6 is the top. Each box contains a different fruit among Apples, Mangoes, Grapes, Oranges, Bananas and Guavas. B is placed immediately above D. 1 box is placed between D and the box containing Guavas. The box containing Mangoes is placed immediately above F. A is placed immediately above E. A is placed immediately above the box containing Bananas. The box containing Oranges is placed immediately above D. 2 boxes are placed between A and the box containing Grapes. A is at the top of the stack. Question: Which box is at position 2 from the bottom?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 14, प्रश्न 2/5] छह बॉक्स A, B, C, D, E, F एक के ऊपर एक, एक ही ढेर में रखे हैं। स्थान 1 सबसे नीचे और स्थान 6 सबसे ऊपर है। प्रत्येक बॉक्स में सेब, आम, अंगूर, संतरे, केले, अमरूद में से अलग फल है। B, D के ठीक ऊपर रखा है। D और अमरूद वाले बॉक्स के बीच 1 बॉक्स रखा है। आम वाला बॉक्स, F के ठीक ऊपर रखा है। A, E के ठीक ऊपर रखा है। A, केले वाले बॉक्स के ठीक ऊपर रखा है। संतरे वाला बॉक्स, D के ठीक ऊपर रखा है। A और अंगूर वाले बॉक्स के बीच 2 बॉक्स रखे हैं। A ढेर में सबसे ऊपर है। प्रश्न: नीचे से स्थान 2 पर कौन-सा बॉक्स है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "F"
+    },
+    {
+     "key": "B",
+     "text": "D"
+    },
+    {
+     "key": "C",
+     "text": "B"
+    },
+    {
+     "key": "D",
+     "text": "C"
+    },
+    {
+     "key": "E",
+     "text": "A"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues allow only one arrangement. From top to bottom: A (Apples), E (Bananas), B (Oranges), D (Grapes), C (Mangoes), F (Guavas). So the answer is C, which is option D.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। ऊपर से नीचे: A (सेब), E (केले), B (संतरे), D (अंगूर), C (आम), F (अमरूद)। अतः उत्तर C है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_8086a4e30a74adf07720",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 1, question 2 of 5] Six people J, K, L, M, N and O live on the six floors of a building, one on each floor. The ground floor is floor 1 and the top floor is floor 6. Each likes a different colour among Red, Blue, Green, Pink, White and Black. J lives immediately above the one who likes Red. 2 people live between M and the one who likes Green. N lives immediately above the one who likes Pink. L lives immediately above the one who likes Black. 2 people live between K and the one who likes Blue. 1 person lives between L and the one who likes White. M lives immediately above J. K lives on the bottom floor. Question: Who lives on floor 5?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 1, प्रश्न 2/5] छह व्यक्ति J, K, L, M, N, O एक इमारत की छह मंज़िलों पर रहते हैं, हर मंज़िल पर एक। सबसे नीचे की मंज़िल 1 और सबसे ऊपर की मंज़िल 6 है। प्रत्येक को लाल, नीला, हरा, गुलाबी, सफ़ेद, काला में से अलग रंग पसंद है। J, लाल पसंद करने वाले के ठीक ऊपर रहता है। M और हरा पसंद करने वाले के बीच 2 व्यक्ति रहते हैं। N, गुलाबी पसंद करने वाले के ठीक ऊपर रहता है। L, काला पसंद करने वाले के ठीक ऊपर रहता है। K और नीला पसंद करने वाले के बीच 2 व्यक्ति रहते हैं। L और सफ़ेद पसंद करने वाले के बीच 1 व्यक्ति रहता है। M, J के ठीक ऊपर रहता है। K सबसे नीचे की मंज़िल पर रहता है। प्रश्न: मंज़िल 5 पर कौन रहता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "K"
+    },
+    {
+     "key": "B",
+     "text": "M"
+    },
+    {
+     "key": "C",
+     "text": "J"
+    },
+    {
+     "key": "D",
+     "text": "O"
+    },
+    {
+     "key": "E",
+     "text": "N"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues allow only one arrangement. floor 6: N (Green); floor 5: O (Pink); floor 4: L (Blue); floor 3: M (Black); floor 2: J (White); floor 1: K (Red). So the answer is O, which is option D.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। मंज़िल 6: N (हरा); मंज़िल 5: O (गुलाबी); मंज़िल 4: L (नीला); मंज़िल 3: M (काला); मंज़िल 2: J (सफ़ेद); मंज़िल 1: K (लाल)। अतः उत्तर O है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_83ce6a02359b90ebd8f6",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 7, question 5 of 5] Six people P, Q, R, S, T and U each have a meeting on a different day of one week, from Monday to Saturday. Each of them is from a different city among Pune, Agra, Surat, Kochi, Patna and Indore. 2 meetings are held between those of P and the one from Indore. 3 meetings are held between those of P and Q. R is not from Patna. 2 meetings are held between those of R and the one from Surat. U has a meeting on the day immediately after R. T has a meeting on the day immediately after the one from Pune. S has a meeting on the day immediately after the one from Kochi. 2 meetings are held between those of Q and S. Question: Whose meeting is on the day immediately after that of the one from Agra?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 7, प्रश्न 5/5] छह व्यक्तियों P, Q, R, S, T, U की एक ही सप्ताह में सोमवार से शनिवार तक अलग-अलग दिन बैठक है। प्रत्येक पुणे, आगरा, सूरत, कोच्चि, पटना, इंदौर में से अलग शहर से है। P और इंदौर वाले की बैठकों के बीच 2 बैठकें होती हैं। P और Q की बैठकों के बीच 3 बैठकें होती हैं। R पटना से नहीं है। R और सूरत वाले की बैठकों के बीच 2 बैठकें होती हैं। U की बैठक, R की बैठक के ठीक अगले दिन है। T की बैठक, पुणे वाले की बैठक के ठीक अगले दिन है। S की बैठक, कोच्चि वाले की बैठक के ठीक अगले दिन है। Q और S की बैठकों के बीच 2 बैठकें होती हैं। प्रश्न: आगरा वाले की बैठक के ठीक अगले दिन किसकी बैठक है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "U"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues allow only one arrangement. Monday: P (Kochi); Tuesday: S (Patna); Wednesday: R (Agra); Thursday: U (Indore); Friday: Q (Pune); Saturday: T (Surat). So the answer is U, which is option A.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। सोमवार: P (कोच्चि); मंगलवार: S (पटना); बुधवार: R (आगरा); गुरुवार: U (इंदौर); शुक्रवार: Q (पुणे); शनिवार: T (सूरत)। अतः उत्तर U है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_86b9e57c99670bc555b5",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, R, S, T, U and V sit in a row facing north. R and P are not neighbours. P sits immediately to the right of U. Two people sit between U and T, and U is to the left of T. V and T are not neighbours. Only one person sits between R and P, and P is to the right of R. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, R, S, T, U और V उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R और P पड़ोसी नहीं हैं। P, U के ठीक दाएँ बैठा है। U और T के बीच दो व्यक्ति बैठे हैं और U, T के बाईं ओर है। V और T पड़ोसी नहीं हैं। R और P के बीच केवल एक व्यक्ति बैठा है और P, R के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: V, R, U, P, S, T. So the answer is R, which is option D.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, R, U, P, S, T। अतः उत्तर R है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_a000f0614eba07e50aaf",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 15, question 2 of 5] Six boxes A, B, C, D, E and F are placed one above another in a single stack. Position 1 is the bottom and position 6 is the top. Each box contains a different fruit among Apples, Mangoes, Grapes, Oranges, Bananas and Guavas. A is placed somewhere above E. D does not contain Mangoes. 2 boxes are placed between E and the box containing Oranges. 1 box is placed between F and the box containing Grapes. The box containing Apples is placed immediately above C. 2 boxes are placed between D and F. E does not contain Grapes. 1 box is placed between B and the box containing Bananas. E is placed immediately above the box containing Bananas. Question: Which box is at position 4 from the bottom?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 15, प्रश्न 2/5] छह बॉक्स A, B, C, D, E, F एक के ऊपर एक, एक ही ढेर में रखे हैं। स्थान 1 सबसे नीचे और स्थान 6 सबसे ऊपर है। प्रत्येक बॉक्स में सेब, आम, अंगूर, संतरे, केले, अमरूद में से अलग फल है। A, E से कहीं ऊपर रखा है। D में आम नहीं हैं। E और संतरे वाले बॉक्स के बीच 2 बॉक्स रखे हैं। F और अंगूर वाले बॉक्स के बीच 1 बॉक्स रखा है। सेब वाला बॉक्स, C के ठीक ऊपर रखा है। D और F के बीच 2 बॉक्स रखे हैं। E में अंगूर नहीं हैं। B और केले वाले बॉक्स के बीच 1 बॉक्स रखा है। E, केले वाले बॉक्स के ठीक ऊपर रखा है। प्रश्न: नीचे से स्थान 4 पर कौन-सा बॉक्स है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "D"
+    },
+    {
+     "key": "B",
+     "text": "B"
+    },
+    {
+     "key": "C",
+     "text": "F"
+    },
+    {
+     "key": "D",
+     "text": "A"
+    },
+    {
+     "key": "E",
+     "text": "C"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues allow only one arrangement. From top to bottom: A (Apples), C (Oranges), D (Guavas), B (Grapes), E (Mangoes), F (Bananas). So the answer is D, which is option A.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। ऊपर से नीचे: A (सेब), C (संतरे), D (अमरूद), B (अंगूर), E (आम), F (केले)। अतः उत्तर D है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_a2f7adf75ab151dd5d01",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 6, question 2 of 5] Six people J, K, L, M, N and O each have a meeting on a different day of one week, from Monday to Saturday. Each of them is from a different city among Pune, Agra, Surat, Kochi, Patna and Indore. L has a meeting on the day immediately after the one from Pune. The one from Kochi has a meeting on the day immediately after J. The one from Surat has a meeting on the day immediately after K. 1 meeting is held between those of J and the one from Patna. The one from Indore has a meeting on Saturday. 1 meeting is held between those of O and the one from Agra. The one from Patna has a meeting on the day immediately after O. N has a meeting on the day immediately after O. Question: Whose meeting is on Friday?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 6, प्रश्न 2/5] छह व्यक्तियों J, K, L, M, N, O की एक ही सप्ताह में सोमवार से शनिवार तक अलग-अलग दिन बैठक है। प्रत्येक पुणे, आगरा, सूरत, कोच्चि, पटना, इंदौर में से अलग शहर से है। L की बैठक, पुणे वाले की बैठक के ठीक अगले दिन है। कोच्चि वाले की बैठक, J की बैठक के ठीक अगले दिन है। सूरत वाले की बैठक, K की बैठक के ठीक अगले दिन है। J और पटना वाले की बैठकों के बीच 1 बैठक होती है। इंदौर वाले की बैठक शनिवार को है। O और आगरा वाले की बैठकों के बीच 1 बैठक होती है। पटना वाले की बैठक, O की बैठक के ठीक अगले दिन है। N की बैठक, O की बैठक के ठीक अगले दिन है। प्रश्न: शुक्रवार को किसकी बैठक है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "J"
+    },
+    {
+     "key": "B",
+     "text": "N"
+    },
+    {
+     "key": "C",
+     "text": "M"
+    },
+    {
+     "key": "D",
+     "text": "K"
+    },
+    {
+     "key": "E",
+     "text": "O"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues allow only one arrangement. Monday: K (Agra); Tuesday: J (Surat); Wednesday: O (Kochi); Thursday: N (Patna); Friday: M (Pune); Saturday: L (Indore). So the answer is M, which is option C.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। सोमवार: K (आगरा); मंगलवार: J (सूरत); बुधवार: O (कोच्चि); गुरुवार: N (पटना); शुक्रवार: M (पुणे); शनिवार: L (इंदौर)। अतः उत्तर M है, जो विकल्प C है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_a91eed5f9e477237b586",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people Q, R, T, U, V and W sit in a row facing north. R and W are not neighbours. Two people sit between Q and R, and Q is to the left of R. Only one person sits between T and R, and R is to the right of T. Q does not sit at either end. V and Q are not neighbours. Only one person sits between Q and V, and V is to the right of Q. U sits at the extreme right end. Who sits at the extreme right end?",
+   "stemHi": "छह व्यक्ति Q, R, T, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R और W पड़ोसी नहीं हैं। Q और R के बीच दो व्यक्ति बैठे हैं और Q, R के बाईं ओर है। T और R के बीच केवल एक व्यक्ति बैठा है और R, T के दाईं ओर है। Q किसी भी छोर पर नहीं बैठा है। V और Q पड़ोसी नहीं हैं। Q और V के बीच केवल एक व्यक्ति बैठा है और V, Q के दाईं ओर है। U सबसे दाएँ छोर पर बैठा है। सबसे दाएँ छोर पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "U"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: W, Q, T, V, R, U. So the answer is U, which is option B.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, Q, T, V, R, U। अतः उत्तर U है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_a997ca80a8e173f69028",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, R, T, V and W sit in a row facing north. W and R are not neighbours. Only one person sits between V and T, and T is to the right of V. W and V are not neighbours. Q sits immediately to the right of W. P and T are not neighbours. P sits immediately to the right of Q. Only one person sits between Q and V, and V is to the right of Q. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और R पड़ोसी नहीं हैं। V और T के बीच केवल एक व्यक्ति बैठा है और T, V के दाईं ओर है। W और V पड़ोसी नहीं हैं। Q, W के ठीक दाएँ बैठा है। P और T पड़ोसी नहीं हैं। P, Q के ठीक दाएँ बैठा है। Q और V के बीच केवल एक व्यक्ति बैठा है और V, Q के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Q"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "T"
+    },
+    {
+     "key": "E",
+     "text": "V"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: W, Q, P, V, R, T. So the answer is Q, which is option A.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, Q, P, V, R, T। अतः उत्तर Q है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_aa6c7bf6f0b43b8e46c0",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Five people J, K, L, M and N live on five floors of a building, numbered 1 (bottom) to 5 (top), one on each floor. Each likes a different fruit: Apple, Banana, Mango, Guava or Papaya. The one who likes Apple lives immediately above L. The one who likes Banana lives immediately above J. The one who likes Mango lives immediately above M. K does not like Guava. N lives above J. N lives immediately above M. The one who likes Banana lives immediately above the one who likes Papaya. Two people live between J and L. Who likes Papaya?",
+   "stemHi": "पाँच व्यक्ति J, K, L, M और N एक इमारत की पाँच मंज़िलों पर रहते हैं, जो 1 (सबसे नीचे) से 5 (सबसे ऊपर) तक हैं, हर मंज़िल पर एक। प्रत्येक को अलग फल पसंद है: सेब, केला, आम, अमरूद या पपीता। जिसे सेब पसंद है वह L के ठीक ऊपर रहता है। जिसे केला पसंद है वह J के ठीक ऊपर रहता है। जिसे आम पसंद है वह M के ठीक ऊपर रहता है। K को अमरूद पसंद नहीं है। N, J से ऊपर रहता है। N, M के ठीक ऊपर रहता है। जिसे केला पसंद है वह पपीता पसंद करने वाले के ठीक ऊपर रहता है। J और L के बीच दो लोग रहते हैं। पपीता किसे पसंद है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "K"
+    },
+    {
+     "key": "B",
+     "text": "L"
+    },
+    {
+     "key": "C",
+     "text": "J"
+    },
+    {
+     "key": "D",
+     "text": "N"
+    },
+    {
+     "key": "E",
+     "text": "M"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues fix one arrangement, top to bottom: floor 5: K (Apple); floor 4: L (Guava); floor 3: N (Mango); floor 2: M (Banana); floor 1: J (Papaya). So the answer is J, which is option C.",
+   "explanationHi": "सुराग एक ही व्यवस्था तय करते हैं, ऊपर से नीचे: मंज़िल 5: K (सेब); मंज़िल 4: L (अमरूद); मंज़िल 3: N (आम); मंज़िल 2: M (केला); मंज़िल 1: J (पपीता)। अतः उत्तर J है, जो विकल्प C है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_ab3573fd505d7c3284e2",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 21, question 4 of 5] Ten people sit in two parallel rows of five each, so that each person faces exactly one person of the other row. P, Q, R, S and T sit in Row 1 and face south. A, B, C, D and E sit in Row 2 and face north. A sits second to the right of B. Two people sit between Q and R. R sits second to the right of S. A sits to the immediate right of D. E sits to the immediate right of A. R sits to the immediate left of P. R faces the person who sits to the immediate right of B. Question: Who faces the person who sits to the immediate left of D?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 21, प्रश्न 4/5] दस व्यक्ति पाँच-पाँच की दो समानांतर पंक्तियों में इस प्रकार बैठे हैं कि प्रत्येक व्यक्ति का मुख दूसरी पंक्ति के ठीक एक व्यक्ति की ओर है। P, Q, R, S और T पंक्ति 1 में बैठे हैं और उनका मुख दक्षिण की ओर है। A, B, C, D और E पंक्ति 2 में बैठे हैं और उनका मुख उत्तर की ओर है। A, B के दाईं ओर दूसरे स्थान पर बैठा है। Q और R के बीच दो व्यक्ति बैठे हैं। R, S के दाईं ओर दूसरे स्थान पर बैठा है। A, D के ठीक दाईं ओर बैठा है। E, A के ठीक दाईं ओर बैठा है। R, P के ठीक बाईं ओर बैठा है। R का मुख B के ठीक दाईं ओर बैठे व्यक्ति की ओर है। प्रश्न: D के ठीक बाईं ओर बैठे व्यक्ति के सामने कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "P"
+    },
+    {
+     "key": "C",
+     "text": "R"
+    },
+    {
+     "key": "D",
+     "text": "B"
+    },
+    {
+     "key": "E",
+     "text": "D"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues allow only one arrangement. From west to east, Row 1 (facing south): P, R, T, S, Q; Row 2 (facing north): B, D, A, E, C. Each person faces the one in the same position of the other row. So the answer is P, which is option B.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। पश्चिम से पूर्व, पंक्ति 1 (दक्षिण की ओर मुख): P, R, T, S, Q; पंक्ति 2 (उत्तर की ओर मुख): B, D, A, E, C। प्रत्येक व्यक्ति दूसरी पंक्ति में उसी स्थान वाले के सामने है। अतः उत्तर P है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_ae742334711b2cb09742",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, S, T, U, V and W sit in a row facing north. S sits immediately to the right of W. T and U are not neighbours. P sits immediately to the right of S. Only one person sits between V and W, and W is to the right of V. T sits immediately to the right of P. Who sits immediately to the right of W?",
+   "stemHi": "छह व्यक्ति P, S, T, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S, W के ठीक दाएँ बैठा है। T और U पड़ोसी नहीं हैं। P, S के ठीक दाएँ बैठा है। V और W के बीच केवल एक व्यक्ति बैठा है और W, V के दाईं ओर है। T, P के ठीक दाएँ बैठा है। W के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "V"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "S"
+    },
+    {
+     "key": "E",
+     "text": "U"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: V, U, W, S, P, T. So the answer is S, which is option D.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, U, W, S, P, T। अतः उत्तर S है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_b3f1b169c851c88643c6",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 13, question 2 of 5] Six boxes P, Q, R, S, T and U are placed one above another in a single stack. Position 1 is the bottom and position 6 is the top. Each box contains a different fruit among Apples, Mangoes, Grapes, Oranges, Bananas and Guavas. 1 box is placed between R and the box containing Oranges. P is placed immediately above U. 2 boxes are placed between U and the box containing Mangoes. 1 box is placed between S and the box containing Guavas. Q is placed immediately above the box containing Apples. 1 box is placed between P and the box containing Grapes. The box containing Oranges is placed immediately above Q. U is at an even-numbered position from the bottom. Question: Which box is at position 5 from the bottom?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 13, प्रश्न 2/5] छह बॉक्स P, Q, R, S, T, U एक के ऊपर एक, एक ही ढेर में रखे हैं। स्थान 1 सबसे नीचे और स्थान 6 सबसे ऊपर है। प्रत्येक बॉक्स में सेब, आम, अंगूर, संतरे, केले, अमरूद में से अलग फल है। R और संतरे वाले बॉक्स के बीच 1 बॉक्स रखा है। P, U के ठीक ऊपर रखा है। U और आम वाले बॉक्स के बीच 2 बॉक्स रखे हैं। S और अमरूद वाले बॉक्स के बीच 1 बॉक्स रखा है। Q, सेब वाले बॉक्स के ठीक ऊपर रखा है। P और अंगूर वाले बॉक्स के बीच 1 बॉक्स रखा है। संतरे वाला बॉक्स, Q के ठीक ऊपर रखा है। U नीचे से सम संख्या वाले स्थान पर है। प्रश्न: नीचे से स्थान 5 पर कौन-सा बॉक्स है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Q"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "S"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues allow only one arrangement. From top to bottom: T (Oranges), Q (Mangoes), R (Apples), P (Guavas), U (Bananas), S (Grapes). So the answer is Q, which is option A.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। ऊपर से नीचे: T (संतरे), Q (आम), R (सेब), P (अमरूद), U (केले), S (अंगूर)। अतः उत्तर Q है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_b42a66e61a68de453929",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 17, question 5 of 5] Six people J, K, L, M, N and O were born in six different months of the same year (2026), from January to June, one in each month. Each has a different profession among Doctor, Teacher, Lawyer, Engineer, Banker and Pilot. The Teacher was born in January. 3 people were born between K and M. 1 person was born between L and O. 2 people were born between M and the Lawyer. The Engineer was born in the month immediately after L. M was born in the month immediately after the Banker. 2 people were born between O and the Pilot. 1 person was born between N and O. Question: Who was born in the month immediately after the Teacher?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 17, प्रश्न 5/5] छह व्यक्तियों J, K, L, M, N, O का जन्म एक ही वर्ष (2026) के जनवरी से जून तक के छह अलग-अलग महीनों में हुआ, हर महीने में एक का। प्रत्येक का पेशा डॉक्टर, शिक्षक, वकील, इंजीनियर, बैंकर, पायलट में से अलग है। शिक्षक का जन्म जनवरी में हुआ। K और M के बीच 3 व्यक्तियों का जन्म हुआ। L और O के बीच 1 व्यक्ति का जन्म हुआ। M और वकील के बीच 2 व्यक्तियों का जन्म हुआ। इंजीनियर का जन्म, L के जन्म के ठीक अगले महीने में हुआ। M का जन्म, बैंकर के जन्म के ठीक अगले महीने में हुआ। O और पायलट के बीच 2 व्यक्तियों का जन्म हुआ। N और O के बीच 1 व्यक्ति का जन्म हुआ। प्रश्न: शिक्षक के जन्म के ठीक अगले महीने में किसका जन्म हुआ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "M"
+    },
+    {
+     "key": "B",
+     "text": "K"
+    },
+    {
+     "key": "C",
+     "text": "N"
+    },
+    {
+     "key": "D",
+     "text": "O"
+    },
+    {
+     "key": "E",
+     "text": "L"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues allow only one arrangement. January: L (Teacher); February: K (Engineer); March: O (Lawyer); April: J (Doctor); May: N (Banker); June: M (Pilot). So the answer is K, which is option B.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। जनवरी: L (शिक्षक); फ़रवरी: K (इंजीनियर); मार्च: O (वकील); अप्रैल: J (डॉक्टर); मई: N (बैंकर); जून: M (पायलट)। अतः उत्तर K है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_b513543ff70536f619be",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, R, T, V and W sit in a row facing north. W sits immediately to the right of Q. Two people sit between V and W, and V is to the left of W. V and R are not neighbours. P sits immediately to the right of V. V does not sit at either end. Only one person sits between Q and R, and R is to the right of Q. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W, Q के ठीक दाएँ बैठा है। V और W के बीच दो व्यक्ति बैठे हैं और V, W के बाईं ओर है। V और R पड़ोसी नहीं हैं। P, V के ठीक दाएँ बैठा है। V किसी भी छोर पर नहीं बैठा है। Q और R के बीच केवल एक व्यक्ति बैठा है और R, Q के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Q"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "V"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: T, V, P, Q, W, R. So the answer is V, which is option E.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, V, P, Q, W, R। अतः उत्तर V है, जो विकल्प E है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_b84cc6639f9cbc15acc4",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 16, question 5 of 5] Six people J, K, L, M, N and O were born in six different months of the same year (2026), from January to June, one in each month. Each has a different profession among Doctor, Teacher, Lawyer, Engineer, Banker and Pilot. 1 person was born between K and the Pilot. K was born in the month immediately after L. O was born in the month immediately after N. 1 person was born between M and the Teacher. The Doctor was born in the month immediately after K. 1 person was born between K and the Banker. The Banker was born in the month immediately after M. The Engineer was born in June. Question: Who was born in the month immediately after the Pilot?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 16, प्रश्न 5/5] छह व्यक्तियों J, K, L, M, N, O का जन्म एक ही वर्ष (2026) के जनवरी से जून तक के छह अलग-अलग महीनों में हुआ, हर महीने में एक का। प्रत्येक का पेशा डॉक्टर, शिक्षक, वकील, इंजीनियर, बैंकर, पायलट में से अलग है। K और पायलट के बीच 1 व्यक्ति का जन्म हुआ। K का जन्म, L के जन्म के ठीक अगले महीने में हुआ। O का जन्म, N के जन्म के ठीक अगले महीने में हुआ। M और शिक्षक के बीच 1 व्यक्ति का जन्म हुआ। डॉक्टर का जन्म, K के जन्म के ठीक अगले महीने में हुआ। K और बैंकर के बीच 1 व्यक्ति का जन्म हुआ। बैंकर का जन्म, M के जन्म के ठीक अगले महीने में हुआ। इंजीनियर का जन्म जून में हुआ। प्रश्न: पायलट के जन्म के ठीक अगले महीने में किसका जन्म हुआ?",
+   "options": [
+    {
+     "key": "A",
+     "text": "No one",
+     "textHi": "कोई नहीं"
+    },
+    {
+     "key": "B",
+     "text": "J"
+    },
+    {
+     "key": "C",
+     "text": "K"
+    },
+    {
+     "key": "D",
+     "text": "L"
+    },
+    {
+     "key": "E",
+     "text": "M"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues allow only one arrangement. January: J (Pilot); February: L (Teacher); March: K (Lawyer); April: M (Doctor); May: N (Banker); June: O (Engineer). So the answer is L, which is option D.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। जनवरी: J (पायलट); फ़रवरी: L (शिक्षक); मार्च: K (वकील); अप्रैल: M (डॉक्टर); मई: N (बैंकर); जून: O (इंजीनियर)। अतः उत्तर L है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_bb8fc81d8b4fdf19cd46",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 11, question 1 of 5] Seven people P, Q, R, S, T, V and W sit in a straight row. Some of them face north and the others face south. W faces south. T faces north. P faces north. Q and R face opposite directions. V faces south. S sits second to the right of Q. W sits to the immediate left of R. P sits third to the left of R. R sits second to the right of T. V sits third to the right of S. Question: Who sits second to the left of S?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 11, प्रश्न 1/5] सात व्यक्ति P, Q, R, S, T, V और W एक सीधी पंक्ति में बैठे हैं। उनमें से कुछ का मुख उत्तर की ओर और शेष का दक्षिण की ओर है। W का मुख दक्षिण की ओर है। T का मुख उत्तर की ओर है। P का मुख उत्तर की ओर है। Q और R का मुख विपरीत दिशाओं में है। V का मुख दक्षिण की ओर है। S, Q के दाईं ओर दूसरे स्थान पर बैठा है। W, R के ठीक बाईं ओर बैठा है। P, R के बाईं ओर तीसरे स्थान पर बैठा है। R, T के दाईं ओर दूसरे स्थान पर बैठा है। V, S के दाईं ओर तीसरे स्थान पर बैठा है। प्रश्न: S के बाईं ओर दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "W"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "V"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues allow only one arrangement. From left to right as seen from the north side: Q (N), T (N), S (N), R (S), W (S), V (S), P (N) (N = faces north, S = faces south). So the answer is Q, which is option C.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। उत्तर की ओर से देखने पर बाएँ से दाएँ: Q (उ), T (उ), S (उ), R (द), W (द), V (द), P (उ) (उ = उत्तर की ओर मुख, द = दक्षिण की ओर मुख)। अतः उत्तर Q है, जो विकल्प C है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_bc5de4f85b7f8c77db48",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, R, S, V and W sit in a row facing north. R sits immediately to the right of V. W and V are not neighbours. S and W are not neighbours. Only one person sits between W and Q, and Q is to the right of W. Two people sit between Q and R, and Q is to the left of R. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R, V के ठीक दाएँ बैठा है। W और V पड़ोसी नहीं हैं। S और W पड़ोसी नहीं हैं। W और Q के बीच केवल एक व्यक्ति बैठा है और Q, W के दाईं ओर है। Q और R के बीच दो व्यक्ति बैठे हैं और Q, R के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "V"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "W"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: W, P, Q, S, V, R. So the answer is P, which is option A.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, P, Q, S, V, R। अतः उत्तर P है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_bd92dce2689842e13a95",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, R, S, T and W sit in a row facing north. W and T are not neighbours. W sits immediately to the right of Q. Only one person sits between T and Q, and Q is to the right of T. S and T are not neighbours. T sits immediately to the right of R. S sits at the extreme right end. Who sits immediately to the right of P?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और T पड़ोसी नहीं हैं। W, Q के ठीक दाएँ बैठा है। T और Q के बीच केवल एक व्यक्ति बैठा है और Q, T के दाईं ओर है। S और T पड़ोसी नहीं हैं। T, R के ठीक दाएँ बैठा है। S सबसे दाएँ छोर पर बैठा है। P के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "P"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: R, T, P, Q, W, S. So the answer is Q, which is option E.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: R, T, P, Q, W, S। अतः उत्तर Q है, जो विकल्प E है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_c09cad8f4e88cc808edf",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people Q, R, S, T, U and W sit in a row facing north. Two people sit between T and S, and T is to the left of S. S does not sit at either end. W and Q are not neighbours. S and Q are not neighbours. U sits immediately to the right of T. T and Q are not neighbours. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, U और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। T और S के बीच दो व्यक्ति बैठे हैं और T, S के बाईं ओर है। S किसी भी छोर पर नहीं बैठा है। W और Q पड़ोसी नहीं हैं। S और Q पड़ोसी नहीं हैं। U, T के ठीक दाएँ बैठा है। T और Q पड़ोसी नहीं हैं। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "U"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "S"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: T, U, W, S, R, Q. So the answer is U, which is option B.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, U, W, S, R, Q। अतः उत्तर U है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_c1418369a84dc4f57122",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 5, question 2 of 5] Six people J, K, L, M, N and O each have a meeting on a different day of one week, from Monday to Saturday. Each of them is from a different city among Pune, Agra, Surat, Kochi, Patna and Indore. The one from Surat has a meeting on the day immediately after N. 2 meetings are held between those of K and the one from Pune. 1 meeting is held between those of O and the one from Agra. K has a meeting on the day immediately after O. 2 meetings are held between those of L and N. J has a meeting on Saturday. 2 meetings are held between those of L and the one from Patna. 1 meeting is held between those of J and the one from Kochi. Question: Whose meeting is on Tuesday?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 5, प्रश्न 2/5] छह व्यक्तियों J, K, L, M, N, O की एक ही सप्ताह में सोमवार से शनिवार तक अलग-अलग दिन बैठक है। प्रत्येक पुणे, आगरा, सूरत, कोच्चि, पटना, इंदौर में से अलग शहर से है। सूरत वाले की बैठक, N की बैठक के ठीक अगले दिन है। K और पुणे वाले की बैठकों के बीच 2 बैठकें होती हैं। O और आगरा वाले की बैठकों के बीच 1 बैठक होती है। K की बैठक, O की बैठक के ठीक अगले दिन है। L और N की बैठकों के बीच 2 बैठकें होती हैं। J की बैठक शनिवार को है। L और पटना वाले की बैठकों के बीच 2 बैठकें होती हैं। J और कोच्चि वाले की बैठकों के बीच 1 बैठक होती है। प्रश्न: मंगलवार को किसकी बैठक है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "N"
+    },
+    {
+     "key": "B",
+     "text": "M"
+    },
+    {
+     "key": "C",
+     "text": "K"
+    },
+    {
+     "key": "D",
+     "text": "J"
+    },
+    {
+     "key": "E",
+     "text": "L"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues allow only one arrangement. Monday: M (Pune); Tuesday: N (Patna); Wednesday: O (Surat); Thursday: K (Kochi); Friday: L (Agra); Saturday: J (Indore). So the answer is N, which is option A.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। सोमवार: M (पुणे); मंगलवार: N (पटना); बुधवार: O (सूरत); गुरुवार: K (कोच्चि); शुक्रवार: L (आगरा); शनिवार: J (इंदौर)। अतः उत्तर N है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_c4b1fc9233bec91914e2",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 20, question 2 of 5] Ten people sit in two parallel rows of five each, so that each person faces exactly one person of the other row. P, Q, R, S and T sit in Row 1 and face south. A, B, C, D and E sit in Row 2 and face north. Two people sit between Q and R. R sits to the immediate right of S. R faces C. C sits to the immediate right of E. T sits diagonally opposite B. Q faces B. C sits second to the left of A. Question: Who sits second to the right of Q?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 20, प्रश्न 2/5] दस व्यक्ति पाँच-पाँच की दो समानांतर पंक्तियों में इस प्रकार बैठे हैं कि प्रत्येक व्यक्ति का मुख दूसरी पंक्ति के ठीक एक व्यक्ति की ओर है। P, Q, R, S और T पंक्ति 1 में बैठे हैं और उनका मुख दक्षिण की ओर है। A, B, C, D और E पंक्ति 2 में बैठे हैं और उनका मुख उत्तर की ओर है। Q और R के बीच दो व्यक्ति बैठे हैं। R, S के ठीक दाईं ओर बैठा है। R का मुख C की ओर है। C, E के ठीक दाईं ओर बैठा है। T, B के तिरछे सामने बैठा है। Q का मुख B की ओर है। C, A के बाईं ओर दूसरे स्थान पर बैठा है। प्रश्न: Q के दाईं ओर दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "D"
+    },
+    {
+     "key": "C",
+     "text": "P"
+    },
+    {
+     "key": "D",
+     "text": "B"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues allow only one arrangement. From west to east, Row 1 (facing south): P, R, S, T, Q; Row 2 (facing north): E, C, D, A, B. Each person faces the one in the same position of the other row. So the answer is S, which is option A.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। पश्चिम से पूर्व, पंक्ति 1 (दक्षिण की ओर मुख): P, R, S, T, Q; पंक्ति 2 (उत्तर की ओर मुख): E, C, D, A, B। प्रत्येक व्यक्ति दूसरी पंक्ति में उसी स्थान वाले के सामने है। अतः उत्तर S है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_d0f202c5011fa850ffbd",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 2, question 2 of 5] Six people P, Q, R, S, T and U live on the six floors of a building, one on each floor. The ground floor is floor 1 and the top floor is floor 6. Each likes a different colour among Red, Blue, Green, Pink, White and Black. 1 person lives between R and the one who likes White. The one who likes Red lives immediately above R. R lives immediately above U. 1 person lives between S and the one who likes Blue. T lives on the top floor. P lives somewhere above S. The one who likes Pink lives on the bottom floor. S lives immediately above the one who likes Black. Q does not like Blue. 2 people live between S and T. Question: Who lives on floor 3?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 2, प्रश्न 2/5] छह व्यक्ति P, Q, R, S, T, U एक इमारत की छह मंज़िलों पर रहते हैं, हर मंज़िल पर एक। सबसे नीचे की मंज़िल 1 और सबसे ऊपर की मंज़िल 6 है। प्रत्येक को लाल, नीला, हरा, गुलाबी, सफ़ेद, काला में से अलग रंग पसंद है। R और सफ़ेद पसंद करने वाले के बीच 1 व्यक्ति रहता है। लाल पसंद करने वाला, R के ठीक ऊपर रहता है। R, U के ठीक ऊपर रहता है। S और नीला पसंद करने वाले के बीच 1 व्यक्ति रहता है। T सबसे ऊपर की मंज़िल पर रहता है। P, S से कहीं ऊपर रहता है। गुलाबी पसंद करने वाला सबसे नीचे की मंज़िल पर रहता है। S, काला पसंद करने वाले के ठीक ऊपर रहता है। Q को नीला पसंद नहीं है। S और T के बीच 2 व्यक्ति रहते हैं। प्रश्न: मंज़िल 3 पर कौन रहता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Q"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "R"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues allow only one arrangement. floor 6: T (Green); floor 5: P (Blue); floor 4: Q (White); floor 3: S (Red); floor 2: R (Black); floor 1: U (Pink). So the answer is S, which is option B.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। मंज़िल 6: T (हरा); मंज़िल 5: P (नीला); मंज़िल 4: Q (सफ़ेद); मंज़िल 3: S (लाल); मंज़िल 2: R (काला); मंज़िल 1: U (गुलाबी)। अतः उत्तर S है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_d4b132d09be65e72850c",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 12, question 1 of 5] Seven people P, Q, R, S, T, V and W sit in a straight row. Some of them face north and the others face south. V sits to the immediate right of P. R sits second to the left of T. P sits third to the left of Q. W sits third to the left of V. W faces south. T sits third to the right of S. Q and W face the same direction. V sits third to the right of R. Question: Who sits second to the left of T?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 12, प्रश्न 1/5] सात व्यक्ति P, Q, R, S, T, V और W एक सीधी पंक्ति में बैठे हैं। उनमें से कुछ का मुख उत्तर की ओर और शेष का दक्षिण की ओर है। V, P के ठीक दाईं ओर बैठा है। R, T के बाईं ओर दूसरे स्थान पर बैठा है। P, Q के बाईं ओर तीसरे स्थान पर बैठा है। W, V के बाईं ओर तीसरे स्थान पर बैठा है। W का मुख दक्षिण की ओर है। T, S के दाईं ओर तीसरे स्थान पर बैठा है। Q और W का मुख एक ही दिशा में है। V, R के दाईं ओर तीसरे स्थान पर बैठा है। प्रश्न: T के बाईं ओर दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "W"
+    },
+    {
+     "key": "C",
+     "text": "R"
+    },
+    {
+     "key": "D",
+     "text": "T"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues allow only one arrangement. From left to right as seen from the north side: R (N), Q (S), T (N), V (S), P (S), S (S), W (S) (N = faces north, S = faces south). So the answer is R, which is option C.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। उत्तर की ओर से देखने पर बाएँ से दाएँ: R (उ), Q (द), T (उ), V (द), P (द), S (द), W (द) (उ = उत्तर की ओर मुख, द = दक्षिण की ओर मुख)। अतः उत्तर R है, जो विकल्प C है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_e3549e4164b577d2a994",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, R, S, T and V sit in a row facing north. P and S are not neighbours. Only one person sits between Q and R, and R is to the right of Q. T and Q are not neighbours. Only one person sits between R and S, and S is to the right of R. Only one person sits between P and V, and V is to the right of P. R sits immediately to the right of P. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और V उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। P और S पड़ोसी नहीं हैं। Q और R के बीच केवल एक व्यक्ति बैठा है और R, Q के दाईं ओर है। T और Q पड़ोसी नहीं हैं। R और S के बीच केवल एक व्यक्ति बैठा है और S, R के दाईं ओर है। P और V के बीच केवल एक व्यक्ति बैठा है और V, P के दाईं ओर है। R, P के ठीक दाएँ बैठा है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "V"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: Q, P, R, V, S, T. So the answer is P, which is option E.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: Q, P, R, V, S, T। अतः उत्तर P है, जो विकल्प E है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_e7b1cd06b384f6b36e2c",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 20, question 4 of 5] Ten people sit in two parallel rows of five each, so that each person faces exactly one person of the other row. P, Q, R, S and T sit in Row 1 and face south. A, B, C, D and E sit in Row 2 and face north. Two people sit between Q and R. R sits to the immediate right of S. R faces C. C sits to the immediate right of E. T sits diagonally opposite B. Q faces B. C sits second to the left of A. Question: Who faces the person who sits to the immediate left of D?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 20, प्रश्न 4/5] दस व्यक्ति पाँच-पाँच की दो समानांतर पंक्तियों में इस प्रकार बैठे हैं कि प्रत्येक व्यक्ति का मुख दूसरी पंक्ति के ठीक एक व्यक्ति की ओर है। P, Q, R, S और T पंक्ति 1 में बैठे हैं और उनका मुख दक्षिण की ओर है। A, B, C, D और E पंक्ति 2 में बैठे हैं और उनका मुख उत्तर की ओर है। Q और R के बीच दो व्यक्ति बैठे हैं। R, S के ठीक दाईं ओर बैठा है। R का मुख C की ओर है। C, E के ठीक दाईं ओर बैठा है। T, B के तिरछे सामने बैठा है। Q का मुख B की ओर है। C, A के बाईं ओर दूसरे स्थान पर बैठा है। प्रश्न: D के ठीक बाईं ओर बैठे व्यक्ति के सामने कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "B"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "D"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "A"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues allow only one arrangement. From west to east, Row 1 (facing south): P, R, S, T, Q; Row 2 (facing north): E, C, D, A, B. Each person faces the one in the same position of the other row. So the answer is R, which is option D.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। पश्चिम से पूर्व, पंक्ति 1 (दक्षिण की ओर मुख): P, R, S, T, Q; पंक्ति 2 (उत्तर की ओर मुख): E, C, D, A, B। प्रत्येक व्यक्ति दूसरी पंक्ति में उसी स्थान वाले के सामने है। अतः उत्तर R है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_eb3fbe7a8dfc54a316e0",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 6, question 5 of 5] Six people J, K, L, M, N and O each have a meeting on a different day of one week, from Monday to Saturday. Each of them is from a different city among Pune, Agra, Surat, Kochi, Patna and Indore. L has a meeting on the day immediately after the one from Pune. The one from Kochi has a meeting on the day immediately after J. The one from Surat has a meeting on the day immediately after K. 1 meeting is held between those of J and the one from Patna. The one from Indore has a meeting on Saturday. 1 meeting is held between those of O and the one from Agra. The one from Patna has a meeting on the day immediately after O. N has a meeting on the day immediately after O. Question: Whose meeting is on the day immediately after that of the one from Surat?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 6, प्रश्न 5/5] छह व्यक्तियों J, K, L, M, N, O की एक ही सप्ताह में सोमवार से शनिवार तक अलग-अलग दिन बैठक है। प्रत्येक पुणे, आगरा, सूरत, कोच्चि, पटना, इंदौर में से अलग शहर से है। L की बैठक, पुणे वाले की बैठक के ठीक अगले दिन है। कोच्चि वाले की बैठक, J की बैठक के ठीक अगले दिन है। सूरत वाले की बैठक, K की बैठक के ठीक अगले दिन है। J और पटना वाले की बैठकों के बीच 1 बैठक होती है। इंदौर वाले की बैठक शनिवार को है। O और आगरा वाले की बैठकों के बीच 1 बैठक होती है। पटना वाले की बैठक, O की बैठक के ठीक अगले दिन है। N की बैठक, O की बैठक के ठीक अगले दिन है। प्रश्न: सूरत वाले की बैठक के ठीक अगले दिन किसकी बैठक है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "O"
+    },
+    {
+     "key": "B",
+     "text": "L"
+    },
+    {
+     "key": "C",
+     "text": "N"
+    },
+    {
+     "key": "D",
+     "text": "K"
+    },
+    {
+     "key": "E",
+     "text": "J"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues allow only one arrangement. Monday: K (Agra); Tuesday: J (Surat); Wednesday: O (Kochi); Thursday: N (Patna); Friday: M (Pune); Saturday: L (Indore). So the answer is O, which is option A.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। सोमवार: K (आगरा); मंगलवार: J (सूरत); बुधवार: O (कोच्चि); गुरुवार: N (पटना); शुक्रवार: M (पुणे); शनिवार: L (इंदौर)। अतः उत्तर O है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_eca0e596f4683624c598",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people P, Q, T, U, V and W sit in a row facing north. Q and V are not neighbours. Q and P are not neighbours. Only one person sits between P and T, and T is to the right of P. U sits immediately to the right of T. Only one person sits between U and W, and W is to the right of U. Who sits at the extreme right end?",
+   "stemHi": "छह व्यक्ति P, Q, T, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। Q और V पड़ोसी नहीं हैं। Q और P पड़ोसी नहीं हैं। P और T के बीच केवल एक व्यक्ति बैठा है और T, P के दाईं ओर है। U, T के ठीक दाएँ बैठा है। U और W के बीच केवल एक व्यक्ति बैठा है और W, U के दाईं ओर है। सबसे दाएँ छोर पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: P, V, T, U, Q, W. So the answer is W, which is option D.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: P, V, T, U, Q, W। अतः उत्तर W है, जो विकल्प D है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_f4c96cf94d00c0e49237",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 7, question 2 of 5] Six people P, Q, R, S, T and U each have a meeting on a different day of one week, from Monday to Saturday. Each of them is from a different city among Pune, Agra, Surat, Kochi, Patna and Indore. 2 meetings are held between those of P and the one from Indore. 3 meetings are held between those of P and Q. R is not from Patna. 2 meetings are held between those of R and the one from Surat. U has a meeting on the day immediately after R. T has a meeting on the day immediately after the one from Pune. S has a meeting on the day immediately after the one from Kochi. 2 meetings are held between those of Q and S. Question: Whose meeting is on Friday?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 7, प्रश्न 2/5] छह व्यक्तियों P, Q, R, S, T, U की एक ही सप्ताह में सोमवार से शनिवार तक अलग-अलग दिन बैठक है। प्रत्येक पुणे, आगरा, सूरत, कोच्चि, पटना, इंदौर में से अलग शहर से है। P और इंदौर वाले की बैठकों के बीच 2 बैठकें होती हैं। P और Q की बैठकों के बीच 3 बैठकें होती हैं। R पटना से नहीं है। R और सूरत वाले की बैठकों के बीच 2 बैठकें होती हैं। U की बैठक, R की बैठक के ठीक अगले दिन है। T की बैठक, पुणे वाले की बैठक के ठीक अगले दिन है। S की बैठक, कोच्चि वाले की बैठक के ठीक अगले दिन है। Q और S की बैठकों के बीच 2 बैठकें होती हैं। प्रश्न: शुक्रवार को किसकी बैठक है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Q"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "U"
+    },
+    {
+     "key": "E",
+     "text": "S"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues allow only one arrangement. Monday: P (Kochi); Tuesday: S (Patna); Wednesday: R (Agra); Thursday: U (Indore); Friday: Q (Pune); Saturday: T (Surat). So the answer is Q, which is option A.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। सोमवार: P (कोच्चि); मंगलवार: S (पटना); बुधवार: R (आगरा); गुरुवार: U (इंदौर); शुक्रवार: Q (पुणे); शनिवार: T (सूरत)। अतः उत्तर Q है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_f7f7ffc150d6ede9cc37",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Six people Q, R, S, T, U and W sit in a row facing north. T and W are not neighbours. S sits immediately to the right of W. Two people sit between T and S, and T is to the left of S. U sits at the extreme left end. Q and S are not neighbours. W sits immediately to the right of Q. R sits immediately to the right of U. Who sits immediately to the left of Q?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, U और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। T और W पड़ोसी नहीं हैं। S, W के ठीक दाएँ बैठा है। T और S के बीच दो व्यक्ति बैठे हैं और T, S के बाईं ओर है। U सबसे बाएँ छोर पर बैठा है। Q और S पड़ोसी नहीं हैं। W, Q के ठीक दाएँ बैठा है। R, U के ठीक दाएँ बैठा है। Q के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "R"
+    },
+    {
+     "key": "D",
+     "text": "U"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: U, R, T, Q, W, S. So the answer is T, which is option B.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, R, T, Q, W, S। अतः उत्तर T है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_fabe73fd1cac31937dca",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 1, question 5 of 5] Six people J, K, L, M, N and O live on the six floors of a building, one on each floor. The ground floor is floor 1 and the top floor is floor 6. Each likes a different colour among Red, Blue, Green, Pink, White and Black. J lives immediately above the one who likes Red. 2 people live between M and the one who likes Green. N lives immediately above the one who likes Pink. L lives immediately above the one who likes Black. 2 people live between K and the one who likes Blue. 1 person lives between L and the one who likes White. M lives immediately above J. K lives on the bottom floor. Question: Who lives immediately above the one who likes Black?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 1, प्रश्न 5/5] छह व्यक्ति J, K, L, M, N, O एक इमारत की छह मंज़िलों पर रहते हैं, हर मंज़िल पर एक। सबसे नीचे की मंज़िल 1 और सबसे ऊपर की मंज़िल 6 है। प्रत्येक को लाल, नीला, हरा, गुलाबी, सफ़ेद, काला में से अलग रंग पसंद है। J, लाल पसंद करने वाले के ठीक ऊपर रहता है। M और हरा पसंद करने वाले के बीच 2 व्यक्ति रहते हैं। N, गुलाबी पसंद करने वाले के ठीक ऊपर रहता है। L, काला पसंद करने वाले के ठीक ऊपर रहता है। K और नीला पसंद करने वाले के बीच 2 व्यक्ति रहते हैं। L और सफ़ेद पसंद करने वाले के बीच 1 व्यक्ति रहता है। M, J के ठीक ऊपर रहता है। K सबसे नीचे की मंज़िल पर रहता है। प्रश्न: काला पसंद करने वाले के ठीक ऊपर कौन रहता है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "L"
+    },
+    {
+     "key": "B",
+     "text": "O"
+    },
+    {
+     "key": "C",
+     "text": "N"
+    },
+    {
+     "key": "D",
+     "text": "M"
+    },
+    {
+     "key": "E",
+     "text": "No one",
+     "textHi": "कोई नहीं"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues allow only one arrangement. floor 6: N (Green); floor 5: O (Pink); floor 4: L (Blue); floor 3: M (Black); floor 2: J (White); floor 1: K (Red). So the answer is L, which is option A.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। मंज़िल 6: N (हरा); मंज़िल 5: O (गुलाबी); मंज़िल 4: L (नीला); मंज़िल 3: M (काला); मंज़िल 2: J (सफ़ेद); मंज़िल 1: K (लाल)। अतः उत्तर L है, जो विकल्प A है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_faeaeb93b54bc22997c7",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 8, question 2 of 5] Six people J, K, L, M, N and O each have a meeting on a different day of one week, from Monday to Saturday. Each of them is from a different city among Pune, Agra, Surat, Kochi, Patna and Indore. 1 meeting is held between those of L and the one from Pune. The one from Kochi has a meeting on the day immediately after M. 1 meeting is held between those of M and the one from Indore. The one from Patna has a meeting on Monday. 1 meeting is held between those of L and M. N has a meeting on Monday, Wednesday or Friday. N has a meeting on the day immediately after O. J has a meeting on the day immediately after M. L is not from Surat. 1 meeting is held between those of M and the one from Surat. Question: Whose meeting is on Tuesday?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 8, प्रश्न 2/5] छह व्यक्तियों J, K, L, M, N, O की एक ही सप्ताह में सोमवार से शनिवार तक अलग-अलग दिन बैठक है। प्रत्येक पुणे, आगरा, सूरत, कोच्चि, पटना, इंदौर में से अलग शहर से है। L और पुणे वाले की बैठकों के बीच 1 बैठक होती है। कोच्चि वाले की बैठक, M की बैठक के ठीक अगले दिन है। M और इंदौर वाले की बैठकों के बीच 1 बैठक होती है। पटना वाले की बैठक सोमवार को है। L और M की बैठकों के बीच 1 बैठक होती है। N की बैठक सोमवार, बुधवार या शुक्रवार को है। N की बैठक, O की बैठक के ठीक अगले दिन है। J की बैठक, M की बैठक के ठीक अगले दिन है। L सूरत से नहीं है। M और सूरत वाले की बैठकों के बीच 1 बैठक होती है। प्रश्न: मंगलवार को किसकी बैठक है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "N"
+    },
+    {
+     "key": "B",
+     "text": "O"
+    },
+    {
+     "key": "C",
+     "text": "L"
+    },
+    {
+     "key": "D",
+     "text": "K"
+    },
+    {
+     "key": "E",
+     "text": "M"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues allow only one arrangement. Monday: K (Patna); Tuesday: O (Surat); Wednesday: N (Agra); Thursday: M (Pune); Friday: J (Kochi); Saturday: L (Indore). So the answer is O, which is option B.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। सोमवार: K (पटना); मंगलवार: O (सूरत); बुधवार: N (आगरा); गुरुवार: M (पुणे); शुक्रवार: J (कोच्चि); शनिवार: L (इंदौर)। अतः उत्तर O है, जो विकल्प B है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_fd9c1b888aede7b3e3cd",
+   "exam": "IBPS PO Prelims",
+   "reason": "The explanation ended with a person or box letter that differs from the option letter; it now names the option too (Smart lapi confirmation check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Puzzle set 21, question 1 of 5] Ten people sit in two parallel rows of five each, so that each person faces exactly one person of the other row. P, Q, R, S and T sit in Row 1 and face south. A, B, C, D and E sit in Row 2 and face north. A sits second to the right of B. Two people sit between Q and R. R sits second to the right of S. A sits to the immediate right of D. E sits to the immediate right of A. R sits to the immediate left of P. R faces the person who sits to the immediate right of B. Question: Who faces R?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [पहेली सेट 21, प्रश्न 1/5] दस व्यक्ति पाँच-पाँच की दो समानांतर पंक्तियों में इस प्रकार बैठे हैं कि प्रत्येक व्यक्ति का मुख दूसरी पंक्ति के ठीक एक व्यक्ति की ओर है। P, Q, R, S और T पंक्ति 1 में बैठे हैं और उनका मुख दक्षिण की ओर है। A, B, C, D और E पंक्ति 2 में बैठे हैं और उनका मुख उत्तर की ओर है। A, B के दाईं ओर दूसरे स्थान पर बैठा है। Q और R के बीच दो व्यक्ति बैठे हैं। R, S के दाईं ओर दूसरे स्थान पर बैठा है। A, D के ठीक दाईं ओर बैठा है। E, A के ठीक दाईं ओर बैठा है। R, P के ठीक बाईं ओर बैठा है। R का मुख B के ठीक दाईं ओर बैठे व्यक्ति की ओर है। प्रश्न: R के सामने कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "E"
+    },
+    {
+     "key": "B",
+     "text": "B"
+    },
+    {
+     "key": "C",
+     "text": "R"
+    },
+    {
+     "key": "D",
+     "text": "Q"
+    },
+    {
+     "key": "E",
+     "text": "D"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues allow only one arrangement. From west to east, Row 1 (facing south): P, R, T, S, Q; Row 2 (facing north): B, D, A, E, C. Each person faces the one in the same position of the other row. So the answer is D, which is option E.",
+   "explanationHi": "सुराग केवल एक व्यवस्था की अनुमति देते हैं। पश्चिम से पूर्व, पंक्ति 1 (दक्षिण की ओर मुख): P, R, T, S, Q; पंक्ति 2 (उत्तर की ओर मुख): B, D, A, E, C। प्रत्येक व्यक्ति दूसरी पंक्ति में उसी स्थान वाले के सामने है। अतः उत्तर D है, जो विकल्प E है।",
+   "difficulty": "HARD"
   }
  ],
  "retire": [
