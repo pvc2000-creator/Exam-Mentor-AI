@@ -3595,6 +3595,2145 @@
     "चंद्रमा"
    ],
    "eh": "आदित्य-L1 जनवरी 2024 में पृथ्वी से लगभग 15 लाख किमी दूर L1 के चारों ओर हेलो कक्षा में पहुँचा।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.vedic",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Rigveda is divided into ten mandalas. 2. The Gayatri Mantra is found in the Samaveda. 3. The Atharvaveda contains charms and spells. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "e": "The Gayatri Mantra is in the third mandala of the Rigveda, not the Samaveda.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. ऋग्वेद दस मंडलों में विभाजित है। 2. गायत्री मंत्र सामवेद में मिलता है। 3. अथर्ववेद में जादू-टोने और मंत्र हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "गायत्री मंत्र ऋग्वेद के तीसरे मंडल में है, सामवेद में नहीं।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.buddhist-councils",
+   "d": "HARD",
+   "q": "Match List-I with List-II. (Buddhist council - place) List-I: A. First council; B. Second council; C. Third council; D. Fourth council. List-II: 1. Rajagriha; 2. Vaishali; 3. Pataliputra; 4. Kundalvana (Kashmir). Select the correct code.",
+   "o": [
+    "A-2, B-1, C-3, D-4",
+    "A-1, B-3, C-2, D-4",
+    "A-1, B-2, C-3, D-4",
+    "A-4, B-2, C-1, D-3"
+   ],
+   "a": 2,
+   "e": "First - Rajagriha (Ajatashatru); second - Vaishali; third - Pataliputra (Ashoka); fourth - Kundalvana in Kashmir (Kanishka).",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (बौद्ध संगीति - स्थान) सूची-I: A. प्रथम संगीति; B. द्वितीय संगीति; C. तृतीय संगीति; D. चतुर्थ संगीति। सूची-II: 1. राजगृह; 2. वैशाली; 3. पाटलिपुत्र; 4. कुंडलवन (कश्मीर)। सही कूट चुनिए।",
+   "oh": [
+    "A-2, B-1, C-3, D-4",
+    "A-1, B-3, C-2, D-4",
+    "A-1, B-2, C-3, D-4",
+    "A-4, B-2, C-1, D-3"
+   ],
+   "eh": "प्रथम - राजगृह (अजातशत्रु); द्वितीय - वैशाली; तृतीय - पाटलिपुत्र (अशोक); चतुर्थ - कश्मीर का कुंडलवन (कनिष्क)।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.gupta-gold",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): The Gupta period issued a large number of gold coins. Reason (R): The Gupta rulers called their gold coins dinara. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 1,
+   "e": "Both are true. The name of the coins does not explain why so many were issued.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): गुप्त काल में बड़ी संख्या में सोने के सिक्के जारी हुए। कारण (R): गुप्त शासक अपने सोने के सिक्कों को दीनार कहते थे। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं। सिक्कों का नाम यह नहीं बताता कि इतने अधिक सिक्के क्यों जारी हुए।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.sultanate",
+   "d": "HARD",
+   "q": "Consider the following pairs: (ruler : measure) 1. Alauddin Khalji : market control 2. Muhammad bin Tughlaq : token currency 3. Firoz Shah Tughlaq : Iqta system introduced 4. Iltutmish : silver tanka How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Iqta was introduced by Iltutmish, not Firoz Shah; the other three pairs are correct.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (शासक : उपाय) 1. अलाउद्दीन खिलजी : बाज़ार नियंत्रण 2. मुहम्मद बिन तुगलक : सांकेतिक मुद्रा 3. फ़िरोज़ शाह तुगलक : इक्ता प्रणाली की शुरुआत 4. इल्तुतमिश : चाँदी का टंका उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "इक्ता इल्तुतमिश ने शुरू की, फ़िरोज़ शाह ने नहीं; अन्य तीन युग्म सही हैं।"
+  },
+  {
+   "t": "upp-hist-ancient-medieval",
+   "st": "upp-hist-am-core",
+   "k": "history.bhakti",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Kabir was a disciple of Ramananda. 2. Tulsidas wrote Ramcharitmanas in Awadhi. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. कबीर रामानंद के शिष्य थे। 2. तुलसीदास ने रामचरितमानस अवधी में लिखी। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.newspapers",
+   "d": "MEDIUM",
+   "q": "Match List-I with List-II. (newspaper - founder) List-I: A. Kesari; B. Young India; C. Al-Hilal; D. Bengal Gazette. List-II: 1. Mahatma Gandhi; 2. Maulana Abul Kalam Azad; 3. Bal Gangadhar Tilak; 4. James Augustus Hicky. Select the correct code.",
+   "o": [
+    "A-3, B-1, C-2, D-4",
+    "A-2, B-3, C-1, D-4",
+    "A-2, B-1, C-3, D-4",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "a": 0,
+   "e": "Kesari - Tilak; Young India - Gandhi; Al-Hilal - Azad; Bengal Gazette (1780) - Hicky.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (समाचार-पत्र - संस्थापक) सूची-I: A. केसरी; B. यंग इंडिया; C. अल-हिलाल; D. बंगाल गज़ट। सूची-II: 1. महात्मा गांधी; 2. मौलाना अबुल कलाम आज़ाद; 3. बाल गंगाधर तिलक; 4. जेम्स ऑगस्टस हिकी। सही कूट चुनिए।",
+   "oh": [
+    "A-3, B-1, C-2, D-4",
+    "A-2, B-3, C-1, D-4",
+    "A-2, B-1, C-3, D-4",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "eh": "केसरी - तिलक; यंग इंडिया - गांधी; अल-हिलाल - आज़ाद; बंगाल गज़ट (1780) - हिकी।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.1857-up",
+   "d": "MEDIUM",
+   "q": "Consider the following pairs: (centre of 1857 : leader) 1. Lucknow : Begum Hazrat Mahal 2. Kanpur : Nana Saheb 3. Bareilly : Khan Bahadur Khan 4. Jhansi : Kunwar Singh How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Jhansi was led by Rani Lakshmibai; Kunwar Singh led at Jagdishpur (Bihar).",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (1857 का केंद्र : नेता) 1. लखनऊ : बेगम हज़रत महल 2. कानपुर : नाना साहब 3. बरेली : ख़ान बहादुर ख़ान 4. झाँसी : कुँवर सिंह उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "झाँसी का नेतृत्व रानी लक्ष्मीबाई ने किया; कुँवर सिंह ने जगदीशपुर (बिहार) में।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.non-coop",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): Gandhi withdrew the Non-Cooperation Movement in February 1922. Reason (R): A mob set fire to the police station at Chauri Chaura in Gorakhpur district. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and the Chauri Chaura violence (5 February 1922) led Gandhi to withdraw the movement.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): गांधी ने फरवरी 1922 में असहयोग आंदोलन वापस लिया। कारण (R): भीड़ ने गोरखपुर ज़िले के चौरी चौरा में पुलिस थाने में आग लगा दी। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और चौरी चौरा की हिंसा (5 फरवरी 1922) के कारण गांधी ने आंदोलन वापस लिया।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.kakori",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Kakori train action took place in 1925 near Lucknow. 2. Ram Prasad Bismil and Ashfaqulla Khan were hanged for it. 3. It was organised by the Ghadar Party. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "It was organised by the Hindustan Republican Association, not the Ghadar Party.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. काकोरी रेल कार्रवाई 1925 में लखनऊ के पास हुई। 2. इसके लिए राम प्रसाद बिस्मिल और अशफ़ाक़ुल्ला ख़ान को फाँसी दी गई। 3. इसे ग़दर पार्टी ने संगठित किया था। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "इसे हिंदुस्तान रिपब्लिकन एसोसिएशन ने संगठित किया था, ग़दर पार्टी ने नहीं।"
+  },
+  {
+   "t": "upp-hist-modern",
+   "st": "upp-hist-modern-core",
+   "k": "history.cabinet-mission",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: The Cabinet Mission (1946) proposed a Constituent Assembly elected indirectly by provincial assemblies. Statement-II: The Cabinet Mission accepted the demand for a separate Pakistan. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 2,
+   "e": "Statement-I is correct. Statement-II is wrong: the Mission rejected a separate sovereign Pakistan and proposed groupings of provinces instead.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: कैबिनेट मिशन (1946) ने प्रांतीय विधानसभाओं द्वारा अप्रत्यक्ष रूप से चुनी जाने वाली संविधान सभा का प्रस्ताव रखा। कथन-II: कैबिनेट मिशन ने अलग पाकिस्तान की माँग स्वीकार कर ली। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "कथन-I सही है। कथन-II गलत है: मिशन ने अलग संप्रभु पाकिस्तान को अस्वीकार कर प्रांतों के समूहों का प्रस्ताव रखा।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.passes",
+   "d": "MEDIUM",
+   "q": "Match List-I with List-II. (pass - state/UT) List-I: A. Shipki La; B. Nathu La; C. Zoji La; D. Bomdi La. List-II: 1. Sikkim; 2. Ladakh / J&K; 3. Arunachal Pradesh; 4. Himachal Pradesh. Select the correct code.",
+   "o": [
+    "A-3, B-1, C-2, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-4, B-3, C-2, D-1",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "a": 3,
+   "e": "Shipki La - Himachal; Nathu La - Sikkim; Zoji La - Ladakh/J&K road; Bomdi La - Arunachal.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (दर्रा - राज्य/केंद्रशासित प्रदेश) सूची-I: A. शिपकी ला; B. नाथू ला; C. ज़ोजी ला; D. बोमडी ला। सूची-II: 1. सिक्किम; 2. लद्दाख / जम्मू-कश्मीर; 3. अरुणाचल प्रदेश; 4. हिमाचल प्रदेश। सही कूट चुनिए।",
+   "oh": [
+    "A-3, B-1, C-2, D-4",
+    "A-2, B-1, C-4, D-3",
+    "A-4, B-3, C-2, D-1",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "eh": "शिपकी ला - हिमाचल; नाथू ला - सिक्किम; ज़ोजी ला - लद्दाख/जम्मू-कश्मीर मार्ग; बोमडी ला - अरुणाचल।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.monsoon",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The south-west monsoon reaches Kerala usually around 1 June. 2. Tamil Nadu gets most of its rain from the south-west monsoon. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Tamil Nadu gets most of its rain from the north-east (retreating) monsoon in October-December.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. दक्षिण-पश्चिम मानसून सामान्यतः 1 जून के आसपास केरल पहुँचता है। 2. तमिलनाडु को अधिकांश वर्षा दक्षिण-पश्चिम मानसून से मिलती है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "तमिलनाडु को अधिकांश वर्षा अक्टूबर-दिसंबर में उत्तर-पूर्वी (लौटते) मानसून से मिलती है।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.rivers-origin",
+   "d": "MEDIUM",
+   "q": "Consider the following pairs: (river : origin) 1. Narmada : Amarkantak 2. Godavari : Trimbakeshwar 3. Krishna : Mahabaleshwar 4. Kaveri : Brahmagiri (Talakaveri) How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 3,
+   "e": "All four pairs are correct.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (नदी : उद्गम) 1. नर्मदा : अमरकंटक 2. गोदावरी : त्र्यंबकेश्वर 3. कृष्णा : महाबलेश्वर 4. कावेरी : ब्रह्मगिरि (तलकावेरी) उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "चारों युग्म सही हैं।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.west-flowing",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): The Narmada and the Tapi form estuaries, not deltas. Reason (R): They flow through rift valleys and carry less silt on a hard rocky bed. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true, and the rift-valley course with little silt explains why they form estuaries.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): नर्मदा और ताप्ती डेल्टा नहीं, ज्वारनदमुख (एस्चुअरी) बनाती हैं। कारण (R): वे भ्रंश घाटियों से बहती हैं और कठोर चट्टानी तल पर कम गाद ले जाती हैं। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, और कम गाद वाला भ्रंश घाटी मार्ग ही एस्चुअरी बनने का कारण है।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.soils",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Laterite soil forms under heavy rainfall with alternate wet and dry seasons. 2. Alluvial soil is the most widespread soil in India. 3. Black soil is poor in moisture retention. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "Black soil holds moisture well; that is why it suits cotton.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. लैटेराइट मिट्टी भारी वर्षा तथा बारी-बारी से गीले और सूखे मौसम में बनती है। 2. जलोढ़ मिट्टी भारत में सबसे व्यापक मिट्टी है। 3. काली मिट्टी में नमी रोकने की क्षमता कम होती है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "काली मिट्टी नमी अच्छी तरह रोकती है; इसीलिए यह कपास के लिए उपयुक्त है।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.national-parks",
+   "d": "MEDIUM",
+   "q": "Match List-I with List-II. (national park - state) List-I: A. Kaziranga; B. Bandhavgarh; C. Gir; D. Periyar. List-II: 1. Assam; 2. Kerala; 3. Gujarat; 4. Madhya Pradesh. Select the correct code.",
+   "o": [
+    "A-4, B-3, C-1, D-2",
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-4, B-1, C-3, D-2"
+   ],
+   "a": 2,
+   "e": "Kaziranga - Assam; Bandhavgarh - MP; Gir - Gujarat; Periyar - Kerala.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (राष्ट्रीय उद्यान - राज्य) सूची-I: A. काज़ीरंगा; B. बांधवगढ़; C. गिर; D. पेरियार। सूची-II: 1. असम; 2. केरल; 3. गुजरात; 4. मध्यप्रदेश। सही कूट चुनिए।",
+   "oh": [
+    "A-4, B-3, C-1, D-2",
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-4, B-1, C-3, D-2"
+   ],
+   "eh": "काज़ीरंगा - असम; बांधवगढ़ - मप्र; गिर - गुजरात; पेरियार - केरल।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.world-rivers",
+   "d": "MEDIUM",
+   "q": "Match List-I with List-II. (river - sea/ocean it drains into) List-I: A. Danube; B. Amazon; C. Mekong; D. Volga. List-II: 1. Black Sea; 2. Caspian Sea; 3. South China Sea; 4. Atlantic Ocean. Select the correct code.",
+   "o": [
+    "A-4, B-2, C-3, D-1",
+    "A-1, B-3, C-2, D-4",
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-2, C-4, D-3"
+   ],
+   "a": 2,
+   "e": "Danube - Black Sea; Amazon - Atlantic; Mekong - South China Sea; Volga - Caspian.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (नदी - जिस सागर/महासागर में गिरती है) सूची-I: A. डेन्यूब; B. अमेज़न; C. मेकांग; D. वोल्गा। सूची-II: 1. काला सागर; 2. कैस्पियन सागर; 3. दक्षिण चीन सागर; 4. अटलांटिक महासागर। सही कूट चुनिए।",
+   "oh": [
+    "A-4, B-2, C-3, D-1",
+    "A-1, B-3, C-2, D-4",
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-2, C-4, D-3"
+   ],
+   "eh": "डेन्यूब - काला सागर; अमेज़न - अटलांटिक; मेकांग - दक्षिण चीन सागर; वोल्गा - कैस्पियन।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.ocean-currents",
+   "d": "HARD",
+   "q": "Consider the following statements: 1. The Gulf Stream is a warm current in the North Atlantic. 2. The Humboldt (Peru) current is a warm current. 3. The Labrador current is a cold current. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "e": "The Humboldt current is cold; its upwelling makes the Peru coast rich in fish.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. गल्फ़ स्ट्रीम उत्तरी अटलांटिक की एक गर्म धारा है। 2. हम्बोल्ट (पेरू) धारा एक गर्म धारा है। 3. लैब्राडोर धारा एक ठंडी धारा है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "हम्बोल्ट धारा ठंडी है; इसके उत्प्रवाह से पेरू तट मछलियों से समृद्ध है।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.deserts-west",
+   "d": "HARD",
+   "q": "Given below are two statements. Assertion (A): Most hot deserts lie on the western margins of continents in the trade-wind belt. Reason (R): Cold ocean currents along western coasts and offshore trade winds reduce rainfall there. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true; the cold currents and offshore winds explain the deserts (Atacama, Namib, Sahara's west).",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): अधिकांश गर्म मरुस्थल व्यापारिक पवन पेटी में महाद्वीपों के पश्चिमी किनारों पर हैं। कारण (R): पश्चिमी तटों के साथ ठंडी महासागरीय धाराएँ और अपतटीय व्यापारिक पवनें वहाँ वर्षा कम करती हैं। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं; ठंडी धाराएँ और अपतटीय पवनें इन मरुस्थलों (अटाकामा, नामीब, सहारा का पश्चिम) की व्याख्या करती हैं।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.straits",
+   "d": "HARD",
+   "q": "Consider the following pairs: (strait : connects) 1. Strait of Gibraltar : Mediterranean Sea and Atlantic Ocean 2. Strait of Malacca : Andaman Sea and South China Sea 3. Bab-el-Mandeb : Red Sea and Gulf of Aden 4. Strait of Hormuz : Red Sea and Arabian Sea How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Hormuz links the Persian Gulf with the Gulf of Oman; the other three are correct.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (जलडमरूमध्य : जोड़ता है) 1. जिब्राल्टर जलडमरूमध्य : भूमध्य सागर और अटलांटिक महासागर 2. मलक्का जलडमरूमध्य : अंडमान सागर और दक्षिण चीन सागर 3. बाब-अल-मंदेब : लाल सागर और अदन की खाड़ी 4. होर्मुज़ जलडमरूमध्य : लाल सागर और अरब सागर उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "होर्मुज़ फ़ारस की खाड़ी को ओमान की खाड़ी से जोड़ता है; अन्य तीन सही हैं।"
+  },
+  {
+   "t": "upp-geo-world",
+   "st": "upp-geo-world-core",
+   "k": "geo.time-zones",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Indian Standard Time is based on 82.5° E longitude. 2. IST is 5 hours 30 minutes ahead of GMT. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct; the 82.5° E meridian passes near Mirzapur (Prayagraj region) in UP.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. भारतीय मानक समय 82.5° पूर्वी देशांतर पर आधारित है। 2. IST, GMT से 5 घंटे 30 मिनट आगे है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं; 82.5° पूर्वी देशांतर उप्र में मिर्ज़ापुर (प्रयागराज क्षेत्र) के पास से गुज़रता है।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.western-ghats",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: Statement-I: The western slopes of the Western Ghats get heavy rain in the south-west monsoon. Statement-II: Moist winds from the Arabian Sea are forced to rise against the Ghats. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 0,
+   "e": "Both are correct, and orographic lifting explains the heavy rain on the windward side.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: पश्चिमी घाट के पश्चिमी ढलानों पर दक्षिण-पश्चिम मानसून में भारी वर्षा होती है। कथन-II: अरब सागर से आने वाली नम पवनें घाटों से टकराकर ऊपर उठने को विवश होती हैं। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं, और पर्वतीय उत्थान ही पवनमुखी ढलान पर भारी वर्षा की व्याख्या करता है।"
+  },
+  {
+   "t": "upp-geo-india",
+   "st": "upp-geo-india-core",
+   "k": "geo.minerals",
+   "d": "HARD",
+   "q": "Consider the following pairs: (mineral : leading state) 1. Bauxite : Odisha 2. Copper : Madhya Pradesh 3. Mica : Andhra Pradesh How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 2,
+   "e": "All three are standard leaders: bauxite Odisha; copper MP (Malanjkhand); mica Andhra Pradesh (Nellore).",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (खनिज : अग्रणी राज्य) 1. बॉक्साइट : ओडिशा 2. ताँबा : मध्यप्रदेश 3. अभ्रक : आंध्र प्रदेश उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "तीनों मानक अग्रणी हैं: बॉक्साइट ओडिशा; ताँबा मप्र (मलाजखंड); अभ्रक आंध्र प्रदेश (नेल्लोर)।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.president-election",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Elected members of State Legislative Assemblies vote in the election of the President. 2. Nominated members of Parliament vote in the election of the President. 3. Members of State Legislative Councils vote in the election of the President. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "Only elected MPs and elected MLAs (including Delhi and Puducherry) vote; nominated members and MLCs do not.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. राज्य विधानसभाओं के निर्वाचित सदस्य राष्ट्रपति के चुनाव में मत देते हैं। 2. संसद के मनोनीत सदस्य राष्ट्रपति के चुनाव में मत देते हैं। 3. राज्य विधान परिषदों के सदस्य राष्ट्रपति के चुनाव में मत देते हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 3",
+    "1, 2 और 3"
+   ],
+   "eh": "केवल निर्वाचित सांसद और निर्वाचित विधायक (दिल्ली और पुडुचेरी सहित) मत देते हैं; मनोनीत सदस्य और विधान परिषद सदस्य नहीं।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.schedules",
+   "d": "HARD",
+   "q": "Match List-I with List-II. (Schedule - subject) List-I: A. Seventh Schedule; B. Eighth Schedule; C. Tenth Schedule; D. Eleventh Schedule. List-II: 1. Languages; 2. Anti-defection; 3. Panchayats; 4. Union, State and Concurrent Lists. Select the correct code.",
+   "o": [
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-1, C-2, D-3",
+    "A-4, B-3, C-2, D-1",
+    "A-4, B-2, C-3, D-1"
+   ],
+   "a": 1,
+   "e": "Seventh - three lists; Eighth - 22 languages; Tenth - anti-defection (1985); Eleventh - panchayats (1992).",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (अनुसूची - विषय) सूची-I: A. सातवीं अनुसूची; B. आठवीं अनुसूची; C. दसवीं अनुसूची; D. ग्यारहवीं अनुसूची। सूची-II: 1. भाषाएँ; 2. दल-बदल विरोधी; 3. पंचायतें; 4. संघ, राज्य और समवर्ती सूचियाँ। सही कूट चुनिए।",
+   "oh": [
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-1, C-2, D-3",
+    "A-4, B-3, C-2, D-1",
+    "A-4, B-2, C-3, D-1"
+   ],
+   "eh": "सातवीं - तीन सूचियाँ; आठवीं - 22 भाषाएँ; दसवीं - दल-बदल विरोधी (1985); ग्यारहवीं - पंचायतें (1992)।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.dpsp",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): Directive Principles of State Policy cannot be enforced by courts. Reason (R): Article 37 says they are not enforceable but are fundamental in governance. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true and Article 37 is the reason.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): राज्य के नीति निदेशक तत्व न्यायालयों द्वारा लागू नहीं कराए जा सकते। कारण (R): अनुच्छेद 37 कहता है कि वे लागू करने योग्य नहीं हैं पर शासन में मूलभूत हैं। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं और अनुच्छेद 37 ही कारण है।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.writs",
+   "d": "MEDIUM",
+   "q": "Consider the following pairs: (writ : purpose) 1. Habeas corpus : produce a detained person 2. Mandamus : command a public official to do a duty 3. Quo warranto : stop a lower court from exceeding jurisdiction 4. Certiorari : quash an order of a lower court How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Quo warranto asks by what authority a person holds a public office; stopping a lower court is prohibition.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (रिट : उद्देश्य) 1. बंदी प्रत्यक्षीकरण : हिरासत में लिए व्यक्ति को प्रस्तुत करना 2. परमादेश : लोक अधिकारी को कर्तव्य करने का आदेश 3. अधिकार पृच्छा : निचली अदालत को अधिकार क्षेत्र से बाहर जाने से रोकना 4. उत्प्रेषण : निचली अदालत के आदेश को रद्द करना उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "अधिकार पृच्छा पूछती है कि व्यक्ति किस अधिकार से सार्वजनिक पद पर है; निचली अदालत को रोकना प्रतिषेध है।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.emergency",
+   "d": "HARD",
+   "q": "Consider the following statements: 1. The 44th Amendment replaced 'internal disturbance' with 'armed rebellion' for a national emergency. 2. During a national emergency, Articles 20 and 21 can be suspended. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Since the 44th Amendment (1978), Articles 20 and 21 cannot be suspended even in an emergency.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. 44वें संशोधन ने राष्ट्रीय आपातकाल हेतु 'आंतरिक अशांति' के स्थान पर 'सशस्त्र विद्रोह' किया। 2. राष्ट्रीय आपातकाल में अनुच्छेद 20 और 21 निलंबित किए जा सकते हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "44वें संशोधन (1978) से अनुच्छेद 20 और 21 आपातकाल में भी निलंबित नहीं किए जा सकते।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.rajya-sabha",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: Statement-I: The Rajya Sabha is a permanent House and is not dissolved. Statement-II: One-third of its members retire every second year. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 0,
+   "e": "Both are correct, and staggered retirement is what keeps the House permanent.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: राज्यसभा स्थायी सदन है और भंग नहीं होती। कथन-II: इसके एक-तिहाई सदस्य हर दूसरे वर्ष सेवानिवृत्त होते हैं। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं, और बारी-बारी से सेवानिवृत्ति ही सदन को स्थायी रखती है।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.panchayat",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The 73rd Amendment reserves at least one-third of panchayat seats for women. 2. Elections to panchayats are conducted by the Election Commission of India. 3. A State Finance Commission is set up every five years. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "e": "Panchayat elections are conducted by the State Election Commission (Article 243K).",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. 73वाँ संशोधन पंचायत सीटों में कम से कम एक-तिहाई महिलाओं के लिए आरक्षित करता है। 2. पंचायतों के चुनाव भारत निर्वाचन आयोग कराता है। 3. हर पाँच वर्ष में राज्य वित्त आयोग गठित होता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "पंचायत चुनाव राज्य निर्वाचन आयोग कराता है (अनुच्छेद 243K)।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.articles",
+   "d": "MEDIUM",
+   "q": "Match List-I with List-II. (Article - subject) List-I: A. Article 72; B. Article 110; C. Article 280; D. Article 324. List-II: 1. Finance Commission; 2. Pardoning power of the President; 3. Definition of Money Bill; 4. Election Commission. Select the correct code.",
+   "o": [
+    "A-1, B-3, C-2, D-4",
+    "A-2, B-1, C-3, D-4",
+    "A-2, B-3, C-1, D-4",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "a": 2,
+   "e": "72 - pardons; 110 - Money Bill; 280 - Finance Commission; 324 - Election Commission.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (अनुच्छेद - विषय) सूची-I: A. अनुच्छेद 72; B. अनुच्छेद 110; C. अनुच्छेद 280; D. अनुच्छेद 324। सूची-II: 1. वित्त आयोग; 2. राष्ट्रपति की क्षमादान शक्ति; 3. धन विधेयक की परिभाषा; 4. निर्वाचन आयोग। सही कूट चुनिए।",
+   "oh": [
+    "A-1, B-3, C-2, D-4",
+    "A-2, B-1, C-3, D-4",
+    "A-2, B-3, C-1, D-4",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "eh": "72 - क्षमादान; 110 - धन विधेयक; 280 - वित्त आयोग; 324 - निर्वाचन आयोग।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.speaker",
+   "d": "HARD",
+   "q": "Given below are two statements. Assertion (A): The Speaker's decision on whether a Bill is a Money Bill is final. Reason (R): The Rajya Sabha can reject a Money Bill. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 2,
+   "e": "A is true (Article 110(3)). R is false: the Rajya Sabha can only recommend changes within 14 days.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): कोई विधेयक धन विधेयक है या नहीं, इस पर अध्यक्ष का निर्णय अंतिम होता है। कारण (R): राज्यसभा धन विधेयक को अस्वीकार कर सकती है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "A सत्य है (अनुच्छेद 110(3))। R असत्य है: राज्यसभा केवल 14 दिनों में संशोधन की सिफ़ारिश कर सकती है।"
+  },
+  {
+   "t": "upp-pol-constitution",
+   "st": "upp-pol-constitution-core",
+   "k": "polity.bodies",
+   "d": "HARD",
+   "q": "Consider the following pairs: (body : nature) 1. Finance Commission : constitutional 2. NITI Aayog : statutory 3. National Human Rights Commission : statutory 4. CAG : constitutional How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "NITI Aayog was set up by an executive resolution (2015); it is neither constitutional nor statutory.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (निकाय : प्रकृति) 1. वित्त आयोग : संवैधानिक 2. नीति आयोग : सांविधिक 3. राष्ट्रीय मानवाधिकार आयोग : सांविधिक 4. नियंत्रक-महालेखापरीक्षक : संवैधानिक उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "नीति आयोग कार्यकारी संकल्प (2015) से बना; यह न संवैधानिक है न सांविधिक।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.gst",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. GST came into force on 1 July 2017. 2. From 22 September 2025, most goods fall in two main GST slabs of 5% and 18%. 3. Petrol and diesel are taxed under GST. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "Petrol, diesel and other crude-oil products are still outside GST.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. GST 1 जुलाई 2017 से लागू हुआ। 2. 22 सितंबर 2025 से अधिकांश वस्तुएँ 5% और 18% की दो मुख्य GST दरों में हैं। 3. पेट्रोल और डीज़ल पर GST लगता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "पेट्रोल, डीज़ल और अन्य कच्चे तेल उत्पाद अभी भी GST से बाहर हैं।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.crr",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): A cut in the cash reserve ratio increases the money banks can lend. Reason (R): Banks must keep a smaller share of deposits with the RBI. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true and R explains A.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): नकद आरक्षित अनुपात में कटौती से बैंकों के पास उधार देने योग्य धन बढ़ता है। कारण (R): बैंकों को जमाओं का छोटा हिस्सा RBI के पास रखना पड़ता है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं और R, A की व्याख्या करता है।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.committees",
+   "d": "HARD",
+   "q": "Match List-I with List-II. (committee - subject) List-I: A. Narasimham Committee; B. Tendulkar Committee; C. Urjit Patel Committee; D. Kelkar Committee (2002). List-II: 1. Monetary policy framework; 2. Banking sector reform; 3. Tax reforms; 4. Poverty estimation. Select the correct code.",
+   "o": [
+    "A-2, B-4, C-1, D-3",
+    "A-1, B-4, C-2, D-3",
+    "A-3, B-4, C-1, D-2",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "a": 0,
+   "e": "Narasimham - banking; Tendulkar - poverty; Urjit Patel - inflation targeting; Kelkar (2002) - direct and indirect taxes.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (समिति - विषय) सूची-I: A. नरसिम्हम समिति; B. तेंदुलकर समिति; C. उर्जित पटेल समिति; D. केलकर समिति (2002)। सूची-II: 1. मौद्रिक नीति ढाँचा; 2. बैंकिंग क्षेत्र सुधार; 3. कर सुधार; 4. गरीबी आकलन। सही कूट चुनिए।",
+   "oh": [
+    "A-2, B-4, C-1, D-3",
+    "A-1, B-4, C-2, D-3",
+    "A-3, B-4, C-1, D-2",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "eh": "नरसिम्हम - बैंकिंग; तेंदुलकर - गरीबी; उर्जित पटेल - मुद्रास्फीति लक्ष्य; केलकर (2002) - प्रत्यक्ष और अप्रत्यक्ष कर।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.budget-terms",
+   "d": "HARD",
+   "q": "Consider the following statements: 1. Fiscal deficit is total expenditure minus total receipts other than borrowings. 2. Primary deficit is fiscal deficit minus interest payments. 3. Revenue deficit is revenue expenditure minus capital receipts. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "Revenue deficit is revenue expenditure minus revenue receipts.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. राजकोषीय घाटा = कुल व्यय − उधार के अतिरिक्त कुल प्राप्तियाँ। 2. प्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान। 3. राजस्व घाटा = राजस्व व्यय − पूँजीगत प्राप्तियाँ। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "राजस्व घाटा = राजस्व व्यय − राजस्व प्राप्तियाँ।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.finance-commission",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The 16th Finance Commission is chaired by Arvind Panagariya. 2. Its recommendations cover the five years from 2026-27 to 2030-31. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. 16वें वित्त आयोग के अध्यक्ष अरविंद पनगढ़िया हैं। 2. इसकी सिफ़ारिशें 2026-27 से 2030-31 तक के पाँच वर्षों के लिए हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.inflation-target",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: Statement-I: The RBI's inflation target is 4% CPI inflation with a band of 2% to 6%. Statement-II: The Monetary Policy Committee has six members. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 1,
+   "e": "Both are correct, but the size of the MPC does not explain the target.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: RBI का मुद्रास्फीति लक्ष्य 2% से 6% के दायरे के साथ 4% CPI मुद्रास्फीति है। कथन-II: मौद्रिक नीति समिति में छह सदस्य होते हैं। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं, पर MPC का आकार लक्ष्य की व्याख्या नहीं करता।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.schemes-2",
+   "d": "MEDIUM",
+   "q": "Consider the following pairs: (scheme : ministry/aim) 1. PM-KISAN : income support to farmers 2. Stand-Up India : loans to SC/ST and women entrepreneurs 3. PM SVANidhi : loans to street vendors 4. Saubhagya : piped drinking water How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Saubhagya is for household electricity connections; piped water is the Jal Jeevan Mission.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (योजना : मंत्रालय/उद्देश्य) 1. पीएम-किसान : किसानों को आय सहायता 2. स्टैंड-अप इंडिया : SC/ST और महिला उद्यमियों को ऋण 3. पीएम स्वनिधि : रेहड़ी-पटरी वालों को ऋण 4. सौभाग्य : पाइप से पेयजल उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "सौभाग्य घरेलू बिजली कनेक्शन के लिए है; पाइप जल जल जीवन मिशन है।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.rupee-fall",
+   "d": "HARD",
+   "q": "Given below are two statements. Assertion (A): A fall in the value of the rupee tends to make Indian exports cheaper abroad. Reason (R): A weaker rupee makes imported crude oil cheaper. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 2,
+   "e": "A is true. R is false: a weaker rupee makes imports, including crude oil, costlier.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): रुपये के मूल्य में गिरावट से भारतीय निर्यात विदेश में सस्ते हो जाते हैं। कारण (R): कमज़ोर रुपया आयातित कच्चे तेल को सस्ता करता है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "A सत्य है। R असत्य है: कमज़ोर रुपया कच्चे तेल सहित आयात को महंगा करता है।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.banking-2",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Regional Rural Banks are jointly owned by the Centre, the State and a sponsor bank. 2. The Centre holds 50% of the share capital of an RRB. 3. RRBs were set up on the recommendation of the Narasimham Working Group (1975). Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 3,
+   "e": "All three are correct (Centre 50%, sponsor bank 35%, State 15%).",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. क्षेत्रीय ग्रामीण बैंक केंद्र, राज्य और प्रायोजक बैंक के संयुक्त स्वामित्व में हैं। 2. RRB की शेयर पूँजी में केंद्र का हिस्सा 50% है। 3. RRB नरसिम्हम कार्य समूह (1975) की सिफ़ारिश पर बने। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "तीनों सही हैं (केंद्र 50%, प्रायोजक बैंक 35%, राज्य 15%)।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.revolutions",
+   "d": "MEDIUM",
+   "q": "Match List-I with List-II. (revolution - product) List-I: A. White Revolution; B. Blue Revolution; C. Yellow Revolution; D. Golden Revolution. List-II: 1. Milk; 2. Horticulture (fruits, honey); 3. Oilseeds; 4. Fish. Select the correct code.",
+   "o": [
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-3, C-4, D-2",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "a": 3,
+   "e": "White - milk; Blue - fish; Yellow - oilseeds; Golden - horticulture.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (क्रांति - उत्पाद) सूची-I: A. श्वेत क्रांति; B. नीली क्रांति; C. पीली क्रांति; D. सुनहरी क्रांति। सूची-II: 1. दूध; 2. बागवानी (फल, शहद); 3. तिलहन; 4. मछली। सही कूट चुनिए।",
+   "oh": [
+    "A-4, B-2, C-3, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-3, C-4, D-2",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "eh": "श्वेत - दूध; नीली - मछली; पीली - तिलहन; सुनहरी - बागवानी।"
+  },
+  {
+   "t": "upp-eco-general",
+   "st": "upp-eco-general-core",
+   "k": "eco.indices",
+   "d": "HARD",
+   "q": "Consider the following pairs: (index : released by) 1. Consumer Price Index : NSO (MoSPI) 2. Wholesale Price Index : Office of Economic Adviser (DPIIT) 3. Human Development Index : World Bank How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "The HDI is published by the UNDP, not the World Bank.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (सूचकांक : जारीकर्ता) 1. उपभोक्ता मूल्य सूचकांक : NSO (सांख्यिकी मंत्रालय) 2. थोक मूल्य सूचकांक : आर्थिक सलाहकार कार्यालय (DPIIT) 3. मानव विकास सूचकांक : विश्व बैंक उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "HDI UNDP प्रकाशित करता है, विश्व बैंक नहीं।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.vitamins-2",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Vitamin K helps blood to clot. 2. Vitamin D deficiency causes night blindness. 3. Vitamin B12 contains cobalt. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "e": "Night blindness is caused by lack of vitamin A; vitamin D deficiency causes rickets.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. विटामिन K रक्त जमने में सहायक है। 2. विटामिन D की कमी से रतौंधी होती है। 3. विटामिन B12 में कोबाल्ट होता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "रतौंधी विटामिन A की कमी से होती है; विटामिन D की कमी से रिकेट्स।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.diseases",
+   "d": "MEDIUM",
+   "q": "Match List-I with List-II. (disease - cause) List-I: A. Tuberculosis; B. Dengue; C. Malaria; D. Ringworm. List-II: 1. Virus; 2. Bacterium; 3. Fungus; 4. Protozoan. Select the correct code.",
+   "o": [
+    "A-3, B-1, C-4, D-2",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-2, C-4, D-3",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "a": 3,
+   "e": "TB - bacterium; dengue - virus; malaria - protozoan (Plasmodium); ringworm - fungus.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (रोग - कारण) सूची-I: A. क्षय रोग; B. डेंगू; C. मलेरिया; D. दाद। सूची-II: 1. वायरस; 2. जीवाणु; 3. कवक; 4. प्रोटोज़ोआ। सही कूट चुनिए।",
+   "oh": [
+    "A-3, B-1, C-4, D-2",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-2, C-4, D-3",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "eh": "क्षय - जीवाणु; डेंगू - वायरस; मलेरिया - प्रोटोज़ोआ (प्लाज़्मोडियम); दाद - कवक।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.sky-blue",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): The sky looks blue on a clear day. Reason (R): Air molecules scatter shorter (blue) wavelengths of sunlight much more than longer ones. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true and Rayleigh scattering explains the blue sky.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): साफ़ दिन में आकाश नीला दिखता है। कारण (R): वायु के अणु सूर्य के प्रकाश की छोटी (नीली) तरंगदैर्ध्य को लंबी की तुलना में कहीं अधिक प्रकीर्णित करते हैं। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं और रेले प्रकीर्णन नीले आकाश की व्याख्या करता है।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.si-units",
+   "d": "MEDIUM",
+   "q": "Consider the following pairs: (quantity : SI unit) 1. Pressure : pascal 2. Power : watt 3. Electric charge : coulomb 4. Luminous intensity : lux How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "The SI unit of luminous intensity is the candela; lux is the unit of illuminance.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (राशि : SI मात्रक) 1. दाब : पास्कल 2. शक्ति : वाट 3. विद्युत आवेश : कूलॉम 4. ज्योति तीव्रता : लक्स उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "ज्योति तीव्रता का SI मात्रक कैंडेला है; लक्स प्रदीप्ति का मात्रक है।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.isro-missions",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Chandrayaan-3 landed near the Moon's south pole in August 2023. 2. NISAR is a joint earth-observation satellite of ISRO and NASA. 3. Mangalyaan was launched by a GSLV Mk III rocket. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "Mangalyaan (2013) was launched by the PSLV-C25.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. चंद्रयान-3 अगस्त 2023 में चंद्रमा के दक्षिणी ध्रुव के पास उतरा। 2. निसार इसरो और नासा का संयुक्त पृथ्वी अवलोकन उपग्रह है। 3. मंगलयान GSLV Mk III रॉकेट से प्रक्षेपित हुआ। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "मंगलयान (2013) PSLV-C25 से प्रक्षेपित हुआ।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.osmosis",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: Statement-I: Raisins swell when kept in water. Statement-II: Water enters the raisin by osmosis. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 0,
+   "e": "Both are correct, and osmosis explains the swelling.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: पानी में रखने पर किशमिश फूल जाती है। कथन-II: परासरण द्वारा पानी किशमिश में प्रवेश करता है। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं, और परासरण ही फूलने की व्याख्या करता है।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.alloys",
+   "d": "HARD",
+   "q": "Consider the following pairs: (alloy : main metals) 1. Brass : copper and zinc 2. Bronze : copper and tin 3. Stainless steel : iron, chromium and nickel 4. Solder : copper and aluminium How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Solder is mainly tin and lead; the other three are correct.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (मिश्रधातु : मुख्य धातुएँ) 1. पीतल : ताँबा और जस्ता 2. काँसा : ताँबा और टिन 3. स्टेनलेस स्टील : लोहा, क्रोमियम और निकल 4. सोल्डर : ताँबा और एल्युमिनियम उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "सोल्डर मुख्यतः टिन और सीसा है; अन्य तीन सही हैं।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.blood",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Red blood cells in humans have no nucleus. 2. Platelets help in clotting. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. मनुष्य की लाल रक्त कोशिकाओं में केंद्रक नहीं होता। 2. प्लेटलेट्स थक्का बनने में सहायक हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.pressure-cooker",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): Food cooks faster in a pressure cooker. Reason (R): Higher pressure raises the boiling point of water. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true and R explains A.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): प्रेशर कुकर में खाना जल्दी पकता है। कारण (R): अधिक दाब जल का क्वथनांक बढ़ा देता है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं और R, A की व्याख्या करता है।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.hormones",
+   "d": "HARD",
+   "q": "Match List-I with List-II. (hormone - gland) List-I: A. Thyroxine; B. Adrenaline; C. Insulin; D. Growth hormone. List-II: 1. Pituitary; 2. Thyroid; 3. Adrenal; 4. Pancreas. Select the correct code.",
+   "o": [
+    "A-3, B-4, C-2, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-1, B-3, C-4, D-2",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "a": 1,
+   "e": "Thyroxine - thyroid; adrenaline - adrenal; insulin - pancreas; growth hormone - pituitary.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (हार्मोन - ग्रंथि) सूची-I: A. थायरॉक्सिन; B. एड्रेनालिन; C. इंसुलिन; D. वृद्धि हार्मोन। सूची-II: 1. पीयूष ग्रंथि; 2. थायरॉयड; 3. अधिवृक्क; 4. अग्न्याशय। सही कूट चुनिए।",
+   "oh": [
+    "A-3, B-4, C-2, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-1, B-3, C-4, D-2",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "eh": "थायरॉक्सिन - थायरॉयड; एड्रेनालिन - अधिवृक्क; इंसुलिन - अग्न्याशय; वृद्धि हार्मोन - पीयूष।"
+  },
+  {
+   "t": "upp-sci-general",
+   "st": "upp-sci-general-core",
+   "k": "sci.ai-tech",
+   "d": "HARD",
+   "q": "Consider the following statements: 1. A qubit can be in a superposition of 0 and 1. 2. India's National Quantum Mission was approved in 2023. 3. Blockchain needs a single central server to record transactions. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "A blockchain is a distributed ledger kept by many nodes, not one central server.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. क्यूबिट 0 और 1 की अध्यारोपित अवस्था में हो सकता है। 2. भारत का राष्ट्रीय क्वांटम मिशन 2023 में स्वीकृत हुआ। 3. ब्लॉकचेन को लेन-देन दर्ज करने के लिए एक केंद्रीय सर्वर चाहिए। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "ब्लॉकचेन कई नोड्स द्वारा रखा गया वितरित बहीखाता है, एक केंद्रीय सर्वर नहीं।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.ozone",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Montreal Protocol (1987) controls ozone-depleting substances. 2. The Kigali Amendment brings HFCs under the Montreal Protocol. 3. Ozone Day is observed on 5 June. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "Ozone Day is 16 September; 5 June is World Environment Day.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. मॉन्ट्रियल प्रोटोकॉल (1987) ओज़ोन-क्षयकारी पदार्थों को नियंत्रित करता है। 2. किगाली संशोधन HFC को मॉन्ट्रियल प्रोटोकॉल के अंतर्गत लाता है। 3. ओज़ोन दिवस 5 जून को मनाया जाता है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "ओज़ोन दिवस 16 सितंबर को है; 5 जून विश्व पर्यावरण दिवस है।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.conventions",
+   "d": "HARD",
+   "q": "Match List-I with List-II. (convention - subject) List-I: A. Ramsar; B. CITES; C. Basel; D. Stockholm (2001). List-II: 1. Wetlands; 2. Hazardous waste movement; 3. Persistent organic pollutants; 4. Trade in endangered species. Select the correct code.",
+   "o": [
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-2, C-4, D-3",
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4"
+   ],
+   "a": 0,
+   "e": "Ramsar - wetlands; CITES - wildlife trade; Basel - hazardous waste; Stockholm (2001) - POPs.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (अभिसमय - विषय) सूची-I: A. रामसर; B. CITES; C. बेसल; D. स्टॉकहोम (2001)। सूची-II: 1. आर्द्रभूमि; 2. ख़तरनाक कचरे का आवागमन; 3. स्थायी जैविक प्रदूषक; 4. संकटग्रस्त प्रजातियों का व्यापार। सही कूट चुनिए।",
+   "oh": [
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-2, C-4, D-3",
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4"
+   ],
+   "eh": "रामसर - आर्द्रभूमि; CITES - वन्यजीव व्यापार; बेसल - ख़तरनाक कचरा; स्टॉकहोम (2001) - POPs।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.eutrophication",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): Run-off of fertilisers into lakes can kill fish. Reason (R): Excess nutrients cause algal blooms that use up dissolved oxygen when they decay. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true and eutrophication (R) explains A.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): उर्वरकों के झीलों में बहने से मछलियाँ मर सकती हैं। कारण (R): अधिक पोषक तत्व शैवाल प्रस्फुटन करते हैं, जो सड़ने पर घुली ऑक्सीजन ख़त्म कर देते हैं। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं और सुपोषण (R), A की व्याख्या करता है।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.iucn",
+   "d": "HARD",
+   "q": "Consider the following pairs: (species : IUCN status) 1. Great Indian Bustard : Critically Endangered 2. Gharial : Critically Endangered 3. Bengal tiger : Endangered How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 2,
+   "e": "All three are correct as per the IUCN Red List.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (प्रजाति : IUCN स्थिति) 1. गोडावण (ग्रेट इंडियन बस्टर्ड) : गंभीर रूप से संकटग्रस्त 2. घड़ियाल : गंभीर रूप से संकटग्रस्त 3. बंगाल बाघ : संकटग्रस्त उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "IUCN रेड लिस्ट के अनुसार तीनों सही हैं।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.climate",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Paris Agreement aims to keep warming well below 2°C above pre-industrial levels. 2. India has announced a net-zero target for 2070. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct (India announced 2070 at COP26, Glasgow).",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. पेरिस समझौते का लक्ष्य तापवृद्धि को पूर्व-औद्योगिक स्तर से 2°C से काफ़ी नीचे रखना है। 2. भारत ने 2070 तक नेट-ज़ीरो का लक्ष्य घोषित किया है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं (भारत ने COP26, ग्लासगो में 2070 की घोषणा की)।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.mangroves",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: Statement-I: Mangroves protect coasts from storm surges. Statement-II: Their dense roots break wave energy and hold sediment. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 0,
+   "e": "Both are correct and II explains I.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: मैंग्रोव तटों को तूफ़ानी लहरों से बचाते हैं। कथन-II: उनकी घनी जड़ें लहरों की ऊर्जा तोड़ती हैं और गाद को थामे रखती हैं। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं और II, I की व्याख्या करता है।"
+  },
+  {
+   "t": "upp-sci-env",
+   "st": "upp-sci-env-core",
+   "k": "env.tiger-reserves",
+   "d": "MEDIUM",
+   "q": "Consider the following pairs: (tiger reserve : state) 1. Amangarh : Uttar Pradesh 2. Ranipur : Uttar Pradesh 3. Satpura : Madhya Pradesh 4. Simlipal : Jharkhand How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Simlipal is in Odisha. Ranipur (Chitrakoot, 2022) is UP's newest tiger reserve.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (टाइगर रिज़र्व : राज्य) 1. अमानगढ़ : उत्तर प्रदेश 2. रानीपुर : उत्तर प्रदेश 3. सतपुड़ा : मध्यप्रदेश 4. सिमलीपाल : झारखंड उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "सिमलीपाल ओडिशा में है। रानीपुर (चित्रकूट, 2022) उप्र का नवीनतम टाइगर रिज़र्व है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.handicrafts",
+   "d": "MEDIUM",
+   "q": "Match List-I with List-II. (district - craft) List-I: A. Saharanpur; B. Varanasi; C. Khurja; D. Nizamabad (Azamgarh). List-II: 1. Wood carving; 2. Black pottery; 3. Ceramic pottery; 4. Banarasi silk sarees. Select the correct code.",
+   "o": [
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "a": 2,
+   "e": "Saharanpur - woodcraft; Varanasi - silk; Khurja - ceramics; Nizamabad - black pottery.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (ज़िला - शिल्प) सूची-I: A. सहारनपुर; B. वाराणसी; C. खुर्जा; D. निज़ामाबाद (आज़मगढ़)। सूची-II: 1. काष्ठ नक्काशी; 2. काली मिट्टी के बर्तन; 3. चीनी मिट्टी के बर्तन; 4. बनारसी रेशमी साड़ी। सही कूट चुनिए।",
+   "oh": [
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "eh": "सहारनपुर - काष्ठ शिल्प; वाराणसी - रेशम; खुर्जा - चीनी मिट्टी; निज़ामाबाद - काली मिट्टी।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.rivers",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Gomti joins the Ganga in Ghazipur district. 2. The Ghaghra rises in Nepal (Tibet) and joins the Ganga in Bihar near Chhapra. 3. The Yamuna and the Ganga meet at Kanpur. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "The Ganga and Yamuna meet at Prayagraj (Triveni Sangam).",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. गोमती गाज़ीपुर ज़िले में गंगा से मिलती है। 2. घाघरा नेपाल (तिब्बत) से निकलकर बिहार में छपरा के पास गंगा से मिलती है। 3. यमुना और गंगा कानपुर में मिलती हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "गंगा और यमुना प्रयागराज (त्रिवेणी संगम) में मिलती हैं।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.fairs",
+   "d": "MEDIUM",
+   "q": "Consider the following pairs: (fair/festival : place) 1. Dev Deepawali : Varanasi 2. Lathmar Holi : Barsana 3. Kailash Mela : Agra 4. Jhansi Mahotsav : Lucknow How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 2,
+   "e": "Jhansi Mahotsav is held at Jhansi; the other three pairs are correct.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (मेला/उत्सव : स्थान) 1. देव दीपावली : वाराणसी 2. लठमार होली : बरसाना 3. कैलाश मेला : आगरा 4. झाँसी महोत्सव : लखनऊ उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "झाँसी महोत्सव झाँसी में होता है; अन्य तीन युग्म सही हैं।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.terai",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): The Terai belt of UP is good for sugarcane and rice. Reason (R): It has a high water table, fertile alluvial soil and good rainfall. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true and R explains A.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): उप्र की तराई पट्टी गन्ना और धान के लिए उपयुक्त है। कारण (R): यहाँ उच्च भूजल स्तर, उपजाऊ जलोढ़ मिट्टी और अच्छी वर्षा है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं और R, A की व्याख्या करता है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.legislature-2",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The UP Legislative Council has 100 members. 2. The Governor nominates some members of the UP Legislative Council. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct (10 members are nominated by the Governor).",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. उप्र विधान परिषद में 100 सदस्य हैं। 2. राज्यपाल उप्र विधान परिषद के कुछ सदस्यों को मनोनीत करते हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं (10 सदस्य राज्यपाल मनोनीत करते हैं)।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.monuments",
+   "d": "MEDIUM",
+   "q": "Match List-I with List-II. (monument - place) List-I: A. Bara Imambara; B. Buland Darwaza; C. Dhamek Stupa; D. Itmad-ud-Daulah. List-II: 1. Sarnath; 2. Fatehpur Sikri; 3. Agra; 4. Lucknow. Select the correct code.",
+   "o": [
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-2, C-1, D-4",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "a": 0,
+   "e": "Bara Imambara - Lucknow; Buland Darwaza - Fatehpur Sikri; Dhamek - Sarnath; Itmad-ud-Daulah - Agra.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (स्मारक - स्थान) सूची-I: A. बड़ा इमामबाड़ा; B. बुलंद दरवाज़ा; C. धमेख स्तूप; D. एतमादुद्दौला। सूची-II: 1. सारनाथ; 2. फ़तेहपुर सीकरी; 3. आगरा; 4. लखनऊ। सही कूट चुनिए।",
+   "oh": [
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-2, C-1, D-4",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "eh": "बड़ा इमामबाड़ा - लखनऊ; बुलंद दरवाज़ा - फ़तेहपुर सीकरी; धमेख - सारनाथ; एतमादुद्दौला - आगरा।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.personalities",
+   "d": "HARD",
+   "q": "Consider the following pairs: (person : birthplace in UP) 1. Lal Bahadur Shastri : Mughalsarai 2. Rani Lakshmibai : Varanasi 3. Chandra Shekhar Azad : Allahabad How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "e": "Azad was born at Bhabra (now in Alirajpur, MP); he died in Alfred Park, Allahabad.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (व्यक्ति : उप्र में जन्मस्थान) 1. लाल बहादुर शास्त्री : मुग़लसराय 2. रानी लक्ष्मीबाई : वाराणसी 3. चंद्रशेखर आज़ाद : इलाहाबाद उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "आज़ाद का जन्म भाबरा (अब अलीराजपुर, मप्र) में हुआ; उनकी मृत्यु इलाहाबाद के अल्फ़्रेड पार्क में हुई।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.economy",
+   "d": "HARD",
+   "q": "Consider the following statements: 1. Uttar Pradesh is India's largest producer of sugarcane. 2. Uttar Pradesh is India's largest producer of milk. 3. Uttar Pradesh is India's largest producer of cotton. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "UP leads in sugarcane and milk; Gujarat and Maharashtra lead in cotton.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. उत्तर प्रदेश भारत का सबसे बड़ा गन्ना उत्पादक है। 2. उत्तर प्रदेश भारत का सबसे बड़ा दूध उत्पादक है। 3. उत्तर प्रदेश भारत का सबसे बड़ा कपास उत्पादक है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "उप्र गन्ना और दूध में अग्रणी है; कपास में गुजरात और महाराष्ट्र आगे हैं।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.bundelkhand",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): Bundelkhand often faces drought. Reason (R): It has a rocky terrain, low and uncertain rainfall and poor groundwater. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true and R explains A.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): बुंदेलखंड को अक्सर सूखे का सामना करना पड़ता है। कारण (R): यहाँ चट्टानी भूभाग, कम और अनिश्चित वर्षा और कमज़ोर भूजल है। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं और R, A की व्याख्या करता है।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.expressways",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: Statement-I: The Ganga Expressway links Meerut and Prayagraj. Statement-II: The Bundelkhand Expressway links Chitrakoot and Etawah. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 1,
+   "e": "Both are correct, but one does not explain the other.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: गंगा एक्सप्रेसवे मेरठ और प्रयागराज को जोड़ता है। कथन-II: बुंदेलखंड एक्सप्रेसवे चित्रकूट और इटावा को जोड़ता है। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं, पर एक दूसरे की व्याख्या नहीं करता।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.wildlife",
+   "d": "MEDIUM",
+   "q": "Consider the following pairs: (protected area : district) 1. Dudhwa : Lakhimpur Kheri 2. Chandra Prabha : Chandauli 3. Katarniaghat : Bahraich 4. Okhla Bird Sanctuary : Gautam Buddh Nagar How many of the pairs given above are correctly matched?",
+   "o": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "All four"
+   ],
+   "a": 3,
+   "e": "All four pairs are correct.",
+   "qh": "निम्नलिखित युग्मों पर विचार कीजिए: (संरक्षित क्षेत्र : ज़िला) 1. दुधवा : लखीमपुर खीरी 2. चंद्रप्रभा : चंदौली 3. कतर्नियाघाट : बहराइच 4. ओखला पक्षी विहार : गौतम बुद्ध नगर उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "केवल तीन",
+    "सभी चार"
+   ],
+   "eh": "चारों युग्म सही हैं।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.history",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Kaushambi was the capital of the Vatsa mahajanapada. 2. Shravasti was the capital of Kosala. 3. Kushinagar was the capital of the Malla republic. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 3,
+   "e": "All three are correct.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. कौशांबी वत्स महाजनपद की राजधानी थी। 2. श्रावस्ती कोसल की राजधानी थी। 3. कुशीनगर मल्ल गणराज्य की राजधानी थी। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "तीनों सही हैं।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.dances",
+   "d": "MEDIUM",
+   "q": "Match List-I with List-II. (folk form - region of UP) List-I: A. Charkula; B. Rai; C. Nautanki; D. Biraha. List-II: 1. Kanpur-Hathras (theatre); 2. Purvanchal (Bhojpuri); 3. Bundelkhand; 4. Braj. Select the correct code.",
+   "o": [
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-3, C-1, D-2",
+    "A-2, B-3, C-1, D-4",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "a": 1,
+   "e": "Charkula - Braj; Rai - Bundelkhand; Nautanki - Kanpur and Hathras schools; Biraha - Bhojpuri region.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (लोक रूप - उप्र का क्षेत्र) सूची-I: A. चरकुला; B. राई; C. नौटंकी; D. बिरहा। सूची-II: 1. कानपुर-हाथरस (रंगमंच); 2. पूर्वांचल (भोजपुरी); 3. बुंदेलखंड; 4. ब्रज। सही कूट चुनिए।",
+   "oh": [
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-3, C-1, D-2",
+    "A-2, B-3, C-1, D-4",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "eh": "चरकुला - ब्रज; राई - बुंदेलखंड; नौटंकी - कानपुर और हाथरस शैली; बिरहा - भोजपुरी क्षेत्र।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.prayagraj-name",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): Allahabad district was renamed Prayagraj in 2018. Reason (R): The 2019 Kumbh was held at Prayagraj. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 1,
+   "e": "Both are true, but the Kumbh does not explain the renaming.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): इलाहाबाद ज़िले का नाम 2018 में प्रयागराज किया गया। कारण (R): 2019 का कुंभ प्रयागराज में हुआ। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं, पर कुंभ नाम बदलने की व्याख्या नहीं करता।"
+  },
+  {
+   "t": "upp-up-general",
+   "st": "upp-up-general-core",
+   "k": "up.administration",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Lucknow is the capital of Uttar Pradesh. 2. The Allahabad High Court has a bench at Agra. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "The only bench of the Allahabad High Court is at Lucknow.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. लखनऊ उत्तर प्रदेश की राजधानी है। 2. इलाहाबाद उच्च न्यायालय की एक खंडपीठ आगरा में है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "इलाहाबाद उच्च न्यायालय की एकमात्र खंडपीठ लखनऊ में है।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.vp-2025",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. C. P. Radhakrishnan became Vice-President of India in September 2025. 2. The Vice-President is elected by members of both Houses of Parliament. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct; the election followed Jagdeep Dhankhar's resignation in July 2025.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. सी. पी. राधाकृष्णन सितंबर 2025 में भारत के उपराष्ट्रपति बने। 2. उपराष्ट्रपति का चुनाव संसद के दोनों सदनों के सदस्य करते हैं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं; यह चुनाव जुलाई 2025 में जगदीप धनखड़ के इस्तीफ़े के बाद हुआ।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.cji",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Justice B. R. Gavai became Chief Justice of India in May 2025. 2. Justice Surya Kant succeeded him as Chief Justice in November 2025. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. न्यायमूर्ति बी. आर. गवई मई 2025 में भारत के मुख्य न्यायाधीश बने। 2. नवंबर 2025 में न्यायमूर्ति सूर्यकांत उनके बाद मुख्य न्यायाधीश बने। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.vbgramg",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): From 1 July 2026, a rural household is guaranteed 125 days of wage work a year. Reason (R): The VB-G RAM G Act replaced MGNREGA on that date. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true and the new Act is the reason for the 125-day guarantee.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): 1 जुलाई 2026 से ग्रामीण परिवार को वर्ष में 125 दिन के मज़दूरी काम की गारंटी है। कारण (R): उस दिन VB-G RAM G अधिनियम ने मनरेगा का स्थान लिया। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं और नया अधिनियम ही 125 दिन की गारंटी का कारण है।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.axiom4",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Shubhanshu Shukla flew to the International Space Station on the Axiom-4 mission in 2025. 2. He was the first Indian to go to space. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "Rakesh Sharma (1984) was the first Indian in space; Shukla was the first Indian on the ISS.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. शुभांशु शुक्ला 2025 में एक्सिओम-4 मिशन से अंतरराष्ट्रीय अंतरिक्ष स्टेशन गए। 2. वे अंतरिक्ष जाने वाले पहले भारतीय थे। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "राकेश शर्मा (1984) अंतरिक्ष जाने वाले पहले भारतीय थे; शुक्ला ISS जाने वाले पहले भारतीय बने।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.womens-wc",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. India won the ICC Women's ODI World Cup in November 2025. 2. India beat Australia in that final. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "e": "India beat South Africa in the final at Navi Mumbai; Harmanpreet Kaur was captain.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. भारत ने नवंबर 2025 में ICC महिला वनडे विश्व कप जीता। 2. उस फ़ाइनल में भारत ने ऑस्ट्रेलिया को हराया। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "भारत ने नवी मुंबई में फ़ाइनल में दक्षिण अफ़्रीका को हराया; कप्तान हरमनप्रीत कौर थीं।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.ops",
+   "d": "HARD",
+   "q": "Match List-I with List-II. (operation - purpose) List-I: A. Operation Sindoor (2025); B. Operation Kaveri (2023); C. Operation Ajay (2023); D. Operation Ganga (2022). List-II: 1. Strikes on terror camps after the Pahalgam attack; 2. Evacuation from Sudan; 3. Evacuation from Ukraine; 4. Evacuation from Israel. Select the correct code.",
+   "o": [
+    "A-1, B-2, C-4, D-3",
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "a": 0,
+   "e": "Sindoor - strikes in May 2025; Kaveri - Sudan; Ajay - Israel; Ganga - Ukraine.",
+   "qh": "सूची-I को सूची-II से सुमेलित कीजिए। (ऑपरेशन - उद्देश्य) सूची-I: A. ऑपरेशन सिंदूर (2025); B. ऑपरेशन कावेरी (2023); C. ऑपरेशन अजय (2023); D. ऑपरेशन गंगा (2022)। सूची-II: 1. पहलगाम हमले के बाद आतंकी ठिकानों पर हमले; 2. सूडान से निकासी; 3. यूक्रेन से निकासी; 4. इज़राइल से निकासी। सही कूट चुनिए।",
+   "oh": [
+    "A-1, B-2, C-4, D-3",
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "eh": "सिंदूर - मई 2025 के हमले; कावेरी - सूडान; अजय - इज़राइल; गंगा - यूक्रेन।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.core-index",
+   "d": "HARD",
+   "q": "Consider the following statements: Statement-I: The revised Index of Core Industries (July 2026) uses 2022-23 as base year. Statement-II: Iron ore is one of the nine industries in the revised index. Which one of the following is correct in respect of the above statements?",
+   "o": [
+    "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+    "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+    "Statement-I is correct but Statement-II is incorrect",
+    "Statement-I is incorrect but Statement-II is correct"
+   ],
+   "a": 1,
+   "e": "Both are correct, but one does not explain the other.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: संशोधित प्रमुख उद्योग सूचकांक (जुलाई 2026) का आधार वर्ष 2022-23 है। कथन-II: लौह अयस्क संशोधित सूचकांक के नौ उद्योगों में से एक है। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "oh": [
+    "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है",
+    "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता",
+    "कथन-I सही है परंतु कथन-II गलत है",
+    "कथन-I गलत है परंतु कथन-II सही है"
+   ],
+   "eh": "दोनों सही हैं, पर एक दूसरे की व्याख्या नहीं करता।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.gst-2",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The GST rate changes of September 2025 removed the 12% and 28% slabs for most goods. 2. A 40% rate applies to a small list of luxury and sin goods. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct: the main slabs are 5% and 18%, with 40% for a few goods.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. सितंबर 2025 के GST बदलावों में अधिकांश वस्तुओं के लिए 12% और 28% की दरें हटाई गईं। 2. विलासिता और हानिकारक वस्तुओं की एक छोटी सूची पर 40% दर लागू है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं: मुख्य दरें 5% और 18% हैं, कुछ वस्तुओं पर 40%।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.indus",
+   "d": "HARD",
+   "q": "Given below are two statements. Assertion (A): India placed the Indus Waters Treaty in abeyance in April 2025. Reason (R): The decision followed the terror attack at Pahalgam. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true and R gives the reason.",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): भारत ने अप्रैल 2025 में सिंधु जल संधि को स्थगित रखा। कारण (R): यह निर्णय पहलगाम आतंकी हमले के बाद लिया गया। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं और R कारण बताता है।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.census",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The next Census is planned with 1 March 2027 as the reference date for most of India. 2. It will include caste enumeration. 3. It will be fully paper-based. Which of the statements given above is/are correct?",
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "e": "The 2027 Census is planned as India's first digital census, with mobile apps.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. अगली जनगणना के लिए अधिकांश भारत में संदर्भ तिथि 1 मार्च 2027 तय है। 2. इसमें जातिगत गणना भी होगी। 3. यह पूरी तरह कागज़ पर होगी। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "eh": "2027 की जनगणना भारत की पहली डिजिटल जनगणना के रूप में मोबाइल ऐप से प्रस्तावित है।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.noida-airport",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Noida International Airport is at Jewar. 2. It began commercial flights in June 2026. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct; the first flight landed from Lucknow on 15 June 2026.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. नोएडा अंतरराष्ट्रीय हवाई अड्डा जेवर में है। 2. इसने जून 2026 में व्यावसायिक उड़ानें शुरू कीं। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं; पहली उड़ान 15 जून 2026 को लखनऊ से उतरी।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.da",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Central DA was 60% of basic pay from January 2026. 2. It was raised to 63% from 1 July 2026. 3. The rise was approved by the Union Cabinet in October 2026. How many of the statements given above are correct?",
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 2,
+   "e": "All three are correct.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. जनवरी 2026 से केंद्रीय महँगाई भत्ता मूल वेतन का 60% था। 2. 1 जुलाई 2026 से इसे बढ़ाकर 63% किया गया। 3. इस वृद्धि को अक्टूबर 2026 में केंद्रीय मंत्रिमंडल ने मंज़ूरी दी। उपर्युक्त कथनों में से कितने सही हैं?",
+   "oh": [
+    "केवल एक",
+    "केवल दो",
+    "सभी तीन",
+    "कोई नहीं"
+   ],
+   "eh": "तीनों सही हैं।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.mahakumbh",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. The Maha Kumbh of 2025 began on Paush Purnima, 13 January 2025. 2. It ended on Mahashivratri, 26 February 2025. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct.",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. 2025 का महाकुंभ पौष पूर्णिमा, 13 जनवरी 2025 को शुरू हुआ। 2. यह महाशिवरात्रि, 26 फरवरी 2025 को समाप्त हुआ। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.coal",
+   "d": "HARD",
+   "q": "Consider the following statements: 1. As on 1 April 2025, Odisha has the largest coal resources in India. 2. Jharkhand comes second. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct (Odisha about 101, Jharkhand about 93 billion tonnes).",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. 1 अप्रैल 2025 तक ओडिशा में भारत के सबसे अधिक कोयला संसाधन हैं। 2. झारखंड दूसरे स्थान पर है। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं (ओडिशा लगभग 101, झारखंड लगभग 93 अरब टन)।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.cheetah",
+   "d": "MEDIUM",
+   "q": "Given below are two statements. Assertion (A): India's cheetah count rose to 62 in November 2026. Reason (R): Nine cubs were born in two litters at Kuno National Park. Select the correct answer.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "e": "Both are true and the new litters explain the rise (government statement, 26 November 2026).",
+   "qh": "नीचे दो कथन दिए गए हैं। अभिकथन (A): नवंबर 2026 में भारत में चीतों की संख्या 62 हो गई। कारण (R): कूनो राष्ट्रीय उद्यान में दो समूहों में नौ शावक जन्मे। सही उत्तर चुनिए।",
+   "oh": [
+    "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है",
+    "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है",
+    "(A) सही है परंतु (R) गलत है",
+    "(A) गलत है परंतु (R) सही है"
+   ],
+   "eh": "दोनों सत्य हैं और नए शावक-समूह वृद्धि का कारण हैं (सरकारी बयान, 26 नवंबर 2026)।"
+  },
+  {
+   "t": "upp-cur-general",
+   "st": "upp-cur-general-core",
+   "k": "current.sfb",
+   "d": "MEDIUM",
+   "q": "Consider the following statements: 1. Small Finance Banks must lend 60% of adjusted net bank credit to the priority sector from 2025-26. 2. Before that the target was 75%. Which of the statements given above is/are correct?",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "e": "Both are correct (RBI circular of 20 June 2025).",
+   "qh": "निम्नलिखित कथनों पर विचार कीजिए: 1. 2025-26 से लघु वित्त बैंकों को समायोजित निवल बैंक ऋण का 60% प्राथमिकता क्षेत्र को देना है। 2. इससे पहले लक्ष्य 75% था। उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "oh": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न तो 1 और न ही 2"
+   ],
+   "eh": "दोनों सही हैं (RBI परिपत्र, 20 जून 2025)।"
   }
  ]
 }
