@@ -8,6 +8,7 @@ import { prisma } from "./db";
 import { HttpError } from "./http";
 import { examCodeForUser, getActiveConfig } from "./syllabus";
 import { isStructuredStem, limitDirectQuestions } from "../engine/question-format";
+import { groupSets, keepSetsTogether, setTagOf, type SetTag } from "../engine/question-sets";
 import { recomputeProfile, loadEvents, taggedMistakes } from "./profile";
 import { pausedAt } from "./pause";
 import { allocateMock, type MockTypeT, type TopicProfile } from "../engine/allocation";
@@ -179,6 +180,17 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
     selected = r.selected.map((s) => ({ ...s, previouslySeen: s.slotCategory === "MISTAKE_RETEST" ? s.previouslySeen : exposure.has(s.questionId) }));
     formatMix = { direct: r.direct, swapped: r.swapped };
   }
+  // Puzzle and data sets are shown whole or not at all (see question-sets.ts).
+  const setRows = await prisma.question.findMany({ where: { id: { in: pool.map((q) => q.id) }, stem: { contains: " set " } }, select: { id: true, stem: true, topicId: true } });
+  const setTags = new Map<string, SetTag>();
+  for (const r of setRows) { const t = setTagOf(r.stem, r.topicId); if (t) setTags.set(r.id, t); }
+  if (setTags.size) {
+    selected = keepSetsTogether(selected, pool, setTags, {
+      rank: (id) => (exposure.has(id) ? 1 : 0) * 2 ** 31 + hashString(`${seed}:${id}`),
+      seen: (id) => exposure.has(id),
+      make: (base, q, reason, previouslySeen) => ({ ...base, questionId: q.id, topicId: q.topicId, reason, previouslySeen }),
+    });
+  }
   if (selected.length === 0) throw new HttpError(409, "Not enough eligible questions to build this mock.");
 
   // Order: full-length mocks follow the paper's section order; others are interleaved by seed.
@@ -193,6 +205,7 @@ export async function createMock(userId: string, input: CreateMockInput, opts: {
     }
     return hashString(`${seed}:${a.questionId}`) - hashString(`${seed}:${b.questionId}`);
   });
+  if (setTags.size) ordered.splice(0, ordered.length, ...groupSets(ordered, setTags));
 
   const diffDist = { EASY: 0, MEDIUM: 0, HARD: 0 } as Record<string, number>;
   for (const s of selected) diffDist[fullMap.get(s.questionId)!.difficulty]++;
