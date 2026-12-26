@@ -1,0 +1,1685 @@
+{
+ "meta": {
+  "created": "2026-12-26",
+  "source": "Smart lapi last check of 2026-12-26 (done by Claude); every changed fact confirmed online first",
+  "rule": "A fix keeps the question ID. A retired question is marked REJECTED. A held question is kept out of mocks (PENDING_REVIEW) until a source confirms it; unhold lifts an earlier hold. Nothing is deleted."
+ },
+ "fixes": [
+  {
+   "id": "q_88e4d6c42fad23aab535",
+   "exam": "IBPS PO Prelims",
+   "reason": "Two options were the same ratio (4 : 2 = 2 : 1); distractors replaced with reduced, different ratios (Smart lapi last check)",
+   "stem": "Directions: Read the information carefully and answer the question. [Data set 3, question 5 of 5] A family spent ₹72,000 in a year. The spending was divided as follows: Food 20%, Rent 15%, Education 10%, Transport 5%, Health 5%, Savings 45%. Question: What is the ratio of the combined spending on Health and Rent to the spending on Education?",
+   "stemHi": "निर्देश: दी गई जानकारी ध्यान से पढ़कर प्रश्न का उत्तर दीजिए। [डेटा सेट 3, प्रश्न 5/5] एक परिवार ने एक वर्ष में ₹72,000 खर्च किए। खर्च इस प्रकार बँटा: भोजन 20%, किराया 15%, शिक्षा 10%, परिवहन 5%, स्वास्थ्य 5%, बचत 45%। प्रश्न: स्वास्थ्य और किराए पर संयुक्त खर्च का शिक्षा पर खर्च से अनुपात क्या है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "4 : 3"
+    },
+    {
+     "key": "B",
+     "text": "1 : 2"
+    },
+    {
+     "key": "C",
+     "text": "1 : 3"
+    },
+    {
+     "key": "D",
+     "text": "3 : 2"
+    },
+    {
+     "key": "E",
+     "text": "2 : 1"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "(5 + 15) : 10 = 20 : 10 = 2 : 1.",
+   "explanationHi": "(5 + 15) : 10 = 20 : 10 = 2 : 1।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_0fd9d2f277cb67f57d48",
+   "exam": "IBPS PO Prelims",
+   "reason": "QRSP also made a correct sentence; that option replaced and the sentence opening capitalised (Smart lapi last check)",
+   "stem": "Rearrange the parts to form a meaningful sentence:\nP: When interest rates rise\nQ: borrowers often delay\nR: plans to buy homes\nS: and other large assets",
+   "stemHi": null,
+   "options": [
+    {
+     "key": "A",
+     "text": "RQSP"
+    },
+    {
+     "key": "B",
+     "text": "RSPQ"
+    },
+    {
+     "key": "C",
+     "text": "SPQR"
+    },
+    {
+     "key": "D",
+     "text": "QPRS"
+    },
+    {
+     "key": "E",
+     "text": "PQRS"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "'When interest rates rise, borrowers often delay plans to buy homes and other large assets' = P Q R S. P begins with the capital 'When', so it must come first.",
+   "explanationHi": null,
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_7dddb8baef1ff834363f",
+   "exam": "IBPS PO Prelims",
+   "reason": "The answer was right but the explanation pointed to the wrong option (Smart lapi last check)",
+   "stem": "In which sentence is the word 'bank' used to mean the side of a river?",
+   "stemHi": null,
+   "options": [
+    {
+     "key": "A",
+     "text": "The blood bank needs donors."
+    },
+    {
+     "key": "B",
+     "text": "The pilot had to bank the plane sharply."
+    },
+    {
+     "key": "C",
+     "text": "You can bank on him to help."
+    },
+    {
+     "key": "D",
+     "text": "The children played on the bank of the stream."
+    },
+    {
+     "key": "E",
+     "text": "She opened an account at the bank."
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "Only the sentence about the stream (D) uses 'bank' for the land beside a river. The others mean a blood bank, tilting a plane, relying on someone, or a financial bank.",
+   "explanationHi": null,
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_8c2f0336246ee4416c7c",
+   "exam": "MP Police Constable",
+   "reason": "Outdated: France's Constitutional Council struck down the under-15 social-media ban on 14 August 2026 (PBS, Jurist, Linklaters)",
+   "stem": "In August 2026, France's Constitutional Council struck down a law that would have barred children below what age from social media?",
+   "stemHi": "अगस्त 2026 में फ़्रांस की संवैधानिक परिषद ने किस आयु से कम बच्चों के लिए सोशल मीडिया पर रोक वाले क़ानून को रद्द कर दिया?",
+   "options": [
+    {
+     "key": "A",
+     "text": "16 years",
+     "textHi": "16 वर्ष"
+    },
+    {
+     "key": "B",
+     "text": "13 years",
+     "textHi": "13 वर्ष"
+    },
+    {
+     "key": "C",
+     "text": "18 years",
+     "textHi": "18 वर्ष"
+    },
+    {
+     "key": "D",
+     "text": "15 years",
+     "textHi": "15 वर्ष"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "France's parliament passed a ban on social media for children under 15, but on 14 August 2026 the Constitutional Council struck the law down.",
+   "explanationHi": "फ़्रांस की संसद ने 15 वर्ष से कम उम्र के बच्चों के लिए सोशल मीडिया पर रोक का क़ानून पारित किया था, पर 14 अगस्त 2026 को संवैधानिक परिषद ने इसे रद्द कर दिया।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_e497ac4431d83fed1065",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (ruler : measure) 1. Alauddin Khalji : market control 2. Muhammad bin Tughlaq : token currency 3. Firoz Shah Tughlaq : canals from the Yamuna 4. Iltutmish : silver tanka How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (शासक : उपाय) 1. अलाउद्दीन खिलजी : बाज़ार नियंत्रण 2. मुहम्मद बिन तुगलक : सांकेतिक मुद्रा 3. फ़िरोज़ शाह तुगलक : यमुना से नहरें 4. इल्तुतमिश : चाँदी का टंका उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "All four are correct: Alauddin's market control, Muhammad bin Tughlaq's token currency, Firoz Shah's Yamuna canals and Iltutmish's silver tanka.",
+   "explanationHi": "चारों सही हैं: अलाउद्दीन का बाज़ार नियंत्रण, मुहम्मद बिन तुगलक की सांकेतिक मुद्रा, फ़िरोज़ शाह की यमुना नहरें और इल्तुतमिश का चाँदी का टंका।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_c9aa916264d90e4537c3",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (quantity : SI unit) 1. Pressure : pascal 2. Power : watt 3. Electric charge : coulomb 4. Luminous intensity : candela How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (राशि : SI मात्रक) 1. दाब : पास्कल 2. शक्ति : वाट 3. विद्युत आवेश : कूलॉम 4. ज्योति तीव्रता : कैंडेला उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "All four are correct. (Lux is the unit of illuminance, not of luminous intensity.)",
+   "explanationHi": "चारों सही हैं। (लक्स प्रदीप्ति का मात्रक है, ज्योति तीव्रता का नहीं।)",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_b75fa2a9e9a9101e6df8",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (alloy : main metals) 1. Brass : copper and zinc 2. Bronze : copper and tin 3. Stainless steel : iron, chromium and nickel 4. Solder : tin and lead How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (मिश्रधातु : मुख्य धातुएँ) 1. पीतल : ताँबा और जस्ता 2. काँसा : ताँबा और टिन 3. स्टेनलेस स्टील : लोहा, क्रोमियम और निकल 4. सोल्डर : टिन और सीसा उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "All four are correct: brass (copper, zinc), bronze (copper, tin), stainless steel (iron, chromium, nickel) and solder (tin, lead).",
+   "explanationHi": "चारों सही हैं: पीतल (ताँबा, जस्ता), काँसा (ताँबा, टिन), स्टेनलेस स्टील (लोहा, क्रोमियम, निकल) और सोल्डर (टिन, सीसा)।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_2fbacd32615d0422c92b",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (fair/festival : place) 1. Dev Deepawali : Varanasi 2. Lathmar Holi : Barsana 3. Kailash Mela : Agra 4. Jhansi Mahotsav : Jhansi How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (मेला/उत्सव : स्थान) 1. देव दीपावली : वाराणसी 2. लठमार होली : बरसाना 3. कैलाश मेला : आगरा 4. झाँसी महोत्सव : झाँसी उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "All four are correct: Dev Deepawali at Varanasi, Lathmar Holi at Barsana, the Kailash Mela at Agra and the Jhansi Mahotsav at Jhansi.",
+   "explanationHi": "चारों सही हैं: देव दीपावली वाराणसी में, लठमार होली बरसाना में, कैलाश मेला आगरा में और झाँसी महोत्सव झाँसी में।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_cbf6527a4cfe8a35d824",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following statements: 1. Vitamin K is needed for the clotting of blood. 2. Vitamin C deficiency causes scurvy. 3. Vitamin D is a fat-soluble vitamin. 4. Vitamin A deficiency can cause night blindness. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. रक्त के थक्के बनने के लिए विटामिन K आवश्यक है। 2. विटामिन C की कमी से स्कर्वी होता है। 3. विटामिन D वसा में घुलनशील विटामिन है। 4. विटामिन A की कमी से रतौंधी हो सकती है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "All four are correct. Vitamin D is fat-soluble, like A, E and K.",
+   "explanationHi": "चारों सही हैं। विटामिन D, A, E और K की तरह वसा में घुलनशील है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_36319b645eda2241dcaf",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (UP place : known for) 1. Sarnath : Buddha's first sermon 2. Kushinagar : Buddha's mahaparinirvana 3. Shravasti : capital of Kosala 4. Kaushambi : capital of Vatsa How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (उ.प्र. स्थान : प्रसिद्धि) 1. सारनाथ : बुद्ध का पहला उपदेश 2. कुशीनगर : बुद्ध का महापरिनिर्वाण 3. श्रावस्ती : कोसल की राजधानी 4. कौशांबी : वत्स की राजधानी उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "All four are correct. Kaushambi was the capital of Vatsa; Rajagriha was the capital of Magadha.",
+   "explanationHi": "चारों सही हैं। कौशांबी वत्स की राजधानी थी; मगध की राजधानी राजगृह थी।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_d0f345941e5b9b8fd82e",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following about Uttar Pradesh: 1. Besides Nepal, it shares its border with eight states and one union territory. 2. It shares a border with Madhya Pradesh. 3. It shares a border with Jharkhand. 4. It shares a border with Himachal Pradesh. How many of the statements given above are correct?",
+   "stemHi": "उत्तर प्रदेश के बारे में निम्नलिखित पर विचार कीजिए: 1. नेपाल के अतिरिक्त इसकी सीमा आठ राज्यों और एक केंद्रशासित प्रदेश से लगती है। 2. इसकी सीमा मध्य प्रदेश से लगती है। 3. इसकी सीमा झारखंड से लगती है। 4. इसकी सीमा हिमाचल प्रदेश से लगती है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "All four are correct. UP borders eight states (Uttarakhand, Himachal Pradesh, Haryana, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand and Bihar), Delhi, and Nepal.",
+   "explanationHi": "चारों सही हैं। उ.प्र. की सीमा आठ राज्यों (उत्तराखंड, हिमाचल प्रदेश, हरियाणा, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड और बिहार), दिल्ली और नेपाल से लगती है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_b8543dc91396662d607c",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Which of the following are direct taxes? 1. Income tax 2. Corporation tax 3. Customs duty 4. Goods and Services Tax How many of the above are direct taxes?",
+   "stemHi": "निम्नलिखित में से कौन-से प्रत्यक्ष कर हैं? 1. आयकर 2. निगम कर 3. सीमा शुल्क 4. वस्तु एवं सेवा कर उपर्युक्त में से कितने प्रत्यक्ष कर हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Only income tax and corporation tax are direct taxes. Customs duty and GST are indirect taxes.",
+   "explanationHi": "केवल आयकर और निगम कर प्रत्यक्ष कर हैं। सीमा शुल्क और GST अप्रत्यक्ष कर हैं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_7a036354a8569f7ee003",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (strait : connects) 1. Strait of Gibraltar : Mediterranean Sea and Atlantic Ocean 2. Strait of Malacca : Andaman Sea and South China Sea 3. Bab-el-Mandeb : Black Sea and Sea of Marmara 4. Strait of Hormuz : Red Sea and Arabian Sea How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (जलडमरूमध्य : जोड़ता है) 1. जिब्राल्टर जलडमरूमध्य : भूमध्य सागर और अटलांटिक महासागर 2. मलक्का जलडमरूमध्य : अंडमान सागर और दक्षिण चीन सागर 3. बाब-अल-मंदेब : काला सागर और मरमरा सागर 4. होर्मुज़ जलडमरूमध्य : लाल सागर और अरब सागर उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Only Gibraltar and Malacca are correct. Bab-el-Mandeb links the Red Sea with the Gulf of Aden (the Bosporus links the Black Sea and the Sea of Marmara), and Hormuz links the Persian Gulf with the Gulf of Oman.",
+   "explanationHi": "केवल जिब्राल्टर और मलक्का सही हैं। बाब-अल-मंदेब लाल सागर को अदन की खाड़ी से जोड़ता है (काला सागर और मरमरा सागर को बोस्पोरस जोड़ता है), और होर्मुज़ फ़ारस की खाड़ी को ओमान की खाड़ी से जोड़ता है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_6899656eb2180110a59e",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (writ : purpose) 1. Habeas corpus : produce a detained person 2. Mandamus : command a public official to do a duty 3. Quo warranto : stop a lower court from exceeding jurisdiction 4. Certiorari : release a person from unlawful detention How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (रिट : उद्देश्य) 1. बंदी प्रत्यक्षीकरण : हिरासत में लिए व्यक्ति को प्रस्तुत करना 2. परमादेश : लोक अधिकारी को कर्तव्य करने का आदेश 3. अधिकार पृच्छा : निचली अदालत को अधिकार क्षेत्र से बाहर जाने से रोकना 4. उत्प्रेषण : अवैध हिरासत से व्यक्ति को मुक्त कराना उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Only habeas corpus and mandamus are correct. Quo warranto asks by what authority a person holds a public office (stopping a lower court is prohibition), and certiorari quashes a lower court's order (freeing a detained person is habeas corpus).",
+   "explanationHi": "केवल बंदी प्रत्यक्षीकरण और परमादेश सही हैं। अधिकार पृच्छा पूछती है कि व्यक्ति किस अधिकार से सार्वजनिक पद पर है (निचली अदालत को रोकना प्रतिषेध है), और उत्प्रेषण निचली अदालत का आदेश रद्द करता है (हिरासत से मुक्त कराना बंदी प्रत्यक्षीकरण है)।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_a2cb1001a4a91b99a5a2",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (tiger reserve : state) 1. Amangarh : Uttar Pradesh 2. Ranipur : Uttar Pradesh 3. Satpura : Maharashtra 4. Simlipal : Jharkhand How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (टाइगर रिज़र्व : राज्य) 1. अमानगढ़ : उत्तर प्रदेश 2. रानीपुर : उत्तर प्रदेश 3. सतपुड़ा : महाराष्ट्र 4. सिमलीपाल : झारखंड उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Only Amangarh and Ranipur (both in UP) are correct. Satpura Tiger Reserve is in Madhya Pradesh and Simlipal is in Odisha.",
+   "explanationHi": "केवल अमानगढ़ और रानीपुर (दोनों उ.प्र. में) सही हैं। सतपुड़ा टाइगर रिज़र्व मध्य प्रदेश में और सिमलीपाल ओडिशा में है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_727b9ad71ea2fcc751ee",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following statements: 1. The Tropic of Cancer passes through eight Indian states. 2. The Tropic of Cancer passes through Odisha. 3. The Tropic of Cancer passes through Tripura and Mizoram. 4. The Tropic of Cancer passes through Bihar. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. कर्क रेखा भारत के आठ राज्यों से होकर गुज़रती है। 2. कर्क रेखा ओडिशा से होकर गुज़रती है। 3. कर्क रेखा त्रिपुरा और मिज़ोरम से होकर गुज़रती है। 4. कर्क रेखा बिहार से होकर गुज़रती है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Only statements 1 and 3 are correct. The eight states are Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram; Odisha and Bihar are not among them.",
+   "explanationHi": "केवल कथन 1 और 3 सही हैं। आठ राज्य गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम हैं; ओडिशा और बिहार इनमें नहीं हैं।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_3402ca18fbf5cd19b515",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following statements: 1. A Money Bill can be introduced only in the Lok Sabha. 2. The Rajya Sabha can delay a Money Bill for at most 30 days. 3. The Speaker's decision on whether a bill is a Money Bill is final. 4. A joint sitting can be called to resolve a deadlock on a Money Bill. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. धन विधेयक केवल लोकसभा में पेश किया जा सकता है। 2. राज्यसभा धन विधेयक को अधिकतम 30 दिन रोक सकती है। 3. कोई विधेयक धन विधेयक है या नहीं, इस पर अध्यक्ष का निर्णय अंतिम होता है। 4. धन विधेयक पर गतिरोध दूर करने के लिए संयुक्त बैठक बुलाई जा सकती है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Only statements 1 and 3 are correct. The Rajya Sabha can hold a Money Bill for at most 14 days, not 30, and there is no joint sitting for Money Bills (Article 108 applies to ordinary bills).",
+   "explanationHi": "केवल कथन 1 और 3 सही हैं। राज्यसभा धन विधेयक को अधिकतम 14 दिन रोक सकती है, 30 नहीं, और धन विधेयक के लिए संयुक्त बैठक नहीं होती (अनुच्छेद 108 साधारण विधेयकों पर लागू होता है)।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5f6d204de0d73c96b488",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following statements: 1. The repo rate is the rate at which the RBI lends to banks against government securities. 2. A rise in the cash reserve ratio increases the money banks can lend. 3. The statutory liquidity ratio must be kept as cash with the RBI. 4. Open market operations involve the RBI buying and selling government securities. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. रेपो दर वह दर है जिस पर RBI सरकारी प्रतिभूतियों के बदले बैंकों को ऋण देता है। 2. नकद आरक्षित अनुपात में वृद्धि से बैंकों की ऋण देने योग्य राशि बढ़ती है। 3. वैधानिक तरलता अनुपात RBI के पास नकद के रूप में ही रखना होता है। 4. खुले बाज़ार की क्रियाओं में RBI सरकारी प्रतिभूतियाँ ख़रीदता और बेचता है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Only statements 1 and 4 are correct. A higher CRR lets banks lend less, and SLR is kept by the banks themselves in cash, gold or approved securities (it is the CRR that is kept with the RBI).",
+   "explanationHi": "केवल कथन 1 और 4 सही हैं। अधिक CRR से बैंक कम ऋण दे पाते हैं, और SLR बैंक स्वयं नकद, सोने या स्वीकृत प्रतिभूतियों में रखते हैं (RBI के पास CRR रखा जाता है)।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_40b52e48f6f2f08b6ba1",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (device : principle) 1. Electric motor : electromagnetic force on a current-carrying conductor 2. Transformer : electromagnetic induction 3. Optical fibre : diffraction of light 4. Hydraulic press : Archimedes' principle How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (उपकरण : सिद्धांत) 1. विद्युत मोटर : धारावाही चालक पर विद्युत-चुंबकीय बल 2. ट्रांसफ़ॉर्मर : विद्युत-चुंबकीय प्रेरण 3. ऑप्टिकल फ़ाइबर : प्रकाश का विवर्तन 4. हाइड्रॉलिक प्रेस : आर्किमिडीज़ का सिद्धांत उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Only the motor and the transformer are correct. An optical fibre works by total internal reflection, and a hydraulic press by Pascal's law.",
+   "explanationHi": "केवल मोटर और ट्रांसफ़ॉर्मर सही हैं। ऑप्टिकल फ़ाइबर पूर्ण आंतरिक परावर्तन पर और हाइड्रॉलिक प्रेस पास्कल के नियम पर काम करता है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_181da89bffee28f7f571",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following statements: 1. General Dhiraj Seth took over as Chief of the Army Staff on 30 June 2026. 2. General N. S. Raja Subramani became Chief of the Naval Staff in May 2026. 3. General Anil Chauhan continues as Chief of Defence Staff. 4. General Dhiraj Seth succeeded General Upendra Dwivedi as Army Chief. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. जनरल धीरज सेठ ने 30 जून 2026 को थल सेनाध्यक्ष का पदभार संभाला। 2. जनरल एन. एस. राजा सुब्रमणि मई 2026 में नौसेना प्रमुख बने। 3. जनरल अनिल चौहान चीफ़ ऑफ़ डिफ़ेंस स्टाफ़ बने हुए हैं। 4. जनरल धीरज सेठ ने जनरल उपेंद्र द्विवेदी के बाद थल सेनाध्यक्ष का पद संभाला। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Only statements 1 and 4 are correct. General N. S. Raja Subramani became Chief of Defence Staff (not Navy chief) on 31 May 2026, when General Anil Chauhan's tenure ended.",
+   "explanationHi": "केवल कथन 1 और 4 सही हैं। जनरल एन. एस. राजा सुब्रमणि 31 मई 2026 को चीफ़ ऑफ़ डिफ़ेंस स्टाफ़ बने (नौसेना प्रमुख नहीं), जब जनरल अनिल चौहान का कार्यकाल समाप्त हुआ।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_d55b394cbadbf3e0a3b8",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (body : nature) 1. Finance Commission : statutory 2. NITI Aayog : statutory 3. National Human Rights Commission : constitutional 4. CAG : constitutional How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (निकाय : प्रकृति) 1. वित्त आयोग : सांविधिक 2. नीति आयोग : सांविधिक 3. राष्ट्रीय मानवाधिकार आयोग : संवैधानिक 4. नियंत्रक-महालेखापरीक्षक : संवैधानिक उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Only the CAG pair is correct. The Finance Commission is constitutional (Article 280), the NHRC is statutory (1993 Act), and NITI Aayog was set up by an executive resolution.",
+   "explanationHi": "केवल नियंत्रक-महालेखापरीक्षक वाला युग्म सही है। वित्त आयोग संवैधानिक (अनुच्छेद 280) है, राष्ट्रीय मानवाधिकार आयोग सांविधिक (1993 का अधिनियम) है, और नीति आयोग कार्यकारी संकल्प से बना।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_42fdf98ea4e19c4bf6bd",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (scheme : ministry/aim) 1. PM-KISAN : income support to farmers 2. Stand-Up India : pensions for unorganised workers 3. PM SVANidhi : crop insurance 4. Saubhagya : piped drinking water How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (योजना : मंत्रालय/उद्देश्य) 1. पीएम-किसान : किसानों को आय सहायता 2. स्टैंड-अप इंडिया : असंगठित कामगारों को पेंशन 3. पीएम स्वनिधि : फ़सल बीमा 4. सौभाग्य : पाइप से पेयजल उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Only PM-KISAN is correct. Stand-Up India gives loans to SC/ST and women entrepreneurs, PM SVANidhi gives loans to street vendors, and Saubhagya gives household electricity connections.",
+   "explanationHi": "केवल पीएम-किसान सही है। स्टैंड-अप इंडिया SC/ST और महिला उद्यमियों को ऋण देती है, पीएम स्वनिधि रेहड़ी-पटरी वालों को ऋण देती है, और सौभाग्य घरेलू बिजली कनेक्शन देती है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_b8f24a2a71fdbd0bc38e",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (river : state where it rises) 1. Mahanadi : Odisha 2. Godavari : Maharashtra 3. Krishna : Karnataka 4. Narmada : Gujarat How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (नदी : उद्गम राज्य) 1. महानदी : ओडिशा 2. गोदावरी : महाराष्ट्र 3. कृष्णा : कर्नाटक 4. नर्मदा : गुजरात उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Only the Godavari pair is correct. The Mahanadi rises in Chhattisgarh, the Krishna near Mahabaleshwar in Maharashtra, and the Narmada at Amarkantak in Madhya Pradesh.",
+   "explanationHi": "केवल गोदावरी वाला युग्म सही है। महानदी छत्तीसगढ़ से, कृष्णा महाराष्ट्र में महाबलेश्वर के पास से और नर्मदा मध्य प्रदेश में अमरकंटक से निकलती है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_d6e41c2abfffc68b3fc4",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following statements: 1. Black (regur) soil is formed mainly from the weathering of basalt rocks of the Deccan Trap. 2. Black soil retains moisture poorly and is unsuited to cotton. 3. Laterite soil forms in dry regions with little rainfall. 4. Alluvial soil is the least widespread soil group in India. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. काली (रेगुर) मिट्टी मुख्यतः दक्कन ट्रैप की बेसाल्ट चट्टानों के अपक्षय से बनी है। 2. काली मिट्टी नमी ठीक से नहीं रोकती और कपास के लिए अनुपयुक्त है। 3. लैटेराइट मिट्टी कम वर्षा वाले शुष्क क्षेत्रों में बनती है। 4. जलोढ़ मिट्टी भारत में सबसे कम फैला मृदा समूह है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Only statement 1 is correct. Black soil holds moisture well and suits cotton, laterite forms under high temperature and heavy rain with leaching, and alluvial soil is the most widespread group.",
+   "explanationHi": "केवल कथन 1 सही है। काली मिट्टी नमी अच्छी तरह रोकती है और कपास के लिए उपयुक्त है, लैटेराइट अधिक तापमान और भारी वर्षा में निक्षालन से बनती है, और जलोढ़ मिट्टी सबसे अधिक फैली है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_b7d7055eceb1138eb506",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following statements: 1. Jet streams blow from west to east in the upper troposphere. 2. The ozone layer lies mainly in the mesosphere. 3. Temperature generally rises with height in the troposphere. 4. The troposphere is thinner at the equator than at the poles. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. जेट धाराएँ ऊपरी क्षोभमंडल में पश्चिम से पूर्व की ओर बहती हैं। 2. ओज़ोन परत मुख्यतः मध्यमंडल में है। 3. क्षोभमंडल में ऊँचाई के साथ तापमान सामान्यतः बढ़ता है। 4. क्षोभमंडल भूमध्य रेखा पर ध्रुवों की तुलना में पतला है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Only statement 1 is correct. The ozone layer is mainly in the stratosphere, temperature falls with height in the troposphere, and the troposphere is thicker at the equator (about 18 km) than at the poles (about 8 km).",
+   "explanationHi": "केवल कथन 1 सही है। ओज़ोन परत मुख्यतः समतापमंडल में है, क्षोभमंडल में ऊँचाई के साथ तापमान घटता है, और क्षोभमंडल भूमध्य रेखा पर (लगभग 18 किमी) ध्रुवों (लगभग 8 किमी) से अधिक मोटा है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_7eb0cb4164abd2505927",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (Article : subject) 1. Article 21A : Right to education 2. Article 32 : Right to equality 3. Article 44 : Abolition of untouchability 4. Article 51A : Directive Principles How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (अनुच्छेद : विषय) 1. अनुच्छेद 21A : शिक्षा का अधिकार 2. अनुच्छेद 32 : समानता का अधिकार 3. अनुच्छेद 44 : अस्पृश्यता का अंत 4. अनुच्छेद 51A : नीति-निदेशक तत्व उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Only Article 21A is correctly matched. Article 32 is the right to constitutional remedies, Article 44 the uniform civil code (untouchability is Article 17), and Article 51A the Fundamental Duties.",
+   "explanationHi": "केवल अनुच्छेद 21A सही सुमेलित है। अनुच्छेद 32 संवैधानिक उपचारों का अधिकार है, अनुच्छेद 44 समान नागरिक संहिता (अस्पृश्यता अनुच्छेद 17 है), और अनुच्छेद 51A मौलिक कर्तव्य।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_50cd34ec7c6aad376d35",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following statements about the Governor of a state: 1. The Governor is appointed by the President. 2. The Governor's five-year term can never be cut short. 3. The Governor must give assent to every bill passed by the state legislature. 4. The Governor can grant pardon for a sentence of death. How many of the statements given above are correct?",
+   "stemHi": "राज्य के राज्यपाल के बारे में निम्नलिखित कथनों पर विचार कीजिए: 1. राज्यपाल की नियुक्ति राष्ट्रपति करते हैं। 2. राज्यपाल का पाँच वर्ष का कार्यकाल कभी कम नहीं किया जा सकता। 3. राज्यपाल को राज्य विधानमंडल द्वारा पारित हर विधेयक पर स्वीकृति देनी ही होती है। 4. राज्यपाल मृत्युदंड के लिए क्षमा दे सकते हैं। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Only statement 1 is correct. The Governor holds office during the President's pleasure, so the term can be cut short; the Governor may withhold assent or reserve a bill for the President; and only the President can pardon a death sentence.",
+   "explanationHi": "केवल कथन 1 सही है। राज्यपाल राष्ट्रपति के प्रसादपर्यंत पद पर रहते हैं, इसलिए कार्यकाल कम हो सकता है; राज्यपाल स्वीकृति रोक सकते हैं या विधेयक राष्ट्रपति के लिए आरक्षित कर सकते हैं; और मृत्युदंड की क्षमा केवल राष्ट्रपति दे सकते हैं।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_6e49ced65524c5ea3dff",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following statements: 1. Sound cannot travel through a vacuum. 2. Sound travels faster in air than in steel. 3. The speed of sound in air decreases as temperature rises. 4. Ultrasound has a frequency below 20 Hz. How many of the statements given above are correct?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: 1. ध्वनि निर्वात में नहीं चल सकती। 2. ध्वनि इस्पात की तुलना में वायु में तेज़ चलती है। 3. तापमान बढ़ने पर वायु में ध्वनि की चाल घटती है। 4. पराध्वनि की आवृत्ति 20 Hz से कम होती है। उपर्युक्त कथनों में से कितने सही हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Only statement 1 is correct. Sound is much faster in steel than in air, its speed in air rises with temperature, and ultrasound is above 20,000 Hz.",
+   "explanationHi": "केवल कथन 1 सही है। ध्वनि वायु की तुलना में इस्पात में कहीं तेज़ चलती है, वायु में इसकी चाल तापमान के साथ बढ़ती है, और पराध्वनि 20,000 Hz से ऊपर होती है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_ed0694323f291c3ceaf1",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many 'Only three' keys; a statement was changed so the count changes (Smart lapi last check)",
+   "stem": "Consider the following pairs: (UP craft : district) 1. Chikankari : Varanasi 2. Brassware : Agra 3. Glass bangles : Firozabad 4. Carpets : Kannauj How many of the pairs given above are correctly matched?",
+   "stemHi": "निम्नलिखित युग्मों पर विचार कीजिए: (उ.प्र. शिल्प : ज़िला) 1. चिकनकारी : वाराणसी 2. पीतल के बर्तन : आगरा 3. काँच की चूड़ियाँ : फ़िरोज़ाबाद 4. क़ालीन : कन्नौज उपर्युक्त युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Only one",
+     "textHi": "केवल एक"
+    },
+    {
+     "key": "B",
+     "text": "Only two",
+     "textHi": "केवल दो"
+    },
+    {
+     "key": "C",
+     "text": "Only three",
+     "textHi": "केवल तीन"
+    },
+    {
+     "key": "D",
+     "text": "All four",
+     "textHi": "सभी चार"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Only the Firozabad pair is correct. Chikankari belongs to Lucknow, brassware to Moradabad, and Kannauj is known for perfume (carpets are linked with Bhadohi).",
+   "explanationHi": "केवल फ़िरोज़ाबाद वाला युग्म सही है। चिकनकारी लखनऊ की, पीतल के बर्तन मुरादाबाद के हैं, और कन्नौज इत्र के लिए प्रसिद्ध है (क़ालीन भदोही से जुड़े हैं)।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_ae7e51f8e65e01b43a2d",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Given below are two statements. Assertion (A): Akbar built the Buland Darwaza at Fatehpur Sikri. Reason (R): Fatehpur Sikri was Akbar's capital for about fifteen years. Select the correct answer.",
+   "stemHi": "नीचे दो कथन दिए गए हैं। अभिकथन (A): अकबर ने फ़तेहपुर सीकरी में बुलंद दरवाज़ा बनवाया। कारण (R): फ़तेहपुर सीकरी लगभग पंद्रह वर्ष तक अकबर की राजधानी रही। सही उत्तर चुनिए।",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+    },
+    {
+     "key": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+    },
+    {
+     "key": "C",
+     "text": "(A) is true but (R) is false",
+     "textHi": "(A) सही है परंतु (R) गलत है"
+    },
+    {
+     "key": "D",
+     "text": "(A) is false but (R) is true",
+     "textHi": "(A) गलत है परंतु (R) सही है"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Both are true, but R does not explain A: the Buland Darwaza was built to mark the Gujarat victory (1573), not because Fatehpur Sikri was the capital.",
+   "explanationHi": "दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता: बुलंद दरवाज़ा गुजरात विजय (1573) की स्मृति में बना, फ़तेहपुर सीकरी के राजधानी होने के कारण नहीं।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_960e9b65e3f92065dbb1",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Given below are two statements. Assertion (A): Ice floats on water. Reason (R): Water is often called the universal solvent. Select the correct answer.",
+   "stemHi": "नीचे दो कथन दिए गए हैं। अभिकथन (A): बर्फ़ पानी पर तैरती है। कारण (R): जल को प्रायः सार्वत्रिक विलायक कहा जाता है। सही उत्तर चुनिए।",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+    },
+    {
+     "key": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+    },
+    {
+     "key": "C",
+     "text": "(A) is true but (R) is false",
+     "textHi": "(A) सही है परंतु (R) गलत है"
+    },
+    {
+     "key": "D",
+     "text": "(A) is false but (R) is true",
+     "textHi": "(A) गलत है परंतु (R) सही है"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Both are true, but R does not explain A: ice floats because it is less dense than liquid water.",
+   "explanationHi": "दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता: बर्फ़ इसलिए तैरती है क्योंकि उसका घनत्व तरल जल से कम है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_e066dc16684c211a7a0a",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Given below are two statements. Assertion (A): Prayagraj is called 'Triveni'. Reason (R): Prayagraj hosts the Kumbh Mela every twelve years. Select the correct answer.",
+   "stemHi": "नीचे दो कथन दिए गए हैं। अभिकथन (A): प्रयागराज को 'त्रिवेणी' कहा जाता है। कारण (R): प्रयागराज में हर बारह वर्ष में कुंभ मेला लगता है। सही उत्तर चुनिए।",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+    },
+    {
+     "key": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+    },
+    {
+     "key": "C",
+     "text": "(A) is true but (R) is false",
+     "textHi": "(A) सही है परंतु (R) गलत है"
+    },
+    {
+     "key": "D",
+     "text": "(A) is false but (R) is true",
+     "textHi": "(A) गलत है परंतु (R) सही है"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Both are true, but R does not explain A: the name Triveni comes from the belief that three rivers meet there.",
+   "explanationHi": "दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता: त्रिवेणी नाम तीन नदियों के संगम की मान्यता से पड़ा।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_1861f93fb3f2d710b094",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Given below are two statements. Assertion (A): The sky looks blue on a clear day. Reason (R): Sunlight takes about 8 minutes to reach the Earth. Select the correct answer.",
+   "stemHi": "नीचे दो कथन दिए गए हैं। अभिकथन (A): साफ़ दिन में आकाश नीला दिखता है। कारण (R): सूर्य के प्रकाश को पृथ्वी तक पहुँचने में लगभग 8 मिनट लगते हैं। सही उत्तर चुनिए।",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+    },
+    {
+     "key": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+    },
+    {
+     "key": "C",
+     "text": "(A) is true but (R) is false",
+     "textHi": "(A) सही है परंतु (R) गलत है"
+    },
+    {
+     "key": "D",
+     "text": "(A) is false but (R) is true",
+     "textHi": "(A) गलत है परंतु (R) सही है"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Both are true, but R does not explain A: the sky is blue because air scatters blue light more (Rayleigh scattering).",
+   "explanationHi": "दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता: आकाश इसलिए नीला दिखता है क्योंकि वायु नीले प्रकाश को अधिक प्रकीर्णित करती है (रेले प्रकीर्णन)।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_d2668192c717c176a4aa",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Given below are two statements. Assertion (A): Bundelkhand often faces drought. Reason (R): Bundelkhand lies partly in Uttar Pradesh and partly in Madhya Pradesh. Select the correct answer.",
+   "stemHi": "नीचे दो कथन दिए गए हैं। अभिकथन (A): बुंदेलखंड को अक्सर सूखे का सामना करना पड़ता है। कारण (R): बुंदेलखंड का कुछ भाग उत्तर प्रदेश में और कुछ मध्य प्रदेश में है। सही उत्तर चुनिए।",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+    },
+    {
+     "key": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+    },
+    {
+     "key": "C",
+     "text": "(A) is true but (R) is false",
+     "textHi": "(A) सही है परंतु (R) गलत है"
+    },
+    {
+     "key": "D",
+     "text": "(A) is false but (R) is true",
+     "textHi": "(A) गलत है परंतु (R) सही है"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Both are true, but R does not explain A: the droughts come from rocky terrain, low and uncertain rain and poor groundwater.",
+   "explanationHi": "दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता: सूखे का कारण चट्टानी भूभाग, कम और अनिश्चित वर्षा और कमज़ोर भूजल है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_fe1c2942972159721009",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Given below are two statements. Assertion (A): India placed the Indus Waters Treaty in abeyance in April 2025. Reason (R): The Indus Waters Treaty was signed in 1960 with World Bank mediation. Select the correct answer.",
+   "stemHi": "नीचे दो कथन दिए गए हैं। अभिकथन (A): भारत ने अप्रैल 2025 में सिंधु जल संधि को स्थगित रखा। कारण (R): सिंधु जल संधि 1960 में विश्व बैंक की मध्यस्थता से हुई थी। सही उत्तर चुनिए।",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+    },
+    {
+     "key": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+    },
+    {
+     "key": "C",
+     "text": "(A) is true but (R) is false",
+     "textHi": "(A) सही है परंतु (R) गलत है"
+    },
+    {
+     "key": "D",
+     "text": "(A) is false but (R) is true",
+     "textHi": "(A) गलत है परंतु (R) सही है"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Both are true, but R does not explain A: the treaty was put in abeyance after the Pahalgam terror attack.",
+   "explanationHi": "दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता: संधि पहलगाम आतंकी हमले के बाद स्थगित की गई।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_56d700eb256d1a021972",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Given below are two statements. Assertion (A): Indians boycotted the Simon Commission (1928). Reason (R): The Commission was headed by Lord Irwin. Select the correct answer.",
+   "stemHi": "नीचे दो कथन दिए गए हैं। अभिकथन (A): भारतीयों ने साइमन कमीशन (1928) का बहिष्कार किया। कारण (R): आयोग के अध्यक्ष लॉर्ड इरविन थे। सही उत्तर चुनिए।",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+    },
+    {
+     "key": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+    },
+    {
+     "key": "C",
+     "text": "(A) is true but (R) is false",
+     "textHi": "(A) सही है परंतु (R) गलत है"
+    },
+    {
+     "key": "D",
+     "text": "(A) is false but (R) is true",
+     "textHi": "(A) गलत है परंतु (R) सही है"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "A is true but R is false: the Commission was headed by Sir John Simon (Lord Irwin was the Viceroy). It was boycotted because it had no Indian member.",
+   "explanationHi": "A सत्य है पर R असत्य: आयोग के अध्यक्ष सर जॉन साइमन थे (लॉर्ड इरविन वायसराय थे)। इसमें कोई भारतीय सदस्य न होने के कारण इसका बहिष्कार हुआ।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_cd251076248cbbb2e28e",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Given below are two statements. Assertion (A): Food cooks faster in a pressure cooker. Reason (R): Higher pressure lowers the boiling point of water. Select the correct answer.",
+   "stemHi": "नीचे दो कथन दिए गए हैं। अभिकथन (A): प्रेशर कुकर में खाना जल्दी पकता है। कारण (R): अधिक दाब जल का क्वथनांक घटा देता है। सही उत्तर चुनिए।",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+    },
+    {
+     "key": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+    },
+    {
+     "key": "C",
+     "text": "(A) is true but (R) is false",
+     "textHi": "(A) सही है परंतु (R) गलत है"
+    },
+    {
+     "key": "D",
+     "text": "(A) is false but (R) is true",
+     "textHi": "(A) गलत है परंतु (R) सही है"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "A is true but R is false: higher pressure raises the boiling point, so water boils hotter and food cooks faster.",
+   "explanationHi": "A सत्य है पर R असत्य: अधिक दाब क्वथनांक बढ़ाता है, इसलिए पानी अधिक ताप पर उबलता है और खाना जल्दी पकता है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_a270ace127fc1b87bce0",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Given below are two statements. Assertion (A): Acid rain damages marble monuments such as the Taj Mahal. Reason (R): Acid rain is caused mainly by carbon monoxide. Select the correct answer.",
+   "stemHi": "नीचे दो कथन दिए गए हैं। अभिकथन (A): अम्लीय वर्षा ताजमहल जैसे संगमरमर स्मारकों को नुकसान पहुँचाती है। कारण (R): अम्लीय वर्षा मुख्यतः कार्बन मोनोऑक्साइड से होती है। सही उत्तर चुनिए।",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+    },
+    {
+     "key": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+    },
+    {
+     "key": "C",
+     "text": "(A) is true but (R) is false",
+     "textHi": "(A) सही है परंतु (R) गलत है"
+    },
+    {
+     "key": "D",
+     "text": "(A) is false but (R) is true",
+     "textHi": "(A) गलत है परंतु (R) सही है"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "A is true but R is false: acid rain comes mainly from sulphur dioxide and nitrogen oxides, and its acids attack the calcium carbonate in marble.",
+   "explanationHi": "A सत्य है पर R असत्य: अम्लीय वर्षा मुख्यतः सल्फ़र डाइऑक्साइड और नाइट्रोजन ऑक्साइड से होती है, और इसके अम्ल संगमरमर के कैल्शियम कार्बोनेट पर असर करते हैं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_757e1da7a6f989519117",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Given below are two statements. Assertion (A): When the RBI raises the repo rate, loans tend to become costlier. Reason (R): The repo rate is the rate at which banks lend to the RBI. Select the correct answer.",
+   "stemHi": "नीचे दो कथन दिए गए हैं। अभिकथन (A): जब RBI रेपो दर बढ़ाता है, तो ऋण महंगे होने लगते हैं। कारण (R): रेपो दर वह दर है जिस पर बैंक RBI को ऋण देते हैं। सही उत्तर चुनिए।",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+    },
+    {
+     "key": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+    },
+    {
+     "key": "C",
+     "text": "(A) is true but (R) is false",
+     "textHi": "(A) सही है परंतु (R) गलत है"
+    },
+    {
+     "key": "D",
+     "text": "(A) is false but (R) is true",
+     "textHi": "(A) गलत है परंतु (R) सही है"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "A is true but R is false: the repo rate is the rate at which the RBI lends to banks (banks lending to the RBI earn the reverse repo rate).",
+   "explanationHi": "A सत्य है पर R असत्य: रेपो दर वह दर है जिस पर RBI बैंकों को ऋण देता है (बैंक RBI को उधार दें तो रिवर्स रेपो दर मिलती है)।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_76c646972c6c55fa2869",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Consider the following statements: Statement-I: Raisins swell when kept in water. Statement-II: Water leaves the raisin by osmosis. Which one of the following is correct in respect of the above statements?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: पानी में रखने पर किशमिश फूल जाती है। कथन-II: परासरण द्वारा पानी किशमिश से बाहर निकलता है। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+     "textHi": "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है"
+    },
+    {
+     "key": "B",
+     "text": "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+     "textHi": "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता"
+    },
+    {
+     "key": "C",
+     "text": "Statement-I is correct but Statement-II is incorrect",
+     "textHi": "कथन-I सही है परंतु कथन-II गलत है"
+    },
+    {
+     "key": "D",
+     "text": "Statement-I is incorrect but Statement-II is correct",
+     "textHi": "कथन-I गलत है परंतु कथन-II सही है"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "Statement-I is correct but Statement-II is incorrect: the raisin swells because water enters it by osmosis, not because water leaves it.",
+   "explanationHi": "कथन-I सही है पर कथन-II गलत: किशमिश इसलिए फूलती है क्योंकि परासरण से पानी उसमें प्रवेश करता है, बाहर नहीं निकलता।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_5786fdc90d135bbc855b",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Given below are two statements. Assertion (A): Day and night are of equal length everywhere on the Earth throughout the year. Reason (R): The Earth's axis is tilted at about 23.5° to the perpendicular of its orbital plane. Select the correct answer.",
+   "stemHi": "नीचे दो कथन दिए गए हैं। अभिकथन (A): पृथ्वी पर हर स्थान पर पूरे वर्ष दिन और रात बराबर होते हैं। कारण (R): पृथ्वी का अक्ष अपनी कक्षीय तल के लंब से लगभग 23.5° झुका है। सही उत्तर चुनिए।",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+    },
+    {
+     "key": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+    },
+    {
+     "key": "C",
+     "text": "(A) is true but (R) is false",
+     "textHi": "(A) सही है परंतु (R) गलत है"
+    },
+    {
+     "key": "D",
+     "text": "(A) is false but (R) is true",
+     "textHi": "(A) गलत है परंतु (R) सही है"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "A is false but R is true: because the axis is tilted about 23.5°, the length of day and night changes through the year (they are equal everywhere only at the equinoxes).",
+   "explanationHi": "A असत्य है पर R सत्य: अक्ष लगभग 23.5° झुका होने से पूरे वर्ष दिन और रात की लंबाई बदलती रहती है (हर जगह बराबर केवल विषुव पर होते हैं)।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_c9f48516ea90ef529395",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Given below are two statements. Assertion (A): A cut in the cash reserve ratio reduces the money banks can lend. Reason (R): The cash reserve ratio is the share of deposits that banks must keep with the RBI. Select the correct answer.",
+   "stemHi": "नीचे दो कथन दिए गए हैं। अभिकथन (A): नकद आरक्षित अनुपात में कटौती से बैंकों के पास उधार देने योग्य धन घटता है। कारण (R): नकद आरक्षित अनुपात जमाओं का वह हिस्सा है जो बैंकों को RBI के पास रखना होता है। सही उत्तर चुनिए।",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं और (R), (A) की सही व्याख्या है"
+    },
+    {
+     "key": "B",
+     "text": "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+     "textHi": "(A) और (R) दोनों सही हैं परंतु (R), (A) की सही व्याख्या नहीं है"
+    },
+    {
+     "key": "C",
+     "text": "(A) is true but (R) is false",
+     "textHi": "(A) सही है परंतु (R) गलत है"
+    },
+    {
+     "key": "D",
+     "text": "(A) is false but (R) is true",
+     "textHi": "(A) गलत है परंतु (R) सही है"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "A is false but R is true: a CRR cut means banks keep less with the RBI, so they can lend more, not less.",
+   "explanationHi": "A असत्य है पर R सत्य: CRR में कटौती से बैंकों को RBI के पास कम रखना पड़ता है, इसलिए वे अधिक ऋण दे सकते हैं, कम नहीं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_0bb862d6a43b3031e62c",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "UPPSC answer pattern: too many assertion questions keyed A; one statement was changed so the key changes (Smart lapi last check)",
+   "stem": "Consider the following statements: Statement-I: Mangroves grow mainly in cold, high-altitude lakes. Statement-II: Their dense roots break wave energy and hold sediment. Which one of the following is correct in respect of the above statements?",
+   "stemHi": "निम्नलिखित कथनों पर विचार कीजिए: कथन-I: मैंग्रोव मुख्यतः ठंडी, ऊँचाई वाली झीलों में उगते हैं। कथन-II: उनकी घनी जड़ें लहरों की ऊर्जा तोड़ती हैं और गाद को थामे रखती हैं। उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Both Statement-I and Statement-II are correct and Statement-II explains Statement-I",
+     "textHi": "कथन-I और कथन-II दोनों सही हैं और कथन-II, कथन-I की सही व्याख्या करता है"
+    },
+    {
+     "key": "B",
+     "text": "Both Statement-I and Statement-II are correct but Statement-II does not explain Statement-I",
+     "textHi": "कथन-I और कथन-II दोनों सही हैं परंतु कथन-II, कथन-I की सही व्याख्या नहीं करता"
+    },
+    {
+     "key": "C",
+     "text": "Statement-I is correct but Statement-II is incorrect",
+     "textHi": "कथन-I सही है परंतु कथन-II गलत है"
+    },
+    {
+     "key": "D",
+     "text": "Statement-I is incorrect but Statement-II is correct",
+     "textHi": "कथन-I गलत है परंतु कथन-II सही है"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "Statement-I is incorrect but Statement-II is correct: mangroves grow in warm, salty coastal waters, where their dense roots break waves and hold sediment.",
+   "explanationHi": "कथन-I गलत है पर कथन-II सही: मैंग्रोव गर्म, खारे तटीय जल में उगते हैं, जहाँ उनकी घनी जड़ें लहरों को तोड़ती हैं और गाद थामती हैं।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_3857b5b48c65219b7d25",
+   "exam": "MP Police Constable",
+   "reason": "Wording matched to the sources: Glover was the first Black astronaut to travel around the Moon (NASA Artemis II coverage)",
+   "stem": "Which Artemis II crew member became the first Black astronaut to travel around the Moon?",
+   "stemHi": "आर्टेमिस II का कौन-सा सदस्य चंद्रमा का चक्कर लगाने वाला पहला अश्वेत अंतरिक्ष यात्री बना?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Christina Koch",
+     "textHi": "क्रिस्टीना कोच"
+    },
+    {
+     "key": "B",
+     "text": "Victor Glover",
+     "textHi": "विक्टर ग्लोवर"
+    },
+    {
+     "key": "C",
+     "text": "Jeremy Hansen",
+     "textHi": "जेरेमी हैनसेन"
+    },
+    {
+     "key": "D",
+     "text": "Reid Wiseman",
+     "textHi": "रीड वाइज़मैन"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "Victor Glover, pilot of Artemis II, became the first Black astronaut to travel around the Moon. (In the news: April 2026.)",
+   "explanationHi": "आर्टेमिस II के पायलट विक्टर ग्लोवर चंद्रमा का चक्कर लगाने वाले पहले अश्वेत अंतरिक्ष यात्री बने। (समाचार: अप्रैल 2026)",
+   "difficulty": "EASY"
+  },
+  {
+   "id": "q_4297d60900fcdd2da1f7",
+   "exam": "MP Police Constable",
+   "reason": "Wording corrected: Shivraj Singh Chouhan wrote the book; M. Venkaiah Naidu and H. D. Deve Gowda released it on 26 May 2026 (newsonair, PIB)",
+   "stem": "Who wrote the book 'Apnapan: Narendra Modi Sang Mere Anubhav', released in May 2026?",
+   "stemHi": "मई 2026 में विमोचित पुस्तक 'अपनापन: नरेंद्र मोदी संग मेरे अनुभव' किसने लिखी है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Shivraj Singh Chouhan",
+     "textHi": "शिवराज सिंह चौहान"
+    },
+    {
+     "key": "B",
+     "text": "Nitin Gadkari",
+     "textHi": "नितिन गडकरी"
+    },
+    {
+     "key": "C",
+     "text": "Rajnath Singh",
+     "textHi": "राजनाथ सिंह"
+    },
+    {
+     "key": "D",
+     "text": "Amit Shah",
+     "textHi": "अमित शाह"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "Union Agriculture Minister Shivraj Singh Chouhan wrote the book about his long association with Narendra Modi. Former Vice-President M. Venkaiah Naidu and former Prime Minister H. D. Deve Gowda released it in New Delhi on 26 May 2026.",
+   "explanationHi": "केंद्रीय कृषि मंत्री शिवराज सिंह चौहान ने नरेंद्र मोदी के साथ अपने लंबे जुड़ाव पर यह पुस्तक लिखी। पूर्व उपराष्ट्रपति एम. वेंकैया नायडू और पूर्व प्रधानमंत्री एच. डी. देवेगौड़ा ने 26 मई 2026 को नई दिल्ली में इसका विमोचन किया।",
+   "difficulty": "EASY"
+  }
+ ],
+ "retire": [
+  {
+   "id": "q_2d95c1c3a5982da5c519",
+   "exam": "IBPS PO Prelims",
+   "reason": "Repeat of q_5fad75f0c798033ea8a7 in the same exam (Smart lapi last check)"
+  },
+  {
+   "id": "q_1b275421297cbd176d47",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Repeat of q_78b2a1755accc777b57b in the same exam (Smart lapi last check)"
+  },
+  {
+   "id": "q_a534890a25f4d3d39d39",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Repeat of q_d83683e49797c642fc16 in the same exam (Smart lapi last check)"
+  },
+  {
+   "id": "q_a7a72b66208e49831e2e",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Repeat of q_094ab2babf1b90bb4691 in the same exam (Smart lapi last check)"
+  },
+  {
+   "id": "q_fe0e615735546e6025bd",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Repeat of q_ef0011d2c699135852e3 in the same exam (Smart lapi last check)"
+  },
+  {
+   "id": "q_e0d20f902f32f7cde5ad",
+   "exam": "UPPSC PCS Prelims GS-I",
+   "reason": "Repeat of q_7a036354a8569f7ee003 in the same exam (Smart lapi last check)"
+  }
+ ],
+ "hold": [
+  {
+   "id": "q_88d1a3d6785c9d090f31",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi, and not confirmed in Claude's own search: Meeting of 31 January 2026 confirmed. The number 22 was not seen."
+  },
+  {
+   "id": "q_6fced8520c678619cce1",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi, and not confirmed in Claude's own search: RBI scheme of 2026 found. The motto was not seen in it."
+  },
+  {
+   "id": "q_d7b5b2986494008d40f0",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi, and not confirmed in Claude's own search: Hydrogen fuel-cell train confirmed. \"PEM\" was not seen."
+  },
+  {
+   "id": "q_c126dbaea03ea8fd25bc",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi, and not confirmed in Claude's own search: Bharat Taxi launch by the cooperation ministry found. The motto was not seen."
+  },
+  {
+   "id": "q_a215d63d1a5df198e6ac",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi, and not confirmed in Claude's own search: Report and India's extreme-heat exposure confirmed. The 10/10 score was not seen."
+  },
+  {
+   "id": "q_ef5fab2f66f3a804c6f6",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi, and not confirmed in Claude's own search: Still a proposal."
+  },
+  {
+   "id": "q_293a20b47e27507a7a5e",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi, and not confirmed in Claude's own search: Sources differ on the year."
+  },
+  {
+   "id": "q_5a1d9bd8bb04d450ccc0",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi, and not confirmed in Claude's own search: Made in India by Tata confirmed. \"First private\" was not seen."
+  },
+  {
+   "id": "q_246dbbed241ecdb17c87",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi, and not confirmed in Claude's own search: Draft plan confirmed. The number 254 was not seen."
+  },
+  {
+   "id": "q_6c75a8f4dec4b79bcede",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi, and not confirmed in Claude's own search: Bt cotton approved in 2002 confirmed. \"Only approved crop\" was not seen."
+  },
+  {
+   "id": "q_00ad8d997a462d034e1b",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi, and not confirmed in Claude's own search: Most reports say \"Industry Year\"."
+  },
+  {
+   "id": "q_a5a43f3849ccfec5a9f8",
+   "exam": "MP Police Constable",
+   "reason": "Only partly confirmed by Smart lapi, and not confirmed in Claude's own search: Fifth Krishi Karman award confirmed. \"First in crop damage assessment\" was not seen."
+  }
+ ],
+ "unhold": [
+  {
+   "id": "q_4990ed8d685ebedb9f6e",
+   "exam": "MP Police Constable",
+   "reason": "South Coast Railway HQ confirmed by Smart lapi's last check"
+  },
+  {
+   "id": "q_1c3869c3b739dcf7b7d4",
+   "exam": "MP Police Constable",
+   "reason": "Nauradehi cheetahs confirmed by Smart lapi's last check"
+  },
+  {
+   "id": "q_9c206fac878d5702c28b",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: 40% of ANBC (RBI Master Direction on priority sector lending)"
+  },
+  {
+   "id": "q_bf60e18ddd0b3b1149d4",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: Mandovi estuary at Panaji (Goa government, Incredible India)"
+  },
+  {
+   "id": "q_4a868de95871a7514815",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: eight missions (NAPCC 2008; IEA, Arthapedia)"
+  },
+  {
+   "id": "q_109237070177e092438c",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: 14 January (PIB, Ministry of Defence)"
+  },
+  {
+   "id": "q_da85708104da46297df0",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: 1930 (Ministry of Home Affairs reply, I4C)"
+  },
+  {
+   "id": "q_5d6c4116e7234fc62ddd",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: 2070, announced at COP26 (PM India statement)"
+  },
+  {
+   "id": "q_65db9a0bc22f28eea052",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: 55 lpcd (PIB, Ministry of Jal Shakti)"
+  },
+  {
+   "id": "q_d71c5f705bb430f829b2",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: Schedule I (PIB, Ministry of Environment)"
+  },
+  {
+   "id": "q_04f9d11e2c234abf0c30",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: five: Denmark, Finland, Iceland, Norway, Sweden (joint statement, 19 May 2026)"
+  },
+  {
+   "id": "q_6c8ac2d68967b1f363d4",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: 21 May (Goa DIP, newsonair)"
+  },
+  {
+   "id": "q_3a25dae171d4cd07a09f",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: 7 November (PIB)"
+  },
+  {
+   "id": "q_3a90e72c714bea86f866",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: Jakarta (International Coconut Community site)"
+  },
+  {
+   "id": "q_80ec053d00c78b5e3957",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: restructured SGSY (Ministry of Rural Development, RBI circular)"
+  },
+  {
+   "id": "q_f60c0452a20eb7c0fd7e",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: 1 February 1982 (Ministry of Environment)"
+  },
+  {
+   "id": "q_934f0bd4fca9bd37e6fe",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: 15 August 2020 (PIB)"
+  },
+  {
+   "id": "q_fdd98f0a172a96ef2161",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: DRR Dhan 100 (Kamala) (ICAR, PIB)"
+  },
+  {
+   "id": "q_52d3cba1cea3d74e3261",
+   "exam": "MP Police Constable",
+   "reason": "Confirmed: approved 2 September 2020 (PIB, PM India)"
+  }
+ ]
+}

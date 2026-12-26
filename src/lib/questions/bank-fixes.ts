@@ -17,7 +17,7 @@ export interface BankFix {
 }
 export interface BankRetire { id: string; exam: string; reason: string }
 export interface BankHold { id: string; exam: string; reason: string }
-export interface BankFixFile { meta: Record<string, string>; fixes: BankFix[]; retire: BankRetire[]; hold?: BankHold[] }
+export interface BankFixFile { meta: Record<string, string>; fixes: BankFix[]; retire: BankRetire[]; hold?: BankHold[]; unhold?: BankRetire[] }
 
 export const BANK_FIX_DIR = path.join(process.cwd(), "data/bank-fixes");
 
@@ -33,6 +33,7 @@ export function loadBankFixes(dir = BANK_FIX_DIR): { fixes: Map<string, BankFix>
     for (const x of file.fixes ?? []) { fixes.set(x.id, x); retire.delete(x.id); }
     for (const x of file.retire ?? []) { retire.set(x.id, x); fixes.delete(x.id); hold.delete(x.id); }
     for (const x of file.hold ?? []) if (!retire.has(x.id)) hold.set(x.id, x);
+    for (const x of file.unhold ?? []) hold.delete(x.id); // a source has since confirmed it
   }
   return { fixes, retire, hold };
 }
