@@ -10,7 +10,7 @@
  */
 import { prisma } from "../src/lib/server/db";
 import path from "node:path";
-import { installExamConfig, loadConfigFile, lookupFromConfig, EXAM_CONFIG_FILES } from "../src/lib/server/syllabus";
+import { installExamConfig, loadConfigFile, lookupFromConfig, EXAM_CONFIG_FILES, MP_AUTHORED_FILE } from "../src/lib/server/syllabus";
 import { examAuthoredFile, examAuthoredQuestions } from "../src/lib/questions/exam-bank";
 import { applyBankFixes } from "../src/lib/questions/bank-fixes";
 import { importQuestions } from "../src/lib/server/importer";
@@ -34,6 +34,15 @@ async function main() {
   const a = seedAuthored
     ? await importQuestions({ questions: applyBankFixes(authoredQuestions((id) => lookup.subjectOfTopic(id))), unresolved: [] }, lookup, { fileName: "authored-gk-science.json", format: "json" })
     : none;
+  // Topics the templates do not cover (picture reasoning, assumptions, emotional intelligence, decision making, word meaning).
+  if (seedAuthored) {
+    const m = await importQuestions(
+      { questions: applyBankFixes(examAuthoredQuestions(examAuthoredFile(MP_AUTHORED_FILE), (id) => lookup.subjectOfTopic(id))), unresolved: [] },
+      lookup,
+      { fileName: MP_AUTHORED_FILE, format: "json", expectedOptions: cfg.pattern.optionsPerQuestion, examCode: cfg.examCode },
+    );
+    console.log(`MP Constable extra topics: ${m.created} created, ${m.duplicates} duplicates, ${m.invalid} invalid.`);
+  }
   const seedPyq = (process.env.SEED_PYQ ?? "true") !== "false";
   const pyq = seedPyq ? loadPyqQuestions() : [];
   const p = pyq.length ? await importQuestions({ questions: pyq, unresolved: [] }, lookup, { fileName: "past-papers", format: "json" }) : none;

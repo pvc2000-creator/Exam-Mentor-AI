@@ -1,0 +1,1714 @@
+{
+ "meta": {
+  "examCode": "MP_POLICE_CONSTABLE",
+  "description": "Original practice questions written for ExamMentor AI for the MP Police Constable (topics added after the 2026-12-26 quality check). They are NOT official previous-year questions: the pattern, topic weights and question styles were studied from published papers and coaching-site analyses, and every stem here is newly written. Computed maths and reasoning items come from generators whose answers are calculated. None has had independent human review yet, so they import as PROVISIONAL.",
+  "origin": "AI_AUTHORED",
+  "author": "ExamMentor AI build (AI-authored, 2026-12-25)",
+  "license": "Project-owned synthetic content (CC BY 4.0 intended; confirm before public release)",
+  "fields": "t=topic, st=subtopic, k=skill, d=difficulty, q/qh=stem EN/HI, o/oh=options EN/HI, a=index of correct option, e/eh=explanation EN/HI"
+ },
+ "items": [
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.clock-mirror",
+   "d": "MEDIUM",
+   "q": "A clock shows 3:55. What time will its image in a plane mirror show?",
+   "o": [
+    "9:05",
+    "8:05",
+    "3:05",
+    "7:05"
+   ],
+   "a": 1,
+   "e": "Mirror time = 11:60 − actual time = 11:60 − 3:55 = 8:05.",
+   "qh": "एक घड़ी 3:55 बजा रही है। समतल दर्पण में उसका प्रतिबिंब कितना समय दिखाएगा?",
+   "oh": [
+    "9:05",
+    "8:05",
+    "3:05",
+    "7:05"
+   ],
+   "eh": "दर्पण का समय = 11:60 − वास्तविक समय = 11:60 − 3:55 = 8:05।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.clock-mirror",
+   "d": "MEDIUM",
+   "q": "A clock shows 7:50. What time will its image in a plane mirror show?",
+   "o": [
+    "4:10",
+    "7:10",
+    "4:40",
+    "5:50"
+   ],
+   "a": 0,
+   "e": "Mirror time = 11:60 − actual time = 11:60 − 7:50 = 4:10.",
+   "qh": "एक घड़ी 7:50 बजा रही है। समतल दर्पण में उसका प्रतिबिंब कितना समय दिखाएगा?",
+   "oh": [
+    "4:10",
+    "7:10",
+    "4:40",
+    "5:50"
+   ],
+   "eh": "दर्पण का समय = 11:60 − वास्तविक समय = 11:60 − 7:50 = 4:10।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.clock-mirror",
+   "d": "MEDIUM",
+   "q": "A clock shows 2:45. What time will its image in a plane mirror show?",
+   "o": [
+    "9:45",
+    "10:45",
+    "10:15",
+    "9:15"
+   ],
+   "a": 3,
+   "e": "Mirror time = 11:60 − actual time = 11:60 − 2:45 = 9:15.",
+   "qh": "एक घड़ी 2:45 बजा रही है। समतल दर्पण में उसका प्रतिबिंब कितना समय दिखाएगा?",
+   "oh": [
+    "9:45",
+    "10:45",
+    "10:15",
+    "9:15"
+   ],
+   "eh": "दर्पण का समय = 11:60 − वास्तविक समय = 11:60 − 2:45 = 9:15।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.clock-mirror",
+   "d": "MEDIUM",
+   "q": "A clock shows 4:15. What time will its image in a plane mirror show?",
+   "o": [
+    "6:45",
+    "7:45",
+    "8:45",
+    "8:15"
+   ],
+   "a": 1,
+   "e": "Mirror time = 11:60 − actual time = 11:60 − 4:15 = 7:45.",
+   "qh": "एक घड़ी 4:15 बजा रही है। समतल दर्पण में उसका प्रतिबिंब कितना समय दिखाएगा?",
+   "oh": [
+    "6:45",
+    "7:45",
+    "8:45",
+    "8:15"
+   ],
+   "eh": "दर्पण का समय = 11:60 − वास्तविक समय = 11:60 − 4:15 = 7:45।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.clock-mirror",
+   "d": "MEDIUM",
+   "q": "A clock shows 3:25. What time will its image in a plane mirror show?",
+   "o": [
+    "9:25",
+    "8:35",
+    "8:05",
+    "7:35"
+   ],
+   "a": 1,
+   "e": "Mirror time = 11:60 − actual time = 11:60 − 3:25 = 8:35.",
+   "qh": "एक घड़ी 3:25 बजा रही है। समतल दर्पण में उसका प्रतिबिंब कितना समय दिखाएगा?",
+   "oh": [
+    "9:25",
+    "8:35",
+    "8:05",
+    "7:35"
+   ],
+   "eh": "दर्पण का समय = 11:60 − वास्तविक समय = 11:60 − 3:25 = 8:35।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.clock-mirror",
+   "d": "MEDIUM",
+   "q": "A clock shows 9:40. What time will its image in a plane mirror show?",
+   "o": [
+    "2:20",
+    "2:50",
+    "2:40",
+    "9:20"
+   ],
+   "a": 0,
+   "e": "Mirror time = 11:60 − actual time = 11:60 − 9:40 = 2:20.",
+   "qh": "एक घड़ी 9:40 बजा रही है। समतल दर्पण में उसका प्रतिबिंब कितना समय दिखाएगा?",
+   "oh": [
+    "2:20",
+    "2:50",
+    "2:40",
+    "9:20"
+   ],
+   "eh": "दर्पण का समय = 11:60 − वास्तविक समय = 11:60 − 9:40 = 2:20।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.clock-mirror",
+   "d": "MEDIUM",
+   "q": "A clock shows 9:15. What time will its image in a plane mirror show?",
+   "o": [
+    "2:15",
+    "3:45",
+    "1:45",
+    "2:45"
+   ],
+   "a": 3,
+   "e": "Mirror time = 11:60 − actual time = 11:60 − 9:15 = 2:45.",
+   "qh": "एक घड़ी 9:15 बजा रही है। समतल दर्पण में उसका प्रतिबिंब कितना समय दिखाएगा?",
+   "oh": [
+    "2:15",
+    "3:45",
+    "1:45",
+    "2:45"
+   ],
+   "eh": "दर्पण का समय = 11:60 − वास्तविक समय = 11:60 − 9:15 = 2:45।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.clock-mirror",
+   "d": "MEDIUM",
+   "q": "A clock shows 6:50. What time will its image in a plane mirror show?",
+   "o": [
+    "6:50",
+    "5:10",
+    "5:40",
+    "5:50"
+   ],
+   "a": 1,
+   "e": "Mirror time = 11:60 − actual time = 11:60 − 6:50 = 5:10.",
+   "qh": "एक घड़ी 6:50 बजा रही है। समतल दर्पण में उसका प्रतिबिंब कितना समय दिखाएगा?",
+   "oh": [
+    "6:50",
+    "5:10",
+    "5:40",
+    "5:50"
+   ],
+   "eh": "दर्पण का समय = 11:60 − वास्तविक समय = 11:60 − 6:50 = 5:10।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.painted-cube",
+   "d": "MEDIUM",
+   "q": "A cube painted red on all faces is cut into 27 equal small cubes. How many small cubes have exactly two faces painted?",
+   "o": [
+    "8",
+    "12",
+    "18",
+    "1"
+   ],
+   "a": 1,
+   "e": "Each edge has 3 cubes. Three faces: 8 (corners); two: 12 × (3 − 2); one: 6 × (3 − 2)²; none: (3 − 2)³. Answer: 12.",
+   "qh": "सभी फलकों पर लाल रंग से रंगे एक घन को 27 बराबर छोटे घनों में काटा गया। कितने छोटे घनों के ठीक दो फलक रंगे हैं?",
+   "oh": [
+    "8",
+    "12",
+    "18",
+    "1"
+   ],
+   "eh": "हर किनारे पर 3 घन हैं। तीन फलक: 8 (कोने); दो: 12 × (3 − 2); एक: 6 × (3 − 2)²; कोई नहीं: (3 − 2)³। उत्तर: 12।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.painted-cube",
+   "d": "MEDIUM",
+   "q": "A cube painted red on all faces is cut into 64 equal small cubes. How many small cubes have exactly one face painted?",
+   "o": [
+    "16",
+    "24",
+    "64",
+    "8"
+   ],
+   "a": 1,
+   "e": "Each edge has 4 cubes. Three faces: 8 (corners); two: 12 × (4 − 2); one: 6 × (4 − 2)²; none: (4 − 2)³. Answer: 24.",
+   "qh": "सभी फलकों पर लाल रंग से रंगे एक घन को 64 बराबर छोटे घनों में काटा गया। कितने छोटे घनों के ठीक एक फलक रंगे हैं?",
+   "oh": [
+    "16",
+    "24",
+    "64",
+    "8"
+   ],
+   "eh": "हर किनारे पर 4 घन हैं। तीन फलक: 8 (कोने); दो: 12 × (4 − 2); एक: 6 × (4 − 2)²; कोई नहीं: (4 − 2)³। उत्तर: 24।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.painted-cube",
+   "d": "MEDIUM",
+   "q": "A cube painted red on all faces is cut into 64 equal small cubes. How many small cubes have no face painted?",
+   "o": [
+    "64",
+    "16",
+    "14",
+    "8"
+   ],
+   "a": 3,
+   "e": "Each edge has 4 cubes. Three faces: 8 (corners); two: 12 × (4 − 2); one: 6 × (4 − 2)²; none: (4 − 2)³. Answer: 8.",
+   "qh": "सभी फलकों पर लाल रंग से रंगे एक घन को 64 बराबर छोटे घनों में काटा गया। कितने छोटे घनों के किसी भी फलक पर रंग नहीं है?",
+   "oh": [
+    "64",
+    "16",
+    "14",
+    "8"
+   ],
+   "eh": "हर किनारे पर 4 घन हैं। तीन फलक: 8 (कोने); दो: 12 × (4 − 2); एक: 6 × (4 − 2)²; कोई नहीं: (4 − 2)³। उत्तर: 8।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.painted-cube",
+   "d": "HARD",
+   "q": "A cube painted red on all faces is cut into 125 equal small cubes. How many small cubes have exactly two faces painted?",
+   "o": [
+    "36",
+    "27",
+    "42",
+    "8"
+   ],
+   "a": 0,
+   "e": "Each edge has 5 cubes. Three faces: 8 (corners); two: 12 × (5 − 2); one: 6 × (5 − 2)²; none: (5 − 2)³. Answer: 36.",
+   "qh": "सभी फलकों पर लाल रंग से रंगे एक घन को 125 बराबर छोटे घनों में काटा गया। कितने छोटे घनों के ठीक दो फलक रंगे हैं?",
+   "oh": [
+    "36",
+    "27",
+    "42",
+    "8"
+   ],
+   "eh": "हर किनारे पर 5 घन हैं। तीन फलक: 8 (कोने); दो: 12 × (5 − 2); एक: 6 × (5 − 2)²; कोई नहीं: (5 − 2)³। उत्तर: 36।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.painted-cube",
+   "d": "HARD",
+   "q": "A cube painted red on all faces is cut into 125 equal small cubes. How many small cubes have no face painted?",
+   "o": [
+    "20",
+    "36",
+    "27",
+    "125"
+   ],
+   "a": 2,
+   "e": "Each edge has 5 cubes. Three faces: 8 (corners); two: 12 × (5 − 2); one: 6 × (5 − 2)²; none: (5 − 2)³. Answer: 27.",
+   "qh": "सभी फलकों पर लाल रंग से रंगे एक घन को 125 बराबर छोटे घनों में काटा गया। कितने छोटे घनों के किसी भी फलक पर रंग नहीं है?",
+   "oh": [
+    "20",
+    "36",
+    "27",
+    "125"
+   ],
+   "eh": "हर किनारे पर 5 घन हैं। तीन फलक: 8 (कोने); दो: 12 × (5 − 2); एक: 6 × (5 − 2)²; कोई नहीं: (5 − 2)³। उत्तर: 27।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.painted-cube",
+   "d": "MEDIUM",
+   "q": "A cube painted red on all faces is cut into 27 equal small cubes. How many small cubes have exactly one face painted?",
+   "o": [
+    "12",
+    "27",
+    "18",
+    "6"
+   ],
+   "a": 3,
+   "e": "Each edge has 3 cubes. Three faces: 8 (corners); two: 12 × (3 − 2); one: 6 × (3 − 2)²; none: (3 − 2)³. Answer: 6.",
+   "qh": "सभी फलकों पर लाल रंग से रंगे एक घन को 27 बराबर छोटे घनों में काटा गया। कितने छोटे घनों के ठीक एक फलक रंगे हैं?",
+   "oh": [
+    "12",
+    "27",
+    "18",
+    "6"
+   ],
+   "eh": "हर किनारे पर 3 घन हैं। तीन फलक: 8 (कोने); दो: 12 × (3 − 2); एक: 6 × (3 − 2)²; कोई नहीं: (3 − 2)³। उत्तर: 6।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.painted-cube",
+   "d": "HARD",
+   "q": "A cube painted red on all faces is cut into 216 equal small cubes. How many small cubes have exactly one face painted?",
+   "o": [
+    "96",
+    "216",
+    "24",
+    "48"
+   ],
+   "a": 0,
+   "e": "Each edge has 6 cubes. Three faces: 8 (corners); two: 12 × (6 − 2); one: 6 × (6 − 2)²; none: (6 − 2)³. Answer: 96.",
+   "qh": "सभी फलकों पर लाल रंग से रंगे एक घन को 216 बराबर छोटे घनों में काटा गया। कितने छोटे घनों के ठीक एक फलक रंगे हैं?",
+   "oh": [
+    "96",
+    "216",
+    "24",
+    "48"
+   ],
+   "eh": "हर किनारे पर 6 घन हैं। तीन फलक: 8 (कोने); दो: 12 × (6 − 2); एक: 6 × (6 − 2)²; कोई नहीं: (6 − 2)³। उत्तर: 96।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.painted-cube",
+   "d": "MEDIUM",
+   "q": "A cube painted red on all faces is cut into 64 equal small cubes. How many small cubes have three faces painted?",
+   "o": [
+    "64",
+    "24",
+    "8",
+    "14"
+   ],
+   "a": 2,
+   "e": "Each edge has 4 cubes. Three faces: 8 (corners); two: 12 × (4 − 2); one: 6 × (4 − 2)²; none: (4 − 2)³. Answer: 8.",
+   "qh": "सभी फलकों पर लाल रंग से रंगे एक घन को 64 बराबर छोटे घनों में काटा गया। कितने छोटे घनों के तीन फलक रंगे हैं?",
+   "oh": [
+    "64",
+    "24",
+    "8",
+    "14"
+   ],
+   "eh": "हर किनारे पर 4 घन हैं। तीन फलक: 8 (कोने); दो: 12 × (4 − 2); एक: 6 × (4 − 2)²; कोई नहीं: (4 − 2)³। उत्तर: 8।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.dice",
+   "d": "HARD",
+   "q": "A dice has the numbers 1 to 6 on its faces. Different views of the same dice show these three faces together: view 1: 1, 3, 5; view 2: 3, 4, 5; view 3: 1, 3, 6. Which number is opposite 2?",
+   "o": [
+    "1",
+    "4",
+    "3",
+    "6"
+   ],
+   "a": 2,
+   "e": "Faces seen together are never opposite. 3 is seen with 1, 4, 5, 6, so only 2 can be opposite it. The views fix the opposite pairs as 1-4, 2-3, 5-6.",
+   "qh": "एक पासे के फलकों पर 1 से 6 तक संख्याएँ हैं। उसी पासे की अलग-अलग स्थितियों में ये तीन फलक एक साथ दिखते हैं: स्थिति 1: 1, 3, 5; स्थिति 2: 3, 4, 5; स्थिति 3: 1, 3, 6। 2 के विपरीत कौन-सी संख्या है?",
+   "oh": [
+    "1",
+    "4",
+    "3",
+    "6"
+   ],
+   "eh": "एक साथ दिखने वाले फलक कभी विपरीत नहीं होते। 3 के साथ 1, 4, 5, 6 दिखते हैं, अतः इसके विपरीत केवल 2 हो सकता है। स्थितियों से विपरीत युग्म 1-4, 2-3, 5-6 तय होते हैं।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.dice",
+   "d": "HARD",
+   "q": "A dice has the numbers 1 to 6 on its faces. Different views of the same dice show these three faces together: view 1: 2, 3, 5; view 2: 2, 5, 6; view 3: 2, 3, 4. Which number is opposite 4?",
+   "o": [
+    "1",
+    "3",
+    "6",
+    "5"
+   ],
+   "a": 3,
+   "e": "Faces seen together are never opposite.  The views fix the opposite pairs as 1-2, 3-6, 4-5.",
+   "qh": "एक पासे के फलकों पर 1 से 6 तक संख्याएँ हैं। उसी पासे की अलग-अलग स्थितियों में ये तीन फलक एक साथ दिखते हैं: स्थिति 1: 2, 3, 5; स्थिति 2: 2, 5, 6; स्थिति 3: 2, 3, 4। 4 के विपरीत कौन-सी संख्या है?",
+   "oh": [
+    "1",
+    "3",
+    "6",
+    "5"
+   ],
+   "eh": "एक साथ दिखने वाले फलक कभी विपरीत नहीं होते।  स्थितियों से विपरीत युग्म 1-2, 3-6, 4-5 तय होते हैं।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.dice",
+   "d": "HARD",
+   "q": "A dice has the numbers 1 to 6 on its faces. Different views of the same dice show these three faces together: view 1: 2, 4, 6; view 2: 1, 4, 5; view 3: 3, 5, 6. Which number is opposite 1?",
+   "o": [
+    "3",
+    "6",
+    "2",
+    "5"
+   ],
+   "a": 1,
+   "e": "Faces seen together are never opposite. 6 is seen with 2, 3, 4, 5, so only 1 can be opposite it. The views fix the opposite pairs as 1-6, 2-5, 3-4.",
+   "qh": "एक पासे के फलकों पर 1 से 6 तक संख्याएँ हैं। उसी पासे की अलग-अलग स्थितियों में ये तीन फलक एक साथ दिखते हैं: स्थिति 1: 2, 4, 6; स्थिति 2: 1, 4, 5; स्थिति 3: 3, 5, 6। 1 के विपरीत कौन-सी संख्या है?",
+   "oh": [
+    "3",
+    "6",
+    "2",
+    "5"
+   ],
+   "eh": "एक साथ दिखने वाले फलक कभी विपरीत नहीं होते। 6 के साथ 2, 3, 4, 5 दिखते हैं, अतः इसके विपरीत केवल 1 हो सकता है। स्थितियों से विपरीत युग्म 1-6, 2-5, 3-4 तय होते हैं।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.dice",
+   "d": "HARD",
+   "q": "A dice has the numbers 1 to 6 on its faces. Different views of the same dice show these three faces together: view 1: 1, 4, 5; view 2: 2, 3, 4; view 3: 2, 5, 6. Which number is opposite 6?",
+   "o": [
+    "2",
+    "4",
+    "1",
+    "5"
+   ],
+   "a": 1,
+   "e": "Faces seen together are never opposite. 4 is seen with 1, 2, 3, 5, so only 6 can be opposite it. The views fix the opposite pairs as 1-2, 3-5, 4-6.",
+   "qh": "एक पासे के फलकों पर 1 से 6 तक संख्याएँ हैं। उसी पासे की अलग-अलग स्थितियों में ये तीन फलक एक साथ दिखते हैं: स्थिति 1: 1, 4, 5; स्थिति 2: 2, 3, 4; स्थिति 3: 2, 5, 6। 6 के विपरीत कौन-सी संख्या है?",
+   "oh": [
+    "2",
+    "4",
+    "1",
+    "5"
+   ],
+   "eh": "एक साथ दिखने वाले फलक कभी विपरीत नहीं होते। 4 के साथ 1, 2, 3, 5 दिखते हैं, अतः इसके विपरीत केवल 6 हो सकता है। स्थितियों से विपरीत युग्म 1-2, 3-5, 4-6 तय होते हैं।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.dice",
+   "d": "HARD",
+   "q": "A dice has the numbers 1 to 6 on its faces. Different views of the same dice show these three faces together: view 1: 1, 5, 6; view 2: 2, 4, 6; view 3: 1, 2, 3. Which number is opposite 4?",
+   "o": [
+    "6",
+    "1",
+    "5",
+    "3"
+   ],
+   "a": 1,
+   "e": "Faces seen together are never opposite. 1 is seen with 2, 3, 5, 6, so only 4 can be opposite it. The views fix the opposite pairs as 1-4, 2-5, 3-6.",
+   "qh": "एक पासे के फलकों पर 1 से 6 तक संख्याएँ हैं। उसी पासे की अलग-अलग स्थितियों में ये तीन फलक एक साथ दिखते हैं: स्थिति 1: 1, 5, 6; स्थिति 2: 2, 4, 6; स्थिति 3: 1, 2, 3। 4 के विपरीत कौन-सी संख्या है?",
+   "oh": [
+    "6",
+    "1",
+    "5",
+    "3"
+   ],
+   "eh": "एक साथ दिखने वाले फलक कभी विपरीत नहीं होते। 1 के साथ 2, 3, 5, 6 दिखते हैं, अतः इसके विपरीत केवल 4 हो सकता है। स्थितियों से विपरीत युग्म 1-4, 2-5, 3-6 तय होते हैं।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.dice",
+   "d": "HARD",
+   "q": "A dice has the numbers 1 to 6 on its faces. Different views of the same dice show these three faces together: view 1: 1, 4, 5; view 2: 2, 4, 6; view 3: 1, 2, 3. Which number is opposite 5?",
+   "o": [
+    "2",
+    "3",
+    "6",
+    "1"
+   ],
+   "a": 0,
+   "e": "Faces seen together are never opposite. 2 is seen with 1, 3, 4, 6, so only 5 can be opposite it. The views fix the opposite pairs as 1-6, 2-5, 3-4.",
+   "qh": "एक पासे के फलकों पर 1 से 6 तक संख्याएँ हैं। उसी पासे की अलग-अलग स्थितियों में ये तीन फलक एक साथ दिखते हैं: स्थिति 1: 1, 4, 5; स्थिति 2: 2, 4, 6; स्थिति 3: 1, 2, 3। 5 के विपरीत कौन-सी संख्या है?",
+   "oh": [
+    "2",
+    "3",
+    "6",
+    "1"
+   ],
+   "eh": "एक साथ दिखने वाले फलक कभी विपरीत नहीं होते। 2 के साथ 1, 3, 4, 6 दिखते हैं, अतः इसके विपरीत केवल 5 हो सकता है। स्थितियों से विपरीत युग्म 1-6, 2-5, 3-4 तय होते हैं।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.dice",
+   "d": "HARD",
+   "q": "A dice has the numbers 1 to 6 on its faces. Different views of the same dice show these three faces together: view 1: 1, 3, 5; view 2: 3, 4, 6; view 3: 1, 2, 6. Which number is opposite 1?",
+   "o": [
+    "3",
+    "5",
+    "4",
+    "2"
+   ],
+   "a": 2,
+   "e": "Faces seen together are never opposite. 1 is seen with 2, 3, 5, 6, so only 4 can be opposite it. The views fix the opposite pairs as 1-4, 2-3, 5-6.",
+   "qh": "एक पासे के फलकों पर 1 से 6 तक संख्याएँ हैं। उसी पासे की अलग-अलग स्थितियों में ये तीन फलक एक साथ दिखते हैं: स्थिति 1: 1, 3, 5; स्थिति 2: 3, 4, 6; स्थिति 3: 1, 2, 6। 1 के विपरीत कौन-सी संख्या है?",
+   "oh": [
+    "3",
+    "5",
+    "4",
+    "2"
+   ],
+   "eh": "एक साथ दिखने वाले फलक कभी विपरीत नहीं होते। 1 के साथ 2, 3, 5, 6 दिखते हैं, अतः इसके विपरीत केवल 4 हो सकता है। स्थितियों से विपरीत युग्म 1-4, 2-3, 5-6 तय होते हैं।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.dice",
+   "d": "HARD",
+   "q": "A dice has the numbers 1 to 6 on its faces. Different views of the same dice show these three faces together: view 1: 2, 3, 4; view 2: 1, 2, 3; view 3: 2, 4, 5. Which number is opposite 3?",
+   "o": [
+    "4",
+    "5",
+    "6",
+    "1"
+   ],
+   "a": 1,
+   "e": "Faces seen together are never opposite.  The views fix the opposite pairs as 1-4, 2-6, 3-5.",
+   "qh": "एक पासे के फलकों पर 1 से 6 तक संख्याएँ हैं। उसी पासे की अलग-अलग स्थितियों में ये तीन फलक एक साथ दिखते हैं: स्थिति 1: 2, 3, 4; स्थिति 2: 1, 2, 3; स्थिति 3: 2, 4, 5। 3 के विपरीत कौन-सी संख्या है?",
+   "oh": [
+    "4",
+    "5",
+    "6",
+    "1"
+   ],
+   "eh": "एक साथ दिखने वाले फलक कभी विपरीत नहीं होते।  स्थितियों से विपरीत युग्म 1-4, 2-6, 3-5 तय होते हैं।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.paper-fold",
+   "d": "MEDIUM",
+   "q": "A square sheet of paper is folded once in half and then 2 holes are punched through all layers. How many holes will there be when the sheet is opened?",
+   "o": [
+    "8",
+    "4",
+    "2",
+    "6"
+   ],
+   "a": 1,
+   "e": "Each fold doubles the layers: 2 layers × 2 = 4 holes.",
+   "qh": "एक वर्गाकार कागज़ को एक बार आधा मोड़ा गया और फिर सभी परतों में से 2 छेद किए गए। खोलने पर कागज़ में कितने छेद होंगे?",
+   "oh": [
+    "8",
+    "4",
+    "2",
+    "6"
+   ],
+   "eh": "हर मोड़ से परतें दोगुनी होती हैं: 2 परतें × 2 = 4 छेद।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.paper-fold",
+   "d": "MEDIUM",
+   "q": "A square sheet of paper is folded in half twice and then 1 hole is punched through all layers. How many holes will there be when the sheet is opened?",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "a": 2,
+   "e": "Each fold doubles the layers: 4 layers × 1 = 4 holes.",
+   "qh": "एक वर्गाकार कागज़ को दो बार आधा मोड़ा गया और फिर सभी परतों में से 1 छेद किए गए। खोलने पर कागज़ में कितने छेद होंगे?",
+   "oh": [
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "eh": "हर मोड़ से परतें दोगुनी होती हैं: 4 परतें × 1 = 4 छेद।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.paper-fold",
+   "d": "MEDIUM",
+   "q": "A square sheet of paper is folded in half twice and then 2 holes are punched through all layers. How many holes will there be when the sheet is opened?",
+   "o": [
+    "10",
+    "16",
+    "4",
+    "8"
+   ],
+   "a": 3,
+   "e": "Each fold doubles the layers: 4 layers × 2 = 8 holes.",
+   "qh": "एक वर्गाकार कागज़ को दो बार आधा मोड़ा गया और फिर सभी परतों में से 2 छेद किए गए। खोलने पर कागज़ में कितने छेद होंगे?",
+   "oh": [
+    "10",
+    "16",
+    "4",
+    "8"
+   ],
+   "eh": "हर मोड़ से परतें दोगुनी होती हैं: 4 परतें × 2 = 8 छेद।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.paper-fold",
+   "d": "MEDIUM",
+   "q": "A square sheet of paper is folded in half three times and then 1 hole is punched through all layers. How many holes will there be when the sheet is opened?",
+   "o": [
+    "8",
+    "6",
+    "10",
+    "16"
+   ],
+   "a": 0,
+   "e": "Each fold doubles the layers: 8 layers × 1 = 8 holes.",
+   "qh": "एक वर्गाकार कागज़ को तीन बार आधा मोड़ा गया और फिर सभी परतों में से 1 छेद किए गए। खोलने पर कागज़ में कितने छेद होंगे?",
+   "oh": [
+    "8",
+    "6",
+    "10",
+    "16"
+   ],
+   "eh": "हर मोड़ से परतें दोगुनी होती हैं: 8 परतें × 1 = 8 छेद।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.count-triangles",
+   "d": "MEDIUM",
+   "q": "In a triangle, 2 straight lines are drawn from the top corner to different points on the base. How many triangles are there in the figure in all?",
+   "o": [
+    "3",
+    "4",
+    "8",
+    "6"
+   ],
+   "a": 3,
+   "e": "The base is cut into 3 parts; every choice of two of the 4 lines from the top makes a triangle: 4C2 = 6.",
+   "qh": "एक त्रिभुज में ऊपरी शीर्ष से आधार के अलग-अलग बिंदुओं तक 2 सीधी रेखाएँ खींची गईं। आकृति में कुल कितने त्रिभुज हैं?",
+   "oh": [
+    "3",
+    "4",
+    "8",
+    "6"
+   ],
+   "eh": "आधार 3 भागों में बँटता है; शीर्ष से निकली 4 रेखाओं में से कोई भी दो एक त्रिभुज बनाती हैं: 4C2 = 6।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.count-triangles",
+   "d": "MEDIUM",
+   "q": "In a triangle, 3 straight lines are drawn from the top corner to different points on the base. How many triangles are there in the figure in all?",
+   "o": [
+    "13",
+    "7",
+    "10",
+    "4"
+   ],
+   "a": 2,
+   "e": "The base is cut into 4 parts; every choice of two of the 5 lines from the top makes a triangle: 5C2 = 10.",
+   "qh": "एक त्रिभुज में ऊपरी शीर्ष से आधार के अलग-अलग बिंदुओं तक 3 सीधी रेखाएँ खींची गईं। आकृति में कुल कितने त्रिभुज हैं?",
+   "oh": [
+    "13",
+    "7",
+    "10",
+    "4"
+   ],
+   "eh": "आधार 4 भागों में बँटता है; शीर्ष से निकली 5 रेखाओं में से कोई भी दो एक त्रिभुज बनाती हैं: 5C2 = 10।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.count-triangles",
+   "d": "MEDIUM",
+   "q": "In a triangle, 4 straight lines are drawn from the top corner to different points on the base. How many triangles are there in the figure in all?",
+   "o": [
+    "19",
+    "9",
+    "14",
+    "15"
+   ],
+   "a": 3,
+   "e": "The base is cut into 5 parts; every choice of two of the 6 lines from the top makes a triangle: 6C2 = 15.",
+   "qh": "एक त्रिभुज में ऊपरी शीर्ष से आधार के अलग-अलग बिंदुओं तक 4 सीधी रेखाएँ खींची गईं। आकृति में कुल कितने त्रिभुज हैं?",
+   "oh": [
+    "19",
+    "9",
+    "14",
+    "15"
+   ],
+   "eh": "आधार 5 भागों में बँटता है; शीर्ष से निकली 6 रेखाओं में से कोई भी दो एक त्रिभुज बनाती हैं: 6C2 = 15।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.count-squares",
+   "d": "MEDIUM",
+   "q": "A square is divided into a 2 × 2 grid of equal small squares. How many squares of all sizes are there?",
+   "o": [
+    "8",
+    "7",
+    "4",
+    "5"
+   ],
+   "a": 3,
+   "e": "Count squares of each size: 4 + 1 = 5.",
+   "qh": "एक वर्ग को 2 × 2 बराबर छोटे वर्गों के जाल में बाँटा गया है। सभी आकारों के कुल कितने वर्ग हैं?",
+   "oh": [
+    "8",
+    "7",
+    "4",
+    "5"
+   ],
+   "eh": "हर आकार के वर्ग गिनें: 4 + 1 = 5।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.count-squares",
+   "d": "MEDIUM",
+   "q": "A square is divided into a 3 × 3 grid of equal small squares. How many squares of all sizes are there?",
+   "o": [
+    "10",
+    "14",
+    "13",
+    "18"
+   ],
+   "a": 1,
+   "e": "Count squares of each size: 9 + 4 + 1 = 14.",
+   "qh": "एक वर्ग को 3 × 3 बराबर छोटे वर्गों के जाल में बाँटा गया है। सभी आकारों के कुल कितने वर्ग हैं?",
+   "oh": [
+    "10",
+    "14",
+    "13",
+    "18"
+   ],
+   "eh": "हर आकार के वर्ग गिनें: 9 + 4 + 1 = 14।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.count-squares",
+   "d": "HARD",
+   "q": "A square is divided into a 4 × 4 grid of equal small squares. How many squares of all sizes are there?",
+   "o": [
+    "30",
+    "16",
+    "34",
+    "32"
+   ],
+   "a": 0,
+   "e": "Count squares of each size: 16 + 9 + 4 + 1 = 30.",
+   "qh": "एक वर्ग को 4 × 4 बराबर छोटे वर्गों के जाल में बाँटा गया है। सभी आकारों के कुल कितने वर्ग हैं?",
+   "oh": [
+    "30",
+    "16",
+    "34",
+    "32"
+   ],
+   "eh": "हर आकार के वर्ग गिनें: 16 + 9 + 4 + 1 = 30।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.water-image",
+   "d": "MEDIUM",
+   "q": "In the water image of the word 'BOOK', which letters look exactly the same as they do normally?",
+   "o": [
+    "Only O and O",
+    "B, O, O and K",
+    "None of them",
+    "Only B and K"
+   ],
+   "a": 1,
+   "e": "A water image flips top and bottom. B, O and K are symmetric about a horizontal line, so all four letters look the same.",
+   "qh": "शब्द 'BOOK' के जल प्रतिबिंब में कौन-से अक्षर सामान्य जैसे ही दिखते हैं?",
+   "oh": [
+    "Only O and O",
+    "B, O, O and K",
+    "None of them",
+    "Only B and K"
+   ],
+   "eh": "जल प्रतिबिंब ऊपर-नीचे पलटता है। B, O और K क्षैतिज रेखा के सापेक्ष सममित हैं, अतः चारों अक्षर वैसे ही दिखते हैं।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.mirror-letters",
+   "d": "MEDIUM",
+   "q": "Which of these words looks the same in a plane mirror placed to its right?",
+   "o": [
+    "KEEP",
+    "TOOT",
+    "BOOT",
+    "DEED"
+   ],
+   "a": 1,
+   "e": "A mirror swaps left and right. TOOT is a palindrome made of letters (T, O) that are symmetric about a vertical line.",
+   "qh": "दाईं ओर रखे समतल दर्पण में इनमें से कौन-सा शब्द वैसा ही दिखेगा?",
+   "oh": [
+    "KEEP",
+    "TOOT",
+    "BOOT",
+    "DEED"
+   ],
+   "eh": "दर्पण बाएँ-दाएँ बदलता है। TOOT पीछे से भी वही है और इसके अक्षर (T, O) ऊर्ध्वाधर रेखा के सापेक्ष सममित हैं।"
+  },
+  {
+   "t": "rsn-nonverbal",
+   "st": "rsn-nonverbal-figures",
+   "k": "nv.mirror-digits",
+   "d": "MEDIUM",
+   "q": "How many of the digits 0, 3, 6, 8 look the same in a water image (top and bottom swapped)?",
+   "o": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "a": 0,
+   "e": "0, 3 and 8 are symmetric about a horizontal line; 6 turned upside down in water looks different.",
+   "qh": "अंक 0, 3, 6, 8 में से कितने जल प्रतिबिंब (ऊपर-नीचे पलटने) में वैसे ही दिखते हैं?",
+   "oh": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "eh": "0, 3 और 8 क्षैतिज रेखा के सापेक्ष सममित हैं; 6 जल में उलटकर अलग दिखता है।"
+  },
+  {
+   "t": "rsn-statement",
+   "st": "rsn-statement-basic",
+   "k": "rsn.assumption",
+   "d": "MEDIUM",
+   "q": "Statement: \"Wear a helmet while riding a two-wheeler,\" says a traffic police notice. Assumptions: I. Helmets reduce head injuries in accidents. II. People never have accidents. Which assumption is implicit?",
+   "o": [
+    "Only I is implicit",
+    "Only II is implicit",
+    "Both I and II are implicit",
+    "Neither I nor II is implicit"
+   ],
+   "a": 0,
+   "e": "The notice makes sense only if helmets protect riders. II contradicts the need for the notice.",
+   "qh": "कथन: यातायात पुलिस की सूचना: \"दोपहिया चलाते समय हेलमेट पहनें।\" धारणाएँ: I. दुर्घटना में हेलमेट सिर की चोट कम करते हैं। II. लोगों की कभी दुर्घटना नहीं होती। कौन-सी धारणा निहित है?",
+   "oh": [
+    "केवल I निहित है",
+    "केवल II निहित है",
+    "I और II दोनों निहित हैं",
+    "न तो I और न ही II निहित है"
+   ],
+   "eh": "सूचना तभी सार्थक है जब हेलमेट सवार की रक्षा करें। II सूचना की आवश्यकता के विपरीत है।"
+  },
+  {
+   "t": "rsn-statement",
+   "st": "rsn-statement-basic",
+   "k": "rsn.assumption",
+   "d": "MEDIUM",
+   "q": "Statement: The police station has put up a board with the helpline number 112. Assumptions: I. People read boards put up at the police station. II. People may need help in an emergency. Which assumption is implicit?",
+   "o": [
+    "Only I is implicit",
+    "Both I and II are implicit",
+    "Only II is implicit",
+    "Neither I nor II is implicit"
+   ],
+   "a": 1,
+   "e": "A board is useful only if people read it, and a helpline exists because people may need help.",
+   "qh": "कथन: थाने ने हेल्पलाइन नंबर 112 का बोर्ड लगाया है। धारणाएँ: I. लोग थाने पर लगे बोर्ड पढ़ते हैं। II. लोगों को आपात स्थिति में मदद की ज़रूरत पड़ सकती है। कौन-सी धारणा निहित है?",
+   "oh": [
+    "केवल I निहित है",
+    "I और II दोनों निहित हैं",
+    "केवल II निहित है",
+    "न तो I और न ही II निहित है"
+   ],
+   "eh": "बोर्ड तभी उपयोगी है जब लोग पढ़ें, और हेल्पलाइन इसलिए है कि लोगों को मदद चाहिए हो सकती है।"
+  },
+  {
+   "t": "rsn-statement",
+   "st": "rsn-statement-basic",
+   "k": "rsn.assumption",
+   "d": "MEDIUM",
+   "q": "Statement: \"Apply online before 30 June,\" says a recruitment notice. Assumptions: I. Candidates can get access to the internet. II. Applications after 30 June will also be accepted. Which assumption is implicit?",
+   "o": [
+    "Only II is implicit",
+    "Neither I nor II is implicit",
+    "Only I is implicit",
+    "Both I and II are implicit"
+   ],
+   "a": 2,
+   "e": "Asking for online forms assumes candidates can go online. A deadline means late forms are not expected to be accepted.",
+   "qh": "कथन: भर्ती सूचना: \"30 जून से पहले ऑनलाइन आवेदन करें।\" धारणाएँ: I. उम्मीदवार इंटरनेट तक पहुँच सकते हैं। II. 30 जून के बाद के आवेदन भी स्वीकार होंगे। कौन-सी धारणा निहित है?",
+   "oh": [
+    "केवल II निहित है",
+    "न तो I और न ही II निहित है",
+    "केवल I निहित है",
+    "I और II दोनों निहित हैं"
+   ],
+   "eh": "ऑनलाइन आवेदन माँगना मानता है कि उम्मीदवार ऑनलाइन जा सकते हैं। अंतिम तिथि का अर्थ है देर से आए आवेदन स्वीकार नहीं होंगे।"
+  },
+  {
+   "t": "rsn-statement",
+   "st": "rsn-statement-basic",
+   "k": "rsn.assumption",
+   "d": "MEDIUM",
+   "q": "Statement: The city will add more buses on the route to the new college. Assumptions: I. Many students will travel on that route. II. All students own cars. Which assumption is implicit?",
+   "o": [
+    "Only II is implicit",
+    "Neither I nor II is implicit",
+    "Both I and II are implicit",
+    "Only I is implicit"
+   ],
+   "a": 3,
+   "e": "More buses assume more riders; II would make the buses unnecessary.",
+   "qh": "कथन: शहर नए कॉलेज वाले मार्ग पर और बसें चलाएगा। धारणाएँ: I. उस मार्ग पर बहुत से विद्यार्थी यात्रा करेंगे। II. सभी विद्यार्थियों के पास कारें हैं। कौन-सी धारणा निहित है?",
+   "oh": [
+    "केवल II निहित है",
+    "न तो I और न ही II निहित है",
+    "I और II दोनों निहित हैं",
+    "केवल I निहित है"
+   ],
+   "eh": "अधिक बसें अधिक यात्रियों को मानती हैं; II से बसें अनावश्यक हो जातीं।"
+  },
+  {
+   "t": "rsn-statement",
+   "st": "rsn-statement-basic",
+   "k": "rsn.assumption",
+   "d": "MEDIUM",
+   "q": "Statement: \"Keep your valuables safe; pickpockets are active in the fair,\" announces the police. Assumptions: I. People will pay attention to the announcement. II. The police cannot catch any pickpocket. Which assumption is implicit?",
+   "o": [
+    "Only I is implicit",
+    "Only II is implicit",
+    "Neither I nor II is implicit",
+    "Both I and II are implicit"
+   ],
+   "a": 0,
+   "e": "An announcement assumes people listen. Warning people does not assume the police are helpless.",
+   "qh": "कथन: पुलिस घोषणा: \"मेले में जेबकतरे सक्रिय हैं, अपना क़ीमती सामान सुरक्षित रखें।\" धारणाएँ: I. लोग घोषणा पर ध्यान देंगे। II. पुलिस किसी जेबकतरे को नहीं पकड़ सकती। कौन-सी धारणा निहित है?",
+   "oh": [
+    "केवल I निहित है",
+    "केवल II निहित है",
+    "न तो I और न ही II निहित है",
+    "I और II दोनों निहित हैं"
+   ],
+   "eh": "घोषणा मानती है कि लोग सुनेंगे। चेतावनी देना यह नहीं मानता कि पुलिस असहाय है।"
+  },
+  {
+   "t": "rsn-statement",
+   "st": "rsn-statement-basic",
+   "k": "rsn.assumption",
+   "d": "MEDIUM",
+   "q": "Statement: The school has asked parents to send children with water bottles in summer. Assumptions: I. Drinking water helps children in hot weather. II. Parents will follow the school's request. Which assumption is implicit?",
+   "o": [
+    "Only I is implicit",
+    "Neither I nor II is implicit",
+    "Only II is implicit",
+    "Both I and II are implicit"
+   ],
+   "a": 3,
+   "e": "The request makes sense only if water helps and if parents are expected to act on it.",
+   "qh": "कथन: स्कूल ने गर्मियों में अभिभावकों से बच्चों को पानी की बोतल के साथ भेजने को कहा। धारणाएँ: I. गर्म मौसम में पानी पीना बच्चों के लिए सहायक है। II. अभिभावक स्कूल का अनुरोध मानेंगे। कौन-सी धारणा निहित है?",
+   "oh": [
+    "केवल I निहित है",
+    "न तो I और न ही II निहित है",
+    "केवल II निहित है",
+    "I और II दोनों निहित हैं"
+   ],
+   "eh": "अनुरोध तभी सार्थक है जब पानी सहायक हो और अभिभावकों से इसे मानने की आशा हो।"
+  },
+  {
+   "t": "rsn-statement",
+   "st": "rsn-statement-basic",
+   "k": "rsn.assumption",
+   "d": "MEDIUM",
+   "q": "Statement: Use the stairs in case of fire; do not use the lift. Assumptions: I. A lift may stop working during a fire. II. Stairs are never crowded. Which assumption is implicit?",
+   "o": [
+    "Neither I nor II is implicit",
+    "Only I is implicit",
+    "Only II is implicit",
+    "Both I and II are implicit"
+   ],
+   "a": 1,
+   "e": "The rule assumes lifts are unsafe in a fire; it says nothing about crowding.",
+   "qh": "कथन: आग लगने पर सीढ़ियों का उपयोग करें; लिफ़्ट का नहीं। धारणाएँ: I. आग के दौरान लिफ़्ट बंद हो सकती है। II. सीढ़ियों पर कभी भीड़ नहीं होती। कौन-सी धारणा निहित है?",
+   "oh": [
+    "न तो I और न ही II निहित है",
+    "केवल I निहित है",
+    "केवल II निहित है",
+    "I और II दोनों निहित हैं"
+   ],
+   "eh": "नियम मानता है कि आग में लिफ़्ट असुरक्षित है; भीड़ के बारे में कुछ नहीं कहता।"
+  },
+  {
+   "t": "rsn-statement",
+   "st": "rsn-statement-basic",
+   "k": "rsn.assumption",
+   "d": "MEDIUM",
+   "q": "Statement: The bank sends an SMS for every withdrawal from an account. Assumptions: I. Customers carry mobile phones. II. Every customer withdraws money daily. Which assumption is implicit?",
+   "o": [
+    "Only II is implicit",
+    "Only I is implicit",
+    "Both I and II are implicit",
+    "Neither I nor II is implicit"
+   ],
+   "a": 1,
+   "e": "An SMS alert assumes customers have phones; how often they withdraw is not assumed.",
+   "qh": "कथन: बैंक खाते से हर निकासी पर SMS भेजता है। धारणाएँ: I. ग्राहक मोबाइल फ़ोन रखते हैं। II. हर ग्राहक रोज़ पैसे निकालता है। कौन-सी धारणा निहित है?",
+   "oh": [
+    "केवल II निहित है",
+    "केवल I निहित है",
+    "I और II दोनों निहित हैं",
+    "न तो I और न ही II निहित है"
+   ],
+   "eh": "SMS सूचना मानती है कि ग्राहकों के पास फ़ोन है; वे कितनी बार निकालते हैं, यह नहीं माना गया।"
+  },
+  {
+   "t": "ma-emotional",
+   "st": "ma-emotional-situations",
+   "k": "ma.emotional",
+   "d": "EASY",
+   "q": "While on duty, a person shouts at you angrily because his complaint was not written down quickly. What should you do?",
+   "o": [
+    "Shout back at him",
+    "Ignore him until he stops",
+    "Ask him to leave the station",
+    "Stay calm, listen to him and write down his complaint"
+   ],
+   "a": 3,
+   "e": "A calm reply and doing the job settle the matter; anger or ignoring makes it worse.",
+   "qh": "ड्यूटी पर एक व्यक्ति आप पर ग़ुस्से में चिल्लाता है क्योंकि उसकी शिकायत जल्दी दर्ज नहीं हुई। आपको क्या करना चाहिए?",
+   "oh": [
+    "उस पर वापस चिल्लाएँ",
+    "उसके चुप होने तक उसे अनदेखा करें",
+    "उसे थाने से जाने को कहें",
+    "शांत रहकर उसकी बात सुनें और शिकायत दर्ज करें"
+   ],
+   "eh": "शांत उत्तर और काम करना मामला सुलझाता है; ग़ुस्सा या अनदेखी इसे बिगाड़ती है।"
+  },
+  {
+   "t": "ma-emotional",
+   "st": "ma-emotional-situations",
+   "k": "ma.emotional",
+   "d": "EASY",
+   "q": "A new colleague is struggling to learn the computer system at the station. What would you do?",
+   "o": [
+    "Show him how it works when you are free",
+    "Report him to the officer as slow",
+    "Do his work yourself every day",
+    "Laugh at his mistakes"
+   ],
+   "a": 0,
+   "e": "Helping a colleague learn builds the team; doing his work for him does not help him learn.",
+   "qh": "थाने में एक नया साथी कंप्यूटर प्रणाली सीखने में परेशान है। आप क्या करेंगे?",
+   "oh": [
+    "ख़ाली होने पर उसे काम करना दिखाएँ",
+    "अधिकारी से उसकी धीमेपन की शिकायत करें",
+    "हर दिन उसका काम ख़ुद करें",
+    "उसकी ग़लतियों पर हँसें"
+   ],
+   "eh": "साथी को सिखाना टीम को मज़बूत करता है; उसका काम ख़ुद करने से वह नहीं सीखता।"
+  },
+  {
+   "t": "ma-emotional",
+   "st": "ma-emotional-situations",
+   "k": "ma.emotional",
+   "d": "EASY",
+   "q": "You made a mistake in a report that your senior has not noticed. What is the right thing to do?",
+   "o": [
+    "Destroy the report",
+    "Tell your senior and correct it",
+    "Blame a colleague",
+    "Keep quiet since nobody noticed"
+   ],
+   "a": 1,
+   "e": "Owning up and fixing the error is honest and protects the work.",
+   "qh": "आपसे एक रिपोर्ट में ग़लती हुई है जो वरिष्ठ ने नहीं देखी। सही क्या है?",
+   "oh": [
+    "रिपोर्ट नष्ट कर दें",
+    "वरिष्ठ को बताएँ और उसे सुधारें",
+    "किसी साथी पर दोष डालें",
+    "चुप रहें क्योंकि किसी ने नहीं देखा"
+   ],
+   "eh": "ग़लती मानकर सुधारना ईमानदारी है और काम की रक्षा करता है।"
+  },
+  {
+   "t": "ma-emotional",
+   "st": "ma-emotional-situations",
+   "k": "ma.emotional",
+   "d": "EASY",
+   "q": "An elderly woman at the bus stand looks lost and worried. What would you do?",
+   "o": [
+    "Walk away; it is not your concern",
+    "Ask her to sit and leave her alone",
+    "Politely ask if she needs help",
+    "Wait for someone else to help"
+   ],
+   "a": 2,
+   "e": "Offering help politely is the caring and responsible response.",
+   "qh": "बस स्टैंड पर एक बुज़ुर्ग महिला खोई और परेशान दिख रही है। आप क्या करेंगे?",
+   "oh": [
+    "चले जाएँ; यह आपका मामला नहीं",
+    "उन्हें बैठने को कहकर अकेला छोड़ दें",
+    "विनम्रता से पूछें कि क्या उन्हें मदद चाहिए",
+    "किसी और के मदद करने की प्रतीक्षा करें"
+   ],
+   "eh": "विनम्रता से मदद की पेशकश करना संवेदनशील और ज़िम्मेदार व्यवहार है।"
+  },
+  {
+   "t": "ma-emotional",
+   "st": "ma-emotional-situations",
+   "k": "ma.emotional",
+   "d": "EASY",
+   "q": "Your team loses a sports match because of a mistake by one player. How should you react?",
+   "o": [
+    "Stop playing with the team",
+    "Blame him in front of everyone",
+    "Encourage him and plan better for the next match",
+    "Ask for him to be thrown out"
+   ],
+   "a": 2,
+   "e": "Support and learning from the loss keep the team together.",
+   "qh": "एक खिलाड़ी की ग़लती से आपकी टीम मैच हार जाती है। आपकी प्रतिक्रिया कैसी होनी चाहिए?",
+   "oh": [
+    "टीम के साथ खेलना छोड़ दें",
+    "सबके सामने उसे दोष दें",
+    "उसका हौसला बढ़ाएँ और अगले मैच की बेहतर योजना बनाएँ",
+    "उसे बाहर निकालने की माँग करें"
+   ],
+   "eh": "सहयोग और हार से सीखना टीम को एकजुट रखता है।"
+  },
+  {
+   "t": "ma-emotional",
+   "st": "ma-emotional-situations",
+   "k": "ma.emotional",
+   "d": "EASY",
+   "q": "Two of your friends have had a quarrel and both complain to you about the other. What should you do?",
+   "o": [
+    "Take the side of the one you like more",
+    "Stop talking to both",
+    "Spread their quarrel to others",
+    "Listen to both and help them talk it out"
+   ],
+   "a": 3,
+   "e": "A fair listener who helps them talk is the mature response.",
+   "qh": "आपके दो मित्रों में झगड़ा हुआ है और दोनों आपसे एक-दूसरे की शिकायत करते हैं। आपको क्या करना चाहिए?",
+   "oh": [
+    "जिसे अधिक पसंद करते हैं उसका पक्ष लें",
+    "दोनों से बात करना बंद करें",
+    "उनका झगड़ा दूसरों में फैलाएँ",
+    "दोनों की सुनें और बातचीत से सुलझाने में मदद करें"
+   ],
+   "eh": "दोनों की बात सुनकर बातचीत में मदद करना परिपक्व व्यवहार है।"
+  },
+  {
+   "t": "ma-decision",
+   "st": "ma-decision-situations",
+   "k": "ma.decision",
+   "d": "MEDIUM",
+   "q": "On patrol at night you see smoke coming out of a closed shop. What should you do first?",
+   "o": [
+    "Call the fire service and alert people nearby",
+    "Wait for the owner to come in the morning",
+    "Note it in the diary and continue patrol",
+    "Break in alone to find the cause"
+   ],
+   "a": 0,
+   "e": "Safety comes first: get the fire service and warn people.",
+   "qh": "रात की गश्त में आप एक बंद दुकान से धुआँ निकलता देखते हैं। सबसे पहले क्या करेंगे?",
+   "oh": [
+    "दमकल को फ़ोन करें और आसपास के लोगों को सावधान करें",
+    "सुबह मालिक के आने की प्रतीक्षा करें",
+    "डायरी में लिखकर गश्त जारी रखें",
+    "कारण खोजने अकेले अंदर घुस जाएँ"
+   ],
+   "eh": "सुरक्षा पहले: दमकल बुलाएँ और लोगों को सावधान करें।"
+  },
+  {
+   "t": "ma-decision",
+   "st": "ma-decision-situations",
+   "k": "ma.decision",
+   "d": "MEDIUM",
+   "q": "You find a wallet with money and an identity card on the road. What should you do?",
+   "o": [
+    "Return it to the owner or hand it in at the police station",
+    "Leave it where it is",
+    "Keep the money and throw the wallet",
+    "Give it to the first person who asks"
+   ],
+   "a": 0,
+   "e": "The identity card lets it be returned; handing it in is honest and safe.",
+   "qh": "आपको सड़क पर पैसे और पहचान-पत्र वाला बटुआ मिलता है। आपको क्या करना चाहिए?",
+   "oh": [
+    "उसे मालिक को लौटाएँ या थाने में जमा करें",
+    "उसे वहीं छोड़ दें",
+    "पैसे रख लें और बटुआ फेंक दें",
+    "जो पहले माँगे उसे दे दें"
+   ],
+   "eh": "पहचान-पत्र से उसे लौटाया जा सकता है; जमा करना ईमानदार और सुरक्षित है।"
+  },
+  {
+   "t": "ma-decision",
+   "st": "ma-decision-situations",
+   "k": "ma.decision",
+   "d": "MEDIUM",
+   "q": "A road accident has happened and the injured person is bleeding. A crowd has gathered. What should you do?",
+   "o": [
+    "Leave since others are there",
+    "Look for the driver to punish him",
+    "Call 108 for an ambulance and keep the crowd back",
+    "Take photographs first"
+   ],
+   "a": 2,
+   "e": "Getting medical help quickly saves life; crowd control lets help reach.",
+   "qh": "सड़क दुर्घटना हुई है और घायल का ख़ून बह रहा है। भीड़ जमा है। आपको क्या करना चाहिए?",
+   "oh": [
+    "चले जाएँ क्योंकि दूसरे लोग हैं",
+    "सज़ा देने के लिए चालक को खोजें",
+    "एम्बुलेंस के लिए 108 पर फ़ोन करें और भीड़ हटाएँ",
+    "पहले फ़ोटो लें"
+   ],
+   "eh": "जल्दी चिकित्सा सहायता जान बचाती है; भीड़ हटाने से मदद पहुँचती है।"
+  },
+  {
+   "t": "ma-decision",
+   "st": "ma-decision-situations",
+   "k": "ma.decision",
+   "d": "MEDIUM",
+   "q": "Your senior gives you an urgent task just as your shift is ending. What is the best decision?",
+   "o": [
+    "Refuse because the shift is over",
+    "Finish the urgent task, or hand it over properly if you cannot",
+    "Leave without telling anyone",
+    "Do it carelessly to finish quickly"
+   ],
+   "a": 1,
+   "e": "Duty and proper hand-over matter more than the clock.",
+   "qh": "आपकी पाली ख़त्म होते ही वरिष्ठ आपको एक ज़रूरी काम देते हैं। सबसे अच्छा निर्णय क्या है?",
+   "oh": [
+    "पाली ख़त्म होने के कारण मना कर दें",
+    "ज़रूरी काम पूरा करें, या न कर सकें तो ठीक से सौंपें",
+    "किसी को बताए बिना चले जाएँ",
+    "जल्दी ख़त्म करने के लिए लापरवाही से करें"
+   ],
+   "eh": "समय से अधिक कर्तव्य और ठीक से काम सौंपना महत्त्वपूर्ण है।"
+  },
+  {
+   "t": "ma-decision",
+   "st": "ma-decision-situations",
+   "k": "ma.decision",
+   "d": "MEDIUM",
+   "q": "A shopkeeper offers you a gift to ignore his illegal parking. What should you do?",
+   "o": [
+    "Ignore both the gift and the parking",
+    "Refuse the gift and act as per the rules",
+    "Accept it this once",
+    "Accept and ask him to move later"
+   ],
+   "a": 1,
+   "e": "Taking a gift to ignore an offence is bribery; act as per law.",
+   "qh": "एक दुकानदार अवैध पार्किंग अनदेखी करने के लिए आपको उपहार देता है। आपको क्या करना चाहिए?",
+   "oh": [
+    "उपहार और पार्किंग दोनों को अनदेखा करें",
+    "उपहार ठुकराएँ और नियम के अनुसार कार्रवाई करें",
+    "इस बार स्वीकार कर लें",
+    "स्वीकार करें और बाद में हटाने को कहें"
+   ],
+   "eh": "अपराध अनदेखा करने के लिए उपहार लेना रिश्वत है; क़ानून के अनुसार कार्रवाई करें।"
+  },
+  {
+   "t": "ma-sentence",
+   "st": "ma-sentence-order",
+   "k": "ma.word-meaning",
+   "d": "EASY",
+   "q": "Which word is a synonym of the Hindi word 'अग्नि' (fire)?",
+   "o": [
+    "अनल",
+    "अनिल",
+    "अचल",
+    "अंबर"
+   ],
+   "a": 0,
+   "e": "अनल means fire. अनिल is wind, अंबर is sky, अचल is mountain.",
+   "qh": "'अग्नि' का पर्यायवाची शब्द कौन-सा है?",
+   "oh": [
+    "अनल",
+    "अनिल",
+    "अचल",
+    "अंबर"
+   ],
+   "eh": "अनल = आग। अनिल = हवा, अंबर = आकाश, अचल = पर्वत।"
+  },
+  {
+   "t": "ma-sentence",
+   "st": "ma-sentence-order",
+   "k": "ma.word-meaning",
+   "d": "EASY",
+   "q": "Which word is the opposite (antonym) of the Hindi word 'उदय' (rise)?",
+   "o": [
+    "प्रकाश",
+    "आरंभ",
+    "अस्त",
+    "उत्थान"
+   ],
+   "a": 2,
+   "e": "उदय (rise) is opposite to अस्त (set).",
+   "qh": "'उदय' का विलोम शब्द कौन-सा है?",
+   "oh": [
+    "प्रकाश",
+    "आरंभ",
+    "अस्त",
+    "उत्थान"
+   ],
+   "eh": "उदय का विलोम अस्त है।"
+  },
+  {
+   "t": "ma-sentence",
+   "st": "ma-sentence-order",
+   "k": "ma.word-meaning",
+   "d": "EASY",
+   "q": "Which word is a synonym of the Hindi word 'जल' (water)?",
+   "o": [
+    "नीर",
+    "नृप",
+    "नग",
+    "नभ"
+   ],
+   "a": 0,
+   "e": "नीर means water. नभ is sky, नग is mountain, नृप is king.",
+   "qh": "'जल' का पर्यायवाची शब्द कौन-सा है?",
+   "oh": [
+    "नीर",
+    "नृप",
+    "नग",
+    "नभ"
+   ],
+   "eh": "नीर = पानी। नभ = आकाश, नग = पर्वत, नृप = राजा।"
+  },
+  {
+   "t": "ma-sentence",
+   "st": "ma-sentence-order",
+   "k": "ma.word-meaning",
+   "d": "EASY",
+   "q": "Which word is the opposite (antonym) of the Hindi word 'सरल' (simple)?",
+   "o": [
+    "कठिन",
+    "सुगम",
+    "सहज",
+    "आसान"
+   ],
+   "a": 0,
+   "e": "सरल (simple) is opposite to कठिन (difficult); the others mean easy.",
+   "qh": "'सरल' का विलोम शब्द कौन-सा है?",
+   "oh": [
+    "कठिन",
+    "सुगम",
+    "सहज",
+    "आसान"
+   ],
+   "eh": "सरल का विलोम कठिन है; बाकी का अर्थ आसान है।"
+  },
+  {
+   "t": "ma-sentence",
+   "st": "ma-sentence-order",
+   "k": "ma.word-meaning",
+   "d": "EASY",
+   "q": "Which one word stands for 'one who works for the welfare of others' (परोपकारी)?",
+   "o": [
+    "अभिमानी",
+    "स्वार्थी",
+    "परोपकारी",
+    "आलसी"
+   ],
+   "a": 2,
+   "e": "परोपकारी means one who does good to others.",
+   "qh": "'दूसरों की भलाई करने वाला' के लिए एक शब्द कौन-सा है?",
+   "oh": [
+    "अभिमानी",
+    "स्वार्थी",
+    "परोपकारी",
+    "आलसी"
+   ],
+   "eh": "परोपकारी = दूसरों का उपकार करने वाला।"
+  },
+  {
+   "t": "ma-sentence",
+   "st": "ma-sentence-order",
+   "k": "ma.word-meaning",
+   "d": "EASY",
+   "q": "Which word is a synonym of the Hindi word 'सूर्य' (sun)?",
+   "o": [
+    "सुधाकर",
+    "राकेश",
+    "दिनकर",
+    "शशि"
+   ],
+   "a": 2,
+   "e": "दिनकर means sun. शशि, राकेश and सुधाकर mean moon.",
+   "qh": "'सूर्य' का पर्यायवाची शब्द कौन-सा है?",
+   "oh": [
+    "सुधाकर",
+    "राकेश",
+    "दिनकर",
+    "शशि"
+   ],
+   "eh": "दिनकर = सूर्य। शशि, राकेश और सुधाकर = चंद्रमा।"
+  },
+  {
+   "t": "gk-economy",
+   "st": "gk-economy-basics",
+   "k": "gk.economy",
+   "d": "EASY",
+   "q": "Which institution issues currency notes in India (except the one-rupee note)?",
+   "o": [
+    "State Bank of India",
+    "Ministry of Finance",
+    "NITI Aayog",
+    "Reserve Bank of India"
+   ],
+   "a": 3,
+   "e": "The RBI issues notes; the one-rupee note and coins are issued by the Government of India.",
+   "qh": "भारत में मुद्रा नोट (एक रुपये के नोट को छोड़कर) कौन जारी करता है?",
+   "oh": [
+    "भारतीय स्टेट बैंक",
+    "वित्त मंत्रालय",
+    "नीति आयोग",
+    "भारतीय रिज़र्व बैंक"
+   ],
+   "eh": "RBI नोट जारी करता है; एक रुपये का नोट और सिक्के भारत सरकार जारी करती है।"
+  },
+  {
+   "t": "gk-economy",
+   "st": "gk-economy-basics",
+   "k": "gk.economy",
+   "d": "EASY",
+   "q": "GST in India came into force on:",
+   "o": [
+    "1 July 2017",
+    "1 January 2018",
+    "15 August 2016",
+    "1 April 2017"
+   ],
+   "a": 0,
+   "e": "GST came into force on 1 July 2017.",
+   "qh": "भारत में GST कब लागू हुआ?",
+   "oh": [
+    "1 July 2017",
+    "1 January 2018",
+    "15 August 2016",
+    "1 April 2017"
+   ],
+   "eh": "GST 1 जुलाई 2017 से लागू हुआ।"
+  },
+  {
+   "t": "gk-economy",
+   "st": "gk-economy-basics",
+   "k": "gk.economy",
+   "d": "MEDIUM",
+   "q": "The repo rate is the rate at which:",
+   "o": [
+    "The RBI lends short-term money to banks",
+    "The government borrows from the public",
+    "Banks pay interest on savings",
+    "Banks lend to farmers"
+   ],
+   "a": 0,
+   "e": "Repo rate is the rate at which the RBI lends to commercial banks against securities.",
+   "qh": "रेपो दर वह दर है जिस पर:",
+   "oh": [
+    "RBI बैंकों को अल्पकालिक ऋण देता है",
+    "सरकार जनता से उधार लेती है",
+    "बैंक बचत पर ब्याज देते हैं",
+    "बैंक किसानों को ऋण देते हैं"
+   ],
+   "eh": "रेपो दर वह दर है जिस पर RBI प्रतिभूतियों के बदले वाणिज्यिक बैंकों को ऋण देता है।"
+  },
+  {
+   "t": "gk-economy",
+   "st": "gk-economy-basics",
+   "k": "gk.economy",
+   "d": "EASY",
+   "q": "Which index is used in India to measure retail inflation?",
+   "o": [
+    "Sensex",
+    "Index of Industrial Production",
+    "Consumer Price Index (CPI)",
+    "Wholesale Price Index (WPI)"
+   ],
+   "a": 2,
+   "e": "Retail inflation is measured by the CPI, which the RBI targets at 4%.",
+   "qh": "भारत में खुदरा मुद्रास्फीति मापने के लिए किस सूचकांक का उपयोग होता है?",
+   "oh": [
+    "सेंसेक्स",
+    "औद्योगिक उत्पादन सूचकांक",
+    "उपभोक्ता मूल्य सूचकांक (CPI)",
+    "थोक मूल्य सूचकांक (WPI)"
+   ],
+   "eh": "खुदरा मुद्रास्फीति CPI से मापी जाती है, जिसका RBI लक्ष्य 4% है।"
+  },
+  {
+   "t": "gk-economy",
+   "st": "gk-economy-basics",
+   "k": "gk.economy",
+   "d": "MEDIUM",
+   "q": "PM-KISAN gives eligible farmer families how much money a year?",
+   "o": [
+    "₹6,000",
+    "₹10,000",
+    "₹4,000",
+    "₹12,000"
+   ],
+   "a": 0,
+   "e": "₹6,000 a year in three instalments of ₹2,000.",
+   "qh": "पीएम-किसान पात्र किसान परिवारों को प्रति वर्ष कितनी राशि देता है?",
+   "oh": [
+    "₹6,000",
+    "₹10,000",
+    "₹4,000",
+    "₹12,000"
+   ],
+   "eh": "₹2,000 की तीन किस्तों में प्रति वर्ष ₹6,000।"
+  },
+  {
+   "t": "gk-economy",
+   "st": "gk-economy-basics",
+   "k": "gk.economy",
+   "d": "MEDIUM",
+   "q": "Which sector employs the largest share of India's workforce?",
+   "o": [
+    "Agriculture",
+    "Manufacturing",
+    "Information technology",
+    "Mining"
+   ],
+   "a": 0,
+   "e": "Agriculture still employs the largest share (around 45%), though services give the largest share of GDP.",
+   "qh": "भारत के कार्यबल का सबसे बड़ा हिस्सा किस क्षेत्र में लगा है?",
+   "oh": [
+    "कृषि",
+    "विनिर्माण",
+    "सूचना प्रौद्योगिकी",
+    "खनन"
+   ],
+   "eh": "कृषि अभी भी सबसे बड़ा हिस्सा (लगभग 45%) रोज़गार देती है, हालाँकि GDP में सबसे बड़ा हिस्सा सेवाओं का है।"
+  },
+  {
+   "t": "gk-economy",
+   "st": "gk-economy-basics",
+   "k": "gk.economy",
+   "d": "MEDIUM",
+   "q": "Which sector contributes the largest share of India's GDP?",
+   "o": [
+    "Mining",
+    "Industry",
+    "Services",
+    "Agriculture"
+   ],
+   "a": 2,
+   "e": "The services sector contributes more than half of India's GVA.",
+   "qh": "भारत के GDP में सबसे बड़ा योगदान किस क्षेत्र का है?",
+   "oh": [
+    "खनन",
+    "उद्योग",
+    "सेवा",
+    "कृषि"
+   ],
+   "eh": "सेवा क्षेत्र भारत के GVA का आधे से अधिक योगदान देता है।"
+  },
+  {
+   "t": "gk-economy",
+   "st": "gk-economy-basics",
+   "k": "gk.economy",
+   "d": "EASY",
+   "q": "Jan Dhan Yojana is mainly about:",
+   "o": [
+    "Crop insurance",
+    "Free cooking gas",
+    "Bank accounts for all households",
+    "Housing for the poor"
+   ],
+   "a": 2,
+   "e": "PM Jan Dhan Yojana (2014) is for financial inclusion through zero-balance bank accounts.",
+   "qh": "जन धन योजना मुख्यतः किससे संबंधित है?",
+   "oh": [
+    "फ़सल बीमा",
+    "मुफ़्त रसोई गैस",
+    "सभी परिवारों के बैंक खाते",
+    "ग़रीबों के लिए आवास"
+   ],
+   "eh": "पीएम जन धन योजना (2014) शून्य-शेष बैंक खातों से वित्तीय समावेशन के लिए है।"
+  },
+  {
+   "t": "gk-economy",
+   "st": "gk-economy-basics",
+   "k": "gk.economy",
+   "d": "MEDIUM",
+   "q": "Who presents the Union Budget in Parliament?",
+   "o": [
+    "The Prime Minister",
+    "The President",
+    "The RBI Governor",
+    "The Union Finance Minister"
+   ],
+   "a": 3,
+   "e": "The Finance Minister presents the Budget (the Annual Financial Statement, Article 112).",
+   "qh": "संसद में केंद्रीय बजट कौन प्रस्तुत करता है?",
+   "oh": [
+    "प्रधानमंत्री",
+    "राष्ट्रपति",
+    "RBI गवर्नर",
+    "केंद्रीय वित्त मंत्री"
+   ],
+   "eh": "वित्त मंत्री बजट (वार्षिक वित्तीय विवरण, अनुच्छेद 112) प्रस्तुत करते हैं।"
+  },
+  {
+   "t": "gk-economy",
+   "st": "gk-economy-basics",
+   "k": "gk.economy",
+   "d": "MEDIUM",
+   "q": "NABARD mainly provides finance for:",
+   "o": [
+    "Large industries",
+    "Agriculture and rural development",
+    "Housing in cities",
+    "Foreign trade"
+   ],
+   "a": 1,
+   "e": "NABARD (1982) is the apex bank for agriculture and rural development.",
+   "qh": "नाबार्ड मुख्यतः किसके लिए वित्त प्रदान करता है?",
+   "oh": [
+    "बड़े उद्योग",
+    "कृषि एवं ग्रामीण विकास",
+    "शहरों में आवास",
+    "विदेश व्यापार"
+   ],
+   "eh": "नाबार्ड (1982) कृषि एवं ग्रामीण विकास का शीर्ष बैंक है।"
+  },
+  {
+   "t": "gk-economy",
+   "st": "gk-economy-basics",
+   "k": "gk.economy",
+   "d": "HARD",
+   "q": "The fiscal deficit of the government is:",
+   "o": [
+    "Total expenditure minus total receipts other than borrowings",
+    "Imports minus exports",
+    "Interest payments only",
+    "Revenue expenditure minus revenue receipts"
+   ],
+   "a": 0,
+   "e": "Fiscal deficit shows how much the government must borrow; revenue expenditure minus revenue receipts is the revenue deficit.",
+   "qh": "सरकार का राजकोषीय घाटा क्या है?",
+   "oh": [
+    "कुल व्यय − उधार को छोड़कर कुल प्राप्तियाँ",
+    "आयात − निर्यात",
+    "केवल ब्याज भुगतान",
+    "राजस्व व्यय − राजस्व प्राप्तियाँ"
+   ],
+   "eh": "राजकोषीय घाटा बताता है कि सरकार को कितना उधार लेना होगा; राजस्व व्यय − राजस्व प्राप्तियाँ राजस्व घाटा है।"
+  },
+  {
+   "t": "gk-economy",
+   "st": "gk-economy-basics",
+   "k": "gk.economy",
+   "d": "MEDIUM",
+   "q": "In which year was the Reserve Bank of India set up?",
+   "o": [
+    "1947",
+    "1969",
+    "1935",
+    "1949"
+   ],
+   "a": 2,
+   "e": "The RBI was set up on 1 April 1935 and nationalised in 1949.",
+   "qh": "भारतीय रिज़र्व बैंक की स्थापना किस वर्ष हुई?",
+   "oh": [
+    "1947",
+    "1969",
+    "1935",
+    "1949"
+   ],
+   "eh": "RBI की स्थापना 1 अप्रैल 1935 को हुई और 1949 में राष्ट्रीयकरण हुआ।"
+  }
+ ]
+}
