@@ -2,7 +2,7 @@
   "examCode": "RAILWAYS",
   "examName": "RRB NTPC (Graduate and Undergraduate) CBT 1",
   "examNameHi": "आरआरबी एनटीपीसी (स्नातक एवं स्नातक-पूर्व) सीबीटी 1",
-  "version": "2026.1",
+  "version": "2026.2",
   "cycle": "NTPC 2026",
   "conductingBody": "Railway Recruitment Boards (RRB)",
   "verification": "SECONDARY_CONSISTENT",
@@ -122,6 +122,20 @@
               "id": "ntpc-ga-static-core",
               "name": "Static GK",
               "nameHi": "स्थैतिक जीके"
+            }
+          ]
+        },
+        {
+          "id": "ntpc-ga-current",
+          "name": "Current Affairs",
+          "nameHi": "समसामयिकी",
+          "weight": 9,
+          "conceptNote": "Events of the last 12-18 months: appointments, schemes, sports, science, defence.",
+          "subtopics": [
+            {
+              "id": "ntpc-ga-current-core",
+              "name": "Current affairs",
+              "nameHi": "समसामयिकी"
             }
           ]
         }

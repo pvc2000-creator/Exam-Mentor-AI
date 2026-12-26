@@ -4217,6 +4217,1472 @@
    ],
    "a": 2,
    "e": "'Shut down' means close permanently."
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "MEDIUM",
+   "q": "Statements: All pens are books. Some books are tables. Conclusions: I. Some tables are pens. II. All tables being pens is a possibility. Which conclusion(s) follow?",
+   "o": [
+    "Only I follows",
+    "Either I or II follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "a": 2,
+   "e": "Pens and tables both lie inside books but need not meet, so I is not certain. Nothing stops every table from being a pen, so II is possible.",
+   "qh": "कथन: सभी पेन किताबें हैं। कुछ किताबें मेज़ें हैं। निष्कर्ष: I. कुछ मेज़ें पेन हैं। II. सभी मेज़ों के पेन होने की संभावना है। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "केवल I अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "केवल II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "न तो I और न ही II अनुसरण करता है"
+   ],
+   "eh": "पेन और मेज़ दोनों किताबों के भीतर हैं पर ज़रूरी नहीं कि मिलें, अतः I निश्चित नहीं। हर मेज़ का पेन होना संभव है, अतः II।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "MEDIUM",
+   "q": "Statements: No car is a bus. All buses are trucks. Conclusions: I. Some trucks are not cars. II. Some cars are trucks. Which conclusion(s) follow?",
+   "o": [
+    "Both I and II follow",
+    "Only II follows",
+    "Only I follows",
+    "Either I or II follows",
+    "Neither I nor II follows"
+   ],
+   "a": 2,
+   "e": "The trucks that are buses are not cars, so I follows. Cars may or may not be trucks, so II is not certain.",
+   "qh": "कथन: कोई कार बस नहीं है। सभी बसें ट्रक हैं। निष्कर्ष: I. कुछ ट्रक कार नहीं हैं। II. कुछ कारें ट्रक हैं। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "I और II दोनों अनुसरण करते हैं",
+    "केवल II अनुसरण करता है",
+    "केवल I अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है"
+   ],
+   "eh": "जो ट्रक बसें हैं वे कार नहीं हैं, अतः I। कारें ट्रक हो भी सकती हैं और नहीं भी, अतः II निश्चित नहीं।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "HARD",
+   "q": "Statements: Some cups are plates. No plate is a spoon. Conclusions: I. Some cups are not spoons. II. All spoons being cups is a possibility. Which conclusion(s) follow?",
+   "o": [
+    "Either I or II follows",
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Only II follows",
+    "Only I follows"
+   ],
+   "a": 2,
+   "e": "The cups that are plates are not spoons, so I follows. Spoons can all sit in the part of cups that are not plates, so II is possible.",
+   "qh": "कथन: कुछ कप प्लेटें हैं। कोई प्लेट चम्मच नहीं है। निष्कर्ष: I. कुछ कप चम्मच नहीं हैं। II. सभी चम्मचों के कप होने की संभावना है। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "या तो I या II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "केवल II अनुसरण करता है",
+    "केवल I अनुसरण करता है"
+   ],
+   "eh": "जो कप प्लेटें हैं वे चम्मच नहीं, अतः I। सभी चम्मच कप के उस भाग में हो सकते हैं जो प्लेट नहीं है, अतः II संभव है।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "MEDIUM",
+   "q": "Statements: All rivers are lakes. All lakes are ponds. Conclusions: I. All ponds are rivers. II. Some rivers are not ponds. Which conclusion(s) follow?",
+   "o": [
+    "Either I or II follows",
+    "Only I follows",
+    "Neither I nor II follows",
+    "Only II follows",
+    "Both I and II follow"
+   ],
+   "a": 2,
+   "e": "Every river is a pond, so II is false. Ponds may include things that are not rivers, so I is not certain.",
+   "qh": "कथन: सभी नदियाँ झीलें हैं। सभी झीलें तालाब हैं। निष्कर्ष: I. सभी तालाब नदियाँ हैं। II. कुछ नदियाँ तालाब नहीं हैं। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "या तो I या II अनुसरण करता है",
+    "केवल I अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "केवल II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं"
+   ],
+   "eh": "हर नदी तालाब है, अतः II असत्य। तालाबों में नदियों के अलावा भी चीज़ें हो सकती हैं, अतः I निश्चित नहीं।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "MEDIUM",
+   "q": "Statements: Some doors are windows. Some windows are walls. Conclusions: I. Some doors are walls. II. No door is a wall. Which conclusion(s) follow?",
+   "o": [
+    "Only I follows",
+    "Neither I nor II follows",
+    "Either I or II follows",
+    "Both I and II follow",
+    "Only II follows"
+   ],
+   "a": 2,
+   "e": "Neither conclusion is certain, but 'Some doors are walls' and 'No door is a wall' are about the same two groups and one must be true.",
+   "qh": "कथन: कुछ दरवाज़े खिड़कियाँ हैं। कुछ खिड़कियाँ दीवारें हैं। निष्कर्ष: I. कुछ दरवाज़े दीवारें हैं। II. कोई दरवाज़ा दीवार नहीं है। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "केवल I अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "केवल II अनुसरण करता है"
+   ],
+   "eh": "कोई निष्कर्ष निश्चित नहीं, पर 'कुछ दरवाज़े दीवारें हैं' और 'कोई दरवाज़ा दीवार नहीं' उन्हीं दो समूहों पर हैं और एक अवश्य सत्य है।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "HARD",
+   "q": "Statements: Only a few apples are mangoes. All mangoes are grapes. Conclusions: I. Some apples are not mangoes. II. Some apples are grapes. Which conclusion(s) follow?",
+   "o": [
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Either I or II follows"
+   ],
+   "a": 2,
+   "e": "'Only a few apples are mangoes' means some apples are mangoes and some are not, so I follows. The apples that are mangoes are grapes, so II follows.",
+   "qh": "कथन: केवल कुछ सेब आम हैं। सभी आम अंगूर हैं। निष्कर्ष: I. कुछ सेब आम नहीं हैं। II. कुछ सेब अंगूर हैं। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "केवल I अनुसरण करता है",
+    "केवल II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "न तो I और न ही II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है"
+   ],
+   "eh": "'केवल कुछ सेब आम हैं' का अर्थ है कुछ सेब आम हैं और कुछ नहीं, अतः I। जो सेब आम हैं वे अंगूर हैं, अतः II।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "MEDIUM",
+   "q": "Statements: No pencil is an eraser. No eraser is a sharpener. Conclusions: I. No pencil is a sharpener. II. Some pencils are sharpeners. Which conclusion(s) follow?",
+   "o": [
+    "Only II follows",
+    "Both I and II follow",
+    "Either I or II follows",
+    "Neither I nor II follows",
+    "Only I follows"
+   ],
+   "a": 2,
+   "e": "Two negative statements give no definite link between pencils and sharpeners, but the two conclusions form a complementary pair, so one must be true.",
+   "qh": "कथन: कोई पेंसिल रबर नहीं है। कोई रबर शार्पनर नहीं है। निष्कर्ष: I. कोई पेंसिल शार्पनर नहीं है। II. कुछ पेंसिलें शार्पनर हैं। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "केवल II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "या तो I या II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "केवल I अनुसरण करता है"
+   ],
+   "eh": "दो नकारात्मक कथनों से पेंसिल और शार्पनर का कोई निश्चित संबंध नहीं बनता, पर दोनों निष्कर्ष पूरक युग्म हैं, अतः एक अवश्य सत्य है।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "MEDIUM",
+   "q": "Statements: All gold is metal. No metal is plastic. Conclusions: I. No gold is plastic. II. Some plastic being gold is a possibility. Which conclusion(s) follow?",
+   "o": [
+    "Only II follows",
+    "Only I follows",
+    "Neither I nor II follows",
+    "Either I or II follows",
+    "Both I and II follow"
+   ],
+   "a": 1,
+   "e": "Gold lies inside metal and metal is apart from plastic, so no gold is plastic. That rules out II.",
+   "qh": "कथन: सारा सोना धातु है। कोई धातु प्लास्टिक नहीं है। निष्कर्ष: I. कोई सोना प्लास्टिक नहीं है। II. कुछ प्लास्टिक के सोना होने की संभावना है। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "केवल II अनुसरण करता है",
+    "केवल I अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं"
+   ],
+   "eh": "सोना धातु के भीतर है और धातु प्लास्टिक से अलग है, अतः कोई सोना प्लास्टिक नहीं। इससे II असंभव है।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "HARD",
+   "q": "Statements: Some teachers are doctors. All doctors are engineers. No engineer is a lawyer. Conclusions: I. Some teachers are not lawyers. II. Some doctors are lawyers. Which conclusion(s) follow?",
+   "o": [
+    "Both I and II follow",
+    "Neither I nor II follows",
+    "Either I or II follows",
+    "Only I follows",
+    "Only II follows"
+   ],
+   "a": 3,
+   "e": "Teachers who are doctors are engineers and so not lawyers, so I follows. No doctor can be a lawyer, so II is false.",
+   "qh": "कथन: कुछ शिक्षक डॉक्टर हैं। सभी डॉक्टर इंजीनियर हैं। कोई इंजीनियर वकील नहीं है। निष्कर्ष: I. कुछ शिक्षक वकील नहीं हैं। II. कुछ डॉक्टर वकील हैं। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "I और II दोनों अनुसरण करते हैं",
+    "न तो I और न ही II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "केवल I अनुसरण करता है",
+    "केवल II अनुसरण करता है"
+   ],
+   "eh": "जो शिक्षक डॉक्टर हैं वे इंजीनियर हैं और इसलिए वकील नहीं, अतः I। कोई डॉक्टर वकील नहीं हो सकता, अतः II असत्य।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "MEDIUM",
+   "q": "Statements: All roses are flowers. Some flowers are red. Conclusions: I. Some roses are red. II. Some red things are not roses. Which conclusion(s) follow?",
+   "o": [
+    "Only II follows",
+    "Only I follows",
+    "Both I and II follow",
+    "Either I or II follows",
+    "Neither I nor II follows"
+   ],
+   "a": 4,
+   "e": "Red things and roses may or may not meet, and all red things could be roses, so neither is certain. The two are not a complementary pair.",
+   "qh": "कथन: सभी गुलाब फूल हैं। कुछ फूल लाल हैं। निष्कर्ष: I. कुछ गुलाब लाल हैं। II. कुछ लाल चीज़ें गुलाब नहीं हैं। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "केवल II अनुसरण करता है",
+    "केवल I अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "या तो I या II अनुसरण करता है",
+    "न तो I और न ही II अनुसरण करता है"
+   ],
+   "eh": "लाल चीज़ें और गुलाब मिल भी सकते हैं और नहीं भी, और सभी लाल चीज़ें गुलाब भी हो सकती हैं, अतः कोई निश्चित नहीं। ये पूरक युग्म नहीं हैं।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "HARD",
+   "q": "Statements: Some birds are parrots. All parrots are green. Conclusions: I. All green things being birds is a possibility. II. Some birds are green. Which conclusion(s) follow?",
+   "o": [
+    "Neither I nor II follows",
+    "Both I and II follow",
+    "Only I follows",
+    "Only II follows",
+    "Either I or II follows"
+   ],
+   "a": 1,
+   "e": "Birds that are parrots are green, so II follows. Green things can all lie inside birds without breaking a statement, so I is possible.",
+   "qh": "कथन: कुछ पक्षी तोते हैं। सभी तोते हरे हैं। निष्कर्ष: I. सभी हरी चीज़ों के पक्षी होने की संभावना है। II. कुछ पक्षी हरे हैं। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "न तो I और न ही II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "केवल I अनुसरण करता है",
+    "केवल II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है"
+   ],
+   "eh": "जो पक्षी तोते हैं वे हरे हैं, अतः II। सभी हरी चीज़ें पक्षियों के भीतर हो सकती हैं, अतः I संभव है।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "HARD",
+   "q": "Statements: No stone is a brick. Some bricks are tiles. Conclusions: I. Some tiles are not stones. II. All tiles being stones is a possibility. Which conclusion(s) follow?",
+   "o": [
+    "Neither I nor II follows",
+    "Either I or II follows",
+    "Only I follows",
+    "Only II follows",
+    "Both I and II follow"
+   ],
+   "a": 2,
+   "e": "Tiles that are bricks are not stones, so I follows and II is impossible.",
+   "qh": "कथन: कोई पत्थर ईंट नहीं है। कुछ ईंटें टाइलें हैं। निष्कर्ष: I. कुछ टाइलें पत्थर नहीं हैं। II. सभी टाइलों के पत्थर होने की संभावना है। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "न तो I और न ही II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "केवल I अनुसरण करता है",
+    "केवल II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं"
+   ],
+   "eh": "जो टाइलें ईंटें हैं वे पत्थर नहीं, अतः I और II असंभव।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "HARD",
+   "q": "Statements: All keys are locks. Only a few locks are doors. Conclusions: I. All keys being doors is a possibility. II. Some locks are not doors. Which conclusion(s) follow?",
+   "o": [
+    "Only II follows",
+    "Only I follows",
+    "Either I or II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "a": 3,
+   "e": "'Only a few locks are doors' means some locks are not doors, so II follows. The keys can all sit in the part of locks that are doors, so I is possible.",
+   "qh": "कथन: सभी चाबियाँ ताले हैं। केवल कुछ ताले दरवाज़े हैं। निष्कर्ष: I. सभी चाबियों के दरवाज़े होने की संभावना है। II. कुछ ताले दरवाज़े नहीं हैं। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "केवल II अनुसरण करता है",
+    "केवल I अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "न तो I और न ही II अनुसरण करता है"
+   ],
+   "eh": "'केवल कुछ ताले दरवाज़े हैं' का अर्थ है कुछ ताले दरवाज़े नहीं, अतः II। सभी चाबियाँ तालों के उस भाग में हो सकती हैं जो दरवाज़े हैं, अतः I संभव है।"
+  },
+  {
+   "t": "ibps-rsn-misc",
+   "st": "ibps-rsn-misc-core",
+   "k": "rsn.syllogism-possibility",
+   "d": "MEDIUM",
+   "q": "Statements: Some coins are notes. All notes are papers. Conclusions: I. All coins are papers. II. Some papers are coins. Which conclusion(s) follow?",
+   "o": [
+    "Neither I nor II follows",
+    "Either I or II follows",
+    "Both I and II follow",
+    "Only I follows",
+    "Only II follows"
+   ],
+   "a": 4,
+   "e": "Coins that are notes are papers, so some papers are coins. The other coins may not be papers, so I is not certain.",
+   "qh": "कथन: कुछ सिक्के नोट हैं। सभी नोट कागज़ हैं। निष्कर्ष: I. सभी सिक्के कागज़ हैं। II. कुछ कागज़ सिक्के हैं। कौन-सा/से निष्कर्ष अनुसरण करता/करते है/हैं?",
+   "oh": [
+    "न तो I और न ही II अनुसरण करता है",
+    "या तो I या II अनुसरण करता है",
+    "I और II दोनों अनुसरण करते हैं",
+    "केवल I अनुसरण करता है",
+    "केवल II अनुसरण करता है"
+   ],
+   "eh": "जो सिक्के नोट हैं वे कागज़ हैं, अतः कुछ कागज़ सिक्के हैं। बाकी सिक्के कागज़ न हों, अतः I निश्चित नहीं।"
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p3.term",
+   "d": "MEDIUM",
+   "q": "Read the passage and answer the question.\n\nWhen a city adds a new road to ease traffic, the relief is often short-lived. Faster journeys tempt people who once travelled at other hours, took the bus or stayed home, and within a few years the new road is as crowded as the old one. Transport economists call this induced demand. It does not mean roads are useless; it means that the benefit of a road shows up as more trips rather than shorter ones. Cities that want shorter commutes have had more success with congestion charges, which make drivers pay for the delay they impose on others, and with frequent public transport that gives people a real choice.\n\nWhat does 'induced demand' refer to in the passage?",
+   "o": [
+    "People moving out of crowded cities",
+    "Government orders to use public transport",
+    "Higher fuel prices reducing travel",
+    "New road space attracting more trips until it fills up",
+    "Traffic falling after a road is widened"
+   ],
+   "a": 3,
+   "e": "The passage describes faster journeys drawing extra trips until the road is crowded again."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p3.view",
+   "d": "HARD",
+   "q": "Read the passage and answer the question.\n\nWhen a city adds a new road to ease traffic, the relief is often short-lived. Faster journeys tempt people who once travelled at other hours, took the bus or stayed home, and within a few years the new road is as crowded as the old one. Transport economists call this induced demand. It does not mean roads are useless; it means that the benefit of a road shows up as more trips rather than shorter ones. Cities that want shorter commutes have had more success with congestion charges, which make drivers pay for the delay they impose on others, and with frequent public transport that gives people a real choice.\n\nWhich statement best reflects the author's view of new roads?",
+   "o": [
+    "They are completely useless",
+    "They always cut travel times for good",
+    "They are cheaper than congestion charges",
+    "They should replace public transport",
+    "Their benefit appears as more trips rather than shorter commutes"
+   ],
+   "a": 4,
+   "e": "The author says roads are not useless; their benefit shows up as more trips rather than shorter ones."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p3.charge",
+   "d": "MEDIUM",
+   "q": "Read the passage and answer the question.\n\nWhen a city adds a new road to ease traffic, the relief is often short-lived. Faster journeys tempt people who once travelled at other hours, took the bus or stayed home, and within a few years the new road is as crowded as the old one. Transport economists call this induced demand. It does not mean roads are useless; it means that the benefit of a road shows up as more trips rather than shorter ones. Cities that want shorter commutes have had more success with congestion charges, which make drivers pay for the delay they impose on others, and with frequent public transport that gives people a real choice.\n\nAccording to the passage, why do congestion charges work?",
+   "o": [
+    "They make buses free",
+    "They fund new roads",
+    "They ban private cars",
+    "Drivers pay for the delay they cause others",
+    "They move offices out of cities"
+   ],
+   "a": 3,
+   "e": "Congestion charges make drivers pay for the delay they impose on others."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p3.vocab",
+   "d": "MEDIUM",
+   "q": "Read the passage and answer the question.\n\nWhen a city adds a new road to ease traffic, the relief is often short-lived. Faster journeys tempt people who once travelled at other hours, took the bus or stayed home, and within a few years the new road is as crowded as the old one. Transport economists call this induced demand. It does not mean roads are useless; it means that the benefit of a road shows up as more trips rather than shorter ones. Cities that want shorter commutes have had more success with congestion charges, which make drivers pay for the delay they impose on others, and with frequent public transport that gives people a real choice.\n\nWhich word is closest in meaning to 'short-lived' as used in the passage?",
+   "o": [
+    "Brief",
+    "Expensive",
+    "Hidden",
+    "Gradual",
+    "Permanent"
+   ],
+   "a": 0,
+   "e": "'Short-lived' means lasting only a short time, that is, brief."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p4.problem",
+   "d": "MEDIUM",
+   "q": "Read the passage and answer the question.\n\nFor decades, banks judged a borrower by collateral and a salary slip. Millions of small traders had neither, so they borrowed from moneylenders at steep rates. Account aggregators, a framework the Reserve Bank of India set up in 2016, let a customer share verified financial data, such as bank statements and GST filings, with a lender in a few clicks and only with consent. A trader with steady digital sales can now show a lender a record of cash flows instead of a property deed. The risk is that consent becomes a formality that people click through without reading, so the design of consent screens matters as much as the technology.\n\nWhy did many small traders borrow from moneylenders?",
+   "o": [
+    "They had no bank accounts at all",
+    "Banks were closed to traders by law",
+    "They preferred informal deals",
+    "They lacked collateral and salary slips that banks wanted",
+    "Moneylenders charged lower rates"
+   ],
+   "a": 3,
+   "e": "Banks wanted collateral and a salary slip; the traders had neither."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p4.aggregator",
+   "d": "MEDIUM",
+   "q": "Read the passage and answer the question.\n\nFor decades, banks judged a borrower by collateral and a salary slip. Millions of small traders had neither, so they borrowed from moneylenders at steep rates. Account aggregators, a framework the Reserve Bank of India set up in 2016, let a customer share verified financial data, such as bank statements and GST filings, with a lender in a few clicks and only with consent. A trader with steady digital sales can now show a lender a record of cash flows instead of a property deed. The risk is that consent becomes a formality that people click through without reading, so the design of consent screens matters as much as the technology.\n\nWhat does an account aggregator allow a customer to do?",
+   "o": [
+    "Share verified financial data with a lender, with consent",
+    "Avoid paying GST",
+    "Borrow without any records",
+    "Get loans approved by the RBI",
+    "Open accounts in several banks at once"
+   ],
+   "a": 0,
+   "e": "It lets a customer share verified data such as bank statements and GST filings with a lender, only with consent."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p4.risk",
+   "d": "HARD",
+   "q": "Read the passage and answer the question.\n\nFor decades, banks judged a borrower by collateral and a salary slip. Millions of small traders had neither, so they borrowed from moneylenders at steep rates. Account aggregators, a framework the Reserve Bank of India set up in 2016, let a customer share verified financial data, such as bank statements and GST filings, with a lender in a few clicks and only with consent. A trader with steady digital sales can now show a lender a record of cash flows instead of a property deed. The risk is that consent becomes a formality that people click through without reading, so the design of consent screens matters as much as the technology.\n\nWhat risk does the author point out?",
+   "o": [
+    "Data may become too expensive",
+    "People may click through consent without reading it",
+    "Traders may lose digital sales",
+    "The RBI may withdraw the framework",
+    "Lenders may stop lending"
+   ],
+   "a": 1,
+   "e": "The risk named is that consent becomes a formality people click through."
+  },
+  {
+   "t": "ibps-eng-rc",
+   "st": "ibps-eng-rc-core",
+   "k": "rc.p4.tone",
+   "d": "HARD",
+   "q": "Read the passage and answer the question.\n\nFor decades, banks judged a borrower by collateral and a salary slip. Millions of small traders had neither, so they borrowed from moneylenders at steep rates. Account aggregators, a framework the Reserve Bank of India set up in 2016, let a customer share verified financial data, such as bank statements and GST filings, with a lender in a few clicks and only with consent. A trader with steady digital sales can now show a lender a record of cash flows instead of a property deed. The risk is that consent becomes a formality that people click through without reading, so the design of consent screens matters as much as the technology.\n\nThe tone of the passage is best described as:",
+   "o": [
+    "Indifferent",
+    "Balanced: hopeful about the change but alert to a risk",
+    "Humorous",
+    "Pessimistic",
+    "Strongly critical"
+   ],
+   "a": 1,
+   "e": "The author welcomes the change and also warns about consent design."
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.circular-seating",
+   "d": "HARD",
+   "q": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. D sits second to the left of G. B sits third to the right of C. G and H are not neighbours. A and C are not neighbours. C and H are not neighbours. D sits third to the left of F. B and F are not neighbours. Who sits third to the right of A?",
+   "qh": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। D, G के बाएँ दूसरे स्थान पर बैठा है। B, C के दाएँ तीसरे स्थान पर बैठा है। G और H पड़ोसी नहीं हैं। A और C पड़ोसी नहीं हैं। C और H पड़ोसी नहीं हैं। D, F के बाएँ तीसरे स्थान पर बैठा है। B और F पड़ोसी नहीं हैं। A के दाएँ तीसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "F",
+    "D",
+    "B",
+    "E",
+    "C"
+   ],
+   "oh": [
+    "F",
+    "D",
+    "B",
+    "E",
+    "C"
+   ],
+   "a": 4,
+   "e": "Going round to the right from E: E, H, B, D, A, G, F, C. So the answer is C.",
+   "eh": "E से दाईं ओर घूमते हुए: E, H, B, D, A, G, F, C। अतः उत्तर C है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.circular-seating",
+   "d": "HARD",
+   "q": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. C sits opposite G. E and H are not neighbours. B sits second to the right of E. A sits second to the right of B. B sits third to the left of H. D and G are not neighbours. C sits third to the right of E. Who sits second to the left of F?",
+   "qh": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। C, G के ठीक सामने बैठा है। E और H पड़ोसी नहीं हैं। B, E के दाएँ दूसरे स्थान पर बैठा है। A, B के दाएँ दूसरे स्थान पर बैठा है। B, H के बाएँ तीसरे स्थान पर बैठा है। D और G पड़ोसी नहीं हैं। C, E के दाएँ तीसरे स्थान पर बैठा है। F के बाएँ दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "A",
+    "C",
+    "B",
+    "H",
+    "G"
+   ],
+   "oh": [
+    "A",
+    "C",
+    "B",
+    "H",
+    "G"
+   ],
+   "a": 0,
+   "e": "Going round to the right from H: H, F, G, E, D, B, C, A. So the answer is A.",
+   "eh": "H से दाईं ओर घूमते हुए: H, F, G, E, D, B, C, A। अतः उत्तर A है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.circular-seating",
+   "d": "HARD",
+   "q": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. B and D are not neighbours. D sits third to the left of B. B sits third to the left of C. B sits immediately to the right of H. F sits third to the left of A. E and H are not neighbours. G sits immediately to the right of D. A and E are not neighbours. H sits second to the left of F. How many people sit between H and A when counted from the right of H?",
+   "qh": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। B और D पड़ोसी नहीं हैं। D, B के बाएँ तीसरे स्थान पर बैठा है। B, C के बाएँ तीसरे स्थान पर बैठा है। B, H के ठीक दाएँ बैठा है। F, A के बाएँ तीसरे स्थान पर बैठा है। E और H पड़ोसी नहीं हैं। G, D के ठीक दाएँ बैठा है। A और E पड़ोसी नहीं हैं। H, F के बाएँ दूसरे स्थान पर बैठा है। H के दाएँ से गिनने पर H और A के बीच कितने लोग बैठे हैं?",
+   "o": [
+    "4",
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "oh": [
+    "4",
+    "2",
+    "1",
+    "3",
+    "6"
+   ],
+   "a": 0,
+   "e": "Going round to the right from C: C, A, D, G, H, B, F, E. So the answer is 4.",
+   "eh": "C से दाईं ओर घूमते हुए: C, A, D, G, H, B, F, E। अतः उत्तर 4 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.circular-seating",
+   "d": "HARD",
+   "q": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. E sits opposite H. E and G are not neighbours. B sits second to the right of A. E and F are not neighbours. D sits third to the right of G. H sits third to the right of C. A sits third to the right of F. H sits second to the right of F. Who sits second to the left of H?",
+   "qh": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। E, H के ठीक सामने बैठा है। E और G पड़ोसी नहीं हैं। B, A के दाएँ दूसरे स्थान पर बैठा है। E और F पड़ोसी नहीं हैं। D, G के दाएँ तीसरे स्थान पर बैठा है। H, C के दाएँ तीसरे स्थान पर बैठा है। A, F के दाएँ तीसरे स्थान पर बैठा है। H, F के दाएँ दूसरे स्थान पर बैठा है। H के बाएँ दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "F",
+    "G",
+    "A",
+    "E",
+    "D"
+   ],
+   "oh": [
+    "F",
+    "G",
+    "A",
+    "E",
+    "D"
+   ],
+   "a": 0,
+   "e": "Going round to the right from H: H, A, D, B, E, C, F, G. So the answer is F.",
+   "eh": "H से दाईं ओर घूमते हुए: H, A, D, B, E, C, F, G। अतः उत्तर F है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.circular-seating",
+   "d": "HARD",
+   "q": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. G sits third to the left of A. C and H are not neighbours. A and D are not neighbours. A sits immediately to the left of B. G sits immediately to the right of H. H sits second to the right of C. F sits second to the right of B. How many people sit between F and C when counted from the right of F?",
+   "qh": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। G, A के बाएँ तीसरे स्थान पर बैठा है। C और H पड़ोसी नहीं हैं। A और D पड़ोसी नहीं हैं। A, B के ठीक बाएँ बैठा है। G, H के ठीक दाएँ बैठा है। H, C के दाएँ दूसरे स्थान पर बैठा है। F, B के दाएँ दूसरे स्थान पर बैठा है। F के दाएँ से गिनने पर F और C के बीच कितने लोग बैठे हैं?",
+   "o": [
+    "0",
+    "3",
+    "6",
+    "1",
+    "5"
+   ],
+   "oh": [
+    "0",
+    "3",
+    "6",
+    "1",
+    "5"
+   ],
+   "a": 2,
+   "e": "Going round to the right from C: C, F, H, G, D, E, A, B. So the answer is 6.",
+   "eh": "C से दाईं ओर घूमते हुए: C, F, H, G, D, E, A, B। अतः उत्तर 6 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.circular-seating",
+   "d": "HARD",
+   "q": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. H sits second to the right of A. C and F are not neighbours. F sits second to the left of D. B sits third to the right of D. A sits third to the right of G. G sits second to the right of C. F sits second to the right of G. Who sits second to the left of D?",
+   "qh": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। H, A के दाएँ दूसरे स्थान पर बैठा है। C और F पड़ोसी नहीं हैं। F, D के बाएँ दूसरे स्थान पर बैठा है। B, D के दाएँ तीसरे स्थान पर बैठा है। A, G के दाएँ तीसरे स्थान पर बैठा है। G, C के दाएँ दूसरे स्थान पर बैठा है। F, G के दाएँ दूसरे स्थान पर बैठा है। D के बाएँ दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "E",
+    "A",
+    "C",
+    "B",
+    "F"
+   ],
+   "oh": [
+    "E",
+    "A",
+    "C",
+    "B",
+    "F"
+   ],
+   "a": 4,
+   "e": "Going round to the right from H: H, C, B, G, E, F, A, D. So the answer is F.",
+   "eh": "H से दाईं ओर घूमते हुए: H, C, B, G, E, F, A, D। अतः उत्तर F है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.circular-seating",
+   "d": "HARD",
+   "q": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. G sits second to the right of H. E sits immediately to the right of H. B sits third to the left of C. G sits immediately to the left of B. A sits second to the left of D. Who sits opposite B?",
+   "qh": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। G, H के दाएँ दूसरे स्थान पर बैठा है। E, H के ठीक दाएँ बैठा है। B, C के बाएँ तीसरे स्थान पर बैठा है। G, B के ठीक बाएँ बैठा है। A, D के बाएँ दूसरे स्थान पर बैठा है। B के ठीक सामने कौन बैठा है?",
+   "o": [
+    "F",
+    "C",
+    "G",
+    "A",
+    "D"
+   ],
+   "oh": [
+    "F",
+    "C",
+    "G",
+    "A",
+    "D"
+   ],
+   "a": 4,
+   "e": "Going round to the right from E: E, G, B, F, A, C, D, H. So the answer is D.",
+   "eh": "E से दाईं ओर घूमते हुए: E, G, B, F, A, C, D, H। अतः उत्तर D है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.circular-seating",
+   "d": "HARD",
+   "q": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. F sits second to the left of E. G sits opposite H. F sits second to the right of B. A sits immediately to the left of E. H sits second to the left of C. How many people sit between H and D when counted from the right of H?",
+   "qh": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। F, E के बाएँ दूसरे स्थान पर बैठा है। G, H के ठीक सामने बैठा है। F, B के दाएँ दूसरे स्थान पर बैठा है। A, E के ठीक बाएँ बैठा है। H, C के बाएँ दूसरे स्थान पर बैठा है। H के दाएँ से गिनने पर H और D के बीच कितने लोग बैठे हैं?",
+   "o": [
+    "6",
+    "3",
+    "5",
+    "0",
+    "4"
+   ],
+   "oh": [
+    "6",
+    "3",
+    "5",
+    "0",
+    "4"
+   ],
+   "a": 3,
+   "e": "Going round to the right from B: B, G, F, A, E, H, D, C. So the answer is 0.",
+   "eh": "B से दाईं ओर घूमते हुए: B, G, F, A, E, H, D, C। अतः उत्तर 0 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.circular-seating",
+   "d": "HARD",
+   "q": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. A and C are not neighbours. G sits second to the right of E. B sits opposite G. B and C are not neighbours. E sits third to the left of C. F sits immediately to the left of A. B and H are not neighbours. How many people sit between B and A when counted from the right of B?",
+   "qh": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। A और C पड़ोसी नहीं हैं। G, E के दाएँ दूसरे स्थान पर बैठा है। B, G के ठीक सामने बैठा है। B और C पड़ोसी नहीं हैं। E, C के बाएँ तीसरे स्थान पर बैठा है। F, A के ठीक बाएँ बैठा है। B और H पड़ोसी नहीं हैं। B के दाएँ से गिनने पर B और A के बीच कितने लोग बैठे हैं?",
+   "o": [
+    "3",
+    "0",
+    "2",
+    "1",
+    "6"
+   ],
+   "oh": [
+    "3",
+    "0",
+    "2",
+    "1",
+    "6"
+   ],
+   "a": 4,
+   "e": "Going round to the right from A: A, B, D, E, H, G, C, F. So the answer is 6.",
+   "eh": "A से दाईं ओर घूमते हुए: A, B, D, E, H, G, C, F। अतः उत्तर 6 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.circular-seating",
+   "d": "HARD",
+   "q": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. D sits third to the right of G. G sits second to the left of A. C sits immediately to the left of A. C sits third to the left of B. C and D are not neighbours. E sits third to the right of A. D sits third to the left of F. Who sits opposite D?",
+   "qh": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। D, G के दाएँ तीसरे स्थान पर बैठा है। G, A के बाएँ दूसरे स्थान पर बैठा है। C, A के ठीक बाएँ बैठा है। C, B के बाएँ तीसरे स्थान पर बैठा है। C और D पड़ोसी नहीं हैं। E, A के दाएँ तीसरे स्थान पर बैठा है। D, F के बाएँ तीसरे स्थान पर बैठा है। D के ठीक सामने कौन बैठा है?",
+   "o": [
+    "A",
+    "F",
+    "G",
+    "H",
+    "B"
+   ],
+   "oh": [
+    "A",
+    "F",
+    "G",
+    "H",
+    "B"
+   ],
+   "a": 3,
+   "e": "Going round to the right from F: F, H, G, C, A, D, B, E. So the answer is H.",
+   "eh": "F से दाईं ओर घूमते हुए: F, H, G, C, A, D, B, E। अतः उत्तर H है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.circular-seating",
+   "d": "HARD",
+   "q": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. D sits third to the right of H. D and H are not neighbours. G and H are not neighbours. F sits immediately to the left of E. E sits third to the right of C. G sits second to the left of C. G sits immediately to the left of B. B and H are not neighbours. H sits immediately to the right of C. C and G are not neighbours. How many people sit between A and D when counted from the right of A?",
+   "qh": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। D, H के दाएँ तीसरे स्थान पर बैठा है। D और H पड़ोसी नहीं हैं। G और H पड़ोसी नहीं हैं। F, E के ठीक बाएँ बैठा है। E, C के दाएँ तीसरे स्थान पर बैठा है। G, C के बाएँ दूसरे स्थान पर बैठा है। G, B के ठीक बाएँ बैठा है। B और H पड़ोसी नहीं हैं। H, C के ठीक दाएँ बैठा है। C और G पड़ोसी नहीं हैं। A के दाएँ से गिनने पर A और D के बीच कितने लोग बैठे हैं?",
+   "o": [
+    "6",
+    "2",
+    "0",
+    "5",
+    "3"
+   ],
+   "oh": [
+    "6",
+    "2",
+    "0",
+    "5",
+    "3"
+   ],
+   "a": 0,
+   "e": "Going round to the right from C: C, H, F, E, D, A, G, B. So the answer is 6.",
+   "eh": "C से दाईं ओर घूमते हुए: C, H, F, E, D, A, G, B। अतः उत्तर 6 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.circular-seating",
+   "d": "HARD",
+   "q": "Eight people A, B, C, D, E, F, G and H sit around a circular table facing the centre. B and G are not neighbours. F sits second to the left of C. C and G are not neighbours. A sits opposite C. D sits second to the right of H. D sits third to the left of F. E and F are not neighbours. Who sits second to the left of F?",
+   "qh": "आठ व्यक्ति A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोल मेज़ के चारों ओर बैठे हैं। B और G पड़ोसी नहीं हैं। F, C के बाएँ दूसरे स्थान पर बैठा है। C और G पड़ोसी नहीं हैं। A, C के ठीक सामने बैठा है। D, H के दाएँ दूसरे स्थान पर बैठा है। D, F के बाएँ तीसरे स्थान पर बैठा है। E और F पड़ोसी नहीं हैं। F के बाएँ दूसरे स्थान पर कौन बैठा है?",
+   "o": [
+    "A",
+    "B",
+    "H",
+    "E",
+    "C"
+   ],
+   "oh": [
+    "A",
+    "B",
+    "H",
+    "E",
+    "C"
+   ],
+   "a": 0,
+   "e": "Going round to the right from G: G, F, B, C, H, E, D, A. So the answer is A.",
+   "eh": "G से दाईं ओर घूमते हुए: G, F, B, C, H, E, D, A। अतः उत्तर A है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.floor-puzzle",
+   "d": "HARD",
+   "q": "Five people J, K, L, M and N live on five floors of a building, numbered 1 (bottom) to 5 (top), one on each floor. Each likes a different fruit: Apple, Banana, Mango, Guava or Papaya. The one who likes Apple lives immediately above L. The one who likes Banana lives immediately above J. The one who likes Mango lives immediately above M. K does not like Guava. N lives above J. N lives immediately above M. The one who likes Banana lives immediately above the one who likes Papaya. Two people live between J and L. Who likes Papaya?",
+   "qh": "पाँच व्यक्ति J, K, L, M और N एक इमारत की पाँच मंज़िलों पर रहते हैं, जो 1 (सबसे नीचे) से 5 (सबसे ऊपर) तक हैं, हर मंज़िल पर एक। प्रत्येक को अलग फल पसंद है: सेब, केला, आम, अमरूद या पपीता। जिसे सेब पसंद है वह L के ठीक ऊपर रहता है। जिसे केला पसंद है वह J के ठीक ऊपर रहता है। जिसे आम पसंद है वह M के ठीक ऊपर रहता है। K को अमरूद पसंद नहीं है। N, J से ऊपर रहता है। N, M के ठीक ऊपर रहता है। जिसे केला पसंद है वह पपीता पसंद करने वाले के ठीक ऊपर रहता है। J और L के बीच दो लोग रहते हैं। पपीता किसे पसंद है?",
+   "o": [
+    "K",
+    "L",
+    "J",
+    "N",
+    "M"
+   ],
+   "oh": [
+    "K",
+    "L",
+    "J",
+    "N",
+    "M"
+   ],
+   "a": 2,
+   "e": "The clues fix one arrangement, top to bottom: floor 5: K (Apple); floor 4: L (Guava); floor 3: N (Mango); floor 2: M (Banana); floor 1: J (Papaya). So the answer is J.",
+   "eh": "सुराग एक ही व्यवस्था तय करते हैं, ऊपर से नीचे: मंज़िल 5: K (सेब); मंज़िल 4: L (अमरूद); मंज़िल 3: N (आम); मंज़िल 2: M (केला); मंज़िल 1: J (पपीता)। अतः उत्तर J है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.floor-puzzle",
+   "d": "HARD",
+   "q": "Five people J, K, L, M and N live on five floors of a building, numbered 1 (bottom) to 5 (top), one on each floor. Each likes a different fruit: Apple, Banana, Mango, Guava or Papaya. M lives on the top floor. K lives on an odd-numbered floor. The one who likes Apple lives immediately above the one who likes Papaya. L lives on an odd-numbered floor. L lives on the bottom floor. The one who likes Banana lives immediately above the one who likes Apple. The one who likes Papaya lives immediately above the one who likes Mango. The one who likes Papaya lives immediately above L. M lives on an odd-numbered floor. M lives immediately above J. Which fruit does the person on the top floor like?",
+   "qh": "पाँच व्यक्ति J, K, L, M और N एक इमारत की पाँच मंज़िलों पर रहते हैं, जो 1 (सबसे नीचे) से 5 (सबसे ऊपर) तक हैं, हर मंज़िल पर एक। प्रत्येक को अलग फल पसंद है: सेब, केला, आम, अमरूद या पपीता। M सबसे ऊपर की मंज़िल पर रहता है। K विषम संख्या वाली मंज़िल पर रहता है। जिसे सेब पसंद है वह पपीता पसंद करने वाले के ठीक ऊपर रहता है। L विषम संख्या वाली मंज़िल पर रहता है। L सबसे नीचे की मंज़िल पर रहता है। जिसे केला पसंद है वह सेब पसंद करने वाले के ठीक ऊपर रहता है। जिसे पपीता पसंद है वह आम पसंद करने वाले के ठीक ऊपर रहता है। जिसे पपीता पसंद है वह L के ठीक ऊपर रहता है। M विषम संख्या वाली मंज़िल पर रहता है। M, J के ठीक ऊपर रहता है। सबसे ऊपर की मंज़िल पर रहने वाले को कौन-सा फल पसंद है?",
+   "o": [
+    "Apple",
+    "Banana",
+    "Mango",
+    "Guava",
+    "Papaya"
+   ],
+   "oh": [
+    "सेब",
+    "केला",
+    "आम",
+    "अमरूद",
+    "पपीता"
+   ],
+   "a": 3,
+   "e": "The clues fix one arrangement, top to bottom: floor 5: M (Guava); floor 4: J (Banana); floor 3: K (Apple); floor 2: N (Papaya); floor 1: L (Mango). So the answer is Guava.",
+   "eh": "सुराग एक ही व्यवस्था तय करते हैं, ऊपर से नीचे: मंज़िल 5: M (अमरूद); मंज़िल 4: J (केला); मंज़िल 3: K (सेब); मंज़िल 2: N (पपीता); मंज़िल 1: L (आम)। अतः उत्तर अमरूद है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.floor-puzzle",
+   "d": "HARD",
+   "q": "Five people J, K, L, M and N live on five floors of a building, numbered 1 (bottom) to 5 (top), one on each floor. Each likes a different fruit: Apple, Banana, Mango, Guava or Papaya. The one who likes Banana lives immediately above K. The one who likes Apple lives immediately above the one who likes Mango. J lives immediately above K. L lives on the bottom floor. M lives immediately above N. The one who likes Papaya lives immediately above the one who likes Banana. The one who likes Banana lives immediately above the one who likes Apple. Who likes Banana?",
+   "qh": "पाँच व्यक्ति J, K, L, M और N एक इमारत की पाँच मंज़िलों पर रहते हैं, जो 1 (सबसे नीचे) से 5 (सबसे ऊपर) तक हैं, हर मंज़िल पर एक। प्रत्येक को अलग फल पसंद है: सेब, केला, आम, अमरूद या पपीता। जिसे केला पसंद है वह K के ठीक ऊपर रहता है। जिसे सेब पसंद है वह आम पसंद करने वाले के ठीक ऊपर रहता है। J, K के ठीक ऊपर रहता है। L सबसे नीचे की मंज़िल पर रहता है। M, N के ठीक ऊपर रहता है। जिसे पपीता पसंद है वह केला पसंद करने वाले के ठीक ऊपर रहता है। जिसे केला पसंद है वह सेब पसंद करने वाले के ठीक ऊपर रहता है। केला किसे पसंद है?",
+   "o": [
+    "M",
+    "J",
+    "N",
+    "K",
+    "L"
+   ],
+   "oh": [
+    "M",
+    "J",
+    "N",
+    "K",
+    "L"
+   ],
+   "a": 1,
+   "e": "The clues fix one arrangement, top to bottom: floor 5: M (Guava); floor 4: N (Papaya); floor 3: J (Banana); floor 2: K (Apple); floor 1: L (Mango). So the answer is J.",
+   "eh": "सुराग एक ही व्यवस्था तय करते हैं, ऊपर से नीचे: मंज़िल 5: M (अमरूद); मंज़िल 4: N (पपीता); मंज़िल 3: J (केला); मंज़िल 2: K (सेब); मंज़िल 1: L (आम)। अतः उत्तर J है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.floor-puzzle",
+   "d": "HARD",
+   "q": "Five people J, K, L, M and N live on five floors of a building, numbered 1 (bottom) to 5 (top), one on each floor. Each likes a different fruit: Apple, Banana, Mango, Guava or Papaya. L lives on an even-numbered floor. The one who likes Guava lives immediately above the one who likes Apple. J lives immediately above K. J lives above L. The one who likes Guava lives immediately above M. The one who likes Papaya lives immediately above L. The one who likes Mango lives immediately above the one who likes Banana. Two people live between K and M. K lives on an even-numbered floor. Which fruit does the person on the top floor like?",
+   "qh": "पाँच व्यक्ति J, K, L, M और N एक इमारत की पाँच मंज़िलों पर रहते हैं, जो 1 (सबसे नीचे) से 5 (सबसे ऊपर) तक हैं, हर मंज़िल पर एक। प्रत्येक को अलग फल पसंद है: सेब, केला, आम, अमरूद या पपीता। L सम संख्या वाली मंज़िल पर रहता है। जिसे अमरूद पसंद है वह सेब पसंद करने वाले के ठीक ऊपर रहता है। J, K के ठीक ऊपर रहता है। J, L से ऊपर रहता है। जिसे अमरूद पसंद है वह M के ठीक ऊपर रहता है। जिसे पपीता पसंद है वह L के ठीक ऊपर रहता है। जिसे आम पसंद है वह केला पसंद करने वाले के ठीक ऊपर रहता है। K और M के बीच दो लोग रहते हैं। K सम संख्या वाली मंज़िल पर रहता है। सबसे ऊपर की मंज़िल पर रहने वाले को कौन-सा फल पसंद है?",
+   "o": [
+    "Papaya",
+    "Apple",
+    "Banana",
+    "Guava",
+    "Mango"
+   ],
+   "oh": [
+    "पपीता",
+    "सेब",
+    "केला",
+    "अमरूद",
+    "आम"
+   ],
+   "a": 4,
+   "e": "The clues fix one arrangement, top to bottom: floor 5: J (Mango); floor 4: K (Banana); floor 3: N (Papaya); floor 2: L (Guava); floor 1: M (Apple). So the answer is Mango.",
+   "eh": "सुराग एक ही व्यवस्था तय करते हैं, ऊपर से नीचे: मंज़िल 5: J (आम); मंज़िल 4: K (केला); मंज़िल 3: N (पपीता); मंज़िल 2: L (अमरूद); मंज़िल 1: M (सेब)। अतः उत्तर आम है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.floor-puzzle",
+   "d": "HARD",
+   "q": "Five people J, K, L, M and N live on five floors of a building, numbered 1 (bottom) to 5 (top), one on each floor. Each likes a different fruit: Apple, Banana, Mango, Guava or Papaya. N lives immediately above J. The one who likes Apple lives immediately above the one who likes Banana. J lives on the bottom floor. The one who likes Papaya lives immediately above the one who likes Apple. M lives immediately above N. The one who likes Guava lives immediately above the one who likes Mango. The one who likes Banana lives immediately above N. K lives on an odd-numbered floor. Which fruit does the person on the top floor like?",
+   "qh": "पाँच व्यक्ति J, K, L, M और N एक इमारत की पाँच मंज़िलों पर रहते हैं, जो 1 (सबसे नीचे) से 5 (सबसे ऊपर) तक हैं, हर मंज़िल पर एक। प्रत्येक को अलग फल पसंद है: सेब, केला, आम, अमरूद या पपीता। N, J के ठीक ऊपर रहता है। जिसे सेब पसंद है वह केला पसंद करने वाले के ठीक ऊपर रहता है। J सबसे नीचे की मंज़िल पर रहता है। जिसे पपीता पसंद है वह सेब पसंद करने वाले के ठीक ऊपर रहता है। M, N के ठीक ऊपर रहता है। जिसे अमरूद पसंद है वह आम पसंद करने वाले के ठीक ऊपर रहता है। जिसे केला पसंद है वह N के ठीक ऊपर रहता है। K विषम संख्या वाली मंज़िल पर रहता है। सबसे ऊपर की मंज़िल पर रहने वाले को कौन-सा फल पसंद है?",
+   "o": [
+    "Mango",
+    "Banana",
+    "Apple",
+    "Papaya",
+    "Guava"
+   ],
+   "oh": [
+    "आम",
+    "केला",
+    "सेब",
+    "पपीता",
+    "अमरूद"
+   ],
+   "a": 3,
+   "e": "The clues fix one arrangement, top to bottom: floor 5: K (Papaya); floor 4: L (Apple); floor 3: M (Banana); floor 2: N (Guava); floor 1: J (Mango). So the answer is Papaya.",
+   "eh": "सुराग एक ही व्यवस्था तय करते हैं, ऊपर से नीचे: मंज़िल 5: K (पपीता); मंज़िल 4: L (सेब); मंज़िल 3: M (केला); मंज़िल 2: N (अमरूद); मंज़िल 1: J (आम)। अतः उत्तर पपीता है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.floor-puzzle",
+   "d": "HARD",
+   "q": "Five people J, K, L, M and N live on five floors of a building, numbered 1 (bottom) to 5 (top), one on each floor. Each likes a different fruit: Apple, Banana, Mango, Guava or Papaya. M lives immediately above K. The one who likes Papaya lives immediately above the one who likes Mango. The one who likes Guava lives immediately above L. L lives on an even-numbered floor. The one who likes Apple lives immediately above the one who likes Guava. J lives on an odd-numbered floor. L does not like Guava. K lives immediately above N. How many people live between N and the one who likes Mango?",
+   "qh": "पाँच व्यक्ति J, K, L, M और N एक इमारत की पाँच मंज़िलों पर रहते हैं, जो 1 (सबसे नीचे) से 5 (सबसे ऊपर) तक हैं, हर मंज़िल पर एक। प्रत्येक को अलग फल पसंद है: सेब, केला, आम, अमरूद या पपीता। M, K के ठीक ऊपर रहता है। जिसे पपीता पसंद है वह आम पसंद करने वाले के ठीक ऊपर रहता है। जिसे अमरूद पसंद है वह L के ठीक ऊपर रहता है। L सम संख्या वाली मंज़िल पर रहता है। जिसे सेब पसंद है वह अमरूद पसंद करने वाले के ठीक ऊपर रहता है। J विषम संख्या वाली मंज़िल पर रहता है। L को अमरूद पसंद नहीं है। K, N के ठीक ऊपर रहता है। N और आम पसंद करने वाले के बीच कितने लोग रहते हैं?",
+   "o": [
+    "1",
+    "None of these",
+    "4",
+    "3",
+    "0"
+   ],
+   "oh": [
+    "1",
+    "None of these",
+    "4",
+    "3",
+    "0"
+   ],
+   "a": 0,
+   "e": "The clues fix one arrangement, top to bottom: floor 5: M (Banana); floor 4: K (Apple); floor 3: N (Guava); floor 2: L (Papaya); floor 1: J (Mango). So the answer is 1.",
+   "eh": "सुराग एक ही व्यवस्था तय करते हैं, ऊपर से नीचे: मंज़िल 5: M (केला); मंज़िल 4: K (सेब); मंज़िल 3: N (अमरूद); मंज़िल 2: L (पपीता); मंज़िल 1: J (आम)। अतः उत्तर 1 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.floor-puzzle",
+   "d": "HARD",
+   "q": "Five people J, K, L, M and N live on five floors of a building, numbered 1 (bottom) to 5 (top), one on each floor. Each likes a different fruit: Apple, Banana, Mango, Guava or Papaya. L lives immediately above M. The one who likes Mango lives immediately above the one who likes Apple. J lives on an odd-numbered floor. N lives immediately above L. J lives above N. L does not like Banana. The one who likes Apple lives immediately above N. The one who likes Guava lives immediately above M. The one who likes Guava lives immediately above the one who likes Banana. Which fruit does N like?",
+   "qh": "पाँच व्यक्ति J, K, L, M और N एक इमारत की पाँच मंज़िलों पर रहते हैं, जो 1 (सबसे नीचे) से 5 (सबसे ऊपर) तक हैं, हर मंज़िल पर एक। प्रत्येक को अलग फल पसंद है: सेब, केला, आम, अमरूद या पपीता। L, M के ठीक ऊपर रहता है। जिसे आम पसंद है वह सेब पसंद करने वाले के ठीक ऊपर रहता है। J विषम संख्या वाली मंज़िल पर रहता है। N, L के ठीक ऊपर रहता है। J, N से ऊपर रहता है। L को केला पसंद नहीं है। जिसे सेब पसंद है वह N के ठीक ऊपर रहता है। जिसे अमरूद पसंद है वह M के ठीक ऊपर रहता है। जिसे अमरूद पसंद है वह केला पसंद करने वाले के ठीक ऊपर रहता है। N को कौन-सा फल पसंद है?",
+   "o": [
+    "Apple",
+    "Mango",
+    "Banana",
+    "Papaya",
+    "Guava"
+   ],
+   "oh": [
+    "सेब",
+    "आम",
+    "केला",
+    "पपीता",
+    "अमरूद"
+   ],
+   "a": 3,
+   "e": "The clues fix one arrangement, top to bottom: floor 5: J (Mango); floor 4: K (Apple); floor 3: N (Papaya); floor 2: L (Guava); floor 1: M (Banana). So the answer is Papaya.",
+   "eh": "सुराग एक ही व्यवस्था तय करते हैं, ऊपर से नीचे: मंज़िल 5: J (आम); मंज़िल 4: K (सेब); मंज़िल 3: N (पपीता); मंज़िल 2: L (अमरूद); मंज़िल 1: M (केला)। अतः उत्तर पपीता है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.floor-puzzle",
+   "d": "HARD",
+   "q": "Five people J, K, L, M and N live on five floors of a building, numbered 1 (bottom) to 5 (top), one on each floor. Each likes a different fruit: Apple, Banana, Mango, Guava or Papaya. J lives on an odd-numbered floor. M lives on the bottom floor. The one who likes Mango lives immediately above L. J does not like Banana. N lives above M. Two people live between L and N. The one who likes Guava lives immediately above J. The one who likes Apple lives immediately above K. L does not like Banana. N lives on the top floor. Which fruit does N like?",
+   "qh": "पाँच व्यक्ति J, K, L, M और N एक इमारत की पाँच मंज़िलों पर रहते हैं, जो 1 (सबसे नीचे) से 5 (सबसे ऊपर) तक हैं, हर मंज़िल पर एक। प्रत्येक को अलग फल पसंद है: सेब, केला, आम, अमरूद या पपीता। J विषम संख्या वाली मंज़िल पर रहता है। M सबसे नीचे की मंज़िल पर रहता है। जिसे आम पसंद है वह L के ठीक ऊपर रहता है। J को केला पसंद नहीं है। N, M से ऊपर रहता है। L और N के बीच दो लोग रहते हैं। जिसे अमरूद पसंद है वह J के ठीक ऊपर रहता है। जिसे सेब पसंद है वह K के ठीक ऊपर रहता है। L को केला पसंद नहीं है। N सबसे ऊपर की मंज़िल पर रहता है। N को कौन-सा फल पसंद है?",
+   "o": [
+    "Apple",
+    "Papaya",
+    "Mango",
+    "Banana",
+    "Guava"
+   ],
+   "oh": [
+    "सेब",
+    "पपीता",
+    "आम",
+    "केला",
+    "अमरूद"
+   ],
+   "a": 0,
+   "e": "The clues fix one arrangement, top to bottom: floor 5: N (Apple); floor 4: K (Guava); floor 3: J (Mango); floor 2: L (Papaya); floor 1: M (Banana). So the answer is Apple.",
+   "eh": "सुराग एक ही व्यवस्था तय करते हैं, ऊपर से नीचे: मंज़िल 5: N (सेब); मंज़िल 4: K (अमरूद); मंज़िल 3: J (आम); मंज़िल 2: L (पपीता); मंज़िल 1: M (केला)। अतः उत्तर सेब है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.floor-puzzle",
+   "d": "HARD",
+   "q": "Five people J, K, L, M and N live on five floors of a building, numbered 1 (bottom) to 5 (top), one on each floor. Each likes a different fruit: Apple, Banana, Mango, Guava or Papaya. J lives on an odd-numbered floor. M lives above K. L lives on the top floor. N lives on the bottom floor. The one who likes Banana lives immediately above N. The one who likes Papaya lives immediately above the one who likes Mango. The one who likes Banana lives immediately above the one who likes Apple. M does not like Papaya. How many people live between M and the one who likes Guava?",
+   "qh": "पाँच व्यक्ति J, K, L, M और N एक इमारत की पाँच मंज़िलों पर रहते हैं, जो 1 (सबसे नीचे) से 5 (सबसे ऊपर) तक हैं, हर मंज़िल पर एक। प्रत्येक को अलग फल पसंद है: सेब, केला, आम, अमरूद या पपीता। J विषम संख्या वाली मंज़िल पर रहता है। M, K से ऊपर रहता है। L सबसे ऊपर की मंज़िल पर रहता है। N सबसे नीचे की मंज़िल पर रहता है। जिसे केला पसंद है वह N के ठीक ऊपर रहता है। जिसे पपीता पसंद है वह आम पसंद करने वाले के ठीक ऊपर रहता है। जिसे केला पसंद है वह सेब पसंद करने वाले के ठीक ऊपर रहता है। M को पपीता पसंद नहीं है। M और अमरूद पसंद करने वाले के बीच कितने लोग रहते हैं?",
+   "o": [
+    "3",
+    "4",
+    "0",
+    "None of these",
+    "1"
+   ],
+   "oh": [
+    "3",
+    "4",
+    "0",
+    "None of these",
+    "1"
+   ],
+   "a": 2,
+   "e": "The clues fix one arrangement, top to bottom: floor 5: L (Papaya); floor 4: M (Mango); floor 3: J (Guava); floor 2: K (Banana); floor 1: N (Apple). So the answer is 0.",
+   "eh": "सुराग एक ही व्यवस्था तय करते हैं, ऊपर से नीचे: मंज़िल 5: L (पपीता); मंज़िल 4: M (आम); मंज़िल 3: J (अमरूद); मंज़िल 2: K (केला); मंज़िल 1: N (सेब)। अतः उत्तर 0 है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-rsn-puzzle",
+   "st": "ibps-rsn-puzzle-core",
+   "k": "rsn.floor-puzzle",
+   "d": "HARD",
+   "q": "Five people J, K, L, M and N live on five floors of a building, numbered 1 (bottom) to 5 (top), one on each floor. Each likes a different fruit: Apple, Banana, Mango, Guava or Papaya. The one who likes Mango lives immediately above the one who likes Papaya. J lives on the top floor. N lives on an even-numbered floor. The one who likes Apple lives immediately above K. The one who likes Mango lives immediately above L. The one who likes Guava lives immediately above the one who likes Apple. Two people live between L and M. M lives on an even-numbered floor. Which fruit does the person on the top floor like?",
+   "qh": "पाँच व्यक्ति J, K, L, M और N एक इमारत की पाँच मंज़िलों पर रहते हैं, जो 1 (सबसे नीचे) से 5 (सबसे ऊपर) तक हैं, हर मंज़िल पर एक। प्रत्येक को अलग फल पसंद है: सेब, केला, आम, अमरूद या पपीता। जिसे आम पसंद है वह पपीता पसंद करने वाले के ठीक ऊपर रहता है। J सबसे ऊपर की मंज़िल पर रहता है। N सम संख्या वाली मंज़िल पर रहता है। जिसे सेब पसंद है वह K के ठीक ऊपर रहता है। जिसे आम पसंद है वह L के ठीक ऊपर रहता है। जिसे अमरूद पसंद है वह सेब पसंद करने वाले के ठीक ऊपर रहता है। L और M के बीच दो लोग रहते हैं। M सम संख्या वाली मंज़िल पर रहता है। सबसे ऊपर की मंज़िल पर रहने वाले को कौन-सा फल पसंद है?",
+   "o": [
+    "Apple",
+    "Guava",
+    "Banana",
+    "Mango",
+    "Papaya"
+   ],
+   "oh": [
+    "सेब",
+    "अमरूद",
+    "केला",
+    "आम",
+    "पपीता"
+   ],
+   "a": 1,
+   "e": "The clues fix one arrangement, top to bottom: floor 5: J (Guava); floor 4: M (Apple); floor 3: K (Banana); floor 2: N (Mango); floor 1: L (Papaya). So the answer is Guava.",
+   "eh": "सुराग एक ही व्यवस्था तय करते हैं, ऊपर से नीचे: मंज़िल 5: J (अमरूद); मंज़िल 4: M (सेब); मंज़िल 3: K (केला); मंज़िल 2: N (आम); मंज़िल 1: L (पपीता)। अतः उत्तर अमरूद है।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-ratio",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 240, 30%; HR: 400, 60%; Finance: 380, 40%; IT: 380, 65%; Legal: 460, 35%. What is the ratio of the number of men in Finance to the number of men in HR?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 240, 30%; मानव संसाधन: 400, 60%; वित्त: 380, 40%; आईटी: 380, 65%; विधि: 460, 35%। वित्त में पुरुषों और मानव संसाधन में पुरुषों की संख्या का अनुपात क्या है?",
+   "o": [
+    "57 : 40",
+    "58 : 42",
+    "55 : 44",
+    "55 : 43",
+    "55 : 36"
+   ],
+   "oh": [
+    "57 : 40",
+    "58 : 42",
+    "55 : 44",
+    "55 : 43",
+    "55 : 36"
+   ],
+   "a": 0,
+   "e": "Men in Finance = 228, men in HR = 160; ratio = 57 : 40.",
+   "eh": "वित्त में पुरुष = 228, मानव संसाधन में पुरुष = 160; अनुपात = 57 : 40।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-ratio",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 420, 55%; HR: 300, 35%; Finance: 580, 40%; IT: 460, 55%; Legal: 300, 25%. What is the ratio of the number of men in Sales to the number of men in Legal?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 420, 55%; मानव संसाधन: 300, 35%; वित्त: 580, 40%; आईटी: 460, 55%; विधि: 300, 25%। बिक्री में पुरुषों और विधि में पुरुषों की संख्या का अनुपात क्या है?",
+   "o": [
+    "20 : 21",
+    "25 : 21",
+    "21 : 25",
+    "20 : 29",
+    "25 : 28"
+   ],
+   "oh": [
+    "20 : 21",
+    "25 : 21",
+    "21 : 25",
+    "20 : 29",
+    "25 : 28"
+   ],
+   "a": 2,
+   "e": "Men in Sales = 189, men in Legal = 225; ratio = 21 : 25.",
+   "eh": "बिक्री में पुरुष = 189, विधि में पुरुष = 225; अनुपात = 21 : 25।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-ratio",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 680, 35%; HR: 300, 20%; Finance: 760, 60%; IT: 560, 35%; Legal: 440, 30%. What is the ratio of the number of men in Finance to the number of men in HR?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 680, 35%; मानव संसाधन: 300, 20%; वित्त: 760, 60%; आईटी: 560, 35%; विधि: 440, 30%। वित्त में पुरुषों और मानव संसाधन में पुरुषों की संख्या का अनुपात क्या है?",
+   "o": [
+    "20 : 19",
+    "19 : 15",
+    "16 : 18",
+    "15 : 12",
+    "15 : 19"
+   ],
+   "oh": [
+    "20 : 19",
+    "19 : 15",
+    "16 : 18",
+    "15 : 12",
+    "15 : 19"
+   ],
+   "a": 1,
+   "e": "Men in Finance = 304, men in HR = 240; ratio = 19 : 15.",
+   "eh": "वित्त में पुरुष = 304, मानव संसाधन में पुरुष = 240; अनुपात = 19 : 15।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-diff",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 720, 55%; HR: 220, 25%; Finance: 460, 45%; IT: 740, 25%; Legal: 520, 35%. What is the difference between the number of men in Legal and the number of women in IT?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 720, 55%; मानव संसाधन: 220, 25%; वित्त: 460, 45%; आईटी: 740, 25%; विधि: 520, 35%। विधि में पुरुषों और आईटी में महिलाओं की संख्या का अंतर कितना है?",
+   "o": [
+    "210",
+    "153",
+    "90",
+    "195",
+    "202"
+   ],
+   "oh": [
+    "210",
+    "153",
+    "90",
+    "195",
+    "202"
+   ],
+   "a": 1,
+   "e": "Men in Legal = 520 − 182 = 338; women in IT = 25% of 740 = 185; difference = 153.",
+   "eh": "विधि में पुरुष = 520 − 182 = 338; आईटी में महिलाएँ = 740 का 25% = 185; अंतर = 153।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-diff",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 300, 35%; HR: 740, 20%; Finance: 600, 65%; IT: 500, 65%; Legal: 660, 35%. What is the difference between the number of men in Legal and the number of women in Sales?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 300, 35%; मानव संसाधन: 740, 20%; वित्त: 600, 65%; आईटी: 500, 65%; विधि: 660, 35%। विधि में पुरुषों और बिक्री में महिलाओं की संख्या का अंतर कितना है?",
+   "o": [
+    "324",
+    "462",
+    "309",
+    "310",
+    "276"
+   ],
+   "oh": [
+    "324",
+    "462",
+    "309",
+    "310",
+    "276"
+   ],
+   "a": 0,
+   "e": "Men in Legal = 660 − 231 = 429; women in Sales = 35% of 300 = 105; difference = 324.",
+   "eh": "विधि में पुरुष = 660 − 231 = 429; बिक्री में महिलाएँ = 300 का 35% = 105; अंतर = 324।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-avgmen",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 380, 45%; HR: 420, 60%; Finance: 520, 30%; IT: 200, 35%; Legal: 400, 30%. What is the average number of men per department?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 380, 45%; मानव संसाधन: 420, 60%; वित्त: 520, 30%; आईटी: 200, 35%; विधि: 400, 30%। प्रति विभाग पुरुषों की औसत संख्या कितनी है?",
+   "o": [
+    "219.1",
+    "230.2",
+    "246.1",
+    "211.6",
+    "201.5"
+   ],
+   "oh": [
+    "219.1",
+    "230.2",
+    "246.1",
+    "211.6",
+    "201.5"
+   ],
+   "a": 1,
+   "e": "Men: 209, 168, 364, 130, 280; sum = 1151; average = 230.2.",
+   "eh": "पुरुष: 209, 168, 364, 130, 280; योग = 1151; औसत = 230.2।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-ratio",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 440, 45%; HR: 220, 45%; Finance: 400, 35%; IT: 660, 25%; Legal: 440, 55%. What is the ratio of the number of men in Legal to the number of men in HR?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 440, 45%; मानव संसाधन: 220, 45%; वित्त: 400, 35%; आईटी: 660, 25%; विधि: 440, 55%। विधि में पुरुषों और मानव संसाधन में पुरुषों की संख्या का अनुपात क्या है?",
+   "o": [
+    "19 : 8",
+    "21 : 11",
+    "21 : 9",
+    "14 : 15",
+    "18 : 11"
+   ],
+   "oh": [
+    "19 : 8",
+    "21 : 11",
+    "21 : 9",
+    "14 : 15",
+    "18 : 11"
+   ],
+   "a": 4,
+   "e": "Men in Legal = 198, men in HR = 121; ratio = 18 : 11.",
+   "eh": "विधि में पुरुष = 198, मानव संसाधन में पुरुष = 121; अनुपात = 18 : 11।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-ratio",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 200, 55%; HR: 700, 40%; Finance: 540, 60%; IT: 240, 35%; Legal: 560, 55%. What is the ratio of the number of men in IT to the number of men in HR?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 200, 55%; मानव संसाधन: 700, 40%; वित्त: 540, 60%; आईटी: 240, 35%; विधि: 560, 55%। आईटी में पुरुषों और मानव संसाधन में पुरुषों की संख्या का अनुपात क्या है?",
+   "o": [
+    "11 : 38",
+    "13 : 35",
+    "14 : 34",
+    "13 : 36",
+    "15 : 32"
+   ],
+   "oh": [
+    "11 : 38",
+    "13 : 35",
+    "14 : 34",
+    "13 : 36",
+    "15 : 32"
+   ],
+   "a": 1,
+   "e": "Men in IT = 156, men in HR = 420; ratio = 13 : 35.",
+   "eh": "आईटी में पुरुष = 156, मानव संसाधन में पुरुष = 420; अनुपात = 13 : 35।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-ratio",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 360, 35%; HR: 440, 25%; Finance: 400, 55%; IT: 780, 40%; Legal: 800, 30%. What is the ratio of the number of men in Legal to the number of men in Sales?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 360, 35%; मानव संसाधन: 440, 25%; वित्त: 400, 55%; आईटी: 780, 40%; विधि: 800, 30%। विधि में पुरुषों और बिक्री में पुरुषों की संख्या का अनुपात क्या है?",
+   "o": [
+    "276 : 121",
+    "282 : 115",
+    "280 : 117",
+    "283 : 117",
+    "279 : 116"
+   ],
+   "oh": [
+    "276 : 121",
+    "282 : 115",
+    "280 : 117",
+    "283 : 117",
+    "279 : 116"
+   ],
+   "a": 2,
+   "e": "Men in Legal = 560, men in Sales = 234; ratio = 280 : 117.",
+   "eh": "विधि में पुरुष = 560, बिक्री में पुरुष = 234; अनुपात = 280 : 117।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-diff",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 380, 30%; HR: 460, 65%; Finance: 240, 65%; IT: 340, 40%; Legal: 340, 45%. What is the difference between the number of men in IT and the number of women in Sales?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 380, 30%; मानव संसाधन: 460, 65%; वित्त: 240, 65%; आईटी: 340, 40%; विधि: 340, 45%। आईटी में पुरुषों और बिक्री में महिलाओं की संख्या का अंतर कितना है?",
+   "o": [
+    "90",
+    "52",
+    "86",
+    "69",
+    "71"
+   ],
+   "oh": [
+    "90",
+    "52",
+    "86",
+    "69",
+    "71"
+   ],
+   "a": 0,
+   "e": "Men in IT = 340 − 136 = 204; women in Sales = 30% of 380 = 114; difference = 90.",
+   "eh": "आईटी में पुरुष = 340 − 136 = 204; बिक्री में महिलाएँ = 380 का 30% = 114; अंतर = 90।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-pctmore",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 600, 60%; HR: 600, 25%; Finance: 420, 55%; IT: 400, 45%; Legal: 680, 40%. The number of women in Sales is what percent more than the number of women in IT?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 600, 60%; मानव संसाधन: 600, 25%; वित्त: 420, 55%; आईटी: 400, 45%; विधि: 680, 40%। बिक्री में महिलाओं की संख्या आईटी में महिलाओं की संख्या से कितने प्रतिशत अधिक है?",
+   "o": [
+    "94%",
+    "133%",
+    "100%",
+    "96%",
+    "60%"
+   ],
+   "oh": [
+    "94%",
+    "133%",
+    "100%",
+    "96%",
+    "60%"
+   ],
+   "a": 2,
+   "e": "Women in Sales = 360, in IT = 180; (360 − 180) / 180 × 100 = 100%.",
+   "eh": "बिक्री में महिलाएँ = 360, आईटी में = 180; (360 − 180) / 180 × 100 = 100%।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-pctmore",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 360, 40%; HR: 680, 35%; Finance: 480, 35%; IT: 320, 30%; Legal: 460, 55%. The number of women in Sales is what percent more than the number of women in IT?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 360, 40%; मानव संसाधन: 680, 35%; वित्त: 480, 35%; आईटी: 320, 30%; विधि: 460, 55%। बिक्री में महिलाओं की संख्या आईटी में महिलाओं की संख्या से कितने प्रतिशत अधिक है?",
+   "o": [
+    "41%",
+    "50%",
+    "60%",
+    "28%",
+    "54%"
+   ],
+   "oh": [
+    "41%",
+    "50%",
+    "60%",
+    "28%",
+    "54%"
+   ],
+   "a": 1,
+   "e": "Women in Sales = 144, in IT = 96; (144 − 96) / 96 × 100 = 50%.",
+   "eh": "बिक्री में महिलाएँ = 144, आईटी में = 96; (144 − 96) / 96 × 100 = 50%।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-ratio",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 200, 25%; HR: 260, 30%; Finance: 580, 40%; IT: 600, 65%; Legal: 580, 45%. What is the ratio of the number of men in Finance to the number of men in Sales?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 200, 25%; मानव संसाधन: 260, 30%; वित्त: 580, 40%; आईटी: 600, 65%; विधि: 580, 45%। वित्त में पुरुषों और बिक्री में पुरुषों की संख्या का अनुपात क्या है?",
+   "o": [
+    "58 : 25",
+    "54 : 21",
+    "54 : 22",
+    "59 : 26",
+    "62 : 26"
+   ],
+   "oh": [
+    "58 : 25",
+    "54 : 21",
+    "54 : 22",
+    "59 : 26",
+    "62 : 26"
+   ],
+   "a": 0,
+   "e": "Men in Finance = 348, men in Sales = 150; ratio = 58 : 25.",
+   "eh": "वित्त में पुरुष = 348, बिक्री में पुरुष = 150; अनुपात = 58 : 25।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-diff",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 300, 60%; HR: 540, 60%; Finance: 280, 20%; IT: 540, 30%; Legal: 420, 55%. What is the difference between the number of men in IT and the number of women in Finance?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 300, 60%; मानव संसाधन: 540, 60%; वित्त: 280, 20%; आईटी: 540, 30%; विधि: 420, 55%। आईटी में पुरुषों और वित्त में महिलाओं की संख्या का अंतर कितना है?",
+   "o": [
+    "300",
+    "322",
+    "343",
+    "412",
+    "191"
+   ],
+   "oh": [
+    "300",
+    "322",
+    "343",
+    "412",
+    "191"
+   ],
+   "a": 1,
+   "e": "Men in IT = 540 − 162 = 378; women in Finance = 20% of 280 = 56; difference = 322.",
+   "eh": "आईटी में पुरुष = 540 − 162 = 378; वित्त में महिलाएँ = 280 का 20% = 56; अंतर = 322।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-avgmen",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 660, 65%; HR: 600, 40%; Finance: 380, 40%; IT: 560, 30%; Legal: 240, 25%. What is the average number of men per department?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 660, 65%; मानव संसाधन: 600, 40%; वित्त: 380, 40%; आईटी: 560, 30%; विधि: 240, 25%। प्रति विभाग पुरुषों की औसत संख्या कितनी है?",
+   "o": [
+    "292.5",
+    "308.6",
+    "248.5",
+    "297.2",
+    "278.2"
+   ],
+   "oh": [
+    "292.5",
+    "308.6",
+    "248.5",
+    "297.2",
+    "278.2"
+   ],
+   "a": 4,
+   "e": "Men: 231, 360, 228, 392, 180; sum = 1391; average = 278.2.",
+   "eh": "पुरुष: 231, 360, 228, 392, 180; योग = 1391; औसत = 278.2।",
+   "m": "DETERMINISTIC_COMPUTATION"
+  },
+  {
+   "t": "ibps-qa-di",
+   "st": "ibps-qa-di-core",
+   "k": "qa.di2-diff",
+   "d": "HARD",
+   "q": "Employees in five departments of a company (total; percentage of women): Sales: 600, 60%; HR: 680, 55%; Finance: 780, 40%; IT: 720, 60%; Legal: 500, 65%. What is the difference between the number of men in Sales and the number of women in Legal?",
+   "qh": "एक कंपनी के पाँच विभागों में कर्मचारी (कुल; महिलाओं का प्रतिशत): बिक्री: 600, 60%; मानव संसाधन: 680, 55%; वित्त: 780, 40%; आईटी: 720, 60%; विधि: 500, 65%। बिक्री में पुरुषों और विधि में महिलाओं की संख्या का अंतर कितना है?",
+   "o": [
+    "119",
+    "97",
+    "85",
+    "66",
+    "105"
+   ],
+   "oh": [
+    "119",
+    "97",
+    "85",
+    "66",
+    "105"
+   ],
+   "a": 2,
+   "e": "Men in Sales = 600 − 360 = 240; women in Legal = 65% of 500 = 325; difference = 85.",
+   "eh": "बिक्री में पुरुष = 600 − 360 = 240; विधि में महिलाएँ = 500 का 65% = 325; अंतर = 85।",
+   "m": "DETERMINISTIC_COMPUTATION"
   }
  ]
 }

@@ -1729,6 +1729,918 @@
    "explanation": "Statement 1 is correct: A common unit of Loudness of sound is Decibel. Statement 2 is wrong: The SI unit of Magnetic flux is Weber. (Decibel is not an SI unit.)",
    "explanationHi": "कथन 1 सही है: ध्वनि की प्रबलता का एक प्रचलित मात्रक डेसिबल है। कथन 2 गलत है: चुंबकीय फ्लक्स का SI मात्रक वेबर है।",
    "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_a997ca80a8e173f69028",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, T, V and W sit in a row facing north. W and R are not neighbours. Only one person sits between V and T, and T is to the right of V. W and V are not neighbours. Q sits immediately to the right of W. P and T are not neighbours. P sits immediately to the right of Q. Only one person sits between Q and V, and V is to the right of Q. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और R पड़ोसी नहीं हैं। V और T के बीच केवल एक व्यक्ति बैठा है और T, V के दाईं ओर है। W और V पड़ोसी नहीं हैं। Q, W के ठीक दाएँ बैठा है। P और T पड़ोसी नहीं हैं। P, Q के ठीक दाएँ बैठा है। Q और V के बीच केवल एक व्यक्ति बैठा है और V, Q के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Q"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "T"
+    },
+    {
+     "key": "E",
+     "text": "V"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: W, Q, P, V, R, T. So the answer is Q.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, Q, P, V, R, T। अतः उत्तर Q है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_e3549e4164b577d2a994",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, T and V sit in a row facing north. P and S are not neighbours. Only one person sits between Q and R, and R is to the right of Q. T and Q are not neighbours. Only one person sits between R and S, and S is to the right of R. Only one person sits between P and V, and V is to the right of P. R sits immediately to the right of P. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और V उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। P और S पड़ोसी नहीं हैं। Q और R के बीच केवल एक व्यक्ति बैठा है और R, Q के दाईं ओर है। T और Q पड़ोसी नहीं हैं। R और S के बीच केवल एक व्यक्ति बैठा है और S, R के दाईं ओर है। P और V के बीच केवल एक व्यक्ति बैठा है और V, P के दाईं ओर है। R, P के ठीक दाएँ बैठा है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "V"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: Q, P, R, V, S, T. So the answer is P.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: Q, P, R, V, S, T। अतः उत्तर P है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_c09cad8f4e88cc808edf",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, T, U and W sit in a row facing north. Two people sit between T and S, and T is to the left of S. S does not sit at either end. W and Q are not neighbours. S and Q are not neighbours. U sits immediately to the right of T. T and Q are not neighbours. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, U और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। T और S के बीच दो व्यक्ति बैठे हैं और T, S के बाईं ओर है। S किसी भी छोर पर नहीं बैठा है। W और Q पड़ोसी नहीं हैं। S और Q पड़ोसी नहीं हैं। U, T के ठीक दाएँ बैठा है। T और Q पड़ोसी नहीं हैं। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "U"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "S"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: T, U, W, S, R, Q. So the answer is U.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, U, W, S, R, Q। अतः उत्तर U है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5bec8d863d495973bc3f",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, U, V and W sit in a row facing north. R does not sit at either end. V does not sit at either end. Q sits at the extreme right end. W and S are not neighbours. Two people sit between V and U, and V is to the left of U. Two people sit between S and W, and S is to the left of W. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति Q, R, S, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R किसी भी छोर पर नहीं बैठा है। V किसी भी छोर पर नहीं बैठा है। Q सबसे दाएँ छोर पर बैठा है। W और S पड़ोसी नहीं हैं। V और U के बीच दो व्यक्ति बैठे हैं और V, U के बाईं ओर है। S और W के बीच दो व्यक्ति बैठे हैं और S, W के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "V"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: S, V, R, W, U, Q. So the answer is V.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: S, V, R, W, U, Q। अतः उत्तर V है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_64b7695b526f341c1fbd",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, S, T, U and W sit in a row facing north. W sits at the extreme left end. Two people sit between T and U, and T is to the left of U. P sits immediately to the right of Q. S sits at the extreme right end. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, S, T, U और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W सबसे बाएँ छोर पर बैठा है। T और U के बीच दो व्यक्ति बैठे हैं और T, U के बाईं ओर है। P, Q के ठीक दाएँ बैठा है। S सबसे दाएँ छोर पर बैठा है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "W"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: W, T, Q, P, U, S. So the answer is T.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, T, Q, P, U, S। अतः उत्तर T है।",
+   "difficulty": "MEDIUM"
+  },
+  {
+   "id": "q_31054ba6edf06e1e782d",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, S, T, U and V sit in a row facing north. Two people sit between V and S, and V is to the left of S. Two people sit between T and P, and T is to the left of P. P and Q are not neighbours. U sits immediately to the right of P. P and S are not neighbours. Who sits at the extreme right end?",
+   "stemHi": "छह व्यक्ति P, Q, S, T, U और V उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V और S के बीच दो व्यक्ति बैठे हैं और V, S के बाईं ओर है। T और P के बीच दो व्यक्ति बैठे हैं और T, P के बाईं ओर है। P और Q पड़ोसी नहीं हैं। U, P के ठीक दाएँ बैठा है। P और S पड़ोसी नहीं हैं। सबसे दाएँ छोर पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "U"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues fix one order from left to right: T, Q, V, P, U, S. So the answer is S.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, Q, V, P, U, S। अतः उत्तर S है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_489a5c25337f6253740d",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, T, U and V sit in a row facing north. Only one person sits between V and U, and U is to the right of V. S and T are not neighbours. Q and U are not neighbours. Two people sit between S and U, and S is to the left of U. T and Q are not neighbours. T sits immediately to the right of U. Who sits immediately to the left of R?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, U और V उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V और U के बीच केवल एक व्यक्ति बैठा है और U, V के दाईं ओर है। S और T पड़ोसी नहीं हैं। Q और U पड़ोसी नहीं हैं। S और U के बीच दो व्यक्ति बैठे हैं और S, U के बाईं ओर है। T और Q पड़ोसी नहीं हैं। T, U के ठीक दाएँ बैठा है। R के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "U"
+    },
+    {
+     "key": "E",
+     "text": "S"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: Q, S, V, R, U, T. So the answer is V.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: Q, S, V, R, U, T। अतः उत्तर V है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_4ad570602dd3ef865bda",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, S, T, U, V and W sit in a row facing north. Only one person sits between W and Q, and Q is to the right of W. Q sits immediately to the right of U. W does not sit at either end. T and W are not neighbours. Two people sit between W and S, and W is to the left of S. T sits at the extreme right end. Who sits immediately to the right of U?",
+   "stemHi": "छह व्यक्ति Q, S, T, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और Q के बीच केवल एक व्यक्ति बैठा है और Q, W के दाईं ओर है। Q, U के ठीक दाएँ बैठा है। W किसी भी छोर पर नहीं बैठा है। T और W पड़ोसी नहीं हैं। W और S के बीच दो व्यक्ति बैठे हैं और W, S के बाईं ओर है। T सबसे दाएँ छोर पर बैठा है। U के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: V, W, U, Q, S, T. So the answer is Q.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, W, U, Q, S, T। अतः उत्तर Q है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_42d83feead93c95eed1a",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, U, V and W sit in a row facing north. W does not sit at either end. Two people sit between W and Q, and W is to the left of Q. P sits immediately to the right of R. U sits at the extreme left end. Two people sit between U and P, and U is to the left of P. Who sits immediately to the right of R?",
+   "stemHi": "छह व्यक्ति P, Q, R, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W किसी भी छोर पर नहीं बैठा है। W और Q के बीच दो व्यक्ति बैठे हैं और W, Q के बाईं ओर है। P, R के ठीक दाएँ बैठा है। U सबसे बाएँ छोर पर बैठा है। U और P के बीच दो व्यक्ति बैठे हैं और U, P के बाईं ओर है। R के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P"
+    },
+    {
+     "key": "B",
+     "text": "U"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "V"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: U, W, R, P, Q, V. So the answer is P.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, W, R, P, Q, V। अतः उत्तर P है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_86b9e57c99670bc555b5",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, R, S, T, U and V sit in a row facing north. R and P are not neighbours. P sits immediately to the right of U. Two people sit between U and T, and U is to the left of T. V and T are not neighbours. Only one person sits between R and P, and P is to the right of R. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, R, S, T, U और V उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R और P पड़ोसी नहीं हैं। P, U के ठीक दाएँ बैठा है। U और T के बीच दो व्यक्ति बैठे हैं और U, T के बाईं ओर है। V और T पड़ोसी नहीं हैं। R और P के बीच केवल एक व्यक्ति बैठा है और P, R के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: V, R, U, P, S, T. So the answer is R.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, R, U, P, S, T। अतः उत्तर R है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_4eaf8ae37f5c03e24f4e",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, R, S, T, V and W sit in a row facing north. S and W are not neighbours. Only one person sits between S and T, and T is to the right of S. P does not sit at either end. T and W are not neighbours. T does not sit at either end. V and T are not neighbours. W sits immediately to the right of P. Only one person sits between P and V, and V is to the right of P. Who sits immediately to the left of P?",
+   "stemHi": "छह व्यक्ति P, R, S, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S और W पड़ोसी नहीं हैं। S और T के बीच केवल एक व्यक्ति बैठा है और T, S के दाईं ओर है। P किसी भी छोर पर नहीं बैठा है। T और W पड़ोसी नहीं हैं। T किसी भी छोर पर नहीं बैठा है। V और T पड़ोसी नहीं हैं। W, P के ठीक दाएँ बैठा है। P और V के बीच केवल एक व्यक्ति बैठा है और V, P के दाईं ओर है। P के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "V"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: S, R, T, P, W, V. So the answer is T.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: S, R, T, P, W, V। अतः उत्तर T है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_eca0e596f4683624c598",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, T, U, V and W sit in a row facing north. Q and V are not neighbours. Q and P are not neighbours. Only one person sits between P and T, and T is to the right of P. U sits immediately to the right of T. Only one person sits between U and W, and W is to the right of U. Who sits at the extreme right end?",
+   "stemHi": "छह व्यक्ति P, Q, T, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। Q और V पड़ोसी नहीं हैं। Q और P पड़ोसी नहीं हैं। P और T के बीच केवल एक व्यक्ति बैठा है और T, P के दाईं ओर है। U, T के ठीक दाएँ बैठा है। U और W के बीच केवल एक व्यक्ति बैठा है और W, U के दाईं ओर है। सबसे दाएँ छोर पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "V"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: P, V, T, U, Q, W. So the answer is W.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: P, V, T, U, Q, W। अतः उत्तर W है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_a91eed5f9e477237b586",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, T, U, V and W sit in a row facing north. R and W are not neighbours. Two people sit between Q and R, and Q is to the left of R. Only one person sits between T and R, and R is to the right of T. Q does not sit at either end. V and Q are not neighbours. Only one person sits between Q and V, and V is to the right of Q. U sits at the extreme right end. Who sits at the extreme right end?",
+   "stemHi": "छह व्यक्ति Q, R, T, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R और W पड़ोसी नहीं हैं। Q और R के बीच दो व्यक्ति बैठे हैं और Q, R के बाईं ओर है। T और R के बीच केवल एक व्यक्ति बैठा है और R, T के दाईं ओर है। Q किसी भी छोर पर नहीं बैठा है। V और Q पड़ोसी नहीं हैं। Q और V के बीच केवल एक व्यक्ति बैठा है और V, Q के दाईं ओर है। U सबसे दाएँ छोर पर बैठा है। सबसे दाएँ छोर पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "U"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: W, Q, T, V, R, U. So the answer is U.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, Q, T, V, R, U। अतः उत्तर U है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_f7f7ffc150d6ede9cc37",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, T, U and W sit in a row facing north. T and W are not neighbours. S sits immediately to the right of W. Two people sit between T and S, and T is to the left of S. U sits at the extreme left end. Q and S are not neighbours. W sits immediately to the right of Q. R sits immediately to the right of U. Who sits immediately to the left of Q?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, U और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। T और W पड़ोसी नहीं हैं। S, W के ठीक दाएँ बैठा है। T और S के बीच दो व्यक्ति बैठे हैं और T, S के बाईं ओर है। U सबसे बाएँ छोर पर बैठा है। Q और S पड़ोसी नहीं हैं। W, Q के ठीक दाएँ बैठा है। R, U के ठीक दाएँ बैठा है। Q के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "R"
+    },
+    {
+     "key": "D",
+     "text": "U"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: U, R, T, Q, W, S. So the answer is T.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, R, T, Q, W, S। अतः उत्तर T है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_17fadd1767d5f4bc143b",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, U and W sit in a row facing north. R sits immediately to the right of W. R and P are not neighbours. W and Q are not neighbours. W and P are not neighbours. U sits immediately to the right of P. U sits at the extreme right end. Two people sit between S and U, and S is to the left of U. Who sits immediately to the right of S?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, U और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R, W के ठीक दाएँ बैठा है। R और P पड़ोसी नहीं हैं। W और Q पड़ोसी नहीं हैं। W और P पड़ोसी नहीं हैं। U, P के ठीक दाएँ बैठा है। U सबसे दाएँ छोर पर बैठा है। S और U के बीच दो व्यक्ति बैठे हैं और S, U के बाईं ओर है। S के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "S"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "W"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues fix one order from left to right: W, R, S, Q, P, U. So the answer is Q.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, R, S, Q, P, U। अतः उत्तर Q है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_b513543ff70536f619be",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, T, V and W sit in a row facing north. W sits immediately to the right of Q. Two people sit between V and W, and V is to the left of W. V and R are not neighbours. P sits immediately to the right of V. V does not sit at either end. Only one person sits between Q and R, and R is to the right of Q. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W, Q के ठीक दाएँ बैठा है। V और W के बीच दो व्यक्ति बैठे हैं और V, W के बाईं ओर है। V और R पड़ोसी नहीं हैं। P, V के ठीक दाएँ बैठा है। V किसी भी छोर पर नहीं बैठा है। Q और R के बीच केवल एक व्यक्ति बैठा है और R, Q के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "Q"
+    },
+    {
+     "key": "B",
+     "text": "R"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "V"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: T, V, P, Q, W, R. So the answer is V.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, V, P, Q, W, R। अतः उत्तर V है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5701c47d646fd4370c1e",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, T and U sit in a row facing north. U and Q are not neighbours. R and P are not neighbours. R and S are not neighbours. Q sits immediately to the right of S. T sits at the extreme left end. Two people sit between U and R, and U is to the left of R. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और U उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। U और Q पड़ोसी नहीं हैं। R और P पड़ोसी नहीं हैं। R और S पड़ोसी नहीं हैं। Q, S के ठीक दाएँ बैठा है। T सबसे बाएँ छोर पर बैठा है। U और R के बीच दो व्यक्ति बैठे हैं और U, R के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P"
+    },
+    {
+     "key": "B",
+     "text": "U"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "Q"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "A",
+   "explanation": "The clues fix one order from left to right: T, P, U, S, Q, R. So the answer is P.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, P, U, S, Q, R। अतः उत्तर P है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_70f07e24097e04e52feb",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, V and W sit in a row facing north. W and R are not neighbours. Two people sit between V and Q, and V is to the left of Q. S does not sit at either end. Q and R are not neighbours. Only one person sits between S and W, and W is to the right of S. V sits immediately to the right of P. Who sits at the extreme right end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और R पड़ोसी नहीं हैं। V और Q के बीच दो व्यक्ति बैठे हैं और V, Q के बाईं ओर है। S किसी भी छोर पर नहीं बैठा है। Q और R पड़ोसी नहीं हैं। S और W के बीच केवल एक व्यक्ति बैठा है और W, S के दाईं ओर है। V, P के ठीक दाएँ बैठा है। सबसे दाएँ छोर पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "V"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: P, V, R, S, Q, W. So the answer is W.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: P, V, R, S, Q, W। अतः उत्तर W है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_bd92dce2689842e13a95",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, T and W sit in a row facing north. W and T are not neighbours. W sits immediately to the right of Q. Only one person sits between T and Q, and Q is to the right of T. S and T are not neighbours. T sits immediately to the right of R. S sits at the extreme right end. Who sits immediately to the right of P?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और T पड़ोसी नहीं हैं। W, Q के ठीक दाएँ बैठा है। T और Q के बीच केवल एक व्यक्ति बैठा है और Q, T के दाईं ओर है। S और T पड़ोसी नहीं हैं। T, R के ठीक दाएँ बैठा है। S सबसे दाएँ छोर पर बैठा है। P के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "P"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "Q"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: R, T, P, Q, W, S. So the answer is Q.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: R, T, P, Q, W, S। अतः उत्तर Q है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_390e12bdb09937724e5a",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, U, V and W sit in a row facing north. V sits immediately to the right of Q. Q sits immediately to the right of R. V does not sit at either end. P sits immediately to the right of W. V and W are not neighbours. Two people sit between P and V, and P is to the left of V. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V, Q के ठीक दाएँ बैठा है। Q, R के ठीक दाएँ बैठा है। V किसी भी छोर पर नहीं बैठा है। P, W के ठीक दाएँ बैठा है। V और W पड़ोसी नहीं हैं। P और V के बीच दो व्यक्ति बैठे हैं और P, V के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "R"
+    },
+    {
+     "key": "B",
+     "text": "V"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    },
+    {
+     "key": "E",
+     "text": "P"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: W, P, R, Q, V, U. So the answer is P.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, P, R, Q, V, U। अतः उत्तर P है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_03e99b11620cd2f3244f",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, T and W sit in a row facing north. Q does not sit at either end. R and T are not neighbours. P does not sit at either end. W and Q are not neighbours. Only one person sits between Q and T, and T is to the right of Q. Q sits immediately to the right of R. Only one person sits between R and P, and P is to the right of R. R and S are not neighbours. T and W are not neighbours. R does not sit at either end. S sits at the extreme left end. Who sits immediately to the left of Q?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। Q किसी भी छोर पर नहीं बैठा है। R और T पड़ोसी नहीं हैं। P किसी भी छोर पर नहीं बैठा है। W और Q पड़ोसी नहीं हैं। Q और T के बीच केवल एक व्यक्ति बैठा है और T, Q के दाईं ओर है। Q, R के ठीक दाएँ बैठा है। R और P के बीच केवल एक व्यक्ति बैठा है और P, R के दाईं ओर है। R और S पड़ोसी नहीं हैं। T और W पड़ोसी नहीं हैं। R किसी भी छोर पर नहीं बैठा है। S सबसे बाएँ छोर पर बैठा है। Q के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "W"
+    },
+    {
+     "key": "C",
+     "text": "T"
+    },
+    {
+     "key": "D",
+     "text": "Q"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "E",
+   "explanation": "The clues fix one order from left to right: S, W, R, Q, P, T. So the answer is R.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: S, W, R, Q, P, T। अतः उत्तर R है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5bebb98f1b2a063e16a8",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, T, V and W sit in a row facing north. W and Q are not neighbours. V and S are not neighbours. S sits immediately to the right of Q. T sits at the extreme left end. R does not sit at either end. T and Q are not neighbours. W and S are not neighbours. Two people sit between W and Q, and W is to the left of Q. Q sits immediately to the right of V. Who sits immediately to the right of R?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। W और Q पड़ोसी नहीं हैं। V और S पड़ोसी नहीं हैं। S, Q के ठीक दाएँ बैठा है। T सबसे बाएँ छोर पर बैठा है। R किसी भी छोर पर नहीं बैठा है। T और Q पड़ोसी नहीं हैं। W और S पड़ोसी नहीं हैं। W और Q के बीच दो व्यक्ति बैठे हैं और W, Q के बाईं ओर है। Q, V के ठीक दाएँ बैठा है। R के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "W"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "V"
+    },
+    {
+     "key": "E",
+     "text": "R"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: T, W, R, V, Q, S. So the answer is V.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: T, W, R, V, Q, S। अतः उत्तर V है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_2409c2e98c282f51b10f",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, T and U sit in a row facing north. S and R are not neighbours. Two people sit between R and S, and R is to the left of S. Only one person sits between Q and S, and S is to the right of Q. Q and P are not neighbours. Only one person sits between T and P, and P is to the right of T. Two people sit between U and T, and U is to the left of T. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और U उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S और R पड़ोसी नहीं हैं। R और S के बीच दो व्यक्ति बैठे हैं और R, S के बाईं ओर है। Q और S के बीच केवल एक व्यक्ति बैठा है और S, Q के दाईं ओर है। Q और P पड़ोसी नहीं हैं। T और P के बीच केवल एक व्यक्ति बैठा है और P, T के दाईं ओर है। U और T के बीच दो व्यक्ति बैठे हैं और U, T के बाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "P"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "U"
+    },
+    {
+     "key": "D",
+     "text": "R"
+    },
+    {
+     "key": "E",
+     "text": "S"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: U, R, Q, T, S, P. So the answer is R.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, R, Q, T, S, P। अतः उत्तर R है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_55c37ffd402765a329df",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, S, T, V and W sit in a row facing north. Two people sit between P and S, and P is to the left of S. T sits at the extreme right end. Q and S are not neighbours. Q does not sit at either end. Only one person sits between V and W, and W is to the right of V. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, S, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। P और S के बीच दो व्यक्ति बैठे हैं और P, S के बाईं ओर है। T सबसे दाएँ छोर पर बैठा है। Q और S पड़ोसी नहीं हैं। Q किसी भी छोर पर नहीं बैठा है। V और W के बीच केवल एक व्यक्ति बैठा है और W, V के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "Q"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "P"
+    },
+    {
+     "key": "E",
+     "text": "T"
+    }
+   ],
+   "correctOption": "B",
+   "explanation": "The clues fix one order from left to right: P, Q, V, S, W, T. So the answer is Q.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: P, Q, V, S, W, T। अतः उत्तर Q है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_ae742334711b2cb09742",
+   "exam": "IBPS PO Prelims",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, S, T, U, V and W sit in a row facing north. S sits immediately to the right of W. T and U are not neighbours. P sits immediately to the right of S. Only one person sits between V and W, and W is to the right of V. T sits immediately to the right of P. Who sits immediately to the right of W?",
+   "stemHi": "छह व्यक्ति P, S, T, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S, W के ठीक दाएँ बैठा है। T और U पड़ोसी नहीं हैं। P, S के ठीक दाएँ बैठा है। V और W के बीच केवल एक व्यक्ति बैठा है और W, V के दाईं ओर है। T, P के ठीक दाएँ बैठा है। W के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "V"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "S"
+    },
+    {
+     "key": "E",
+     "text": "U"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: V, U, W, S, P, T. So the answer is S.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: V, U, W, S, P, T। अतः उत्तर S है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_5a0f8111351626a88e8f",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, T, V and W sit in a row facing north. Two people sit between R and Q, and R is to the left of Q. Q and W are not neighbours. T and W are not neighbours. T sits immediately to the right of Q. Two people sit between V and S, and V is to the left of S. S sits at the extreme right end. Who sits immediately to the right of V?",
+   "stemHi": "छह व्यक्ति Q, R, S, T, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R और Q के बीच दो व्यक्ति बैठे हैं और R, Q के बाईं ओर है। Q और W पड़ोसी नहीं हैं। T और W पड़ोसी नहीं हैं। T, Q के ठीक दाएँ बैठा है। V और S के बीच दो व्यक्ति बैठे हैं और V, S के बाईं ओर है। S सबसे दाएँ छोर पर बैठा है। V के ठीक दाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "S"
+    },
+    {
+     "key": "B",
+     "text": "T"
+    },
+    {
+     "key": "C",
+     "text": "Q"
+    },
+    {
+     "key": "D",
+     "text": "W"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues fix one order from left to right: R, W, V, Q, T, S. So the answer is Q.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: R, W, V, Q, T, S। अतः उत्तर Q है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_a9bd3072de10cf918be4",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people P, Q, R, S, T and W sit in a row facing north. S and P are not neighbours. T and P are not neighbours. W and R are not neighbours. Q and S are not neighbours. Only one person sits between R and Q, and Q is to the right of R. W and P are not neighbours. T sits immediately to the right of Q. W and T are not neighbours. Only one person sits between S and P, and P is to the right of S. Who sits second from the left end?",
+   "stemHi": "छह व्यक्ति P, Q, R, S, T और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S और P पड़ोसी नहीं हैं। T और P पड़ोसी नहीं हैं। W और R पड़ोसी नहीं हैं। Q और S पड़ोसी नहीं हैं। R और Q के बीच केवल एक व्यक्ति बैठा है और Q, R के दाईं ओर है। W और P पड़ोसी नहीं हैं। T, Q के ठीक दाएँ बैठा है। W और T पड़ोसी नहीं हैं। S और P के बीच केवल एक व्यक्ति बैठा है और P, S के दाईं ओर है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "T"
+    },
+    {
+     "key": "B",
+     "text": "P"
+    },
+    {
+     "key": "C",
+     "text": "W"
+    },
+    {
+     "key": "D",
+     "text": "S"
+    }
+   ],
+   "correctOption": "D",
+   "explanation": "The clues fix one order from left to right: W, S, R, P, Q, T. So the answer is S.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: W, S, R, P, Q, T। अतः उत्तर S है।",
+   "difficulty": "HARD"
+  },
+  {
+   "id": "q_8ce7e7b2250f6ccfdae2",
+   "exam": "RRB NTPC CBT 1",
+   "reason": "Unclear puzzle: the six people were not all named",
+   "stem": "Six people Q, R, S, U, V and W sit in a row facing north. U and S are not neighbours. W and R are not neighbours. Q sits at the extreme right end. Only one person sits between U and S, and S is to the right of U. Only one person sits between W and V, and V is to the right of W. Q sits immediately to the right of R. W sits immediately to the right of U. Who sits immediately to the left of V?",
+   "stemHi": "छह व्यक्ति Q, R, S, U, V और W उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। U और S पड़ोसी नहीं हैं। W और R पड़ोसी नहीं हैं। Q सबसे दाएँ छोर पर बैठा है। U और S के बीच केवल एक व्यक्ति बैठा है और S, U के दाईं ओर है। W और V के बीच केवल एक व्यक्ति बैठा है और V, W के दाईं ओर है। Q, R के ठीक दाएँ बैठा है। W, U के ठीक दाएँ बैठा है। V के ठीक बाएँ कौन बैठा है?",
+   "options": [
+    {
+     "key": "A",
+     "text": "W"
+    },
+    {
+     "key": "B",
+     "text": "V"
+    },
+    {
+     "key": "C",
+     "text": "S"
+    },
+    {
+     "key": "D",
+     "text": "U"
+    }
+   ],
+   "correctOption": "C",
+   "explanation": "The clues fix one order from left to right: U, W, S, V, R, Q. So the answer is S.",
+   "explanationHi": "सुराग बाएँ से दाएँ एक ही क्रम तय करते हैं: U, W, S, V, R, Q। अतः उत्तर S है।",
+   "difficulty": "HARD"
   }
  ],
  "retire": [

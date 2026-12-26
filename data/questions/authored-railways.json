@@ -4734,6 +4734,673 @@
     "1913"
    ],
    "eh": "रमन को 1930 में रमन प्रभाव हेतु मिला; राष्ट्रीय विज्ञान दिवस (28 फ़रवरी) इसकी खोज का दिन है।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "EASY",
+   "q": "Which diagram best represents the relationship among: Vegetables, Potatoes, Fruits?",
+   "o": [
+    "Three circles one inside another",
+    "Three circles, each overlapping the other two",
+    "Two separate circles, both inside a third",
+    "One circle inside a second, with the third circle separate"
+   ],
+   "a": 3,
+   "e": "Potatoes are vegetables; fruits are a separate group.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: सब्ज़ियाँ, आलू, फल?",
+   "oh": [
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "तीन वृत्त, प्रत्येक बाकी दोनों को काटता हुआ",
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर",
+    "एक वृत्त दूसरे के भीतर, तीसरा वृत्त अलग"
+   ],
+   "eh": "आलू सब्ज़ी है; फल अलग समूह है।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "EASY",
+   "q": "Which diagram best represents the relationship among: Asia, India, Delhi?",
+   "o": [
+    "Three circles one inside another",
+    "One circle inside a second, with the third circle separate",
+    "One circle inside a second, and a third circle overlapping both",
+    "Two separate circles, both inside a third"
+   ],
+   "a": 0,
+   "e": "Delhi is in India, which is in Asia.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: एशिया, भारत, दिल्ली?",
+   "oh": [
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "एक वृत्त दूसरे के भीतर, तीसरा वृत्त अलग",
+    "एक वृत्त दूसरे के भीतर, और तीसरा वृत्त दोनों को काटता हुआ",
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर"
+   ],
+   "eh": "दिल्ली भारत में है और भारत एशिया में।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "MEDIUM",
+   "q": "Which diagram best represents the relationship among: India, Nepal, Asia?",
+   "o": [
+    "Three circles one inside another",
+    "Two overlapping circles, both inside a third",
+    "Two separate circles, both inside a third",
+    "Three separate circles"
+   ],
+   "a": 2,
+   "e": "India and Nepal are separate countries, both in Asia.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: भारत, नेपाल, एशिया?",
+   "oh": [
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "दो परस्पर काटते वृत्त, दोनों एक तीसरे के भीतर",
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर",
+    "तीन अलग-अलग वृत्त"
+   ],
+   "eh": "भारत और नेपाल अलग देश हैं, दोनों एशिया में।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "HARD",
+   "q": "Which diagram best represents the relationship among: Doctors, Women, Mothers?",
+   "o": [
+    "One circle inside a second, and a third circle overlapping both",
+    "Three circles one inside another",
+    "Three circles, each overlapping the other two",
+    "Two overlapping circles, both inside a third"
+   ],
+   "a": 0,
+   "e": "All mothers are women; some women and some mothers are doctors, and some doctors are neither.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: डॉक्टर, महिलाएँ, माताएँ?",
+   "oh": [
+    "एक वृत्त दूसरे के भीतर, और तीसरा वृत्त दोनों को काटता हुआ",
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "तीन वृत्त, प्रत्येक बाकी दोनों को काटता हुआ",
+    "दो परस्पर काटते वृत्त, दोनों एक तीसरे के भीतर"
+   ],
+   "eh": "सभी माताएँ महिलाएँ हैं; कुछ महिलाएँ और कुछ माताएँ डॉक्टर हैं, और कुछ डॉक्टर दोनों नहीं।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "MEDIUM",
+   "q": "Which diagram best represents the relationship among: Teachers, Singers, Dancers?",
+   "o": [
+    "One circle inside a second, and a third circle overlapping both",
+    "Three separate circles",
+    "Three circles, each overlapping the other two",
+    "Two separate circles, each overlapping a third"
+   ],
+   "a": 2,
+   "e": "A person can be any combination of the three.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: शिक्षक, गायक, नर्तक?",
+   "oh": [
+    "एक वृत्त दूसरे के भीतर, और तीसरा वृत्त दोनों को काटता हुआ",
+    "तीन अलग-अलग वृत्त",
+    "तीन वृत्त, प्रत्येक बाकी दोनों को काटता हुआ",
+    "दो अलग-अलग वृत्त, प्रत्येक एक तीसरे को काटता हुआ"
+   ],
+   "eh": "एक व्यक्ति तीनों का कोई भी मेल हो सकता है।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "HARD",
+   "q": "Which diagram best represents the relationship among: Males, Fathers, Brothers?",
+   "o": [
+    "Two separate circles, both inside a third",
+    "Three circles one inside another",
+    "Two overlapping circles, both inside a third",
+    "One circle inside a second, and a third circle overlapping both"
+   ],
+   "a": 2,
+   "e": "All fathers and all brothers are males, and a father can also be a brother.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: पुरुष, पिता, भाई?",
+   "oh": [
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर",
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "दो परस्पर काटते वृत्त, दोनों एक तीसरे के भीतर",
+    "एक वृत्त दूसरे के भीतर, और तीसरा वृत्त दोनों को काटता हुआ"
+   ],
+   "eh": "सभी पिता और सभी भाई पुरुष हैं, और एक पिता भाई भी हो सकता है।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "EASY",
+   "q": "Which diagram best represents the relationship among: Pen, Pencil, Eraser?",
+   "o": [
+    "Two separate circles, both inside a third",
+    "One circle inside a second, with the third circle separate",
+    "Three circles, each overlapping the other two",
+    "Three separate circles"
+   ],
+   "a": 3,
+   "e": "The three are different objects.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: पेन, पेंसिल, रबर?",
+   "oh": [
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर",
+    "एक वृत्त दूसरे के भीतर, तीसरा वृत्त अलग",
+    "तीन वृत्त, प्रत्येक बाकी दोनों को काटता हुआ",
+    "तीन अलग-अलग वृत्त"
+   ],
+   "eh": "तीनों अलग वस्तुएँ हैं।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "HARD",
+   "q": "Which diagram best represents the relationship among: Tall people, Indians, Europeans?",
+   "o": [
+    "Two separate circles, both inside a third",
+    "One circle inside a second, and a third circle overlapping both",
+    "Two separate circles, each overlapping a third",
+    "Three circles, each overlapping the other two"
+   ],
+   "a": 2,
+   "e": "No one is both Indian and European here, but some of each are tall.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: लंबे लोग, भारतीय, यूरोपीय?",
+   "oh": [
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर",
+    "एक वृत्त दूसरे के भीतर, और तीसरा वृत्त दोनों को काटता हुआ",
+    "दो अलग-अलग वृत्त, प्रत्येक एक तीसरे को काटता हुआ",
+    "तीन वृत्त, प्रत्येक बाकी दोनों को काटता हुआ"
+   ],
+   "eh": "यहाँ कोई भारतीय और यूरोपीय दोनों नहीं, पर दोनों में कुछ लंबे हैं।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "MEDIUM",
+   "q": "Which diagram best represents the relationship among: Hockey players, Cricket players, Sportspersons?",
+   "o": [
+    "Two separate circles, both inside a third",
+    "Three circles one inside another",
+    "Three circles, each overlapping the other two",
+    "Two overlapping circles, both inside a third"
+   ],
+   "a": 3,
+   "e": "Both are sportspersons, and one person can play both games.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: हॉकी खिलाड़ी, क्रिकेट खिलाड़ी, खिलाड़ी?",
+   "oh": [
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर",
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "तीन वृत्त, प्रत्येक बाकी दोनों को काटता हुआ",
+    "दो परस्पर काटते वृत्त, दोनों एक तीसरे के भीतर"
+   ],
+   "eh": "दोनों खिलाड़ी हैं, और एक व्यक्ति दोनों खेल सकता है।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "EASY",
+   "q": "Which diagram best represents the relationship among: Iron, Metals, Water?",
+   "o": [
+    "Three separate circles",
+    "One circle inside a second, and a third circle overlapping both",
+    "One circle inside a second, with the third circle separate",
+    "Three circles one inside another"
+   ],
+   "a": 2,
+   "e": "Iron is a metal; water is neither.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: लोहा, धातुएँ, पानी?",
+   "oh": [
+    "तीन अलग-अलग वृत्त",
+    "एक वृत्त दूसरे के भीतर, और तीसरा वृत्त दोनों को काटता हुआ",
+    "एक वृत्त दूसरे के भीतर, तीसरा वृत्त अलग",
+    "तीनों वृत्त एक-दूसरे के भीतर"
+   ],
+   "eh": "लोहा धातु है; पानी दोनों में नहीं।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn",
+   "d": "MEDIUM",
+   "q": "Which diagram best represents the relationship among: Rice, Wheat, Cereals?",
+   "o": [
+    "Three circles one inside another",
+    "One circle inside a second, with the third circle separate",
+    "Two overlapping circles, both inside a third",
+    "Two separate circles, both inside a third"
+   ],
+   "a": 3,
+   "e": "Rice and wheat are separate cereals.",
+   "qh": "निम्नलिखित के बीच संबंध को कौन-सा आरेख सबसे अच्छा दर्शाता है: चावल, गेहूँ, अनाज?",
+   "oh": [
+    "तीनों वृत्त एक-दूसरे के भीतर",
+    "एक वृत्त दूसरे के भीतर, तीसरा वृत्त अलग",
+    "दो परस्पर काटते वृत्त, दोनों एक तीसरे के भीतर",
+    "दो अलग-अलग वृत्त, दोनों एक तीसरे के भीतर"
+   ],
+   "eh": "चावल और गेहूँ अलग-अलग अनाज हैं।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn-count",
+   "d": "MEDIUM",
+   "q": "In a group of 120 students, 70 like tea, 55 like coffee and 25 like both. How many like neither?",
+   "o": [
+    "25",
+    "30",
+    "20",
+    "15"
+   ],
+   "a": 2,
+   "e": "Tea or coffee = 70 + 55 − 25 = 100, so neither = 120 − 100 = 20.",
+   "qh": "120 विद्यार्थियों के समूह में 70 को चाय, 55 को कॉफ़ी और 25 को दोनों पसंद हैं। कितनों को दोनों में से कोई पसंद नहीं?",
+   "oh": [
+    "25",
+    "30",
+    "20",
+    "15"
+   ],
+   "eh": "चाय या कॉफ़ी = 70 + 55 − 25 = 100, अतः कोई नहीं = 120 − 100 = 20।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn-count",
+   "d": "MEDIUM",
+   "q": "Of 200 passengers, 130 carry a bag, 90 carry a suitcase and 30 carry neither. How many carry both?",
+   "o": [
+    "70",
+    "50",
+    "40",
+    "60"
+   ],
+   "a": 1,
+   "e": "At least one = 200 − 30 = 170, so both = 130 + 90 − 170 = 50.",
+   "qh": "200 यात्रियों में से 130 के पास बैग, 90 के पास सूटकेस है और 30 के पास दोनों में से कुछ नहीं। कितनों के पास दोनों हैं?",
+   "oh": [
+    "70",
+    "50",
+    "40",
+    "60"
+   ],
+   "eh": "कम से कम एक = 200 − 30 = 170, अतः दोनों = 130 + 90 − 170 = 50।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn-count",
+   "d": "HARD",
+   "q": "In a survey of 100 people, 60 read Hindi papers, 50 read English papers and 20 read both. How many read only English papers?",
+   "o": [
+    "40",
+    "50",
+    "20",
+    "30"
+   ],
+   "a": 3,
+   "e": "Only English = 50 − 20 = 30.",
+   "qh": "100 लोगों के सर्वेक्षण में 60 हिंदी, 50 अंग्रेज़ी अख़बार पढ़ते हैं और 20 दोनों पढ़ते हैं। कितने केवल अंग्रेज़ी अख़बार पढ़ते हैं?",
+   "oh": [
+    "40",
+    "50",
+    "20",
+    "30"
+   ],
+   "eh": "केवल अंग्रेज़ी = 50 − 20 = 30।"
+  },
+  {
+   "t": "ntpc-rsn-statement",
+   "st": "ntpc-rsn-statement-core",
+   "k": "rsn.venn-count",
+   "d": "HARD",
+   "q": "In a class, 40 students play cricket, 30 play football, 12 play both and 8 play neither. How many students are in the class?",
+   "o": [
+    "58",
+    "70",
+    "66",
+    "78"
+   ],
+   "a": 2,
+   "e": "At least one = 40 + 30 − 12 = 58; total = 58 + 8 = 66.",
+   "qh": "एक कक्षा में 40 विद्यार्थी क्रिकेट, 30 फ़ुटबॉल खेलते हैं, 12 दोनों खेलते हैं और 8 कोई नहीं। कक्षा में कितने विद्यार्थी हैं?",
+   "oh": [
+    "58",
+    "70",
+    "66",
+    "78"
+   ],
+   "eh": "कम से कम एक = 40 + 30 − 12 = 58; कुल = 58 + 8 = 66।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.vp",
+   "d": "EASY",
+   "q": "Who became the Vice-President of India in September 2025?",
+   "o": [
+    "Venkaiah Naidu",
+    "C. P. Radhakrishnan",
+    "Harivansh Narayan Singh",
+    "Om Birla"
+   ],
+   "a": 1,
+   "e": "C. P. Radhakrishnan won the election held after Jagdeep Dhankhar resigned in July 2025.",
+   "qh": "सितंबर 2025 में भारत के उपराष्ट्रपति कौन बने?",
+   "oh": [
+    "वेंकैया नायडू",
+    "सी. पी. राधाकृष्णन",
+    "हरिवंश नारायण सिंह",
+    "ओम बिरला"
+   ],
+   "eh": "जुलाई 2025 में जगदीप धनखड़ के इस्तीफ़े के बाद हुए चुनाव में सी. पी. राधाकृष्णन जीते।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.cji",
+   "d": "MEDIUM",
+   "q": "Who became the 53rd Chief Justice of India in November 2025?",
+   "o": [
+    "Justice B. R. Gavai",
+    "Justice Vikram Nath",
+    "Justice Surya Kant",
+    "Justice Sanjiv Khanna"
+   ],
+   "a": 2,
+   "e": "Justice Surya Kant succeeded Justice B. R. Gavai on 24 November 2025.",
+   "qh": "नवंबर 2025 में भारत के 53वें मुख्य न्यायाधीश कौन बने?",
+   "oh": [
+    "न्यायमूर्ति बी. आर. गवई",
+    "न्यायमूर्ति विक्रम नाथ",
+    "न्यायमूर्ति सूर्यकांत",
+    "न्यायमूर्ति संजीव खन्ना"
+   ],
+   "eh": "न्यायमूर्ति सूर्यकांत ने 24 नवंबर 2025 को न्यायमूर्ति बी. आर. गवई का स्थान लिया।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.wwc",
+   "d": "EASY",
+   "q": "India won the ICC Women's ODI World Cup 2025 by beating which team in the final?",
+   "o": [
+    "South Africa",
+    "England",
+    "Australia",
+    "New Zealand"
+   ],
+   "a": 0,
+   "e": "India beat South Africa in the final at Navi Mumbai on 2 November 2025.",
+   "qh": "भारत ने फ़ाइनल में किस टीम को हराकर ICC महिला वनडे विश्व कप 2025 जीता?",
+   "oh": [
+    "दक्षिण अफ़्रीका",
+    "इंग्लैंड",
+    "ऑस्ट्रेलिया",
+    "न्यूज़ीलैंड"
+   ],
+   "eh": "भारत ने 2 नवंबर 2025 को नवी मुंबई में फ़ाइनल में दक्षिण अफ़्रीका को हराया।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.axiom",
+   "d": "EASY",
+   "q": "Which Indian astronaut went to the International Space Station on the Axiom-4 mission in 2025?",
+   "o": [
+    "Prasanth Nair",
+    "Ajit Krishnan",
+    "Rakesh Sharma",
+    "Shubhanshu Shukla"
+   ],
+   "a": 3,
+   "e": "Group Captain Shubhanshu Shukla flew on Axiom-4 in June-July 2025.",
+   "qh": "2025 में एक्सिओम-4 मिशन से अंतरराष्ट्रीय अंतरिक्ष स्टेशन कौन भारतीय अंतरिक्ष यात्री गया?",
+   "oh": [
+    "प्रशांत नायर",
+    "अजीत कृष्णन",
+    "राकेश शर्मा",
+    "शुभांशु शुक्ला"
+   ],
+   "eh": "ग्रुप कैप्टन शुभांशु शुक्ला ने जून-जुलाई 2025 में एक्सिओम-4 से उड़ान भरी।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.sindoor",
+   "d": "MEDIUM",
+   "q": "Operation Sindoor, India's strikes on terror camps, was carried out in which month of 2025?",
+   "o": [
+    "March",
+    "May",
+    "June",
+    "August"
+   ],
+   "a": 1,
+   "e": "It began on 7 May 2025, after the Pahalgam attack of 22 April.",
+   "qh": "आतंकी ठिकानों पर भारत के हमले, ऑपरेशन सिंदूर, 2025 के किस महीने में किए गए?",
+   "oh": [
+    "मार्च",
+    "मई",
+    "जून",
+    "अगस्त"
+   ],
+   "eh": "यह 22 अप्रैल के पहलगाम हमले के बाद 7 मई 2025 को शुरू हुआ।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.jewar",
+   "d": "MEDIUM",
+   "q": "Noida International Airport, which began flights in June 2026, is in which district of Uttar Pradesh?",
+   "o": [
+    "Aligarh",
+    "Ghaziabad",
+    "Gautam Buddh Nagar",
+    "Bulandshahr"
+   ],
+   "a": 2,
+   "e": "The airport is at Jewar in Gautam Buddh Nagar district.",
+   "qh": "जून 2026 में उड़ानें शुरू करने वाला नोएडा अंतरराष्ट्रीय हवाई अड्डा उत्तर प्रदेश के किस ज़िले में है?",
+   "oh": [
+    "अलीगढ़",
+    "ग़ाज़ियाबाद",
+    "गौतम बुद्ध नगर",
+    "बुलंदशहर"
+   ],
+   "eh": "हवाई अड्डा गौतम बुद्ध नगर ज़िले के जेवर में है।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.kuno",
+   "d": "MEDIUM",
+   "q": "In which national park were nine cheetah cubs born in two litters, as announced in November 2026?",
+   "o": [
+    "Kanha",
+    "Bandhavgarh",
+    "Panna",
+    "Kuno"
+   ],
+   "a": 3,
+   "e": "The cubs were born at Kuno National Park, taking India's count to 62.",
+   "qh": "नवंबर 2026 में घोषित दो समूहों में नौ चीता शावक किस राष्ट्रीय उद्यान में जन्मे?",
+   "oh": [
+    "कान्हा",
+    "बांधवगढ़",
+    "पन्ना",
+    "कूनो"
+   ],
+   "eh": "शावक कूनो राष्ट्रीय उद्यान में जन्मे, जिससे भारत में संख्या 62 हुई।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.core-base",
+   "d": "HARD",
+   "q": "What is the base year of the revised Index of Core Industries released in July 2026?",
+   "o": [
+    "2022-23",
+    "2011-12",
+    "2017-18",
+    "2020-21"
+   ],
+   "a": 0,
+   "e": "The revised index uses 2022-23 as base year and covers nine industries, adding iron ore.",
+   "qh": "जुलाई 2026 में जारी संशोधित प्रमुख उद्योग सूचकांक का आधार वर्ष क्या है?",
+   "oh": [
+    "2022-23",
+    "2011-12",
+    "2017-18",
+    "2020-21"
+   ],
+   "eh": "संशोधित सूचकांक का आधार वर्ष 2022-23 है और इसमें लौह अयस्क जोड़कर नौ उद्योग हैं।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.vbgramg",
+   "d": "MEDIUM",
+   "q": "Which law replaced MGNREGA from 1 July 2026?",
+   "o": [
+    "PM Rozgar Act",
+    "VB-G RAM G Act",
+    "Gram Swaraj Act",
+    "Rural Wages Guarantee Act"
+   ],
+   "a": 1,
+   "e": "The Viksit Bharat Guarantee for Rozgar and Ajeevika Mission (Gramin) Act raised the guarantee to 125 days.",
+   "qh": "1 जुलाई 2026 से मनरेगा का स्थान किस क़ानून ने लिया?",
+   "oh": [
+    "पीएम रोज़गार अधिनियम",
+    "VB-G RAM G अधिनियम",
+    "ग्राम स्वराज अधिनियम",
+    "ग्रामीण मज़दूरी गारंटी अधिनियम"
+   ],
+   "eh": "विकसित भारत रोज़गार एवं आजीविका गारंटी मिशन (ग्रामीण) अधिनियम ने गारंटी 125 दिन की।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.kumbh",
+   "d": "EASY",
+   "q": "Where was the Maha Kumbh of 2025 held?",
+   "o": [
+    "Ujjain",
+    "Prayagraj",
+    "Nashik",
+    "Haridwar"
+   ],
+   "a": 1,
+   "e": "It was held at Prayagraj from 13 January to 26 February 2025.",
+   "qh": "2025 का महाकुंभ कहाँ आयोजित हुआ?",
+   "oh": [
+    "उज्जैन",
+    "प्रयागराज",
+    "नासिक",
+    "हरिद्वार"
+   ],
+   "eh": "यह 13 जनवरी से 26 फरवरी 2025 तक प्रयागराज में हुआ।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.gst",
+   "d": "MEDIUM",
+   "q": "From 22 September 2025, most goods fall in which two main GST slabs?",
+   "o": [
+    "5% and 12%",
+    "5% and 18%",
+    "12% and 28%",
+    "18% and 28%"
+   ],
+   "a": 1,
+   "e": "The 12% and 28% slabs were removed for most goods; a 40% rate applies to a few luxury and sin goods.",
+   "qh": "22 सितंबर 2025 से अधिकांश वस्तुएँ GST की किन दो मुख्य दरों में हैं?",
+   "oh": [
+    "5% and 12%",
+    "5% and 18%",
+    "12% and 28%",
+    "18% and 28%"
+   ],
+   "eh": "अधिकांश वस्तुओं के लिए 12% और 28% दरें हटाई गईं; कुछ विलासिता और हानिकारक वस्तुओं पर 40% दर है।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.indus",
+   "d": "MEDIUM",
+   "q": "Which treaty did India place in abeyance in April 2025?",
+   "o": [
+    "Simla Agreement",
+    "Ganga Waters Treaty",
+    "Indus Waters Treaty",
+    "Tashkent Declaration"
+   ],
+   "a": 2,
+   "e": "India held the Indus Waters Treaty in abeyance after the Pahalgam attack.",
+   "qh": "भारत ने अप्रैल 2025 में किस संधि को स्थगित रखा?",
+   "oh": [
+    "शिमला समझौता",
+    "गंगा जल संधि",
+    "सिंधु जल संधि",
+    "ताशकंद घोषणा"
+   ],
+   "eh": "पहलगाम हमले के बाद भारत ने सिंधु जल संधि को स्थगित रखा।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.fc16",
+   "d": "MEDIUM",
+   "q": "Who chairs the 16th Finance Commission?",
+   "o": [
+    "Arvind Panagariya",
+    "Raghuram Rajan",
+    "N. K. Singh",
+    "Y. V. Reddy"
+   ],
+   "a": 0,
+   "e": "Arvind Panagariya chairs the 16th Finance Commission, covering 2026-27 to 2030-31.",
+   "qh": "16वें वित्त आयोग के अध्यक्ष कौन हैं?",
+   "oh": [
+    "अरविंद पनगढ़िया",
+    "रघुराम राजन",
+    "एन. के. सिंह",
+    "वाई. वी. रेड्डी"
+   ],
+   "eh": "अरविंद पनगढ़िया 16वें वित्त आयोग (2026-27 से 2030-31) के अध्यक्ष हैं।"
+  },
+  {
+   "t": "ntpc-ga-current",
+   "st": "ntpc-ga-current-core",
+   "k": "current.da63",
+   "d": "MEDIUM",
+   "q": "From 1 July 2026, central government employees get Dearness Allowance at what rate of basic pay?",
+   "o": [
+    "60%",
+    "63%",
+    "58%",
+    "66%"
+   ],
+   "a": 1,
+   "e": "The Cabinet approved a rise from 60% to 63% in October 2026, effective 1 July 2026.",
+   "qh": "1 जुलाई 2026 से केंद्रीय कर्मचारियों को मूल वेतन के किस दर से महँगाई भत्ता मिलता है?",
+   "oh": [
+    "60%",
+    "63%",
+    "58%",
+    "66%"
+   ],
+   "eh": "मंत्रिमंडल ने अक्टूबर 2026 में 60% से 63% की वृद्धि मंज़ूर की, 1 जुलाई 2026 से प्रभावी।"
   }
  ]
 }
