@@ -4,6 +4,7 @@ import { loadConfigFile, lookupFromConfig, EXAM_CONFIG_FILES } from "@/lib/serve
 import { examAuthoredFile, examAuthoredQuestions } from "@/lib/questions/exam-bank";
 import { validateQuestion } from "@/lib/questions/validate";
 import { questionFingerprint } from "@/lib/questions/fingerprint";
+import { applyBankFixes, loadBankFixes } from "@/lib/questions/bank-fixes";
 import { allocateMock } from "@/lib/engine/allocation";
 import { selectQuestions, type CandidateQuestion } from "@/lib/engine/selection";
 import { DEFAULT_POLICY } from "@/lib/engine/policy";
@@ -15,7 +16,7 @@ const exams = EXAM_CONFIG_FILES.filter((f) => f.authored).map((f) => {
   const cfg = loadConfigFile(path.join(process.cwd(), "data/exam-config", f.config));
   const lookup = lookupFromConfig(cfg);
   const file = examAuthoredFile(f.authored!);
-  return { f, cfg, lookup, file, questions: examAuthoredQuestions(file, (id) => lookup.subjectOfTopic(id)) };
+  return { f, cfg, lookup, file, questions: applyBankFixes(examAuthoredQuestions(file, (id) => lookup.subjectOfTopic(id))) };
 });
 
 describe("exam banks for UPSC, MPPSC, UPPSC, Railways and Banking", () => {
@@ -55,5 +56,27 @@ describe("exam banks for UPSC, MPPSC, UPPSC, Railways and Banking", () => {
     expect(s.options).toBe(e.cfg.pattern.optionsPerQuestion);
     expect(s.marking.correct).toBeCloseTo(e.cfg.pattern.marking.correct);
     expect(s.marking.incorrect).toBeCloseTo(e.cfg.pattern.marking.incorrect);
+  });
+});
+
+describe("quality fixes (data/bank-fixes)", () => {
+  const bf = loadBankFixes();
+  it("each fix has a valid answer key, distinct options and keeps a q_ id", () => {
+    expect(bf.fixes.size).toBeGreaterThan(0);
+    for (const f of bf.fixes.values()) {
+      expect(f.id).toMatch(/^q_[0-9a-f]{20}$/);
+      const keys = f.options.map((o) => o.key);
+      expect(keys).toContain(f.correctOption);
+      expect(new Set(f.options.map((o) => o.text)).size).toBe(f.options.length);
+      expect(f.explanation.length).toBeGreaterThan(10);
+    }
+  });
+  it("no question is both fixed and retired", () => {
+    for (const id of bf.retire.keys()) expect(bf.fixes.has(id)).toBe(false);
+  });
+  it("a fixed question keeps its id after the content changes", () => {
+    const e = exams.find((x) => x.cfg.examCode === "RAILWAYS")!;
+    const fixed = e.questions.find((q) => q.id === "q_87163aaaeec6a54154d1");
+    expect(fixed?.options.find((o) => o.key === fixed.correctOption)?.text).toBe("Godavari");
   });
 });

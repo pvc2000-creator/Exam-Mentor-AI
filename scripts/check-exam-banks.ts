@@ -8,6 +8,7 @@ import { loadConfigFile, lookupFromConfig, EXAM_CONFIG_FILES } from "../src/lib/
 import { examAuthoredFile, examAuthoredQuestions } from "../src/lib/questions/exam-bank";
 import { validateQuestion } from "../src/lib/questions/validate";
 import { questionFingerprint } from "../src/lib/questions/fingerprint";
+import { applyBankFixes } from "../src/lib/questions/bank-fixes";
 
 let failed = false;
 const fps = new Set<string>();
@@ -17,7 +18,7 @@ for (const f of EXAM_CONFIG_FILES) {
   const lk = lookupFromConfig(cfg);
   const file = examAuthoredFile(f.authored);
   if (file.meta.examCode !== cfg.examCode) { console.log(`  ${f.authored}: examCode ${file.meta.examCode} != ${cfg.examCode}`); failed = true; }
-  const qs = examAuthoredQuestions(file, (id) => lk.subjectOfTopic(id));
+  const qs = applyBankFixes(examAuthoredQuestions(file, (id) => lk.subjectOfTopic(id)));
   const bySubject = new Map<string, number>();
   let issues = 0;
   for (const q of qs) {

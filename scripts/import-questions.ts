@@ -12,6 +12,7 @@ import { getActiveConfig, lookupFromConfig } from "../src/lib/server/syllabus";
 import { parseUpload } from "../src/lib/server/upload";
 import { importQuestions } from "../src/lib/server/importer";
 import { validateQuestion } from "../src/lib/questions/validate";
+import { applyBankFixes } from "../src/lib/questions/bank-fixes";
 
 async function main() {
   const args = process.argv.slice(2);
@@ -21,7 +22,9 @@ async function main() {
   const topic = ti >= 0 ? args[ti + 1] : undefined;
   const { config } = await getActiveConfig();
   const lookup = lookupFromConfig(config);
-  const { format, parsed } = await parseUpload(path.basename(file), await readFile(file), (t) => lookup.subjectOfTopic(t), { fallbackTopicId: topic });
+  const { format, parsed: raw } = await parseUpload(path.basename(file), await readFile(file), (t) => lookup.subjectOfTopic(t), { fallbackTopicId: topic });
+  // Quality fixes keep their question ids; repeats retired after a quality check are left out.
+  const parsed = { ...raw, questions: applyBankFixes(raw.questions) };
   if (args.includes("--dry-run")) {
     let errors = 0;
     parsed.questions.forEach((q, i) => {

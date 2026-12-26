@@ -38,6 +38,9 @@ export async function importQuestions(
   const report: ImportReport = { total: parsed.questions.length, created: 0, duplicates: 0, invalid: 0, flagged: 0, items: [], unresolved: parsed.unresolved };
   const fps = parsed.questions.map((q) => questionFingerprint(q));
   const existing = new Set((await prisma.question.findMany({ where: { fingerprint: { in: fps } }, select: { fingerprint: true } })).map((r) => r.fingerprint));
+  // Questions with a fixed id (fixed after a quality check) are duplicates when that id is already stored.
+  const pinned = parsed.questions.map((q) => q.id).filter((x): x is string => !!x);
+  const existingIds = new Set(pinned.length ? (await prisma.question.findMany({ where: { id: { in: pinned } }, select: { id: true } })).map((r) => r.id) : []);
   // Near-duplicate signal: same normalised stem already in the bank with different options.
   const stemHash = (s: string) => createHash("sha1").update(normaliseText(s)).digest("hex");
   const topicIds = [...new Set(parsed.questions.map((q) => q.topicId))];
@@ -52,9 +55,9 @@ export async function importQuestions(
     const issues = validateQuestion(q, lookup, meta.expectedOptions ?? 4);
     if (q.sourceId && !sourceIds.has(q.sourceId)) issues.push({ severity: "error", code: "SOURCE_UNKNOWN", message: `Unknown source ${q.sourceId}` });
     if (q.paperId && !paperIds.has(q.paperId)) issues.push({ severity: "error", code: "PAPER_UNKNOWN", message: `Unknown paper ${q.paperId}` });
-    if (existing.has(fp) || seenInBatch.has(fp)) {
+    if (existing.has(fp) || seenInBatch.has(fp) || (q.id && existingIds.has(q.id))) {
       report.duplicates++;
-      report.items.push({ index, status: "duplicate", issues, stem: q.stem.slice(0, 120), id: questionIdFromFingerprint(fp) });
+      report.items.push({ index, status: "duplicate", issues, stem: q.stem.slice(0, 120), id: q.id ?? questionIdFromFingerprint(fp) });
       return;
     }
     if (hasErrors(issues)) {
@@ -70,7 +73,7 @@ export async function importQuestions(
     // A flagged question can never enter the bank as VERIFIED or PROVISIONAL without a look.
     if (flags.length && (status === "VERIFIED" || status === "PROVISIONAL") && q.verificationMethod !== "DETERMINISTIC_COMPUTATION") status = "PENDING_REVIEW";
     if (flags.length) report.flagged++;
-    const id = questionIdFromFingerprint(fp);
+    const id = q.id ?? questionIdFromFingerprint(fp);
     toCreate.push({ ...q, verificationStatus: status, id, fingerprint: fp, qualityFlags: flags });
     report.created++;
     report.items.push({ index, id, status: "created", issues, stem: q.stem.slice(0, 120) });
