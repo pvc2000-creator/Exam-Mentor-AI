@@ -38,8 +38,9 @@ export async function scenarioHI(start = new Date("2026-01-05T09:00:00Z"), adapt
   const roundsB: TakenMock[] = [];
   for (let k = 1; k <= Math.max(3, adaptiveRounds); k++) {
     const t = new Date(start.getTime() + k * DAY);
-    roundsA.push(await takeMock(a.id, { type: "ADAPTIVE_WEAKNESS" }, la, { now: t, rng: mulberry32(10 + k) }));
-    if (k <= 3) roundsB.push(await takeMock(b.id, { type: "ADAPTIVE_WEAKNESS" }, lb, { now: t, rng: mulberry32(20 + k) }));
+    // Fixed seeds: otherwise the seed comes from the random user id and the outcome changes from run to run.
+    roundsA.push(await takeMock(a.id, { type: "ADAPTIVE_WEAKNESS", seed: 1000 + k }, la, { now: t, rng: mulberry32(10 + k) }));
+    if (k <= 3) roundsB.push(await takeMock(b.id, { type: "ADAPTIVE_WEAKNESS", seed: 2000 + k }, lb, { now: t, rng: mulberry32(20 + k) }));
   }
   const ma = roundsA[2];
   const mb = roundsB[2];
@@ -49,7 +50,8 @@ export async function scenarioHI(start = new Date("2026-01-05T09:00:00Z"), adapt
   const h: ScenarioResult = {
     id: "H",
     title: "Two students with different weaknesses receive meaningfully different personalised mocks",
-    passed: sameBaseline && aOnA >= bOnA + 0.1 && bOnB >= aOnB + 0.1 && overlap < 0.5,
+    // 1e-9: 5/30 - 2/30 is exactly 10 points but comes out a hair under 0.1 in floating point.
+    passed: sameBaseline && aOnA - bOnA >= 0.1 - 1e-9 && bOnB - aOnB >= 0.1 - 1e-9 && overlap < 0.5,
     evidence: [
       `Both took the same ${da.items.length}-question diagnostic: ${sameBaseline ? "yes" : "no"}. Each then took personalised mocks on consecutive days.`,
       `Student A (weak in percentage, profit/loss, ratio) share of each personalised mock on those topics: ${roundsA.slice(0, 3).map((r) => fmt(share(r.items, WEAK_A))).join(", ")}; student B on the same topics: ${roundsB.map((r) => fmt(share(r.items, WEAK_A))).join(", ")}.`,
